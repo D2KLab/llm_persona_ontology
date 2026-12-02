@@ -1,113 +1,157 @@
-
+import argparse
+import re
+import shutil
+from html import escape
 from pathlib import Path
-from rdflib import Graph
+from tempfile import TemporaryDirectory
+
+from rdflib import Graph, URIRef
 from rdflib.compare import isomorphic
+from rdflib.namespace import OWL
 
 ROOT = Path(__file__).resolve().parents[1]
-
 SRC = ROOT / "src"
 DOCS = ROOT / "docs"
 VOCAB = DOCS / "vocab"
 MODULES = VOCAB / "modules"
+ONTOLOGY = URIRef("https://w3id.org/llm-persona")
+BASE = "https://d2klab.github.io/llm_persona_ontology/"
 
 
-def write_if_changed(path, content):
+def write(path, content):
     path.parent.mkdir(parents=True, exist_ok=True)
-
     if not path.exists() or path.read_bytes() != content:
         path.write_bytes(content)
-        print(f"Generated {path.relative_to(ROOT)}")
+        print(f"Updated {path.relative_to(ROOT)}")
+
+
+def parse(data, fmt, base):
+    return Graph().parse(data=data, format=fmt, publicID=base)
+
+
+def matches(graph, data, fmt, path):
+    # Ensure RDF means the same thing even in a release directory.
+    return all(isomorphic(graph, parse(data, fmt, base)) for base in (
+        BASE + path.relative_to(DOCS).as_posix(),
+        "https://example.invalid/another/location/resource",
+    ))
 
 
 def write_graph(graph, path, formats):
-    # Avoid rewriting semantically unchanged RDF files.
+    fmt = "turtle" if path.suffix == ".ttl" else "xml"
     if path.exists():
         try:
-            existing = Graph().parse(path)
-            if isomorphic(graph, existing):
+            if matches(graph, path.read_bytes(), fmt, path):
                 return
         except Exception:
             pass
 
-    for rdf_format in formats:
+    for serializer in formats:
         try:
-            content = graph.serialize(
-                format=rdf_format,
-                encoding="utf-8"
-            )
-
-            reconstructed = Graph().parse(
-                data=content,
-                format=rdf_format
-                if rdf_format != "pretty-xml" else "xml"
-            )
-
-            if not isomorphic(graph, reconstructed):
-                raise ValueError("Graphs are not equivalent")
-
-            write_if_changed(path, content)
+            data = graph.serialize(format=serializer, encoding="utf-8")
+            if not matches(graph, data, fmt, path):
+                raise ValueError("Round-trip graph mismatch")
+            write(path, data)
             return
-
-        except Exception as error:
-            if rdf_format == formats[-1]:
+        except Exception as exc:
+            if serializer == formats[-1]:
                 raise
-            print(f"Serialization fallback: {error}")
+            print(f"{path.name}: {serializer} failed ({exc}); trying fallback")
 
 
 def publish(source, destination):
-    graph = Graph().parse(source, format="turtle")
+    ttl = destination / source.name
+    rdf = ttl.with_suffix(".rdf")
+    data = source.read_bytes()
+    graph = parse(data, "turtle", BASE + ttl.relative_to(DOCS).as_posix())
+    if not matches(graph, data, "turtle", ttl):
+        raise ValueError(f"{source.name}: location-dependent relative IRIs")
+    write_graph(graph, rdf, ("pretty-xml", "xml"))
+    write(ttl, data)
+    return graph, [ttl, rdf]
 
-    # Preserve the original Turtle file.
-    write_if_changed(
-        destination / source.name,
-        source.read_bytes()
+
+def html_page(title, links):
+    items = "\n".join(
+        f'<li><a href="{escape(url, quote=True)}">{escape(label)}</a></li>'
+        for label, url in links
     )
-
-    # Generate abbreviated RDF/XML.
-    write_graph(
-        graph,
-        destination / source.with_suffix(".rdf").name,
-        ("pretty-xml", "xml")
-    )
-
-    return graph
+    return (f'<!doctype html>\n<html lang="en"><meta charset="utf-8">\n'
+            f'<title>{escape(title)}</title><h1>{escape(title)}</h1>\n'
+            f'<ul>\n{items}\n</ul></html>\n').encode("utf-8")
 
 
-def main():
-    # 1. Main ontology
-    publish(SRC / "llmp-ontology.ttl", DOCS)
-
-    # 2. Individual vocabulary modules
-    combined = Graph()
-
+def publish_all():
+    ontology, files = publish(SRC / "llmp-ontology.ttl", DOCS)
     sources = sorted(SRC.glob("llmp-*-skos.ttl"))
-
     if not sources:
         raise RuntimeError("No vocabulary modules found")
 
+    combined = Graph()
+    links = [("Combined vocabulary (Turtle)", "llmp-vocab.ttl"),
+             ("Combined vocabulary (RDF/XML)", "llmp-vocab.rdf")]
     for source in sources:
-        graph = publish(source, MODULES)
-
+        graph, module_files = publish(source, MODULES)
         combined += graph
-
         for prefix, namespace in graph.namespaces():
             combined.bind(prefix, namespace)
+        for path in module_files:
+            links.append((path.name, path.relative_to(VOCAB).as_posix()))
+        files.extend(module_files)
 
-    # 3. Combined vocabulary
-    write_graph(
-        combined,
-        VOCAB / "llmp-vocab.ttl",
-        ("turtle",)
-    )
+    for name, formats in [("llmp-vocab.ttl", ("turtle",)),
+                          ("llmp-vocab.rdf", ("pretty-xml", "xml"))]:
+        path = VOCAB / name
+        write_graph(combined, path, formats)
+        files.append(path)
 
-    write_graph(
-        combined,
-        VOCAB / "llmp-vocab.rdf",
-        ("pretty-xml", "xml")
-    )
+    index = VOCAB / "index.html"
+    write(index, html_page("LLMP controlled vocabularies", links))
+    files.append(index)
+    print(f"Published {len(sources)} vocabulary modules ({len(combined)} triples)")
+    return ontology, files
 
-    print(f"Published {len(sources)} vocabulary modules")
-    print(f"Combined vocabulary: {len(combined)} triples")
+
+def create_release(version, ontology, files):
+    release = DOCS / "releases" / version
+    expected = URIRef(f"{ONTOLOGY}/{version}")
+    if (ONTOLOGY, OWL.versionIRI, expected) not in ontology or not any(
+        str(value) == version for value in ontology.objects(ONTOLOGY, OWL.versionInfo)
+    ):
+        raise ValueError("Release does not match ontology version metadata")
+
+    release.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=release.parent) as tmp:
+        stage = Path(tmp) / version
+        stage.mkdir()
+        for path in files:
+            target = stage / path.relative_to(DOCS)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(path, target)
+        (stage / "index.html").write_bytes(html_page(
+            f"LLM Persona Ontology {version}", [
+                ("Ontology (Turtle)", "llmp-ontology.ttl"),
+                ("Ontology (RDF/XML)", "llmp-ontology.rdf"),
+                ("Controlled vocabularies", "vocab/"),
+            ]))
+        if release.exists():
+            raise FileExistsError(f"Release {version} already exists")
+        stage.rename(release)
+    print(f"Created release {version}")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--release", metavar="VERSION")
+    args = parser.parse_args()
+    if args.release:
+        if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", args.release):
+            parser.error("Expected a version such as 1.0.0")
+        if (DOCS / "releases" / args.release).exists():
+            parser.error(f"Release {args.release} already exists")
+    ontology, files = publish_all()
+    if args.release:
+        create_release(args.release, ontology, files)
 
 
 if __name__ == "__main__":

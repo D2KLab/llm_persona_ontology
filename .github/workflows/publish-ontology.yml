@@ -2,15 +2,13 @@ name: Publish ontology and vocabularies
 
 on:
   push:
-    branches:
-      - master
+    branches: [master]
     paths:
       - 'src/**'
       - 'docs/**'
       - 'scripts/publish_ontology.py'
       - 'requirements.txt'
       - '.github/workflows/publish-ontology.yml'
-
   workflow_dispatch:
 
 concurrency:
@@ -27,39 +25,34 @@ jobs:
       pages: read
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v6
         with:
           ref: master
 
-      - name: Set up Python
-        uses: actions/setup-python@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
+      - run: python -m pip install -r requirements.txt
 
-      - name: Publish RDF serializations
+      - name: Generate RDF files
         run: python scripts/publish_ontology.py
 
-      - name: Commit generated files
+      - name: Commit generated resources
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
-          git add -- docs/
+          git add -- docs/llmp-ontology.ttl docs/llmp-ontology.rdf docs/vocab/
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update published RDF serializations"
+            git commit -m 'Update published RDF serializations'
             git push origin master
           fi
 
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v5
 
-      - name: Upload documentation
-        uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: docs
 
@@ -68,6 +61,7 @@ jobs:
     runs-on: ubuntu-latest
 
     permissions:
+      contents: read
       pages: write
       id-token: write
 
@@ -76,6 +70,5 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - name: Deploy to GitHub Pages
+      - uses: actions/deploy-pages@v4
         id: deployment
-        uses: actions/deploy-pages@v4
