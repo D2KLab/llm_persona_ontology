@@ -13,8 +13,8 @@
     </thead>
     <tbody>
       <tr class="major-row">
-        <th><a href="#llmp:hasIdentityFeature">HAS IDENTITY FEATURE</a></th>
-        <th><a href="#llmp:hasIdentityLiteralFeature">HAS IDENTITY LITERAL FEATURE</a></th>
+        <th><a href="#llmp:hasPersonaFeature">HAS PERSONA FEATURE</a><br/><a href="#llmp:hasIdentityFeature">HAS IDENTITY FEATURE</a></th>
+        <th><a href="#llmp:hasPersonaLiteralFeature">HAS PERSONA LITERAL FEATURE</a><br/><a href="#llmp:hasIdentityLiteralFeature">HAS IDENTITY LITERAL FEATURE</a></th>
       </tr>
       <tr>
         <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasPersonalIdentityFeature" title="https://w3id.org/llm-persona/hasPersonalIdentityFeature">has personal identity feature</a></td>
@@ -150,15 +150,40 @@
         <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasBehaviorDescription" title="https://w3id.org/llm-persona/hasBehaviorDescription">has behavior description</a><span class="range">(string)</span></td>
       </tr>
       <tr>
-        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasGoal" title="https://w3id.org/llm-persona/hasGoal">has goal</a><span class="range">(llmp:Goal)</span></td>
+        <td class="property-cell collapsible depth-0">
+          <details>
+            <summary><a class="property-link" href="#llmp:hasGoal" title="https://w3id.org/llm-persona/hasGoal">has goal</a><span class="range">(llmp:Goal)</span></summary>
+            <ul class="nested-properties">
+              <li><a class="property-link" href="#llmp:hasGoalType" title="https://w3id.org/llm-persona/hasGoalType">has goal type</a><span class="range">(skos:Concept)</span></li>
+            </ul>
+          </details>
+        </td>
         <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasBehaviorConstraintLiteralFeature" title="https://w3id.org/llm-persona/hasBehaviorConstraintLiteralFeature">has behavior constraint literal feature</a></td>
       </tr>
       <tr>
-        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasNeed" title="https://w3id.org/llm-persona/hasNeed">has need</a><span class="range">(llmp:Need)</span></td>
+        <td class="property-cell collapsible depth-0">
+          <details>
+            <summary><a class="property-link" href="#llmp:hasNeed" title="https://w3id.org/llm-persona/hasNeed">has need</a><span class="range">(llmp:Need)</span></summary>
+            <ul class="nested-properties">
+              <li><a class="property-link" href="#llmp:hasNeedType" title="https://w3id.org/llm-persona/hasNeedType">has need type</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasNeedTrigger" title="https://w3id.org/llm-persona/hasNeedTrigger">has need trigger</a><span class="range">(string)</span></li>
+              <li><a class="property-link" href="#llmp:hasPriority" title="https://w3id.org/llm-persona/hasPriority">has priority</a><span class="range">(integer)</span></li>
+            </ul>
+          </details>
+        </td>
         <td class="property-cell property depth-1"><a class="property-link" href="#llmp:mayDo" title="https://w3id.org/llm-persona/mayDo">may do</a><span class="range">(string)</span></td>
       </tr>
       <tr>
-        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasPreference" title="https://w3id.org/llm-persona/hasPreference">has preference</a><span class="range">(llmp:PreferenceStatement)</span></td>
+        <td class="property-cell collapsible depth-0">
+          <details>
+            <summary><a class="property-link" href="#llmp:hasPreference" title="https://w3id.org/llm-persona/hasPreference">has preference</a><span class="range">(llmp:PreferenceStatement)</span></summary>
+            <ul class="nested-properties">
+              <li><a class="property-link" href="#llmp:preferencePolarity" title="https://w3id.org/llm-persona/preferencePolarity">preference polarity</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:preferenceTarget" title="https://w3id.org/llm-persona/preferenceTarget">preference target</a></li>
+              <li><a class="property-link" href="#llmp:preferenceStrength" title="https://w3id.org/llm-persona/preferenceStrength">preference strength</a><span class="range">(llmp:Range0to1)</span></li>
+            </ul>
+          </details>
+        </td>
         <td class="property-cell property depth-1"><a class="property-link" href="#llmp:mustDo" title="https://w3id.org/llm-persona/mustDo">must do</a><span class="range">(string)</span></td>
       </tr>
       <tr>
@@ -170,7 +195,16 @@
         <td class="property-cell property depth-1"><a class="property-link" href="#llmp:outOfCharacterBehavior" title="https://w3id.org/llm-persona/outOfCharacterBehavior">out-of-character behavior</a><span class="range">(string)</span></td>
       </tr>
       <tr>
-        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasTraitAssessment" title="https://w3id.org/llm-persona/hasTraitAssessment">has trait assessment</a><span class="range">(llmp:TraitAssessment)</span></td>
+        <td class="property-cell collapsible depth-0">
+          <details>
+            <summary><a class="property-link" href="#llmp:hasTraitAssessment" title="https://w3id.org/llm-persona/hasTraitAssessment">has trait assessment</a><span class="range">(llmp:TraitAssessment)</span></summary>
+            <ul class="nested-properties">
+              <li><a class="property-link" href="#llmp:assessesTrait" title="https://w3id.org/llm-persona/assessesTrait">assesses trait</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasTraitExpression" title="https://w3id.org/llm-persona/hasTraitExpression">has trait expression</a><span class="range">(string)</span></li>
+              <li><a class="property-link" href="#llmp:hasTraitIntensity" title="https://w3id.org/llm-persona/hasTraitIntensity">has trait intensity</a><span class="range">(llmp:Range1to5)</span></li>
+            </ul>
+          </details>
+        </td>
         <td class="property-cell property depth-1"><a class="property-link" href="#llmp:shouldDo" title="https://w3id.org/llm-persona/shouldDo">should do</a><span class="range">(string)</span></td>
       </tr>
       <tr>
@@ -208,6 +242,181 @@
       <tr>
         <td class="empty" aria-hidden="true"></td>
         <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasToolUseBehavior" title="https://w3id.org/llm-persona/hasToolUseBehavior">has tool-use behavior</a><span class="range">(string)</span></td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr class="major-row">
+        <th><a href="#llmp:hasCognitiveFeature">HAS COGNITIVE FEATURE</a></th>
+        <th><a href="#llmp:hasCognitiveLiteralFeature">HAS COGNITIVE LITERAL FEATURE</a></th>
+      </tr>
+      <tr>
+        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasReasoningFeature" title="https://w3id.org/llm-persona/hasReasoningFeature">has reasoning feature</a></td>
+        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasInformationProcessingLiteralFeature" title="https://w3id.org/llm-persona/hasInformationProcessingLiteralFeature">has information processing literal feature</a></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasReasoningMode" title="https://w3id.org/llm-persona/hasReasoningMode">has reasoning mode</a><span class="range">(skos:Concept)</span></td>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasComparisonStyle" title="https://w3id.org/llm-persona/hasComparisonStyle">has comparison style</a><span class="range">(string)</span></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasReasoningDepth" title="https://w3id.org/llm-persona/hasReasoningDepth">has reasoning depth</a><span class="range">(skos:Concept)</span></td>
+        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasMentalModelLiteralFeature" title="https://w3id.org/llm-persona/hasMentalModelLiteralFeature">has mental model literal feature</a></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasEvidenceOrientation" title="https://w3id.org/llm-persona/hasEvidenceOrientation">has evidence orientation</a><span class="range">(skos:Concept)</span></td>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasExpectation" title="https://w3id.org/llm-persona/hasExpectation">has expectation</a><span class="range">(string)</span></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasAbstractionLevel" title="https://w3id.org/llm-persona/hasAbstractionLevel">has abstraction level</a><span class="range">(skos:Concept)</span></td>
+        <td class="property-cell collapsible depth-1">
+          <details>
+            <summary><a class="property-link" href="#llmp:hasBeliefOrAssumption" title="https://w3id.org/llm-persona/hasBeliefOrAssumption">has belief or assumption</a><span class="range">(string)</span></summary>
+            <ul class="nested-properties">
+              <li><a class="property-link" href="#llmp:hasMisconception" title="https://w3id.org/llm-persona/hasMisconception">has misconception</a><span class="range">(string)</span></li>
+            </ul>
+          </details>
+        </td>
+      </tr>
+      <tr>
+        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasInformationProcessingFeature" title="https://w3id.org/llm-persona/hasInformationProcessingFeature">has information processing feature</a></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasDetailOrientation" title="https://w3id.org/llm-persona/hasDetailOrientation">has detail orientation</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasAmbiguityTolerance" title="https://w3id.org/llm-persona/hasAmbiguityTolerance">has ambiguity tolerance</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell collapsible depth-0">
+          <details>
+            <summary><a class="property-link" href="#llmp:hasMentalModelFeature" title="https://w3id.org/llm-persona/hasMentalModelFeature">has mental model feature</a></summary>
+            <ul class="nested-properties">
+              <li><a class="property-link" href="#llmp:hasDomainUnderstanding" title="https://w3id.org/llm-persona/hasDomainUnderstanding">has domain understanding</a><span class="range">(llmp:DomainUnderstanding)</span></li>
+              <li><a class="property-link" href="#llmp:hasUnderstandingLevel" title="https://w3id.org/llm-persona/hasUnderstandingLevel">has understanding level</a><span class="range">(skos:Concept)</span></li>
+            </ul>
+          </details>
+        </td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell collapsible depth-0">
+          <details>
+            <summary><a class="property-link" href="#llmp:hasCognitiveDispositionFeature" title="https://w3id.org/llm-persona/hasCognitiveDispositionFeature">has cognitive disposition feature</a></summary>
+            <ul class="nested-properties">
+              <li><a class="property-link" href="#llmp:hasCognitiveFlexibility" title="https://w3id.org/llm-persona/hasCognitiveFlexibility">has cognitive flexibility</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasCognitiveBias" title="https://w3id.org/llm-persona/hasCognitiveBias">has cognitive bias</a><span class="range">(llmp:CognitiveBias)</span></li>
+              <li><a class="property-link" href="#llmp:hasBiasType" title="https://w3id.org/llm-persona/hasBiasType">has bias type</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasBiasStrength" title="https://w3id.org/llm-persona/hasBiasStrength">has bias strength</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasCognitiveBiasType" title="https://w3id.org/llm-persona/hasCognitiveBiasType">has cognitive bias type</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasCognitiveLimitation" title="https://w3id.org/llm-persona/hasCognitiveLimitation">has cognitive limitation</a><span class="range">(llmp:CognitiveLimitation)</span></li>
+              <li><a class="property-link" href="#llmp:hasLimitationArea" title="https://w3id.org/llm-persona/hasLimitationArea">has limitation area</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasLimitationSeverity" title="https://w3id.org/llm-persona/hasLimitationSeverity">has limitation severity</a><span class="range">(skos:Concept)</span></li>
+            </ul>
+          </details>
+        </td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+    </tbody>
+    <tbody>
+      <tr class="major-row">
+        <th><a href="#llmp:hasCommunicationFeature">HAS COMMUNICATION FEATURE</a></th>
+        <th><a href="#llmp:hasCommunicationLiteralFeature">HAS COMMUNICATION LITERAL FEATURE</a></th>
+      </tr>
+      <tr>
+        <td class="property-cell collapsible depth-0">
+          <details>
+            <summary><a class="property-link" href="#llmp:hasRegisterFeature" title="https://w3id.org/llm-persona/hasRegisterFeature">has register feature</a></summary>
+            <ul class="nested-properties">
+              <li><a class="property-link" href="#llmp:hasTenor" title="https://w3id.org/llm-persona/hasTenor">has communicative tenor</a><span class="range">(llmp:CommunicativeTenor)</span></li>
+              <li><a class="property-link" href="#llmp:hasSpeakerRole" title="https://w3id.org/llm-persona/hasSpeakerRole">has speaker role</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasInterlocutorRole" title="https://w3id.org/llm-persona/hasInterlocutorRole">has interlocutor role</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasCommunicationChannel" title="https://w3id.org/llm-persona/hasCommunicationChannel">has communication channel</a><span class="range">(skos:Concept)</span></li>
+            </ul>
+          </details>
+        </td>
+        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasLexicoSyntacticLiteralFeature" title="https://w3id.org/llm-persona/hasLexicoSyntacticLiteralFeature">has lexico-syntactic literal feature</a></td>
+      </tr>
+      <tr>
+        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasDiscourseFeature" title="https://w3id.org/llm-persona/hasDiscourseFeature">has discourse feature</a></td>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasSignatureExpression" title="https://w3id.org/llm-persona/hasSignatureExpression">has signature expression</a><span class="range">(string)</span></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasDiscourseMode" title="https://w3id.org/llm-persona/hasDiscourseMode">has discourse mode</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasInformationDensity" title="https://w3id.org/llm-persona/hasInformationDensity">has information density</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasInteractionalFeature" title="https://w3id.org/llm-persona/hasInteractionalFeature">has interactional feature</a></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasTurnTakingStyle" title="https://w3id.org/llm-persona/hasTurnTakingStyle">has turn-taking style</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasQuestionStyle" title="https://w3id.org/llm-persona/hasQuestionStyle">has question style</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasRepairStyle" title="https://w3id.org/llm-persona/hasRepairStyle">has repair style</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasRhetoricalFeature" title="https://w3id.org/llm-persona/hasRhetoricalFeature">has rhetorical feature</a></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasArgumentationStyle" title="https://w3id.org/llm-persona/hasArgumentationStyle">has argumentation style</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasExplanationStyle" title="https://w3id.org/llm-persona/hasExplanationStyle">has explanation style</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasPersuasionStyle" title="https://w3id.org/llm-persona/hasPersuasionStyle">has persuasion style</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasLexicoSyntacticFeature" title="https://w3id.org/llm-persona/hasLexicoSyntacticFeature">has lexico-syntactic feature</a></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasVocabularyRegister" title="https://w3id.org/llm-persona/hasVocabularyRegister">has vocabulary register</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasSentenceComplexity" title="https://w3id.org/llm-persona/hasSentenceComplexity">has sentence complexity</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasJargonLevel" title="https://w3id.org/llm-persona/hasJargonLevel">has jargon level</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasLexicalDiversity" title="https://w3id.org/llm-persona/hasLexicalDiversity">has lexical diversity</a><span class="range">(skos:Concept)</span></td>
+        <td class="empty" aria-hidden="true"></td>
+      </tr>
+      <tr>
+        <td class="property-cell collapsible depth-0">
+          <details>
+            <summary><a class="property-link" href="#llmp:hasAffectivePragmaticFeature" title="https://w3id.org/llm-persona/hasAffectivePragmaticFeature">has affective-pragmatic feature</a></summary>
+            <ul class="nested-properties">
+              <li><a class="property-link" href="#llmp:hasEmotionalTone" title="https://w3id.org/llm-persona/hasEmotionalTone">has emotional tone</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasPolitenessStrategy" title="https://w3id.org/llm-persona/hasPolitenessStrategy">has politeness strategy</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasHedgingLevel" title="https://w3id.org/llm-persona/hasHedgingLevel">has hedging level</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasDirectnessLevel" title="https://w3id.org/llm-persona/hasDirectnessLevel">has directness level</a><span class="range">(skos:Concept)</span></li>
+              <li><a class="property-link" href="#llmp:hasStance" title="https://w3id.org/llm-persona/hasStance">has stance</a><span class="range">(llmp:Stance)</span></li>
+              <li><a class="property-link" href="#llmp:hasStanceStyle" title="https://w3id.org/llm-persona/hasStanceStyle">has stance style</a><span class="range">(skos:Concept)</span></li>
+            </ul>
+          </details>
+        </td>
+        <td class="empty" aria-hidden="true"></td>
       </tr>
     </tbody>
   </table>

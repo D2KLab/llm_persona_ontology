@@ -12,20 +12,45 @@
         <div class="description">
           <h1>LLM Persona Ontology</h1>
           <p>The LLM Persona Ontology provides a structured model for representing personas used to guide, configure, describe, or evaluate LLM-based agents and roles. It organises persona information around the identity and behaviour pillars.</p>
-          <p>This ontology defines 7 classes and 91 properties.</p><a class="btn" href="https://github.com/D2KLab/llm_persona_ontology" rel="external" target="_blank"><span>See it on GitHub</span></a>
+          <p>This ontology defines 12 classes and 150 properties.</p><a class="btn" href="https://github.com/D2KLab/llm_persona_ontology" rel="external" target="_blank"><span>See it on GitHub</span></a>
         </div>
       </div>
     </section>
     <section>
       The LLM Persona Ontology provides a structured model for representing personas used to guide, configure, describe, or evaluate LLM-based agents and roles. It models both Identity (demographic, biographical, and social characteristics) and Behaviour (personality, goals, preferences, reasoning styles, and behavioural constraints), enabling personas to be represented, queried, compared, and edited independently of natural-language prompts.
-      Rather than describing personas as free-text prompts, it encodes identity, behavioural characteristics, preferences, goals, and constraints as structured RDF knowledge. This enables semantic querying, validation, comparison, reuse, and automatic generation of persona prompts while remaining interoperable with existing Semantic Web vocabularies.<br>An example of a persona represented in the ontology is shown below:
-      <pre> ex:persona a llmp:LLMPersona ;
-  llmp:hasAgentType llmpv:NaturalPerson ;
-  llmp:hasApparentAge "58"^^xsd:integer ;
-  llmp:hasOccupation ex:Artist ;
-  llmp:hasHomeLocation ex:NewYork ;
-  llmp:hasInterest ex:Volunteering ;
-  llmp:hasSpecies ex:Human .</pre>
+      Rather than describing personas as free-text prompts, it encodes identity, behavioural characteristics, preferences, goals, and constraints as structured RDF knowledge. This enables semantic querying, validation, comparison, reuse, and automatic generation of persona prompts while remaining interoperable with existing Semantic Web vocabularies.<br><br>An example of a persona represented in the ontology is shown below:
+      <pre> :elena
+ a llmp:LLMPersona ;
+ llmp:hasFullName "Elena Rossi"@en ;
+ llmp:hasAgentType llmpv:naturalPerson ;
+ llmp:hasGender llmpv:woman ;
+ llmp:hasNationality :Italy ;
+ llmp:hasOccupation :Journalist ;
+ llmp:hasHomeLocation :Milan ;
+ llmp:hasDomainUnderstanding :climateUnderstanding ;
+ llmp:hasStance :aiStance .
+ 
+:Italy
+   a schema:Country ;
+   schema:name "Italy"@en .
+
+:Journalist
+   a schema:Occupation ;
+   schema:name "Journalist"@en .
+
+:Milan
+   a schema:Place ;
+   schema:name "Milan"@en .
+
+:climateUnderstanding
+    a llmp:DomainUnderstanding ;
+    dcterms:subject :ClimatePolicy ;
+    llmp:hasUnderstandingLevel llmpv:advancedUnderstanding .
+
+:aiStance
+    a llmp:Stance ;
+    dcterms:subject :UseOfGenerativeAIInJournalism ;
+    llmp:hasStanceStyle llmpv:cautiousStance.</pre>
     </section>
     <h1>LLM Persona properties</h1>
     <section>
@@ -43,8 +68,8 @@
           </thead>
           <tbody>
             <tr class="major-row">
-              <th><a href="#llmp:hasIdentityFeature">HAS IDENTITY FEATURE</a></th>
-              <th><a href="#llmp:hasIdentityLiteralFeature">HAS IDENTITY LITERAL FEATURE</a></th>
+              <th><a href="#llmp:hasPersonaFeature">HAS PERSONA FEATURE</a><br><a href="#llmp:hasIdentityFeature">HAS IDENTITY FEATURE</a></th>
+              <th><a href="#llmp:hasPersonaLiteralFeature">HAS PERSONA LITERAL FEATURE</a><br><a href="#llmp:hasIdentityLiteralFeature">HAS IDENTITY LITERAL FEATURE</a></th>
             </tr>
             <tr>
               <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasPersonalIdentityFeature" title="https://w3id.org/llm-persona/hasPersonalIdentityFeature">has personal identity feature</a></td>
@@ -180,15 +205,40 @@
               <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasBehaviorDescription" title="https://w3id.org/llm-persona/hasBehaviorDescription">has behavior description</a><span class="range">(string)</span></td>
             </tr>
             <tr>
-              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasGoal" title="https://w3id.org/llm-persona/hasGoal">has goal</a><span class="range">(llmp:Goal)</span></td>
+              <td class="property-cell collapsible depth-0">
+                <details>
+                  <summary><a class="property-link" href="#llmp:hasGoal" title="https://w3id.org/llm-persona/hasGoal">has goal</a><span class="range">(llmp:Goal)</span></summary>
+                  <ul class="nested-properties">
+                    <li><a class="property-link" href="#llmp:hasGoalType" title="https://w3id.org/llm-persona/hasGoalType">has goal type</a><span class="range">(skos:Concept)</span></li>
+                  </ul>
+                </details>
+              </td>
               <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasBehaviorConstraintLiteralFeature" title="https://w3id.org/llm-persona/hasBehaviorConstraintLiteralFeature">has behavior constraint literal feature</a></td>
             </tr>
             <tr>
-              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasNeed" title="https://w3id.org/llm-persona/hasNeed">has need</a><span class="range">(llmp:Need)</span></td>
+              <td class="property-cell collapsible depth-0">
+                <details>
+                  <summary><a class="property-link" href="#llmp:hasNeed" title="https://w3id.org/llm-persona/hasNeed">has need</a><span class="range">(llmp:Need)</span></summary>
+                  <ul class="nested-properties">
+                    <li><a class="property-link" href="#llmp:hasNeedType" title="https://w3id.org/llm-persona/hasNeedType">has need type</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasNeedTrigger" title="https://w3id.org/llm-persona/hasNeedTrigger">has need trigger</a><span class="range">(string)</span></li>
+                    <li><a class="property-link" href="#llmp:hasPriority" title="https://w3id.org/llm-persona/hasPriority">has priority</a><span class="range">(integer)</span></li>
+                  </ul>
+                </details>
+              </td>
               <td class="property-cell property depth-1"><a class="property-link" href="#llmp:mayDo" title="https://w3id.org/llm-persona/mayDo">may do</a><span class="range">(string)</span></td>
             </tr>
             <tr>
-              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasPreference" title="https://w3id.org/llm-persona/hasPreference">has preference</a><span class="range">(llmp:PreferenceStatement)</span></td>
+              <td class="property-cell collapsible depth-0">
+                <details>
+                  <summary><a class="property-link" href="#llmp:hasPreference" title="https://w3id.org/llm-persona/hasPreference">has preference</a><span class="range">(llmp:PreferenceStatement)</span></summary>
+                  <ul class="nested-properties">
+                    <li><a class="property-link" href="#llmp:preferencePolarity" title="https://w3id.org/llm-persona/preferencePolarity">preference polarity</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:preferenceTarget" title="https://w3id.org/llm-persona/preferenceTarget">preference target</a></li>
+                    <li><a class="property-link" href="#llmp:preferenceStrength" title="https://w3id.org/llm-persona/preferenceStrength">preference strength</a><span class="range">(llmp:Range0to1)</span></li>
+                  </ul>
+                </details>
+              </td>
               <td class="property-cell property depth-1"><a class="property-link" href="#llmp:mustDo" title="https://w3id.org/llm-persona/mustDo">must do</a><span class="range">(string)</span></td>
             </tr>
             <tr>
@@ -200,7 +250,16 @@
               <td class="property-cell property depth-1"><a class="property-link" href="#llmp:outOfCharacterBehavior" title="https://w3id.org/llm-persona/outOfCharacterBehavior">out-of-character behavior</a><span class="range">(string)</span></td>
             </tr>
             <tr>
-              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasTraitAssessment" title="https://w3id.org/llm-persona/hasTraitAssessment">has trait assessment</a><span class="range">(llmp:TraitAssessment)</span></td>
+              <td class="property-cell collapsible depth-0">
+                <details>
+                  <summary><a class="property-link" href="#llmp:hasTraitAssessment" title="https://w3id.org/llm-persona/hasTraitAssessment">has trait assessment</a><span class="range">(llmp:TraitAssessment)</span></summary>
+                  <ul class="nested-properties">
+                    <li><a class="property-link" href="#llmp:assessesTrait" title="https://w3id.org/llm-persona/assessesTrait">assesses trait</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasTraitExpression" title="https://w3id.org/llm-persona/hasTraitExpression">has trait expression</a><span class="range">(string)</span></li>
+                    <li><a class="property-link" href="#llmp:hasTraitIntensity" title="https://w3id.org/llm-persona/hasTraitIntensity">has trait intensity</a><span class="range">(llmp:Range1to5)</span></li>
+                  </ul>
+                </details>
+              </td>
               <td class="property-cell property depth-1"><a class="property-link" href="#llmp:shouldDo" title="https://w3id.org/llm-persona/shouldDo">should do</a><span class="range">(string)</span></td>
             </tr>
             <tr>
@@ -240,6 +299,181 @@
               <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasToolUseBehavior" title="https://w3id.org/llm-persona/hasToolUseBehavior">has tool-use behavior</a><span class="range">(string)</span></td>
             </tr>
           </tbody>
+          <tbody>
+            <tr class="major-row">
+              <th><a href="#llmp:hasCognitiveFeature">HAS COGNITIVE FEATURE</a></th>
+              <th><a href="#llmp:hasCognitiveLiteralFeature">HAS COGNITIVE LITERAL FEATURE</a></th>
+            </tr>
+            <tr>
+              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasReasoningFeature" title="https://w3id.org/llm-persona/hasReasoningFeature">has reasoning feature</a></td>
+              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasInformationProcessingLiteralFeature" title="https://w3id.org/llm-persona/hasInformationProcessingLiteralFeature">has information processing literal feature</a></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasReasoningMode" title="https://w3id.org/llm-persona/hasReasoningMode">has reasoning mode</a><span class="range">(skos:Concept)</span></td>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasComparisonStyle" title="https://w3id.org/llm-persona/hasComparisonStyle">has comparison style</a><span class="range">(string)</span></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasReasoningDepth" title="https://w3id.org/llm-persona/hasReasoningDepth">has reasoning depth</a><span class="range">(skos:Concept)</span></td>
+              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasMentalModelLiteralFeature" title="https://w3id.org/llm-persona/hasMentalModelLiteralFeature">has mental model literal feature</a></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasEvidenceOrientation" title="https://w3id.org/llm-persona/hasEvidenceOrientation">has evidence orientation</a><span class="range">(skos:Concept)</span></td>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasExpectation" title="https://w3id.org/llm-persona/hasExpectation">has expectation</a><span class="range">(string)</span></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasAbstractionLevel" title="https://w3id.org/llm-persona/hasAbstractionLevel">has abstraction level</a><span class="range">(skos:Concept)</span></td>
+              <td class="property-cell collapsible depth-1">
+                <details>
+                  <summary><a class="property-link" href="#llmp:hasBeliefOrAssumption" title="https://w3id.org/llm-persona/hasBeliefOrAssumption">has belief or assumption</a><span class="range">(string)</span></summary>
+                  <ul class="nested-properties">
+                    <li><a class="property-link" href="#llmp:hasMisconception" title="https://w3id.org/llm-persona/hasMisconception">has misconception</a><span class="range">(string)</span></li>
+                  </ul>
+                </details>
+              </td>
+            </tr>
+            <tr>
+              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasInformationProcessingFeature" title="https://w3id.org/llm-persona/hasInformationProcessingFeature">has information processing feature</a></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasDetailOrientation" title="https://w3id.org/llm-persona/hasDetailOrientation">has detail orientation</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasAmbiguityTolerance" title="https://w3id.org/llm-persona/hasAmbiguityTolerance">has ambiguity tolerance</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell collapsible depth-0">
+                <details>
+                  <summary><a class="property-link" href="#llmp:hasMentalModelFeature" title="https://w3id.org/llm-persona/hasMentalModelFeature">has mental model feature</a></summary>
+                  <ul class="nested-properties">
+                    <li><a class="property-link" href="#llmp:hasDomainUnderstanding" title="https://w3id.org/llm-persona/hasDomainUnderstanding">has domain understanding</a><span class="range">(llmp:DomainUnderstanding)</span></li>
+                    <li><a class="property-link" href="#llmp:hasUnderstandingLevel" title="https://w3id.org/llm-persona/hasUnderstandingLevel">has understanding level</a><span class="range">(skos:Concept)</span></li>
+                  </ul>
+                </details>
+              </td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell collapsible depth-0">
+                <details>
+                  <summary><a class="property-link" href="#llmp:hasCognitiveDispositionFeature" title="https://w3id.org/llm-persona/hasCognitiveDispositionFeature">has cognitive disposition feature</a></summary>
+                  <ul class="nested-properties">
+                    <li><a class="property-link" href="#llmp:hasCognitiveFlexibility" title="https://w3id.org/llm-persona/hasCognitiveFlexibility">has cognitive flexibility</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasCognitiveBias" title="https://w3id.org/llm-persona/hasCognitiveBias">has cognitive bias</a><span class="range">(llmp:CognitiveBias)</span></li>
+                    <li><a class="property-link" href="#llmp:hasBiasType" title="https://w3id.org/llm-persona/hasBiasType">has bias type</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasBiasStrength" title="https://w3id.org/llm-persona/hasBiasStrength">has bias strength</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasCognitiveBiasType" title="https://w3id.org/llm-persona/hasCognitiveBiasType">has cognitive bias type</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasCognitiveLimitation" title="https://w3id.org/llm-persona/hasCognitiveLimitation">has cognitive limitation</a><span class="range">(llmp:CognitiveLimitation)</span></li>
+                    <li><a class="property-link" href="#llmp:hasLimitationArea" title="https://w3id.org/llm-persona/hasLimitationArea">has limitation area</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasLimitationSeverity" title="https://w3id.org/llm-persona/hasLimitationSeverity">has limitation severity</a><span class="range">(skos:Concept)</span></li>
+                  </ul>
+                </details>
+              </td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr class="major-row">
+              <th><a href="#llmp:hasCommunicationFeature">HAS COMMUNICATION FEATURE</a></th>
+              <th><a href="#llmp:hasCommunicationLiteralFeature">HAS COMMUNICATION LITERAL FEATURE</a></th>
+            </tr>
+            <tr>
+              <td class="property-cell collapsible depth-0">
+                <details>
+                  <summary><a class="property-link" href="#llmp:hasRegisterFeature" title="https://w3id.org/llm-persona/hasRegisterFeature">has register feature</a></summary>
+                  <ul class="nested-properties">
+                    <li><a class="property-link" href="#llmp:hasTenor" title="https://w3id.org/llm-persona/hasTenor">has communicative tenor</a><span class="range">(llmp:CommunicativeTenor)</span></li>
+                    <li><a class="property-link" href="#llmp:hasSpeakerRole" title="https://w3id.org/llm-persona/hasSpeakerRole">has speaker role</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasInterlocutorRole" title="https://w3id.org/llm-persona/hasInterlocutorRole">has interlocutor role</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasCommunicationChannel" title="https://w3id.org/llm-persona/hasCommunicationChannel">has communication channel</a><span class="range">(skos:Concept)</span></li>
+                  </ul>
+                </details>
+              </td>
+              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasLexicoSyntacticLiteralFeature" title="https://w3id.org/llm-persona/hasLexicoSyntacticLiteralFeature">has lexico-syntactic literal feature</a></td>
+            </tr>
+            <tr>
+              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasDiscourseFeature" title="https://w3id.org/llm-persona/hasDiscourseFeature">has discourse feature</a></td>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasSignatureExpression" title="https://w3id.org/llm-persona/hasSignatureExpression">has signature expression</a><span class="range">(string)</span></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasDiscourseMode" title="https://w3id.org/llm-persona/hasDiscourseMode">has discourse mode</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasInformationDensity" title="https://w3id.org/llm-persona/hasInformationDensity">has information density</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasInteractionalFeature" title="https://w3id.org/llm-persona/hasInteractionalFeature">has interactional feature</a></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasTurnTakingStyle" title="https://w3id.org/llm-persona/hasTurnTakingStyle">has turn-taking style</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasQuestionStyle" title="https://w3id.org/llm-persona/hasQuestionStyle">has question style</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasRepairStyle" title="https://w3id.org/llm-persona/hasRepairStyle">has repair style</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasRhetoricalFeature" title="https://w3id.org/llm-persona/hasRhetoricalFeature">has rhetorical feature</a></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasArgumentationStyle" title="https://w3id.org/llm-persona/hasArgumentationStyle">has argumentation style</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasExplanationStyle" title="https://w3id.org/llm-persona/hasExplanationStyle">has explanation style</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasPersuasionStyle" title="https://w3id.org/llm-persona/hasPersuasionStyle">has persuasion style</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell subgroup depth-0"><a class="property-link" href="#llmp:hasLexicoSyntacticFeature" title="https://w3id.org/llm-persona/hasLexicoSyntacticFeature">has lexico-syntactic feature</a></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasVocabularyRegister" title="https://w3id.org/llm-persona/hasVocabularyRegister">has vocabulary register</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasSentenceComplexity" title="https://w3id.org/llm-persona/hasSentenceComplexity">has sentence complexity</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasJargonLevel" title="https://w3id.org/llm-persona/hasJargonLevel">has jargon level</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasLexicalDiversity" title="https://w3id.org/llm-persona/hasLexicalDiversity">has lexical diversity</a><span class="range">(skos:Concept)</span></td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+            <tr>
+              <td class="property-cell collapsible depth-0">
+                <details>
+                  <summary><a class="property-link" href="#llmp:hasAffectivePragmaticFeature" title="https://w3id.org/llm-persona/hasAffectivePragmaticFeature">has affective-pragmatic feature</a></summary>
+                  <ul class="nested-properties">
+                    <li><a class="property-link" href="#llmp:hasEmotionalTone" title="https://w3id.org/llm-persona/hasEmotionalTone">has emotional tone</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasPolitenessStrategy" title="https://w3id.org/llm-persona/hasPolitenessStrategy">has politeness strategy</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasHedgingLevel" title="https://w3id.org/llm-persona/hasHedgingLevel">has hedging level</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasDirectnessLevel" title="https://w3id.org/llm-persona/hasDirectnessLevel">has directness level</a><span class="range">(skos:Concept)</span></li>
+                    <li><a class="property-link" href="#llmp:hasStance" title="https://w3id.org/llm-persona/hasStance">has stance</a><span class="range">(llmp:Stance)</span></li>
+                    <li><a class="property-link" href="#llmp:hasStanceStyle" title="https://w3id.org/llm-persona/hasStanceStyle">has stance style</a><span class="range">(skos:Concept)</span></li>
+                  </ul>
+                </details>
+              </td>
+              <td class="empty" aria-hidden="true"></td>
+            </tr>
+          </tbody>
         </table>
       </div>
     </section>
@@ -254,6 +488,11 @@
         <li><a href="#llmp:PreferenceStatement"><span>preference statement</span></a></li>
         <li><a href="#llmp:PrioritizableBehaviorItem"><span>prioritizable behaviour item</span></a></li>
         <li><a href="#llmp:TraitAssessment"><span>Trait assessment</span></a></li>
+        <li><a href="#llmp:DomainUnderstanding"><span>domain understanding</span></a></li>
+        <li><a href="#llmp:CognitiveBias"><span>cognitive bias</span></a></li>
+        <li><a href="#llmp:CognitiveLimitation"><span>cognitive limitation</span></a></li>
+        <li><a href="#llmp:CommunicativeTenor"><span>communicative tenor</span></a></li>
+        <li><a href="#llmp:Stance"><span>stance</span></a></li>
       </ul>
       <h2>Properties</h2>
       <ul>
@@ -262,7 +501,6 @@
         <li><a href="#llmp:hasAffiliation"><span>has affiliation</span></a></li>
         <li><a href="#llmp:hasAgentType"><span>has agent type</span></a></li>
         <li><a href="#llmp:hasApparentAge"><span>has apparent age</span></a></li>
-        <li><a href="#llmp:hasAudienceRelationRole"><span>has audience relation role</span></a></li>
         <li><a href="#llmp:hasBehaviorFeature"><span>has behavior feature</span></a></li>
         <li><a href="#llmp:hasBiographicalIdentityFeature"><span>has biographical identity feature</span></a></li>
         <li><a href="#llmp:hasBirthEvent"><span>has birth event</span></a></li>
@@ -348,6 +586,66 @@
         <li><a href="#llmp:preferenceStrength"><span>preference strength</span></a></li>
         <li><a href="#llmp:shouldDo"><span>should do</span></a></li>
         <li><a href="#llmp:shouldNotDo"><span>should not do</span></a></li>
+        <li><a href="#llmp:hasCognitiveFeature"><span>has cognitive feature</span></a></li>
+        <li><a href="#llmp:hasCognitiveLiteralFeature"><span>has cognitive literal feature</span></a></li>
+        <li><a href="#llmp:hasReasoningFeature"><span>has reasoning feature</span></a></li>
+        <li><a href="#llmp:hasReasoningMode"><span>has reasoning mode</span></a></li>
+        <li><a href="#llmp:hasReasoningDepth"><span>has reasoning depth</span></a></li>
+        <li><a href="#llmp:hasEvidenceOrientation"><span>has evidence orientation</span></a></li>
+        <li><a href="#llmp:hasAbstractionLevel"><span>has abstraction level</span></a></li>
+        <li><a href="#llmp:hasInformationProcessingFeature"><span>has information processing feature</span></a></li>
+        <li><a href="#llmp:hasInformationProcessingLiteralFeature"><span>has information processing literal feature</span></a></li>
+        <li><a href="#llmp:hasDetailOrientation"><span>has detail orientation</span></a></li>
+        <li><a href="#llmp:hasAmbiguityTolerance"><span>has ambiguity tolerance</span></a></li>
+        <li><a href="#llmp:hasComparisonStyle"><span>has comparison style</span></a></li>
+        <li><a href="#llmp:hasMentalModelFeature"><span>has mental model feature</span></a></li>
+        <li><a href="#llmp:hasMentalModelLiteralFeature"><span>has mental model literal feature</span></a></li>
+        <li><a href="#llmp:hasDomainUnderstanding"><span>has domain understanding</span></a></li>
+        <li><a href="#llmp:hasUnderstandingLevel"><span>has understanding level</span></a></li>
+        <li><a href="#llmp:hasExpectation"><span>has expectation</span></a></li>
+        <li><a href="#llmp:hasBeliefOrAssumption"><span>has belief or assumption</span></a></li>
+        <li><a href="#llmp:hasMisconception"><span>has misconception</span></a></li>
+        <li><a href="#llmp:hasCognitiveDispositionFeature"><span>has cognitive disposition feature</span></a></li>
+        <li><a href="#llmp:hasCognitiveFlexibility"><span>has cognitive flexibility</span></a></li>
+        <li><a href="#llmp:hasCognitiveBias"><span>has cognitive bias</span></a></li>
+        <li><a href="#llmp:hasBiasType"><span>has bias type</span></a></li>
+        <li><a href="#llmp:hasBiasStrength"><span>has bias strength</span></a></li>
+        <li><a href="#llmp:hasCognitiveBiasType"><span>has cognitive bias type</span></a></li>
+        <li><a href="#llmp:hasCognitiveLimitation"><span>has cognitive limitation</span></a></li>
+        <li><a href="#llmp:hasLimitationArea"><span>has limitation area</span></a></li>
+        <li><a href="#llmp:hasLimitationSeverity"><span>has limitation severity</span></a></li>
+        <li><a href="#llmp:hasCommunicationFeature"><span>has communication feature</span></a></li>
+        <li><a href="#llmp:hasCommunicationLiteralFeature"><span>has communication literal feature</span></a></li>
+        <li><a href="#llmp:hasRegisterFeature"><span>has register feature</span></a></li>
+        <li><a href="#llmp:hasTenor"><span>has communicative tenor</span></a></li>
+        <li><a href="#llmp:hasSpeakerRole"><span>has speaker role</span></a></li>
+        <li><a href="#llmp:hasInterlocutorRole"><span>has interlocutor role</span></a></li>
+        <li><a href="#llmp:hasCommunicationChannel"><span>has communication channel</span></a></li>
+        <li><a href="#llmp:hasDiscourseFeature"><span>has discourse feature</span></a></li>
+        <li><a href="#llmp:hasDiscourseMode"><span>has discourse mode</span></a></li>
+        <li><a href="#llmp:hasInformationDensity"><span>has information density</span></a></li>
+        <li><a href="#llmp:hasInteractionalFeature"><span>has interactional feature</span></a></li>
+        <li><a href="#llmp:hasTurnTakingStyle"><span>has turn-taking style</span></a></li>
+        <li><a href="#llmp:hasQuestionStyle"><span>has question style</span></a></li>
+        <li><a href="#llmp:hasRepairStyle"><span>has repair style</span></a></li>
+        <li><a href="#llmp:hasRhetoricalFeature"><span>has rhetorical feature</span></a></li>
+        <li><a href="#llmp:hasArgumentationStyle"><span>has argumentation style</span></a></li>
+        <li><a href="#llmp:hasExplanationStyle"><span>has explanation style</span></a></li>
+        <li><a href="#llmp:hasPersuasionStyle"><span>has persuasion style</span></a></li>
+        <li><a href="#llmp:hasLexicoSyntacticFeature"><span>has lexico-syntactic feature</span></a></li>
+        <li><a href="#llmp:hasLexicoSyntacticLiteralFeature"><span>has lexico-syntactic literal feature</span></a></li>
+        <li><a href="#llmp:hasVocabularyRegister"><span>has vocabulary register</span></a></li>
+        <li><a href="#llmp:hasSentenceComplexity"><span>has sentence complexity</span></a></li>
+        <li><a href="#llmp:hasJargonLevel"><span>has jargon level</span></a></li>
+        <li><a href="#llmp:hasLexicalDiversity"><span>has lexical diversity</span></a></li>
+        <li><a href="#llmp:hasSignatureExpression"><span>has signature expression</span></a></li>
+        <li><a href="#llmp:hasAffectivePragmaticFeature"><span>has affective-pragmatic feature</span></a></li>
+        <li><a href="#llmp:hasEmotionalTone"><span>has emotional tone</span></a></li>
+        <li><a href="#llmp:hasPolitenessStrategy"><span>has politeness strategy</span></a></li>
+        <li><a href="#llmp:hasHedgingLevel"><span>has hedging level</span></a></li>
+        <li><a href="#llmp:hasDirectnessLevel"><span>has directness level</span></a></li>
+        <li><a href="#llmp:hasStance"><span>has stance</span></a></li>
+        <li><a href="#llmp:hasStanceStyle"><span>has stance style</span></a></li>
       </ul>
     </section>
     <h1>Classes</h1>
@@ -374,6 +672,10 @@
           <h2 id="llmp:Goal"><a href="#llmp:Goal"><span>goal</span><small>https://w3id.org/llm-persona#llmp:Goal</small></a></h2>
           <ul class="features">
             <li>
+              <div class="prop"><small>owl:disjointWith</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#Need">llmp:Need</a></span></div>
+            </li>
+            <li>
               <div class="prop"><small>rdfs:subClassOf</small></div>
               <div class="obj"><span><a href="https://w3id.org/llm-persona#PrioritizableBehaviorItem">llmp:PrioritizableBehaviorItem</a></span></div>
             </li>
@@ -390,6 +692,10 @@
         <li>
           <h2 id="llmp:LLMPersona"><a href="#llmp:LLMPersona"><span>LLM Persona</span><small>https://w3id.org/llm-persona#llmp:LLMPersona</small></a></h2>
           <ul class="features">
+            <li>
+              <div class="prop"><small>owl:disjointWith</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#Goal">llmp:Goal</a><br/><a href="https://w3id.org/llm-persona#Need">llmp:Need</a><br/><a href="https://w3id.org/llm-persona#TraitAssessment">llmp:TraitAssessment</a><br/><a href="https://w3id.org/llm-persona#PreferenceStatement">llmp:PreferenceStatement</a><br/><a href="https://w3id.org/llm-persona#DomainUnderstanding">llmp:DomainUnderstanding</a><br/><a href="https://w3id.org/llm-persona#CognitiveLimitation">llmp:CognitiveLimitation</a><br/><a href="https://w3id.org/llm-persona#CommunicativeTenor">llmp:CommunicativeTenor</a></span></div>
+            </li>
             <li>
               <div class="prop"><small>rdfs:subClassOf</small></div>
               <div class="obj"><span><a href="http://xmlns.com/foaf/0.1/Agent">foaf:Agent</a></span></div>
@@ -464,6 +770,87 @@
             </li>
           </ul>
         </li>
+        <li>
+          <h2 id="llmp:DomainUnderstanding"><a href="#llmp:DomainUnderstanding"><span>domain understanding</span><small>https://w3id.org/llm-persona#llmp:DomainUnderstanding</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>domain understanding<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>A structured description of an LLM persona's understanding of a particular domain, topic, system, product, or area of knowledge.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>skos:editorialNote</small></div>
+              <div class="obj"><span>Use dcterms:subject to identify the domain or topic concerned by a DomainUnderstanding.<small>@en</small></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:CognitiveBias"><a href="#llmp:CognitiveBias"><span>cognitive bias</span><small>https://w3id.org/llm-persona#llmp:CognitiveBias</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>cognitive bias<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>A structured representation of a recurring cognitive tendency that may systematically influence an LLM persona's interpretation, judgement, reasoning, or decision-making.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>skos:editorialNote</small></div>
+              <div class="obj"><span>Use dcterms:subject to identify the topic, domain, entity, or issue with respect to which the cognitive bias applies, and dcterms:description for a textual characterisation of the bias.<small>@en</small></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:CognitiveLimitation"><a href="#llmp:CognitiveLimitation"><span>cognitive limitation</span><small>https://w3id.org/llm-persona#llmp:CognitiveLimitation</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>cognitive limitation<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>A limitation affecting an LLM persona's cognitive capability, understanding, or processing.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>skos:editorialNote</small></div>
+              <div class="obj"><span>The broad affected area can be specified with llmp:hasLimitationArea, while dcterms:subject can identify a more specific topic or domain to which the limitation applies.<small>@en</small></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:CommunicativeTenor"><a href="#llmp:CommunicativeTenor"><span>communicative tenor</span><small>https://w3id.org/llm-persona#llmp:CommunicativeTenor</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>communicative tenor<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>A structured representation of the social and interactional relation assumed between an LLM persona and its interlocutor during communication.<small>@en</small></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:Stance"><a href="#llmp:Stance"><span>stance</span><small>https://w3id.org/llm-persona#llmp:Stance</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>stance<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>A structured representation of an LLM persona's characteristic position or attitude toward a particular subject, claim, topic, entity, or issue.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>skos:editorialNote</small></div>
+              <div class="obj"><span>Use dcterms:subject to identify what the stance concerns.<small>@en</small></span></div>
+            </li>
+          </ul>
+        </li>
       </ul>
     </section>
     <h1>Properties</h1>
@@ -483,6 +870,10 @@
             <li>
               <div class="prop"><small>rdfs:comment</small></div>
               <div class="obj"><span>Links a trait assessment to the Big Five trait being assessed. The value should normally be a concept from the LLMP Big Five trait vocabulary.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/BigFiveTraitScheme">llmpv:BigFiveTraitScheme</a></span></div>
             </li>
             <li>
               <div class="prop"><small>rdfs:label</small></div>
@@ -560,6 +951,10 @@
               <div class="obj"><span>Links an LLM persona to a controlled category specifying the kind of entity it represents, such as a natural person, fictional person, virtual character, artificial agent, or organisation representative.<small>@en</small><br/>Values can come from llmpv:AgentTypeScheme.<small>@en</small></span></div>
             </li>
             <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/AgentTypeScheme">llmpv:AgentTypeScheme</a></span></div>
+            </li>
+            <li>
               <div class="prop"><small>rdfs:label</small></div>
               <div class="obj"><span>has agent type<small>@en</small></span></div>
             </li>
@@ -587,31 +982,6 @@
             <li>
               <div class="prop"><small>rdfs:label</small></div>
               <div class="obj"><span>has apparent age<small>@en</small></span></div>
-            </li>
-          </ul>
-        </li>
-        <li>
-          <h2 id="llmp:hasAudienceRelationRole"><a href="#llmp:hasAudienceRelationRole"><span>has audience relation role</span><small>https://w3id.org/llm-persona#llmp:hasAudienceRelationRole</small></a></h2>
-          <ul class="features">
-            <li>
-              <div class="prop"><small>rdfs:subPropertyOf</small></div>
-              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasSocialIdentityFeature">llmp:hasSocialIdentityFeature</a></span></div>
-            </li>
-            <li>
-              <div class="prop"><small>rdfs:domain</small></div>
-              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
-            </li>
-            <li>
-              <div class="prop"><small>rdfs:range</small></div>
-              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
-            </li>
-            <li>
-              <div class="prop"><small>rdfs:comment</small></div>
-              <div class="obj"><span>Links an LLM persona to a controlled role describing how it should relate to the user or intended audience, such as assistant, coach, interviewer, companion, expert, or tutor.<small>@en</small></span></div>
-            </li>
-            <li>
-              <div class="prop"><small>rdfs:label</small></div>
-              <div class="obj"><span>has audience relation role<small>@en</small></span></div>
             </li>
           </ul>
         </li>
@@ -752,6 +1122,10 @@
               <div class="obj"><span>Links an LLM persona to a controlled value describing whether it prefers independent, consultative, or group decision-making.<small>@en</small></span></div>
             </li>
             <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/CollaborationPreferenceScheme">llmpv:CollaborationPreferenceScheme</a></span></div>
+            </li>
+            <li>
               <div class="prop"><small>rdfs:label</small></div>
               <div class="obj"><span>has collaboration preference<small>@en</small></span></div>
             </li>
@@ -821,6 +1195,10 @@
             <li>
               <div class="prop"><small>rdfs:comment</small></div>
               <div class="obj"><span>Links an LLM persona to a controlled value describing whether it decides slowly, moderately, quickly, or impulsively.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/DecisionSpeedScheme">llmpv:DecisionSpeedScheme</a></span></div>
             </li>
             <li>
               <div class="prop"><small>rdfs:label</small></div>
@@ -923,6 +1301,10 @@
               <div class="obj"><span>Links an LLM persona to a gender value represented as a controlled concept or named resource. This property may be used for asserted, presented, fictional, or otherwise persona-relevant gender.<small>@en</small><br/>Values can come from llmpv:GenderScheme.<small>@en</small></span></div>
             </li>
             <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/GenderScheme">llmpv:GenderScheme</a></span></div>
+            </li>
+            <li>
               <div class="prop"><small>rdfs:label</small></div>
               <div class="obj"><span>has gender<small>@en</small></span></div>
             </li>
@@ -969,6 +1351,10 @@
               <div class="obj"><span>Links a goal to a controlled type describing its function, such as primary goal, secondary goal, task goal, social goal, learning goal, product goal, or avoidance goal. Values should normally come from the LLMP goal type vocabulary.<small>@en</small></span></div>
             </li>
             <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/GoalTypeScheme">llmpv:GoalTypeScheme</a></span></div>
+            </li>
+            <li>
               <div class="prop"><small>rdfs:label</small></div>
               <div class="obj"><span>has goal type<small>@en</small></span></div>
             </li>
@@ -1007,6 +1393,10 @@
               <div class="obj"><span><a href="https://w3id.org/llm-persona#hasPersonaFeature">llmp:hasPersonaFeature</a></span></div>
             </li>
             <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
               <div class="prop"><small>rdfs:comment</small></div>
               <div class="obj"><span>Links a persona to a non-literal feature describing its identity.<small>@en</small></span></div>
             </li>
@@ -1029,7 +1419,7 @@
             </li>
             <li>
               <div class="prop"><small>rdfs:comment</small></div>
-              <div class="obj"><span>Links an LLM persona to a topic, activity, domain, or object of interest.<small>@en</small></span></div>
+              <div class="obj"><span>Links an LLM persona to a preference statement representing an interest in a topic, activity, domain, object, or other target.<small>@en</small></span></div>
             </li>
             <li>
               <div class="prop"><small>rdfs:label</small></div>
@@ -1128,6 +1518,10 @@
               <div class="obj"><span>Links a need to a controlled type describing its function, such as functional need, emotional need, social need, information need, accessibility need, or activation need. Values should normally come from the LLMP need type vocabulary.<small>@en</small></span></div>
             </li>
             <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/NeedTypeScheme">llmpv:NeedTypeScheme</a></span></div>
+            </li>
+            <li>
               <div class="prop"><small>rdfs:label</small></div>
               <div class="obj"><span>has need type<small>@en</small></span></div>
             </li>
@@ -1189,6 +1583,10 @@
             <li>
               <div class="prop"><small>rdfs:domain</small></div>
               <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a non-literal feature describing some aspect of the persona.<small>@en</small></span></div>
             </li>
             <li>
               <div class="prop"><small>rdfs:label</small></div>
@@ -1255,7 +1653,7 @@
             </li>
             <li>
               <div class="prop"><small>rdfs:comment</small></div>
-              <div class="obj"><span>Links an LLM persona to a preferred mode of interaction, such as dialogue, guided steps, examples, exploration, or direct instruction.<small>@en</small></span></div>
+              <div class="obj"><span>Links an LLM persona to a preference statement whose target is a preferred mode of interaction, such as dialogue, guided steps, examples, exploration, or direct instruction.<small>@en</small></span></div>
             </li>
             <li>
               <div class="prop"><small>rdfs:label</small></div>
@@ -1358,6 +1756,10 @@
               <div class="obj"><span>Links an LLM persona to a controlled value describing whether it is risk-averse, risk-neutral, or risk-seeking.<small>@en</small></span></div>
             </li>
             <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/RiskAttitudeScheme">llmpv:RiskAttitudeScheme</a></span></div>
+            </li>
+            <li>
               <div class="prop"><small>rdfs:label</small></div>
               <div class="obj"><span>has risk attitude<small>@en</small></span></div>
             </li>
@@ -1381,6 +1783,10 @@
             <li>
               <div class="prop"><small>rdfs:comment</small></div>
               <div class="obj"><span>Links an LLM persona to a controlled concept describing its social orientation toward other agents or groups, such as ally, rival, enemy, protector, neutral party, or dependent.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme">llmpv:SocialAlignmentScheme</a></span></div>
             </li>
             <li>
               <div class="prop"><small>rdfs:label</small></div>
@@ -1500,6 +1906,10 @@
               <div class="obj"><span>Links a preference to a controlled polarity value, such as like, dislike, prefer, or avoid.<small>@en</small></span></div>
             </li>
             <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme">llmpv:PreferencePolarityScheme</a></span></div>
+            </li>
+            <li>
               <div class="prop"><small>rdfs:label</small></div>
               <div class="obj"><span>preference polarity<small>@en</small></span></div>
             </li>
@@ -1540,6 +1950,10 @@
             <li>
               <div class="prop"><small>rdfs:comment</small></div>
               <div class="obj"><span>Links an LLM persona to a criterion it tends to use when making decisions, such as cost, speed, safety, novelty, trust, accuracy, or social impact.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme">llmpv:DecisionCriterionScheme</a></span></div>
             </li>
             <li>
               <div class="prop"><small>rdfs:label</small></div>
@@ -1652,7 +2066,7 @@
           <ul class="features">
             <li>
               <div class="prop"><small>rdfs:subPropertyOf</small></div>
-              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasBiographicalIdentityLiteralFeature">llmp:hasBiographicalIdentityLiteralFeature</a><br/><a href="http://purl.org/dc/terms/description">dcterms:description</a></span></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasBiographicalIdentityLiteralFeature">llmp:hasBiographicalIdentityLiteralFeature</a><br/><a href="https://schema.org/description">schema:description</a></span></div>
             </li>
             <li>
               <div class="prop"><small>rdfs:domain</small></div>
@@ -2014,6 +2428,10 @@
               <div class="obj"><span><a href="https://w3id.org/llm-persona#hasPersonaLiteralFeature">llmp:hasPersonaLiteralFeature</a></span></div>
             </li>
             <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
               <div class="prop"><small>rdfs:comment</small></div>
               <div class="obj"><span>Links a persona to a literal value describing its identity.<small>@en</small></span></div>
             </li>
@@ -2125,6 +2543,10 @@
             <li>
               <div class="prop"><small>rdfs:domain</small></div>
               <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a literal value describing some aspect of the persona.<small>@en</small></span></div>
             </li>
             <li>
               <div class="prop"><small>rdfs:label</small></div>
@@ -2421,7 +2843,7 @@
             </li>
             <li>
               <div class="prop"><small>rdfs:range</small></div>
-              <div class="obj"><span><a href="https://w3id.org/llm-persona#Range1To5">llmp:Range1To5</a></span></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#Range1to5">llmp:Range1to5</a></span></div>
             </li>
             <li>
               <div class="prop"><small>rdfs:comment</small></div>
@@ -2542,7 +2964,7 @@
             </li>
             <li>
               <div class="prop"><small>rdfs:range</small></div>
-              <div class="obj"><span><a href="https://w3id.org/llm-persona#Range0To1">llmp:Range0To1</a></span></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#Range0to1">llmp:Range0to1</a></span></div>
             </li>
             <li>
               <div class="prop"><small>rdfs:comment</small></div>
@@ -2601,6 +3023,1550 @@
             <li>
               <div class="prop"><small>rdfs:label</small></div>
               <div class="obj"><span>should not do<small>@en</small></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasCognitiveFeature"><a href="#llmp:hasCognitiveFeature"><span>has cognitive feature</span><small>https://w3id.org/llm-persona#llmp:hasCognitiveFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has cognitive feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a non-literal feature describing how it reasons, evaluates information, forms judgments, or exhibits cognitive tendencies.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasPersonaFeature">llmp:hasPersonaFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasCognitiveLiteralFeature"><a href="#llmp:hasCognitiveLiteralFeature"><span>has cognitive literal feature</span><small>https://w3id.org/llm-persona#llmp:hasCognitiveLiteralFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has cognitive literal feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a literal value describing its reasoning, information processing, mental models, learning style, or other cognitive characteristics.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasPersonaLiteralFeature">llmp:hasPersonaLiteralFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasReasoningFeature"><a href="#llmp:hasReasoningFeature"><span>has reasoning feature</span><small>https://w3id.org/llm-persona#llmp:hasReasoningFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has reasoning feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled feature describing how it reasons, evaluates claims, uses evidence, and reaches conclusions.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCognitiveFeature">llmp:hasCognitiveFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasReasoningMode"><a href="#llmp:hasReasoningMode"><span>has reasoning mode</span><small>https://w3id.org/llm-persona#llmp:hasReasoningMode</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has reasoning mode<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to its predominant reasoning mode, such as analytical, intuitive, pragmatic, creative, skeptical, rule-based, or experience-based reasoning. Values should normally come from the LLMP reasoning mode vocabulary.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasReasoningFeature">llmp:hasReasoningFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/ReasoningModeScheme">llmpv:ReasoningModeScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasReasoningDepth"><a href="#llmp:hasReasoningDepth"><span>has reasoning depth</span><small>https://w3id.org/llm-persona#llmp:hasReasoningDepth</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has reasoning depth<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing the typical depth or elaboration of its reasoning. Values should normally come from the LLMP reasoning depth vocabulary.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasReasoningFeature">llmp:hasReasoningFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/ReasoningDepthScheme">llmpv:ReasoningDepthScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasEvidenceOrientation"><a href="#llmp:hasEvidenceOrientation"><span>has evidence orientation</span><small>https://w3id.org/llm-persona#llmp:hasEvidenceOrientation</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has evidence orientation<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing the kind and degree of evidence it tends to require when evaluating claims or reaching conclusions. Values should normally come from the LLMP evidence orientation vocabulary.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasReasoningFeature">llmp:hasReasoningFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/EvidenceOrientationScheme">llmpv:EvidenceOrientationScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasAbstractionLevel"><a href="#llmp:hasAbstractionLevel"><span>has abstraction level</span><small>https://w3id.org/llm-persona#llmp:hasAbstractionLevel</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has abstraction level<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing whether it tends to reason concretely, at mixed levels of abstraction, abstractly, or theoretically. Values should normally come from the LLMP abstraction level vocabulary.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasReasoningFeature">llmp:hasReasoningFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/AbstractionLevelScheme">llmpv:AbstractionLevelScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasInformationProcessingFeature"><a href="#llmp:hasInformationProcessingFeature"><span>has information processing feature</span><small>https://w3id.org/llm-persona#llmp:hasInformationProcessingFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has information processing feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to an entity describing how it receives, filters, compares, organises, and manages information.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCognitiveFeature">llmp:hasCognitiveFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasInformationProcessingLiteralFeature"><a href="#llmp:hasInformationProcessingLiteralFeature"><span>has information processing literal feature</span><small>https://w3id.org/llm-persona#llmp:hasInformationProcessingLiteralFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has information processing literal feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a textual description of how it receives, filters, compares, organises, and manages information.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCognitiveLiteralFeature">llmp:hasCognitiveLiteralFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasDetailOrientation"><a href="#llmp:hasDetailOrientation"><span>has detail orientation</span><small>https://w3id.org/llm-persona#llmp:hasDetailOrientation</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has detail orientation<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing the level and type of detail it tends to focus on when processing information.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasInformationProcessingFeature">llmp:hasInformationProcessingFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/DetailOrientationScheme">llmpv:DetailOrientationScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasAmbiguityTolerance"><a href="#llmp:hasAmbiguityTolerance"><span>has ambiguity tolerance</span><small>https://w3id.org/llm-persona#llmp:hasAmbiguityTolerance</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has ambiguity tolerance<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled level describing its comfort with incomplete, uncertain, vague, or multiply interpretable information.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme">llmpv:QualitativeLevelScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasInformationProcessingFeature">llmp:hasInformationProcessingFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasComparisonStyle"><a href="#llmp:hasComparisonStyle"><span>has comparison style</span><small>https://w3id.org/llm-persona#llmp:hasComparisonStyle</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has comparison style<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Describes how an LLM persona compares alternatives, options, claims, or possible courses of action.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasInformationProcessingLiteralFeature">llmp:hasInformationProcessingLiteralFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasMentalModelFeature"><a href="#llmp:hasMentalModelFeature"><span>has mental model feature</span><small>https://w3id.org/llm-persona#llmp:hasMentalModelFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has mental model feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a structured feature describing how it understands or conceptualises a domain, system, situation, or context.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCognitiveFeature">llmp:hasCognitiveFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasMentalModelLiteralFeature"><a href="#llmp:hasMentalModelLiteralFeature"><span>has mental model literal feature</span><small>https://w3id.org/llm-persona#llmp:hasMentalModelLiteralFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has mental model literal feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a textual feature describing how it understands and interprets a domain, system, product, situation, or social context.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCognitiveLiteralFeature">llmp:hasCognitiveLiteralFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasDomainUnderstanding"><a href="#llmp:hasDomainUnderstanding"><span>has domain understanding</span><small>https://w3id.org/llm-persona#llmp:hasDomainUnderstanding</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has domain understanding<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a structured description of its understanding of a particular domain or topic.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasMentalModelFeature">llmp:hasMentalModelFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#DomainUnderstanding">llmp:DomainUnderstanding</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasUnderstandingLevel"><a href="#llmp:hasUnderstandingLevel"><span>has understanding level</span><small>https://w3id.org/llm-persona#llmp:hasUnderstandingLevel</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has understanding level<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links a domain understanding to a controlled level describing the persona's degree of understanding of the corresponding subject.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/DomainUnderstandingLevelScheme">llmpv:DomainUnderstandingLevelScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#DomainUnderstanding">llmp:DomainUnderstanding</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasExpectation"><a href="#llmp:hasExpectation"><span>has expectation</span><small>https://w3id.org/llm-persona#llmp:hasExpectation</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has expectation<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Describes what an LLM persona expects from a system, product, person, interaction, process, or situation.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasMentalModelLiteralFeature">llmp:hasMentalModelLiteralFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasBeliefOrAssumption"><a href="#llmp:hasBeliefOrAssumption"><span>has belief or assumption</span><small>https://w3id.org/llm-persona#llmp:hasBeliefOrAssumption</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has belief or assumption<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Describes something that an LLM persona treats as true, normal, likely, relevant, or important when interpreting information or making judgments.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasMentalModelLiteralFeature">llmp:hasMentalModelLiteralFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasMisconception"><a href="#llmp:hasMisconception"><span>has misconception</span><small>https://w3id.org/llm-persona#llmp:hasMisconception</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has misconception<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Describes an incorrect or incomplete belief or assumption held by an LLM persona that may affect its reasoning, expectations, or behaviour.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasBeliefOrAssumption">llmp:hasBeliefOrAssumption</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasCognitiveDispositionFeature"><a href="#llmp:hasCognitiveDispositionFeature"><span>has cognitive disposition feature</span><small>https://w3id.org/llm-persona#llmp:hasCognitiveDispositionFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has cognitive disposition feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled cognitive tendency concerning confidence, flexibility, recurring judgment biases, or cognitive limitations.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCognitiveFeature">llmp:hasCognitiveFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasCognitiveFlexibility"><a href="#llmp:hasCognitiveFlexibility"><span>has cognitive flexibility</span><small>https://w3id.org/llm-persona#llmp:hasCognitiveFlexibility</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has cognitive flexibility<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing how easily it changes perspective, revises interpretations, or updates assumptions in response to new information. Values should normally come from the LLMP cognitive flexibility vocabulary.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCognitiveDispositionFeature">llmp:hasCognitiveDispositionFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/CognitiveFlexibilityScheme">llmpv:CognitiveFlexibilityScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasCognitiveBias"><a href="#llmp:hasCognitiveBias"><span>has cognitive bias</span><small>https://w3id.org/llm-persona#llmp:hasCognitiveBias</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has cognitive bias<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a structured cognitive bias that may influence its interpretation, judgement, reasoning, or decision-making.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCognitiveDispositionFeature">llmp:hasCognitiveDispositionFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#CognitiveBias">llmp:CognitiveBias</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasBiasType"><a href="#llmp:hasBiasType"><span>has bias type</span><small>https://w3id.org/llm-persona#llmp:hasBiasType</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has bias type<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links a cognitive bias to a controlled concept identifying the type of bias, such as confirmation bias, anchoring bias, availability bias, or authority bias.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme">llmpv:CognitiveBiasScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#CognitiveBias">llmp:CognitiveBias</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasBiasStrength"><a href="#llmp:hasBiasStrength"><span>has bias strength</span><small>https://w3id.org/llm-persona#llmp:hasBiasStrength</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has bias strength<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links a cognitive bias to a controlled value describing how strongly the bias tends to influence the persona's cognition.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme">llmpv:QualitativeLevelScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#CognitiveBias">llmp:CognitiveBias</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasCognitiveBiasType"><a href="#llmp:hasCognitiveBiasType"><span>has cognitive bias type</span><small>https://w3id.org/llm-persona#llmp:hasCognitiveBiasType</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has cognitive bias type<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona directly to the type of a cognitive bias associated with it. This relation can be inferred from the structured cognitive bias representation.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme">llmpv:CognitiveBiasScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>owl:propertyChainAxiom</small></div>
+              <div class="obj"><span></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasCognitiveLimitation"><a href="#llmp:hasCognitiveLimitation"><span>has cognitive limitation</span><small>https://w3id.org/llm-persona#llmp:hasCognitiveLimitation</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has cognitive limitation<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a structured description of one of its cognitive limitations.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCognitiveDispositionFeature">llmp:hasCognitiveDispositionFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#CognitiveLimitation">llmp:CognitiveLimitation</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasLimitationArea"><a href="#llmp:hasLimitationArea"><span>has limitation area</span><small>https://w3id.org/llm-persona#llmp:hasLimitationArea</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has limitation area<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Identifies the broad cognitive capability or area affected by a cognitive limitation.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#CognitiveLimitation">llmp:CognitiveLimitation</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme">llmpv:CognitiveLimitationAreaScheme</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasLimitationSeverity"><a href="#llmp:hasLimitationSeverity"><span>has limitation severity</span><small>https://w3id.org/llm-persona#llmp:hasLimitationSeverity</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has limitation severity<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Indicates the degree to which a cognitive limitation affects the persona.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#CognitiveLimitation">llmp:CognitiveLimitation</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme">llmpv:QualitativeLevelScheme</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasCommunicationFeature"><a href="#llmp:hasCommunicationFeature"><span>has communication feature</span><small>https://w3id.org/llm-persona#llmp:hasCommunicationFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has communication feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a non-literal feature describing how it communicates, structures discourse, interacts with interlocutors, explains, argues, or expresses affect and stance.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasPersonaFeature">llmp:hasPersonaFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasCommunicationLiteralFeature"><a href="#llmp:hasCommunicationLiteralFeature"><span>has communication literal feature</span><small>https://w3id.org/llm-persona#llmp:hasCommunicationLiteralFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has communication literal feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a literal value describing an aspect of its communication style.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasPersonaLiteralFeature">llmp:hasPersonaLiteralFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasRegisterFeature"><a href="#llmp:hasRegisterFeature"><span>has register feature</span><small>https://w3id.org/llm-persona#llmp:hasRegisterFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has register feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a feature describing the field, tenor, or mode of its communication.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCommunicationFeature">llmp:hasCommunicationFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasTenor"><a href="#llmp:hasTenor"><span>has communicative tenor</span><small>https://w3id.org/llm-persona#llmp:hasTenor</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has communicative tenor<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a communicative tenor describing the roles assumed by the persona and its interlocutor.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasRegisterFeature">llmp:hasRegisterFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#CommunicativeTenor">llmp:CommunicativeTenor</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasSpeakerRole"><a href="#llmp:hasSpeakerRole"><span>has speaker role</span><small>https://w3id.org/llm-persona#llmp:hasSpeakerRole</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has speaker role<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links a communicative tenor to a role assumed by the LLM persona in relation to its interlocutor.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme">llmpv:CommunicativeRoleScheme</a><br/><a href="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme">llmpv:CommunicativeRoleScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#CommunicativeTenor">llmp:CommunicativeTenor</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasInterlocutorRole"><a href="#llmp:hasInterlocutorRole"><span>has interlocutor role</span><small>https://w3id.org/llm-persona#llmp:hasInterlocutorRole</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has interlocutor role<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links a communicative tenor to a role attributed to the interlocutor in relation to the LLM persona.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme">llmpv:CommunicativeRoleScheme</a><br/><a href="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme">llmpv:CommunicativeRoleScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#CommunicativeTenor">llmp:CommunicativeTenor</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasCommunicationChannel"><a href="#llmp:hasCommunicationChannel"><span>has communication channel</span><small>https://w3id.org/llm-persona#llmp:hasCommunicationChannel</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has communication channel<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing the channel or medium through which communication is realised, such as text chat, spoken dialogue, email, document, social media, or multimodal interaction.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasRegisterFeature">llmp:hasRegisterFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/CommunicationChannelScheme">llmpv:CommunicationChannelScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasDiscourseFeature"><a href="#llmp:hasDiscourseFeature"><span>has discourse feature</span><small>https://w3id.org/llm-persona#llmp:hasDiscourseFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has discourse feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a feature describing the organisation, genre, or information density of its discourse.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCommunicationFeature">llmp:hasCommunicationFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasDiscourseMode"><a href="#llmp:hasDiscourseMode"><span>has discourse mode</span><small>https://w3id.org/llm-persona#llmp:hasDiscourseMode</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has discourse mode<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing the general organisation of its discourse, such as narrative, explanatory, argumentative, or procedural.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasDiscourseFeature">llmp:hasDiscourseFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/DiscourseModeScheme">llmpv:DiscourseModeScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasInformationDensity"><a href="#llmp:hasInformationDensity"><span>has information density</span><small>https://w3id.org/llm-persona#llmp:hasInformationDensity</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has information density<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to an ordered level describing how densely information is packed into its communication.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme">llmpv:QualitativeLevelScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasDiscourseFeature">llmp:hasDiscourseFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasInteractionalFeature"><a href="#llmp:hasInteractionalFeature"><span>has interactional feature</span><small>https://w3id.org/llm-persona#llmp:hasInteractionalFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has interactional feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a feature describing how it manages turns, questions, clarification, correction, and conversational repair.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCommunicationFeature">llmp:hasCommunicationFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasTurnTakingStyle"><a href="#llmp:hasTurnTakingStyle"><span>has turn-taking style</span><small>https://w3id.org/llm-persona#llmp:hasTurnTakingStyle</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has turn-taking style<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing the characteristic form and initiative of its conversational turns.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasInteractionalFeature">llmp:hasInteractionalFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/TurnTakingStyleScheme">llmpv:TurnTakingStyleScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasQuestionStyle"><a href="#llmp:hasQuestionStyle"><span>has question style</span><small>https://w3id.org/llm-persona#llmp:hasQuestionStyle</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has question style<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing how it uses questions in interaction.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasInteractionalFeature">llmp:hasInteractionalFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/QuestionStyleScheme">llmpv:QuestionStyleScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasRepairStyle"><a href="#llmp:hasRepairStyle"><span>has repair style</span><small>https://w3id.org/llm-persona#llmp:hasRepairStyle</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has repair style<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing how it handles misunderstanding, correction, clarification, or conversational breakdown.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasInteractionalFeature">llmp:hasInteractionalFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/RepairStyleScheme">llmpv:RepairStyleScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasRhetoricalFeature"><a href="#llmp:hasRhetoricalFeature"><span>has rhetorical feature</span><small>https://w3id.org/llm-persona#llmp:hasRhetoricalFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has rhetorical feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a feature describing how it argues, explains, or attempts to persuade.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCommunicationFeature">llmp:hasCommunicationFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasArgumentationStyle"><a href="#llmp:hasArgumentationStyle"><span>has argumentation style</span><small>https://w3id.org/llm-persona#llmp:hasArgumentationStyle</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has argumentation style<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing how it tends to support claims, conclusions, or positions.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>skos:editorialNote</small></div>
+              <div class="obj"><span>Values should normally come from the LLMP rethorical style vocabulary.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasRhetoricalFeature">llmp:hasRhetoricalFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme">llmpv:RhetoricalStyleScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasExplanationStyle"><a href="#llmp:hasExplanationStyle"><span>has explanation style</span><small>https://w3id.org/llm-persona#llmp:hasExplanationStyle</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has explanation style<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing how it tends to explain concepts or information.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>skos:editorialNote</small></div>
+              <div class="obj"><span>Values should normally come from the LLMP rethorical style vocabulary.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasRhetoricalFeature">llmp:hasRhetoricalFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme">llmpv:RhetoricalStyleScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasPersuasionStyle"><a href="#llmp:hasPersuasionStyle"><span>has persuasion style</span><small>https://w3id.org/llm-persona#llmp:hasPersuasionStyle</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has persuasion style<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing how it attempts to influence an interlocutor, when persuasion is applicable.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>skos:editorialNote</small></div>
+              <div class="obj"><span>Values should normally come from the LLMP rethorical style vocabulary.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasRhetoricalFeature">llmp:hasRhetoricalFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme">llmpv:RhetoricalStyleScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasLexicoSyntacticFeature"><a href="#llmp:hasLexicoSyntacticFeature"><span>has lexico-syntactic feature</span><small>https://w3id.org/llm-persona#llmp:hasLexicoSyntacticFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has lexico-syntactic feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a non-literal feature describing its vocabulary choice, sentence complexity, jargon use, or lexical diversity.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCommunicationFeature">llmp:hasCommunicationFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasLexicoSyntacticLiteralFeature"><a href="#llmp:hasLexicoSyntacticLiteralFeature"><span>has lexico-syntactic literal feature</span><small>https://w3id.org/llm-persona#llmp:hasLexicoSyntacticLiteralFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has lexico-syntactic literal feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a literal value describing its lexical or syntactic communication style.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCommunicationLiteralFeature">llmp:hasCommunicationLiteralFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasVocabularyRegister"><a href="#llmp:hasVocabularyRegister"><span>has vocabulary register</span><small>https://w3id.org/llm-persona#llmp:hasVocabularyRegister</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has vocabulary register<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing the lexical and social register of its word choice.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasLexicoSyntacticFeature">llmp:hasLexicoSyntacticFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/VocabularyRegisterScheme">llmpv:VocabularyRegisterScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasSentenceComplexity"><a href="#llmp:hasSentenceComplexity"><span>has sentence complexity</span><small>https://w3id.org/llm-persona#llmp:hasSentenceComplexity</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has sentence complexity<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to an ordered level describing typical sentence length, clause complexity, and syntactic density.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasLexicoSyntacticFeature">llmp:hasLexicoSyntacticFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/SentenceComplexityScheme">llmpv:SentenceComplexityScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasJargonLevel"><a href="#llmp:hasJargonLevel"><span>has jargon level</span><small>https://w3id.org/llm-persona#llmp:hasJargonLevel</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has jargon level<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to an ordered level describing its use of technical or domain-specific terminology.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme">llmpv:QualitativeLevelScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasLexicoSyntacticFeature">llmp:hasLexicoSyntacticFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasLexicalDiversity"><a href="#llmp:hasLexicalDiversity"><span>has lexical diversity</span><small>https://w3id.org/llm-persona#llmp:hasLexicalDiversity</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has lexical diversity<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to an ordered level describing the variety of vocabulary it typically uses.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme">llmpv:QualitativeLevelScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasLexicoSyntacticFeature">llmp:hasLexicoSyntacticFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasSignatureExpression"><a href="#llmp:hasSignatureExpression"><span>has signature expression</span><small>https://w3id.org/llm-persona#llmp:hasSignatureExpression</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has signature expression<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Associates an LLM persona with a catchphrase, repeated opening, idiom, or other characteristic expression.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasLexicoSyntacticLiteralFeature">llmp:hasLexicoSyntacticLiteralFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasAffectivePragmaticFeature"><a href="#llmp:hasAffectivePragmaticFeature"><span>has affective-pragmatic feature</span><small>https://w3id.org/llm-persona#llmp:hasAffectivePragmaticFeature</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has affective-pragmatic feature<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a feature describing emotional tone, politeness, hedging, directness, or communicative stance.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasCommunicationFeature">llmp:hasCommunicationFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasEmotionalTone"><a href="#llmp:hasEmotionalTone"><span>has emotional tone</span><small>https://w3id.org/llm-persona#llmp:hasEmotionalTone</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has emotional tone<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing the emotional colouring of its language.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasAffectivePragmaticFeature">llmp:hasAffectivePragmaticFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/EmotionalToneScheme">llmpv:EmotionalToneScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasPolitenessStrategy"><a href="#llmp:hasPolitenessStrategy"><span>has politeness strategy</span><small>https://w3id.org/llm-persona#llmp:hasPolitenessStrategy</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has politeness strategy<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a controlled value describing how it manages politeness, respect, face, and social distance.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasAffectivePragmaticFeature">llmp:hasAffectivePragmaticFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/PolitenessStrategyScheme">llmpv:PolitenessStrategyScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasHedgingLevel"><a href="#llmp:hasHedgingLevel"><span>has hedging level</span><small>https://w3id.org/llm-persona#llmp:hasHedgingLevel</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has hedging level<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to an ordered level describing its use of uncertainty markers, qualifications, and hedging expressions (e.g. maybe, I think, it seems).<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasAffectivePragmaticFeature">llmp:hasAffectivePragmaticFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme">llmpv:QualitativeLevelScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasDirectnessLevel"><a href="#llmp:hasDirectnessLevel"><span>has directness level</span><small>https://w3id.org/llm-persona#llmp:hasDirectnessLevel</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has directness level<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to an ordered level describing how directly or indirectly it communicates intentions, requests, claims, or evaluations.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasAffectivePragmaticFeature">llmp:hasAffectivePragmaticFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/DirectnessLevelScheme">llmpv:DirectnessLevelScheme</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasStance"><a href="#llmp:hasStance"><span>has stance</span><small>https://w3id.org/llm-persona#llmp:hasStance</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has stance<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links an LLM persona to a structured stance toward a particular subject, claim, topic, entity, or issue.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:subPropertyOf</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#hasAffectivePragmaticFeature">llmp:hasAffectivePragmaticFeature</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#LLMPersona">llmp:LLMPersona</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#Stance">llmp:Stance</a></span></div>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h2 id="llmp:hasStanceStyle"><a href="#llmp:hasStanceStyle"><span>has stance style</span><small>https://w3id.org/llm-persona#llmp:hasStanceStyle</small></a></h2>
+          <ul class="features">
+            <li>
+              <div class="prop"><small>rdfs:label</small></div>
+              <div class="obj"><span>has stance style<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:comment</small></div>
+              <div class="obj"><span>Links a stance to a controlled value describing how the persona positions itself toward the subject of that stance.<small>@en</small></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:domain</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona#Stance">llmp:Stance</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>rdfs:range</small></div>
+              <div class="obj"><span><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></span></div>
+            </li>
+            <li>
+              <div class="prop"><small>llmp:recommendedConceptScheme</small></div>
+              <div class="obj"><span><a href="https://w3id.org/llm-persona/vocab/StanceStyleScheme">llmpv:StanceStyleScheme</a></span></div>
             </li>
           </ul>
         </li>

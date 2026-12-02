@@ -25,15 +25,42 @@ html(lang="en")
       | The LLM Persona Ontology provides a structured model for representing personas used to guide, configure, describe, or evaluate LLM-based agents and roles. It models both Identity (demographic, biographical, and social characteristics) and Behaviour (personality, goals, preferences, reasoning styles, and behavioural constraints), enabling personas to be represented, queried, compared, and edited independently of natural-language prompts.
       | Rather than describing personas as free-text prompts, it encodes identity, behavioural characteristics, preferences, goals, and constraints as structured RDF knowledge. This enables semantic querying, validation, comparison, reuse, and automatic generation of persona prompts while remaining interoperable with existing Semantic Web vocabularies.
       br
+      br
       | An example of a persona represented in the ontology is shown below:
       pre 
-        | ex:persona a llmp:LLMPersona ;
-        |   llmp:hasAgentType llmpv:naturalPerson ;
-        |   llmp:hasApparentAge "58"^^xsd:integer ;
-        |   llmp:hasOccupation ex:Artist ;
-        |   llmp:hasHomeLocation ex:NewYork ;
-        |   llmp:hasInterest ex:Volunteering ;
-        |   llmp:hasSpecies ex:Human .
+        |:elena
+        |  a llmp:LLMPersona ;
+        |  llmp:hasFullName "Elena Rossi"@en ;
+        |  llmp:hasAgentType llmpv:naturalPerson ;
+        |  llmp:hasGender llmpv:woman ;
+        |  llmp:hasNationality :Italy ;
+        |  llmp:hasOccupation :Journalist ;
+        |  llmp:hasHomeLocation :Milan ;
+        |  llmp:hasDomainUnderstanding :climateUnderstanding ;
+        |  llmp:hasStance :aiStance .
+        | 
+        |:Italy
+        |    a schema:Country ;
+        |    schema:name "Italy"@en .
+        |
+        |:Journalist
+        |    a schema:Occupation ;
+        |    schema:name "Journalist"@en .
+        |
+        |:Milan
+        |    a schema:Place ;
+        |    schema:name "Milan"@en .
+        |
+        |:climateUnderstanding
+        |     a llmp:DomainUnderstanding ;
+        |     dcterms:subject :ClimatePolicy ;
+        |     llmp:hasUnderstandingLevel llmpv:advancedUnderstanding .
+        |
+        |:aiStance
+        |     a llmp:Stance ;
+        |     dcterms:subject :UseOfGenerativeAIInJournalism ;
+        |     llmp:hasStanceStyle llmpv:cautiousStance.
+
 
 
     h1 LLM Persona properties
