@@ -1,42 +1,244 @@
 # LLM Persona Ontology
 
-The LLM Persona Ontology provides a structured model for representing personas used to guide, configure, describe, or evaluate LLM-based agents and roles. It models both Identity (demographic, biographical, and social characteristics) and Behaviour (personality, goals, preferences, reasoning styles, and behavioural constraints), enabling personas to be represented, queried, compared, and edited independently of natural-language prompts.
+The **LLM Persona Ontology (LLMP)** provides a structured model for representing personas used to guide, configure, describe, or evaluate LLM-based agents.
 
-Rather than describing personas as free-text prompts, it encodes identity, behavioural characteristics, preferences, goals, and constraints as structured RDF knowledge. This enables semantic querying, validation, comparison, reuse, and automatic generation of persona prompts while remaining interoperable with existing Semantic Web vocabularies.
+Rather than representing a persona as an opaque natural-language prompt, LLMP models persona characteristics as structured RDF knowledge. This makes personas easier to query, compare, validate, reuse, edit, and potentially translate into prompts or other agent configurations.
 
-[📄 READ THE PAPER @ISWC2026](https://www.eurecom.fr/en/publication/8935)
+LLMP organises persona information around four main pillars:
 
-## Design choices
+- **Identity** — personal, social, and biographical characteristics
+- **Behaviour** — personality, goals, needs, preferences, decision-making, and behavioural tendencies
+- **Cognition** — reasoning, information processing, mental models, cognitive dispositions, biases, and limitations
+- **Communication** — register, discourse, interactional behaviour, rhetorical style, language use, affect, and stance
 
-- Main ontology namespace: `https://w3id.org/llm-persona/`.
-- Controlled-vocabulary namespace: `https://w3id.org/llm-persona/vocab/`.
-- Persona components are organised through two feature pillars: *Identity* and *Behavior*
-- Pillar-level properties such as `llmp:hasIdentityFeature` and `llmp:hasBehaviorFeature` organise more specific properties, for example `llmp:hasPersonalIdentity` and `llmp:hasTaskBehavior`.
-- Controlled terms are modelled as SKOS concepts in separate vocabularies and referenced from the OWL ontology with `skos:Concept` ranges.
-- Reused vocabularies include FOAF, Schema.org, BIO, REL, PROV-O, SKOS, Dublin Core Terms, RDF, RDFS, OWL, and XSD. VANN is used only in SKOS vocabulary files.
-- Where possible, LLMP properties are aligned through `rdfs:subPropertyOf`, for example with `schema:affiliation`, `schema:memberOf`, `schema:hasOccupation`, `bio:event`, `foaf:knows`, `rel:parentOf`, and `dcterms:description`.
-- Datatypes were refined with `xsd:date`, `xsd:nonNegativeInteger`, `xsd:integer`, `xsd:decimal`, and `rdf:langString`.
-- All concept URIs and local names follow PascalCase (UpperCamelCase) naming convention for consistency.
+[📗 READ THE FULL DOCUMENTATION](https://w3id.org/llm-persona/)
 
-## Files
+[📄 READ THE PAPER @ISWC2026](https://www.eurecom.fr/en/publication/8935) (partially outdated)
 
-- `llmp-ontology.ttl`: main OWL ontology in Turtle.
-- `llmp-identity-skos.ttl`: identity controlled vocabularies.
-- `llmp-behavior-skos.ttl`: behaviour controlled vocabularies.
+## Model overview
+
+```text
+LLMPersona
+├── Identity
+│   ├── Personal identity
+│   ├── Social identity
+│   └── Biographical identity
+│
+├── Behaviour
+│   ├── Personality traits
+│   ├── Goals and needs
+│   ├── Preferences
+│   ├── Decision behaviour
+│   └── Task behaviour and constraints
+│
+├── Cognition
+│   ├── Reasoning
+│   ├── Information processing
+│   ├── Mental models
+│   ├── Cognitive dispositions
+│   └── Learning style
+│
+└── Communication
+    ├── Register and communicative tenor
+    ├── Discourse
+    ├── Interactional style
+    ├── Rhetorical style
+    ├── Lexico-syntactic style
+    └── Affective and pragmatic style
+```
+
+The four pillars are primarily organised through **property hierarchies**, rather than through profile wrapper classes.
+
+For example, `llmp:hasCognitiveFeature` groups properties describing cognitive characteristics, while `llmp:hasReasoningFeature` further organises reasoning-related properties.
+
+## Modelling principles
+
+### Structured features where needed
+
+Simple characteristics can be represented directly:
+
+```turtle
+:persona
+    a llmp:LLMPersona ;
+    llmp:hasReasoningMode llmpv:analyticalReasoning .
+```
+
+Features requiring additional qualification are represented through intermediate resources.
+
+For example:
+
+```turtle
+:persona
+    a llmp:LLMPersona ;
+    llmp:hasCognitiveLimitation :limitation .
+
+:limitation
+    a llmp:CognitiveLimitation ;
+    llmp:hasLimitationArea llmpv:domainExpertise ;
+    dcterms:subject :SemanticWeb ;
+    llmp:hasLimitationSeverity llmpv:low .
+```
+
+This pattern is used for features such as goals, needs, preferences, trait assessments, domain understanding, cognitive biases, cognitive limitations, stances, and communicative tenor.
+
+### Controlled vocabularies
+
+Controlled values are represented as **SKOS concepts** in separate vocabularies.
+
+Ontology properties generally use `skos:Concept` as their range, while `llmp:recommendedConceptScheme` identifies the SKOS scheme recommended for that property:
+
+```turtle
+llmp:hasStanceStyle
+    rdfs:range skos:Concept ;
+    llmp:recommendedConceptScheme llmpv:StanceStyleScheme .
+```
+
+Recommended schemes are intentionally not closed constraints: applications may use compatible concepts from other vocabularies when appropriate.
+
+Ordinal vocabularies are represented using `skos:OrderedCollection` and `skos:memberList`.
+
+### Reuse of existing vocabularies
+
+LLMP reuses established Semantic Web vocabularies where suitable, including:
+
+- **FOAF** for agents, people, groups, and organisations
+- **Schema.org** for common identity-related concepts
+- **BIO** for biographical events
+- **REL** for interpersonal relationships
+- **PROV-O** for provenance-oriented modelling
+- **SKOS** for controlled vocabularies
+- **Dublin Core Terms** for generic metadata, descriptions, and subject relations
+
+## Namespaces
+
+| Prefix | Namespace |
+| --- | --- |
+| `llmp:` | `https://w3id.org/llm-persona#` |
+| `llmpv:` | `https://w3id.org/llm-persona/vocab/` |
+
+Ontology IRI:
+
+```text
+https://w3id.org/llm-persona
+```
+
+The general naming convention is:
+
+- OWL classes: `UpperCamelCase`
+- SKOS concept schemes and collections: `UpperCamelCase`
+- properties: `lowerCamelCase`
+- SKOS concepts: `lowerCamelCase`
+
+For example:
+
+```text
+llmp:CognitiveBias
+llmp:hasCognitiveBias
+
+llmpv:CognitiveBiasScheme
+llmpv:confirmationBias
+```
+
+Concept IRIs may include a contextual suffix when useful for disambiguation, for example `enthusiasticTone` and `enthusiasticStance`.
+
+## Repository structure
+
+```text
+.
+├── src/          Ontology and controlled-vocabulary sources
+├── docs/         Generated ontology documentation
+├── evaluation/   Ontology evaluation and validation material
+├── res/          Resources and templates used for documentation
+├── config.json   Documentation-generation configuration
+├── LICENSE
+└── README.md
+```
+
+The ontology sources include:
+
+```text
+llmp-ontology.ttl
+llmp-identity-skos.ttl
+llmp-behavior-skos.ttl
+llmp-cognitive-skos.ttl
+llmp-communication-skos.ttl
+llmp-common-skos.ttl
+```
+
+The pillar-specific SKOS files contain controlled values for the corresponding part of the ontology. The common vocabulary contains concepts shared across multiple pillars, such as generic qualitative levels.
+
+## Example
+
+The following example describes Elena Rossi, a fictional journalist living in Milan. The persona is represented with a number of straightforward identity features, such as name, gender, nationality, occupation, and location. It also includes two more structured characteristics: an advanced understanding of climate policy and a cautious stance toward the use of generative AI in journalism.
+
+```turtle
+@prefix : <https://example.org/persona/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix schema: <https://schema.org/> .
+
+:elena
+    a llmp:LLMPersona ;
+    llmp:hasFullName "Elena Rossi"@en ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasNationality :Italy ;
+    llmp:hasOccupation :Journalist ;
+    llmp:hasHomeLocation :Milan ;
+    llmp:hasDomainUnderstanding :climateUnderstanding ;
+    llmp:hasStance :aiStance .
+
+:Italy
+    a schema:Country ;
+    schema:name "Italy"@en .
+
+:Journalist
+    a schema:Occupation ;
+    schema:name "Journalist"@en .
+
+:Milan
+    a schema:Place ;
+    schema:name "Milan"@en .
+
+:climateUnderstanding
+    a llmp:DomainUnderstanding ;
+    dcterms:subject :ClimatePolicy ;
+    llmp:hasUnderstandingLevel llmpv:advancedUnderstanding .
+
+:aiStance
+    a llmp:Stance ;
+    dcterms:subject :UseOfGenerativeAIInJournalism ;
+    llmp:hasStanceStyle llmpv:cautiousStance .
+```
+
+The example combines straightforward identity characteristics with structured features whose meaning depends on additional context. `DomainUnderstanding` qualifies the persona's level of understanding with respect to a particular subject, while `Stance` represents an attitude toward a specific topic.
 
 ## Documentation
 
-The documentation has been automatically generated using [OWL Coat](https://github.com/DOREMUS-ANR/OWL-Coat).
+The ontology documentation is generated using [OWL Coat](https://github.com/lambdamusic/Owl-Coat).
 
-Install:
+Install OWL Coat with:
 
-> npm install -g owl-coat
+```bash
+npm install -g owl-coat
+```
 
-After editing the template in `res`, regenerate the documentation using
+After editing the ontology or the documentation template in `res/`, regenerate the documentation with:
 
-> owlcoat generate
+```bash
+owlcoat generate
+```
 
-# Citation
+Generated documentation is stored in `docs/`.
+
+## Evaluation
+
+Ontology evaluation and validation material is stored in the `evaluation/` directory.
+
+Automated ontology-quality tools are useful for identifying potential modelling issues, but their results should be interpreted in the context of LLMP's modelling choices and reused external vocabularies.
+
+## Citation
 
 If you use this ontology, please cite ([bibtex](sillano2026persona_ontology.bib)):
 
@@ -44,7 +246,7 @@ Sillano, Andrea, Lisena, Pasquale, Troncy, Raphaël and De Russis, Luigi. **Form
 
 Read the paper: https://www.eurecom.fr/en/publication/8935
 
-----------
+## License
 
 This work is licensed under a
 [Creative Commons Attribution 4.0 International License][cc-by].
