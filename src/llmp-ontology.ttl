@@ -1,4 +1,5 @@
 @prefix : <https://w3id.org/llm-persona#> .
+@prefix bibo: <http://purl.org/ontology/bibo/> .
 @prefix bio: <http://purl.org/vocab/bio/0.1/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -15,22 +16,213 @@
 @prefix schema: <https://schema.org/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
-<https://w3id.org/llm-persona> rdf:type owl:Ontology ;
-                           owl:versionIRI <https://w3id.org/llm-persona/1.0.0> ;
-                           dcterms:created "2026-06-12"^^xsd:date ;
-                           dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-                           dcterms:modified "2026-12-02"^^xsd:date ;
-                           dcterms:title "LLM Persona Ontology"@en ;
-                           vann:preferredNamespacePrefix "llmp" ;
-                           vann:preferredNamespaceUri "https://w3id.org/llm-persona#" ;
-                           rdfs:label "LLM Persona Ontology"@en ;
-                           owl:versionInfo "1.0.0" .
+<https://w3id.org/llm-persona>
+    a owl:Ontology ;
 
+    # Title and description
+    dcterms:title "LLM Persona Ontology"@en ;
+    rdfs:label "LLM Persona Ontology"@en ;
+    dcterms:alternative "LLMP" ;
+
+    dcterms:description """The LLM Persona Ontology (LLMP)
+        provides a structured model for representing personas
+        used to guide, configure, describe, or evaluate
+        Large Language Model agents. It formalises persona
+        characteristics across four dimensions: identity,
+        behaviour, cognition, and communication, reusing
+        existing Semantic Web vocabularies and providing
+        controlled SKOS vocabularies."""@en ;
+
+    # Namespace
+    vann:preferredNamespacePrefix "llmp" ;
+    vann:preferredNamespaceUri "https://w3id.org/llm-persona#" ;
+
+    # Versioning
+    owl:versionIRI <https://w3id.org/llm-persona/1.0.1> ;
+    owl:versionInfo "1.0.1" ;
+
+    # Dates
+    dcterms:created "2026-06-12"^^xsd:date ;
+    dcterms:modified "2026-12-02"^^xsd:date ;
+    dcterms:issued "2026-12-02"^^xsd:date ;
+
+    # Authors
+    dcterms:creator
+        <https://orcid.org/0009-0007-2485-4042> ,
+        <https://orcid.org/0000-0003-3094-5585> ,
+        <https://orcid.org/0000-0003-0457-1436> ,
+        <https://orcid.org/0000-0001-7647-6652> ;
+
+    # Publishers
+    dcterms:publisher
+        <https://github.com/D2KLab> ;
+
+    # License
+    dcterms:license
+        <https://creativecommons.org/licenses/by/4.0/> ;
+
+    # Publication status
+    bibo:status <http://purl.org/ontology/bibo/status/published> ;
+
+    # Bibliographic reference
+    dcterms:bibliographicCitation """Sillano, A., Lisena, P.,
+        Troncy, R., and De Russis, L. (2026).
+        Formalising Personas for Large Language Models:
+        An Ontological Approach.
+        ISWC 2026, 25th International Semantic Web Conference,
+        Posters and Demos Track, Bari, Italy.""" ;
+
+    # Online resources
+    foaf:homepage
+        <https://d2klab.github.io/llm_persona_ontology/> ;
+
+    schema:codeRepository
+        <https://github.com/D2KLab/llm_persona_ontology> ;
+
+    rdfs:seeAlso
+        <https://w3id.org/llm-persona/vocab/> ;
+
+    schema:includedInDataCatalog
+        <https://www.schemascope.org/> ;
+
+    # Sources
+    dcterms:source
+        # S1 - Shin et al.
+        <https://doi.org/10.1145/3643834.3660729> ,
+
+        # S2 - Jung et al.
+        <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+
+        # S3 - Salminen et al.
+        <https://doi.org/10.1145/3613904.3642036> ,
+
+        # S4 - Kaate et al.
+        <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+
+        # S5 - Lazik et al.
+        <https://hcistudio.org/publication/lazik2025good/> ,
+
+        # S6 - Salminen et al.
+        <https://arxiv.org/abs/2508.13047> ,
+
+        # S7 - Pehar
+        <https://ieeexplore.ieee.org/document/11131969> ,
+
+        # S8 - Wongabut et al.
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+
+        # S9 - Li et al.
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+
+        # S10 - Zhu et al.
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436> ,
+
+        # S11 - Casoria et al.
+        <https://iris.cnr.it/handle/20.500.14243/559817> ,
+
+        # S12 - Kovacevic et al.
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+
+        # S13 - Feng et al.
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+
+        # S14 - Han et al.
+        <https://arxiv.org/abs/2403.04212> ,
+
+        # S15 - Shi and Niu
+        <https://doi.org/10.1145/3670105.3670140> ,
+
+        # S16 - Huang et al.
+        <https://ieeexplore.ieee.org/document/10447417> ,
+
+        # S17 - Gugliotta et al.
+        <https://doi.org/10.1145/3746252.3761611> ,
+
+        # S18 - Liu et al.
+        <https://doi.org/10.1145/3715336.3735789> ,
+
+        # S19 - Benharrak et al.
+        <https://doi.org/10.1145/3613904.3642406> ,
+
+        # S20 - Sugiyama et al.
+        <https://doi.org/10.1109/RE63999.2025.00067> ,
+
+        # S21 - Amin et al.
+        <https://doi.org/10.1109/ICCAE64891.2025.10980546> ,
+
+        # S22 - Liang et al.
+        <https://doi.org/10.1109/SMC58881.2025.11343347> ,
+
+        # S23 - Ji
+        <https://doi.org/10.1109/AINIT59027.2023.10212566> ,
+
+        # S24 - Nurrahman et al.
+        <https://ieeexplore.ieee.org/document/11160736> ;
+
+    # Keywords
+    dcterms:subject
+        "Large Language Models"@en ,
+        "Personas"@en ,
+        "Knowledge Representation"@en ,
+        "Semantic Web"@en ,
+        "Personalisation"@en .
+
+<https://orcid.org/0009-0007-2485-4042>
+    a foaf:Person ;
+    foaf:name "Andrea Sillano" .
+
+<https://orcid.org/0000-0003-3094-5585>
+    a foaf:Person ;
+    foaf:name "Pasquale Lisena" .
+
+<https://orcid.org/0000-0003-0457-1436>
+    a foaf:Person ;
+    foaf:name "Raphaël Troncy" .
+
+<https://orcid.org/0000-0001-7647-6652>
+    a foaf:Person ;
+    foaf:name "Luigi De Russis" .
 
 llmp:recommendedConceptScheme
     a owl:AnnotationProperty ;
     rdfs:label "recommended concept scheme"@en ;
     rdfs:comment "Identifies a SKOS concept scheme recommended as the source of values for the annotated ontology property. Values from other compatible vocabularies may also be used."@en .
+
+
+#################################################################
+#    Annotation Properties
+#################################################################
+
+# Dublin Core
+dcterms:title a owl:AnnotationProperty .
+dcterms:alternative a owl:AnnotationProperty .
+dcterms:description a owl:AnnotationProperty .
+dcterms:created a owl:AnnotationProperty .
+dcterms:modified a owl:AnnotationProperty .
+dcterms:issued a owl:AnnotationProperty .
+dcterms:creator a owl:AnnotationProperty .
+dcterms:publisher a owl:AnnotationProperty .
+dcterms:license a owl:AnnotationProperty .
+dcterms:bibliographicCitation a owl:AnnotationProperty .
+dcterms:source a owl:AnnotationProperty .
+dcterms:subject a owl:AnnotationProperty .
+
+# VANN
+vann:preferredNamespacePrefix a owl:AnnotationProperty .
+vann:preferredNamespaceUri a owl:AnnotationProperty .
+
+# BIBO
+bibo:status a owl:AnnotationProperty .
+
+# FOAF
+foaf:homepage a owl:AnnotationProperty .
+
+# Schema.org
+schema:codeRepository a owl:AnnotationProperty .
+schema:includedInDataCatalog a owl:AnnotationProperty .
+
+# SKOS
+skos:editorialNote a owl:AnnotationProperty .
 
 #################################################################
 #    Object Properties
@@ -938,16 +1130,6 @@ llmp:TraitAssessment rdf:type owl:Class ;
         llmp:CognitiveLimitation
         llmp:CommunicativeTenor
     ) .
-
-#################################################################
-#    Individuals
-#################################################################
-
-
-llmp: rdf:type owl:Ontology ;
-                          dcterms:description "An OWL ontology for representing LLM personas without profile wrapper classes. Persona features are organised around four modelling pillars: identity, behaviour, cognition, and communication. Controlled terms are externalised as SKOS concept schemes under a distinct vocabulary namespace."@en ,
-                                              "The LLM Persona Ontology provides a structured model for representing personas used to guide, configure, describe, or evaluate LLM-based agents and roles. It organises persona information around the identity and behaviour pillars."@en .
-
 
 #################################################################
 # Cognitive pillar

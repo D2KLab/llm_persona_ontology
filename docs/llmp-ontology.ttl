@@ -780,7 +780,8 @@ llmp:hasTraitExpression rdf:type owl:DatatypeProperty ;
                         rdfs:label "has trait expression"@en .
 
 llmp:Range1to5 a rdfs:Datatype ;
-    rdfs:comment "A decimal datatype restricted to values between 0 and 1 inclusive."@en ;
+    rdfs:label "Decimal range from 1 to 5"@en ;
+    rdfs:comment "A decimal datatype restricted to values between 1 and 5 inclusive."@en ;
     owl:equivalentClass [
         a rdfs:Datatype ;
         owl:onDatatype xsd:integer ;
@@ -833,6 +834,7 @@ llmp:outOfCharacterBehavior rdf:type owl:DatatypeProperty ;
                             rdfs:label "out-of-character behavior"@en .
 
 llmp:Range0to1 a rdfs:Datatype ;
+    rdfs:label "Decimal range from 0 to 1"@en ;
     rdfs:comment "A decimal datatype restricted to values between 0 and 1 inclusive."@en ;
     owl:equivalentClass [
         a rdfs:Datatype ;
