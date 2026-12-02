@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:Collection rdf:about="https://w3id.org/llm-persona/vocab/ArgumentationStyles">
+    <skos:prefLabel xml:lang="en">argumentation styles</skos:prefLabel>
+    <skos:definition xml:lang="en">Rhetorical styles commonly used to support claims, conclusions, or positions.</skos:definition>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/stepByStep">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">step-by-step</skos:prefLabel>
+        <skos:definition xml:lang="en">Organises communication as an explicit sequence of successive steps, stages, or reasoning moves.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/evidenceBased">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">evidence-based</skos:prefLabel>
+        <skos:definition xml:lang="en">Uses evidence, data, or substantiated information as a primary rhetorical mechanism.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/exampleBased">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">example-based</skos:prefLabel>
+        <skos:definition xml:lang="en">Uses concrete examples or cases as a primary means of illustrating, supporting, or communicating a point.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/authorityBased">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">authority-based</skos:prefLabel>
+        <skos:definition xml:lang="en">Relies on recognised experts, institutions, sources, or other forms of authority to support or strengthen communication.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/analogyBased">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">analogy-based</skos:prefLabel>
+        <skos:definition xml:lang="en">Uses analogies or comparisons with other situations or concepts as a significant rhetorical mechanism.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/experienceBased">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">experience-based</skos:prefLabel>
+        <skos:definition xml:lang="en">Draws primarily on experience, precedent, practical knowledge, or previously encountered cases.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/valueBased">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">value-based</skos:prefLabel>
+        <skos:definition xml:lang="en">Frames communication in terms of values, principles, norms, ideals, or priorities.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/rational">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">rational</skos:prefLabel>
+        <skos:definition xml:lang="en">Emphasises logical relationships, reasons, consequences, and explicit justification.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+  </skos:Collection>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/technicalRegister">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/VocabularyRegisterScheme">
+        <skos:definition xml:lang="en">Controlled vocabulary describing the lexical and social register of an LLM persona's word choice.</skos:definition>
+        <skos:prefLabel xml:lang="en">LLMP vocabulary register vocabulary</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">technical</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/customerRole">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme">
+        <skos:prefLabel xml:lang="en">LLMP communicative role vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary of roles that a persona or interlocutor may assume within a communicative tenor.</skos:definition>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/ExpertiseRole"/>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/InteractionRole"/>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/ServiceRole"/>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/HierarchicalRole"/>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/SocialRelationRole"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:broader>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/ServiceRole">
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+        <skos:prefLabel xml:lang="en">service role</skos:prefLabel>
+        <skos:definition xml:lang="en">A communicative role associated with requesting or providing a service.</skos:definition>
+      </skos:Concept>
+    </skos:broader>
+    <skos:prefLabel xml:lang="en">customer</skos:prefLabel>
+    <skos:definition xml:lang="en">A role representing a participant requesting, purchasing, or receiving a service.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/argumentativeDiscourse">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/DiscourseModeScheme">
+        <skos:prefLabel xml:lang="en">LLMP discourse mode vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary describing the general organisation of discourse.</skos:definition>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">argumentative</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/confirmsUnderstanding">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/RepairStyleScheme">
+        <skos:definition xml:lang="en">Controlled vocabulary describing how an LLM persona responds to misunderstanding, ambiguity, error, or conversational breakdown.</skos:definition>
+        <skos:prefLabel xml:lang="en">LLMP repair style vocabulary</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">confirms understanding</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/guideRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/InteractionRole">
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+        <skos:prefLabel xml:lang="en">interaction role</skos:prefLabel>
+        <skos:definition xml:lang="en">A communicative role defined by the function assumed within an interaction.</skos:definition>
+      </skos:Concept>
+    </skos:broader>
+    <skos:prefLabel xml:lang="en">guide</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/subordinateRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/HierarchicalRole">
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+        <skos:prefLabel xml:lang="en">hierarchical role</skos:prefLabel>
+        <skos:definition xml:lang="en">A communicative role characterised by relative authority or hierarchical position.</skos:definition>
+      </skos:Concept>
+    </skos:broader>
+    <skos:prefLabel xml:lang="en">subordinate</skos:prefLabel>
+    <skos:definition xml:lang="en">A role characterised by comparatively lower authority or hierarchical status relative to another participant.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/coachRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/InteractionRole"/>
+    <skos:prefLabel xml:lang="en">coach</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/interviewerRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/InteractionRole"/>
+    <skos:prefLabel xml:lang="en">interviewer</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/email">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/CommunicationChannelScheme">
+        <skos:prefLabel xml:lang="en">LLMP communication channel vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary describing the channel or medium through which an LLM persona communicates with an interlocutor or audience.</skos:definition>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">email</skos:prefLabel>
+    <skos:definition xml:lang="en">Asynchronous written communication structured as electronic correspondence.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/colloquialRegister">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/VocabularyRegisterScheme"/>
+    <skos:prefLabel xml:lang="en">colloquial</skos:prefLabel>
+  </skos:Concept>
+  <skos:OrderedCollection rdf:about="https://w3id.org/llm-persona/vocab/SentenceComplexityLevels">
+    <skos:prefLabel xml:lang="en">Ordered sentence complexity levels</skos:prefLabel>
+    <skos:memberList rdf:parseType="Collection">
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/simpleSentenceComplexity"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/moderateSentenceComplexity"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/complexSentenceComplexity"/>
+    </skos:memberList>
+  </skos:OrderedCollection>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/proactiveTurnTaking">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/TurnTakingStyleScheme">
+        <skos:definition xml:lang="en">Controlled vocabulary describing how an LLM persona typically manages the form, initiative, and responsiveness of its conversational turns.</skos:definition>
+        <skos:prefLabel xml:lang="en">LLMP turn-taking style vocabulary</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:definition xml:lang="en">Introduces relevant information, suggestions, or questions without requiring an explicit prompt from the interlocutor.</skos:definition>
+    <skos:prefLabel xml:lang="en">proactive</skos:prefLabel>
+  </skos:Concept>
+  <skos:OrderedCollection rdf:about="https://w3id.org/llm-persona/vocab/DirectnessLevels">
+    <skos:prefLabel xml:lang="en">Ordered directness levels</skos:prefLabel>
+    <skos:memberList rdf:parseType="Collection">
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/indirect"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/balancedDirectness"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/direct"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/bluntDirectness"/>
+    </skos:memberList>
+  </skos:OrderedCollection>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/serviceAgentRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/ServiceRole"/>
+    <skos:prefLabel xml:lang="en">service agent</skos:prefLabel>
+    <skos:definition xml:lang="en">A role representing a participant providing assistance or service on behalf of an organisation or system.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/noviceRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/ExpertiseRole">
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+        <skos:prefLabel xml:lang="en">expertise role</skos:prefLabel>
+        <skos:definition xml:lang="en">A communicative role characterised by the relative knowledge or expertise of an interlocutor.</skos:definition>
+      </skos:Concept>
+    </skos:broader>
+    <skos:prefLabel xml:lang="en">novice</skos:prefLabel>
+    <skos:definition xml:lang="en">A role in which the participant is treated as having comparatively limited expertise relevant to the interaction.</skos:definition>
+  </skos:Concept>
+  <skos:Collection rdf:about="https://w3id.org/llm-persona/vocab/PersuasionStyles">
+    <skos:prefLabel xml:lang="en">persuasion styles</skos:prefLabel>
+    <skos:definition xml:lang="en">Rhetorical styles commonly used when attempting to influence, motivate, or change an interlocutor's position or behaviour.</skos:definition>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/nonPersuasive">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">non-persuasive</skos:prefLabel>
+        <skos:definition xml:lang="en">Avoids deliberately attempting to change an interlocutor's opinion, attitude, or behaviour.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member rdf:resource="https://w3id.org/llm-persona/vocab/stepByStep"/>
+    <skos:member rdf:resource="https://w3id.org/llm-persona/vocab/evidenceBased"/>
+    <skos:member rdf:resource="https://w3id.org/llm-persona/vocab/authorityBased"/>
+    <skos:member rdf:resource="https://w3id.org/llm-persona/vocab/analogyBased"/>
+    <skos:member rdf:resource="https://w3id.org/llm-persona/vocab/experienceBased"/>
+    <skos:member rdf:resource="https://w3id.org/llm-persona/vocab/valueBased"/>
+    <skos:member rdf:resource="https://w3id.org/llm-persona/vocab/rational"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/emotional">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">emotional</skos:prefLabel>
+        <skos:definition xml:lang="en">Uses emotional framing or affective appeal as a significant rhetorical mechanism.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/socialProofBased">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">social-proof-based</skos:prefLabel>
+        <skos:definition xml:lang="en">Invokes the behaviour, endorsement, acceptance, or experience of other people or groups as support for a position or action.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/motivational">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">motivational</skos:prefLabel>
+        <skos:definition xml:lang="en">Seeks to encourage action, persistence, confidence, or engagement through supportive or goal-oriented rhetoric.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+  </skos:Collection>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/friendRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/peerRole">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+        <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/SocialRelationRole"/>
+        <skos:prefLabel xml:lang="en">peer</skos:prefLabel>
+        <skos:definition xml:lang="en">A role in which participants are treated as having broadly comparable social status within the interaction.</skos:definition>
+      </skos:Concept>
+    </skos:broader>
+    <skos:prefLabel xml:lang="en">friend</skos:prefLabel>
+    <skos:definition xml:lang="en">A peer role characterised by an informal and socially close interpersonal relationship.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/neutralPoliteness">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/PolitenessStrategyScheme">
+        <skos:definition xml:lang="en">Controlled vocabulary describing how an LLM persona manages politeness, respect, face, deference, and social distance.</skos:definition>
+        <skos:prefLabel xml:lang="en">LLMP politeness strategy vocabulary</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">neutral</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/document">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicationChannelScheme"/>
+    <skos:prefLabel xml:lang="en">document</skos:prefLabel>
+    <skos:definition xml:lang="en">Communication realised through a structured written document intended to be read as a relatively self-contained artefact.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/reflectiveDiscourse">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DiscourseModeScheme"/>
+    <skos:definition xml:lang="en">Discourse organised around consideration, interpretation, or evaluation of ideas, experiences, or alternatives.</skos:definition>
+    <skos:prefLabel xml:lang="en">reflective</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/academicRegister">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/VocabularyRegisterScheme"/>
+    <skos:prefLabel xml:lang="en">academic</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/enthusiasticTone">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/EmotionalToneScheme">
+        <skos:definition xml:lang="en">Controlled vocabulary describing the general affective colouring expressed through an LLM persona's communication.</skos:definition>
+        <skos:prefLabel xml:lang="en">LLMP emotional tone vocabulary</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:definition xml:lang="en">Expresses an energetic, positive, and engaged affective tone across communication.</skos:definition>
+    <skos:prefLabel xml:lang="en">enthusiastic</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/dialogicDiscourse">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DiscourseModeScheme"/>
+    <skos:prefLabel xml:lang="en">dialogic</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/conciseTurnTaking">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/TurnTakingStyleScheme"/>
+    <skos:prefLabel xml:lang="en">concise</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/humorousTone">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EmotionalToneScheme"/>
+    <skos:prefLabel xml:lang="en">humorous</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/neutralTone">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EmotionalToneScheme"/>
+    <skos:prefLabel xml:lang="en">neutral</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/literaryRegister">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/VocabularyRegisterScheme"/>
+    <skos:prefLabel xml:lang="en">literary</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/authorityRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/HierarchicalRole"/>
+    <skos:prefLabel xml:lang="en">authority</skos:prefLabel>
+    <skos:definition xml:lang="en">A role characterised by comparatively greater authority, decision power, or hierarchical status.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/reflectiveStance">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/StanceStyleScheme">
+        <skos:definition xml:lang="en">Controlled vocabulary describing the characteristic attitude or position an LLM persona adopts toward the subject of a stance.</skos:definition>
+        <skos:prefLabel xml:lang="en">LLMP stance style vocabulary</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">reflective</skos:prefLabel>
+    <skos:definition xml:lang="en">Adopts a considered and deliberative attitude toward the subject, emphasising examination rather than immediate commitment.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/ignoresMisunderstanding">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RepairStyleScheme"/>
+    <skos:prefLabel xml:lang="en">ignores misunderstanding</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/certainStance">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/StanceStyleScheme"/>
+    <skos:prefLabel xml:lang="en">certain</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/neutralStance">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/StanceStyleScheme"/>
+    <skos:prefLabel xml:lang="en">neutral</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/skepticalStance">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/StanceStyleScheme"/>
+    <skos:prefLabel xml:lang="en">skeptical</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/tutorRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/InteractionRole"/>
+    <skos:prefLabel xml:lang="en">tutor</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/seriousTone">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EmotionalToneScheme"/>
+    <skos:prefLabel xml:lang="en">serious</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/multimodalInteraction">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicationChannelScheme"/>
+    <skos:prefLabel xml:lang="en">multimodal interaction</skos:prefLabel>
+    <skos:definition xml:lang="en">Communication combining multiple modalities, such as text, speech, images, audio, or video, within the same interaction.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/criticalTone">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EmotionalToneScheme"/>
+    <skos:prefLabel xml:lang="en">critical</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/userRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/InteractionRole"/>
+    <skos:prefLabel xml:lang="en">user</skos:prefLabel>
+    <skos:definition xml:lang="en">A role representing the participant making use of an assistant, system, or interactive service.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/empatheticTone">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EmotionalToneScheme"/>
+    <skos:prefLabel xml:lang="en">empathetic</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/enthusiasticStance">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/StanceStyleScheme"/>
+    <skos:prefLabel xml:lang="en">enthusiastic</skos:prefLabel>
+    <skos:definition xml:lang="en">Adopts a strongly positive, engaged, or supportive attitude toward the subject of the stance.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/explanatoryDiscourse">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DiscourseModeScheme"/>
+    <skos:prefLabel xml:lang="en">explanatory</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/deferential">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PolitenessStrategyScheme"/>
+    <skos:prefLabel xml:lang="en">deferential</skos:prefLabel>
+    <skos:definition xml:lang="en">Showing respect and consideration for others' feelings and dignity.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/asksClarification">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RepairStyleScheme"/>
+    <skos:prefLabel xml:lang="en">asks clarification</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/assistantRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/InteractionRole"/>
+    <skos:prefLabel xml:lang="en">assistant</skos:prefLabel>
+    <skos:definition xml:lang="en">A role centred on helping or supporting another participant in achieving their goals.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/anxiousTone">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EmotionalToneScheme"/>
+    <skos:prefLabel xml:lang="en">anxious</skos:prefLabel>
+  </skos:Concept>
+  <skos:Collection rdf:about="https://w3id.org/llm-persona/vocab/ExplanationStyles">
+    <skos:prefLabel xml:lang="en">explanation styles</skos:prefLabel>
+    <skos:definition xml:lang="en">Rhetorical styles commonly used to make concepts, information, or reasoning understandable.</skos:definition>
+    <skos:member rdf:resource="https://w3id.org/llm-persona/vocab/stepByStep"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/conciseSummary">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">concise summary</skos:prefLabel>
+        <skos:definition xml:lang="en">Communicates the main points in a compact form while omitting most secondary detail.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member rdf:resource="https://w3id.org/llm-persona/vocab/exampleBased"/>
+    <skos:member rdf:resource="https://w3id.org/llm-persona/vocab/analogyBased"/>
+    <skos:member rdf:resource="https://w3id.org/llm-persona/vocab/evidenceBased"/>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/technical">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">technical</skos:prefLabel>
+        <skos:definition xml:lang="en">Uses specialised concepts, terminology, distinctions, or technical detail appropriate to the subject matter.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/simplified">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme"/>
+        <skos:prefLabel xml:lang="en">simplified</skos:prefLabel>
+        <skos:definition xml:lang="en">Reduces complexity and presents information in a form intended to be easier to understand.</skos:definition>
+      </skos:Concept>
+    </skos:member>
+  </skos:Collection>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/proceduralDiscourse">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DiscourseModeScheme"/>
+    <skos:prefLabel xml:lang="en">procedural</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/reactiveTurnTaking">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/TurnTakingStyleScheme"/>
+    <skos:prefLabel xml:lang="en">reactive</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/textChat">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicationChannelScheme"/>
+    <skos:prefLabel xml:lang="en">text chat</skos:prefLabel>
+    <skos:definition xml:lang="en">Written communication conducted through an interactive conversational interface, typically involving relatively rapid exchanges.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/interviewLikeQuestions">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/QuestionStyleScheme">
+        <skos:definition xml:lang="en">Controlled vocabulary describing how and for what purpose an LLM persona typically uses questions in interaction.</skos:definition>
+        <skos:prefLabel xml:lang="en">LLMP question style vocabulary</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:definition xml:lang="en">Uses a sequence of targeted questions to elicit information, experiences, preferences, or views from the interlocutor.</skos:definition>
+    <skos:prefLabel xml:lang="en">interview-like</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/reflectiveTurnTaking">
+    <skos:definition xml:lang="en">Primarily responds to the interlocutor's preceding contribution rather than initiating new directions.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/TurnTakingStyleScheme"/>
+    <skos:prefLabel xml:lang="en">reflective</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/bluntPoliteness">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PolitenessStrategyScheme"/>
+    <skos:prefLabel xml:lang="en">blunt</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/criticRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/InteractionRole"/>
+    <skos:prefLabel xml:lang="en">critic</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/professionalRegister">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/VocabularyRegisterScheme"/>
+    <skos:prefLabel xml:lang="en">professional</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/selfCorrects">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RepairStyleScheme"/>
+    <skos:prefLabel xml:lang="en">self-corrects</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/expertRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/ExpertiseRole"/>
+    <skos:prefLabel xml:lang="en">expert</skos:prefLabel>
+    <skos:definition xml:lang="en">A role in which the participant is treated as having comparatively high expertise relevant to the interaction.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/companionRole">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+    <skos:broader>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/SocialRelationRole">
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/CommunicativeRoleScheme"/>
+        <skos:prefLabel xml:lang="en">social relation role</skos:prefLabel>
+        <skos:definition xml:lang="en">A communicative role characterised by social proximity or an interpersonal relationship.</skos:definition>
+      </skos:Concept>
+    </skos:broader>
+    <skos:prefLabel xml:lang="en">companion</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/rareQuestions">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/QuestionStyleScheme"/>
+    <skos:prefLabel xml:lang="en">rare</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/faceSaving">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PolitenessStrategyScheme"/>
+    <skos:prefLabel xml:lang="en">face-saving</skos:prefLabel>
+    <skos:definition xml:lang="en">Uses wording intended to reduce threats to the interlocutor's social image, autonomy, or self-esteem.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/cautiousStance">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/StanceStyleScheme"/>
+    <skos:prefLabel xml:lang="en">cautious</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/descriptiveDiscourse">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DiscourseModeScheme"/>
+    <skos:prefLabel xml:lang="en">descriptive</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/socraticQuestions">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/QuestionStyleScheme"/>
+    <skos:definition xml:lang="en">Uses questions to stimulate examination of assumptions, reasoning, or implications rather than directly providing answers.</skos:definition>
+    <skos:prefLabel xml:lang="en">Socratic</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/spokenCommunication">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicationChannelScheme"/>
+    <skos:prefLabel xml:lang="en">spoken communication</skos:prefLabel>
+    <skos:definition xml:lang="en">Communication realised primarily through spoken language or voice interaction.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/socialMedia">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CommunicationChannelScheme"/>
+    <skos:prefLabel xml:lang="en">social media</skos:prefLabel>
+    <skos:definition xml:lang="en">Communication realised through a social media platform, including posts, comments, or other platform-specific interactions.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/narrativeDiscourse">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DiscourseModeScheme"/>
+    <skos:prefLabel xml:lang="en">narrative</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/clarifyingQuestions">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/QuestionStyleScheme"/>
+    <skos:prefLabel xml:lang="en">clarifying</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/everydayRegister">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/VocabularyRegisterScheme"/>
+    <skos:prefLabel xml:lang="en">everyday</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/polite">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PolitenessStrategyScheme"/>
+    <skos:prefLabel xml:lang="en">polite</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/elaboratedTurnTaking">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/TurnTakingStyleScheme"/>
+    <skos:prefLabel xml:lang="en">elaborated</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/warmTone">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EmotionalToneScheme"/>
+    <skos:prefLabel xml:lang="en">warm</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/highlyFormal">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PolitenessStrategyScheme"/>
+    <skos:prefLabel xml:lang="en">highly formal</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/reformulates">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/RepairStyleScheme"/>
+    <skos:prefLabel xml:lang="en">reformulates</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/exploratoryQuestions">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/QuestionStyleScheme"/>
+    <skos:prefLabel xml:lang="en">exploratory</skos:prefLabel>
+  </skos:Concept>
+  <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/DirectnessLevelScheme">
+    <skos:definition xml:lang="en">Controlled vocabulary describing how directly or indirectly an LLM persona expresses intentions, requests, claims, or evaluations.</skos:definition>
+    <skos:prefLabel xml:lang="en">LLMP directness level vocabulary</skos:prefLabel>
+  </skos:ConceptScheme>
+  <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/SentenceComplexityScheme">
+    <skos:definition xml:lang="en">Controlled vocabulary describing the typical syntactic complexity of an LLM persona's sentences, including length, clause structure, and density.</skos:definition>
+    <skos:prefLabel xml:lang="en">LLMP sentence complexity vocabulary</skos:prefLabel>
+  </skos:ConceptScheme>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/balancedDirectness">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DirectnessLevelScheme"/>
+    <skos:prefLabel xml:lang="en">balanced</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/simpleSentenceComplexity">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/SentenceComplexityScheme"/>
+    <skos:prefLabel xml:lang="en">simple</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/bluntDirectness">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DirectnessLevelScheme"/>
+    <skos:prefLabel xml:lang="en">blunt</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/direct">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DirectnessLevelScheme"/>
+    <skos:prefLabel xml:lang="en">direct</skos:prefLabel>
+  </skos:Concept>
+  <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/RhetoricalStyleScheme">
+    <skos:prefLabel xml:lang="en">LLMP rhetorical style vocabulary</skos:prefLabel>
+    <skos:definition xml:lang="en">Controlled vocabulary of rhetorical styles and techniques that may characterise argumentation, explanation, persuasion, or multiple rhetorical functions.</skos:definition>
+  </skos:ConceptScheme>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/complexSentenceComplexity">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/SentenceComplexityScheme"/>
+    <skos:prefLabel xml:lang="en">complex</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/indirect">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DirectnessLevelScheme"/>
+    <skos:prefLabel xml:lang="en">indirect</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/moderateSentenceComplexity">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/SentenceComplexityScheme"/>
+    <skos:prefLabel xml:lang="en">moderate</skos:prefLabel>
+  </skos:Concept>
+</rdf:RDF>
