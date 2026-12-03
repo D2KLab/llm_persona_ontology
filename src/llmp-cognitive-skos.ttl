@@ -385,11 +385,13 @@ llmpv:CognitiveLimitationAreaScheme
 llmpv:attention
     a skos:Concept ;
     skos:inScheme llmpv:CognitiveLimitationAreaScheme ;
+    skos:definition "Limitation in the cognitive capacity to select, maintain, and allocate focus towards relevant information or activities."@en ;
     skos:prefLabel "attention"@en .
 
 llmpv:memory
     a skos:Concept ;
     skos:inScheme llmpv:CognitiveLimitationAreaScheme ;
+    skos:definition "Limitation in the cognitive capacity to retain, retrieve, and use previously acquired information."@en ;
     skos:prefLabel "memory"@en .
 
 llmpv:comprehension

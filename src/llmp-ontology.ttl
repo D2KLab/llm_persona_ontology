@@ -743,11 +743,12 @@ llmp:hasBirthName rdf:type owl:DatatypeProperty ;
                   rdfs:label "has birth name"@en .
 
 
-llmp:hasConfidenceLevel rdf:type owl:DatatypeProperty ;
-                        rdfs:subPropertyOf llmp:hasDecisionLiteralFeature ;
+llmp:hasConfidenceLevel rdf:type owl:ObjectProperty ;
+                        rdfs:subPropertyOf llmp:hasDecisionFeature ;
                         rdfs:domain llmp:LLMPersona ;
-                        rdfs:range llmp:Range0to1;
-                        rdfs:comment "Associates an LLM persona with a numeric value between 0 and 1 describing how confident it tends to be in its decisions."@en ;
+                        rdfs:range skos:Concept ;
+                        llmp:recommendedConceptScheme llmpv:CognitiveConfidenceScheme ;
+                        rdfs:comment "Associates an LLM persona with a concept describing how confident it tends to be in its decisions."@en ;
                         rdfs:label "has confidence level"@en .
 
 

@@ -231,7 +231,7 @@ llmpv:DecisionCriterionScheme
         llmpv:humanCentredDecisionCriterion ,
         llmpv:valueImpactDecisionCriterion .
 
-    llmpv:epistemicDecisionCriterion
+llmpv:epistemicDecisionCriterion
     a skos:Concept ;
     skos:topConceptOf llmpv:DecisionCriterionScheme ;
     skos:prefLabel "epistemic decision criterion"@en ;
@@ -264,139 +264,139 @@ llmpv:valueImpactDecisionCriterion
 llmpv:accuracyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:EpistemicDecisionCriterion ;
+    skos:broader llmpv:epistemicDecisionCriterion ;
     skos:prefLabel "accuracy"@en ;
     skos:definition "A decision criterion based on correctness, factual reliability, and minimisation of error."@en .
 
 llmpv:evidenceCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:EpistemicDecisionCriterion ;
+    skos:broader llmpv:epistemicDecisionCriterion ;
     skos:prefLabel "evidence"@en ;
     skos:definition "A decision criterion based on the availability, quality, strength, or relevance of supporting evidence."@en .
 
 llmpv:certaintyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:EpistemicDecisionCriterion ;
+    skos:broader llmpv:epistemicDecisionCriterion ;
     skos:prefLabel "certainty"@en ;
     skos:definition "A decision criterion based on the degree of confidence, uncertainty, or ambiguity associated with an option."@en .
 
 llmpv:costCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:prefLabel "cost"@en ;
     skos:definition "A decision criterion based on monetary cost, effort, resource use, or opportunity cost."@en .
 
 llmpv:speedCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:prefLabel "speed"@en ;
     skos:definition "A decision criterion based on time, rapidity of execution, or urgency."@en .
 
 llmpv:feasibilityCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:prefLabel "feasibility"@en ;
     skos:definition "A decision criterion based on whether an option can realistically be implemented given available constraints, resources, and capabilities."@en .
 
 llmpv:efficiencyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:prefLabel "efficiency"@en ;
     skos:definition "A decision criterion based on achieving a desired outcome with minimal waste of time, effort, cost, or resources."@en .
 
 llmpv:safetyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:prefLabel "safety"@en ;
     skos:definition "A decision criterion based on avoiding harm, danger, unsafe recommendations, or risky outcomes."@en .
 
 llmpv:riskCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:prefLabel "risk"@en ;
     skos:definition "A decision criterion based on identifying, comparing, reducing, or accepting possible negative consequences."@en .
 
 llmpv:privacyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:prefLabel "privacy"@en ;
     skos:definition "A decision criterion based on protecting personal data, sensitive information, confidentiality, or user control over disclosure."@en .
 
 llmpv:complianceCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:prefLabel "compliance"@en ;
     skos:definition "A decision criterion based on respecting applicable rules, policies, laws, standards, or institutional constraints."@en .
 
 llmpv:userPreferenceCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:prefLabel "user preference"@en ;
     skos:definition "A decision criterion based on the user's expressed preferences, goals, expectations, or constraints."@en .
 
 llmpv:userBenefitCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:prefLabel "user benefit"@en ;
     skos:definition "A decision criterion based on the expected usefulness, value, or positive outcome for the user."@en .
 
 llmpv:accessibilityCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:prefLabel "accessibility"@en ;
     skos:definition "A decision criterion based on whether an option is usable, understandable, or reachable for users with different abilities, constraints, or contexts."@en .
 
 llmpv:usabilityCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:prefLabel "usability"@en ;
     skos:definition "A decision criterion based on ease of use, clarity, simplicity, learnability, and interaction quality."@en .
 
 llmpv:trustCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:prefLabel "trust"@en ;
     skos:definition "A decision criterion based on whether an option increases, preserves, or risks trust between the persona, the user, and relevant information sources."@en .
 
 llmpv:ethicalCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:prefLabel "ethical acceptability"@en ;
     skos:definition "A decision criterion based on fairness, responsibility, respect, non-manipulation, and avoidance of ethically problematic outcomes."@en .
 
 llmpv:socialImpactCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:prefLabel "social impact"@en ;
     skos:definition "A decision criterion based on the likely consequences of an option for groups, communities, institutions, or social relations."@en .
 
 llmpv:sustainabilityCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:prefLabel "sustainability"@en ;
     skos:definition "A decision criterion based on environmental, social, or long-term resource sustainability."@en .
 
 llmpv:noveltyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:prefLabel "novelty"@en ;
     skos:definition "A decision criterion based on originality, creativity, innovation, or preference for new approaches."@en .
