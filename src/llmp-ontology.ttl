@@ -282,6 +282,7 @@ llmp:hasApparentAge rdf:type owl:ObjectProperty ;
 llmp:hasBehaviorFeature rdf:type owl:ObjectProperty ;
                         rdfs:subPropertyOf llmp:hasPersonaFeature ;
                         rdfs:domain llmp:LLMPersona ;
+                        rdfs:range owl:Thing ;
                         rdfs:comment "Links an LLM persona to a non-literal feature describing how it tends to act, decide, pursue goals, express preferences, perform tasks, or respect behavioural constraints."@en ;
                         rdfs:label "has behavior feature"@en .
 
@@ -290,6 +291,7 @@ llmp:hasBehaviorFeature rdf:type owl:ObjectProperty ;
 llmp:hasBiographicalIdentityFeature rdf:type owl:ObjectProperty ;
                                     rdfs:subPropertyOf llmp:hasIdentityFeature ;
                                     rdfs:domain llmp:LLMPersona ;
+                                    rdfs:range owl:Thing ;
                                     rdfs:comment "Links an LLM persona to a non-literal resource describing its life history, development, career, formative experiences, or narrative trajectory."@en ;
                                     rdfs:label "has biographical identity feature"@en .
 
@@ -345,6 +347,7 @@ llmp:hasCommunity rdf:type owl:ObjectProperty ;
 llmp:hasDecisionFeature rdf:type owl:ObjectProperty ;
                         rdfs:subPropertyOf llmp:hasBehaviorFeature ;
                         rdfs:domain llmp:LLMPersona ;
+                        rdfs:range owl:Thing ;
                         rdfs:comment "Links an LLM persona to a non-literal feature describing how it evaluates options, takes risks, seeks information, collaborates, or uses decision criteria."@en ;
                         rdfs:label "has decision feature"@en .
 
@@ -430,6 +433,7 @@ llmp:hasHomeLocation rdf:type owl:ObjectProperty ;
 llmp:hasIdentityFeature rdf:type owl:ObjectProperty ;
                         rdfs:subPropertyOf llmp:hasPersonaFeature ;
                         rdfs:domain llmp:LLMPersona ;
+                        rdfs:range owl:Thing ;
                         rdfs:comment "Links a persona to a non-literal feature describing its identity."@en ;
                         rdfs:label "has identity feature"@en .
 
@@ -438,6 +442,7 @@ llmp:hasIdentityFeature rdf:type owl:ObjectProperty ;
 llmp:hasInterest rdf:type owl:ObjectProperty ;
                  rdfs:subPropertyOf llmp:hasPreference ;
                  rdfs:domain llmp:LLMPersona ;
+                 rdfs:range llmp:PreferenceStatement ;
                  rdfs:comment "Links an LLM persona to a preference statement representing an interest in a topic, activity, domain, object, or other target."@en ;
                  rdfs:label "has interest"@en .
 
@@ -502,6 +507,7 @@ llmp:hasOriginEvent rdf:type owl:ObjectProperty ;
 
 llmp:hasPersonaFeature rdf:type owl:ObjectProperty ;
                        rdfs:domain llmp:LLMPersona ;
+                       rdfs:range owl:Thing ;
                         rdfs:comment "Links an LLM persona to a non-literal feature describing some aspect of the persona."@en ;
                        rdfs:label "has persona feature"@en .
 
@@ -510,6 +516,7 @@ llmp:hasPersonaFeature rdf:type owl:ObjectProperty ;
 llmp:hasPersonalIdentityFeature rdf:type owl:ObjectProperty ;
                                 rdfs:subPropertyOf llmp:hasIdentityFeature ;
                                 rdfs:domain llmp:LLMPersona ;
+                                rdfs:range owl:Thing ;
                                 rdfs:comment "Links an LLM persona to a non-literal feature describing its individual identity, such as birthplace, nationality, occupation, species, gender, or agent type."@en ;
                                 rdfs:label "has personal identity feature"@en .
 
@@ -527,6 +534,7 @@ llmp:hasPreference rdf:type owl:ObjectProperty ;
 llmp:hasPreferredInteractionMode rdf:type owl:ObjectProperty ;
                                  rdfs:subPropertyOf llmp:hasPreference ;
                                  rdfs:domain llmp:LLMPersona ;
+                                 rdfs:range llmp:PreferenceStatement ;
                                  rdfs:comment "Links an LLM persona to a preference statement whose target is a preferred mode of interaction, such as dialogue, guided steps, examples, exploration, or direct instruction."@en ;
                                  rdfs:label "has preferred interaction mode"@en .
 
@@ -582,6 +590,7 @@ llmp:hasSocialAlignment rdf:type owl:ObjectProperty ;
 llmp:hasSocialIdentityFeature rdf:type owl:ObjectProperty ;
                               rdfs:subPropertyOf llmp:hasIdentityFeature ;
                               rdfs:domain llmp:LLMPersona ;
+                              rdfs:range owl:Thing ;
                               rdfs:comment "Links an LLM persona to a non-literal feature describing its social positioning, relations, roles, affiliations, norms, or boundaries."@en ;
                               rdfs:label "has social identity feature"@en .
 
@@ -625,6 +634,7 @@ llmp:preferencePolarity rdf:type owl:ObjectProperty ;
 
 llmp:preferenceTarget rdf:type owl:ObjectProperty ;
                       rdfs:domain llmp:PreferenceStatement ;
+                      rdfs:range owl:Thing ;
                       rdfs:comment "Links a preference to the thing, topic, activity, channel, interaction mode, or option that the preference concerns."@en ;
                       rdfs:label "preference target"@en .
 
@@ -694,6 +704,7 @@ llmp:hasBackstory rdf:type owl:DatatypeProperty ;
 llmp:hasBehaviorConstraintLiteralFeature rdf:type owl:DatatypeProperty ;
                                          rdfs:subPropertyOf llmp:hasBehaviorLiteralFeature ;
                                          rdfs:domain llmp:LLMPersona ;
+                                         rdfs:range rdfs:Literal ;
                                          rdfs:comment "Links an LLM persona to a literal behavioural obligation, permission, recommendation, prohibition, or out-of-character condition."@en ;
                                          rdfs:label "has behavior constraint literal feature"@en .
 
@@ -711,6 +722,7 @@ llmp:hasBehaviorDescription rdf:type owl:DatatypeProperty ;
 llmp:hasBehaviorLiteralFeature rdf:type owl:DatatypeProperty ;
                                rdfs:subPropertyOf llmp:hasPersonaLiteralFeature ;
                                rdfs:domain llmp:LLMPersona ;
+                               rdfs:range rdfs:Literal ;
                                rdfs:comment "Links an LLM persona to a literal value describing its behaviour, behavioural tendencies, priorities, constraints, or task-related conduct."@en ;
                                rdfs:label "has behavior literal feature"@en .
 
@@ -719,6 +731,7 @@ llmp:hasBehaviorLiteralFeature rdf:type owl:DatatypeProperty ;
 llmp:hasBiographicalIdentityLiteralFeature rdf:type owl:DatatypeProperty ;
                                            rdfs:subPropertyOf llmp:hasIdentityLiteralFeature ;
                                            rdfs:domain llmp:LLMPersona ;
+                                           rdfs:range rdfs:Literal ;
                                            rdfs:comment "Links an LLM persona to a literal value describing its background, history, origin, or narrative trajectory."@en ;
                                            rdfs:label "has biographical identity literal feature"@en .
 
@@ -766,6 +779,7 @@ llmp:hasDeathDate rdf:type owl:DatatypeProperty ;
 llmp:hasDecisionLiteralFeature rdf:type owl:DatatypeProperty ;
                                rdfs:subPropertyOf llmp:hasBehaviorLiteralFeature ;
                                rdfs:domain llmp:LLMPersona ;
+                               rdfs:range rdfs:Literal ;
                                rdfs:comment "Links an LLM persona to a numeric or textual value describing its decision behaviour, such as confidence, autonomy, or information-seeking level."@en ;
                                rdfs:label "has decision literal feature"@en .
 
@@ -822,6 +836,7 @@ llmp:hasGivenName rdf:type owl:DatatypeProperty ;
 llmp:hasIdentityLiteralFeature rdf:type owl:DatatypeProperty ;
                                rdfs:subPropertyOf llmp:hasPersonaLiteralFeature ;
                                rdfs:domain llmp:LLMPersona ;
+                               rdfs:range rdfs:Literal ;
                                rdfs:comment "Links a persona to a literal value describing its identity."@en ;
                                rdfs:label "has identity literal feature"@en .
 
@@ -864,6 +879,7 @@ llmp:hasPersistenceLevel rdf:type owl:DatatypeProperty ;
 
 llmp:hasPersonaLiteralFeature rdf:type owl:DatatypeProperty ;
                               rdfs:domain llmp:LLMPersona ;
+                              rdfs:range rdfs:Literal ;
                               rdfs:comment "Links an LLM persona to a literal value describing some aspect of the persona."@en ;
                               rdfs:label "has persona literal feature"@en .
 
@@ -882,6 +898,7 @@ llmp:hasPersonalDescription rdf:type owl:DatatypeProperty ;
 llmp:hasPersonalIdentityLiteralFeature rdf:type owl:DatatypeProperty ;
                                        rdfs:subPropertyOf llmp:hasIdentityLiteralFeature ;
                                        rdfs:domain llmp:LLMPersona ;
+                                       rdfs:range rdfs:Literal ;
                                        rdfs:comment "Links an LLM persona to a literal value describing its individual identity, such as a name, date, age, or personal description."@en ;
                                        rdfs:label "has personal identity literal feature"@en .
 
@@ -935,6 +952,7 @@ llmp:hasSocialDescription rdf:type owl:DatatypeProperty ;
 llmp:hasSocialIdentityLiteralFeature rdf:type owl:DatatypeProperty ;
                                      rdfs:subPropertyOf llmp:hasIdentityLiteralFeature ;
                                      rdfs:domain llmp:LLMPersona ;
+                                     rdfs:range rdfs:Literal ;
                                      rdfs:comment "Links an LLM persona to a literal value describing its social positioning or social identity."@en ;
                                      rdfs:label "has social identity literal feature"@en .
 
@@ -952,6 +970,7 @@ llmp:hasSocialStatus rdf:type owl:DatatypeProperty ;
 llmp:hasTaskBehaviorLiteralFeature rdf:type owl:DatatypeProperty ;
                                    rdfs:subPropertyOf llmp:hasBehaviorLiteralFeature ;
                                    rdfs:domain llmp:LLMPersona ;
+                                   rdfs:range rdfs:Literal ;
                                    rdfs:comment "Links an LLM persona to a numeric or textual value describing its task-related behaviour."@en ;
                                    rdfs:label "has task behavior literal feature"@en .
 
@@ -1141,14 +1160,16 @@ llmp:hasCognitiveFeature
     rdfs:label "has cognitive feature"@en ;
     rdfs:comment "Links an LLM persona to a non-literal feature describing how it reasons, evaluates information, forms judgments, or exhibits cognitive tendencies."@en ;
     rdfs:subPropertyOf llmp:hasPersonaFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:hasCognitiveLiteralFeature
     a owl:DatatypeProperty ;
     rdfs:label "has cognitive literal feature"@en ;
     rdfs:comment "Links an LLM persona to a literal value describing its reasoning, information processing, mental models, learning style, or other cognitive characteristics."@en ;
     rdfs:subPropertyOf llmp:hasPersonaLiteralFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range rdfs:Literal .
 
 
 #################################################################
@@ -1160,7 +1181,8 @@ llmp:hasReasoningFeature
     rdfs:label "has reasoning feature"@en ;
     rdfs:comment "Links an LLM persona to a controlled feature describing how it reasons, evaluates claims, uses evidence, and reaches conclusions."@en ;
     rdfs:subPropertyOf llmp:hasCognitiveFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:hasReasoningMode
     a owl:ObjectProperty ;
@@ -1208,14 +1230,16 @@ llmp:hasInformationProcessingFeature
     rdfs:label "has information processing feature"@en ;
     rdfs:comment "Links an LLM persona to an entity describing how it receives, filters, compares, organises, and manages information."@en ;
     rdfs:subPropertyOf llmp:hasCognitiveFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:hasInformationProcessingLiteralFeature
     a owl:DatatypeProperty ;
     rdfs:label "has information processing literal feature"@en ;
     rdfs:comment "Links an LLM persona to a textual description of how it receives, filters, compares, organises, and manages information."@en ;
     rdfs:subPropertyOf llmp:hasCognitiveLiteralFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range rdfs:Literal .
 
 llmp:hasDetailOrientation
     a owl:ObjectProperty ;
@@ -1254,14 +1278,16 @@ llmp:hasMentalModelFeature
     rdfs:label "has mental model feature"@en ;
     rdfs:comment "Links an LLM persona to a structured feature describing how it understands or conceptualises a domain, system, situation, or context."@en ;
     rdfs:subPropertyOf llmp:hasCognitiveFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:hasMentalModelLiteralFeature
     a owl:DatatypeProperty ;
     rdfs:label "has mental model literal feature"@en ;
     rdfs:comment "Links an LLM persona to a textual feature describing how it understands and interprets a domain, system, product, situation, or social context."@en ;
     rdfs:subPropertyOf llmp:hasCognitiveLiteralFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range rdfs:Literal .
 
 llmp:DomainUnderstanding
     a owl:Class ;
@@ -1319,7 +1345,8 @@ llmp:hasCognitiveDispositionFeature
     rdfs:label "has cognitive disposition feature"@en ;
     rdfs:comment "Links an LLM persona to a controlled cognitive tendency concerning confidence, flexibility, recurring judgment biases, or cognitive limitations."@en ;
     rdfs:subPropertyOf llmp:hasCognitiveFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:hasCognitiveFlexibility
     a owl:ObjectProperty ;
@@ -1414,14 +1441,16 @@ llmp:hasCommunicationFeature
     rdfs:label "has communication feature"@en ;
     rdfs:comment "Links an LLM persona to a non-literal feature describing how it communicates, structures discourse, interacts with interlocutors, explains, argues, or expresses affect and stance."@en ;
     rdfs:subPropertyOf llmp:hasPersonaFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:hasCommunicationLiteralFeature
     a owl:DatatypeProperty ;
     rdfs:label "has communication literal feature"@en ;
     rdfs:comment "Links an LLM persona to a literal value describing an aspect of its communication style."@en ;
     rdfs:subPropertyOf llmp:hasPersonaLiteralFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range rdfs:Literal .
 
 
 #################################################################
@@ -1433,7 +1462,8 @@ llmp:hasRegisterFeature
     rdfs:label "has register feature"@en ;
     rdfs:comment "Links an LLM persona to a feature describing the field, tenor, or mode of its communication."@en ;
     rdfs:subPropertyOf llmp:hasCommunicationFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:CommunicativeTenor
     a owl:Class ;
@@ -1484,7 +1514,8 @@ llmp:hasDiscourseFeature
     rdfs:label "has discourse feature"@en ;
     rdfs:comment "Links an LLM persona to a feature describing the organisation, genre, or information density of its discourse."@en ;
     rdfs:subPropertyOf llmp:hasCommunicationFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:hasDiscourseMode
     a owl:ObjectProperty ;
@@ -1514,7 +1545,8 @@ llmp:hasInteractionalFeature
     rdfs:label "has interactional feature"@en ;
     rdfs:comment "Links an LLM persona to a feature describing how it manages turns, questions, clarification, correction, and conversational repair."@en ;
     rdfs:subPropertyOf llmp:hasCommunicationFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:hasTurnTakingStyle
     a owl:ObjectProperty ;
@@ -1553,7 +1585,8 @@ llmp:hasRhetoricalFeature
     rdfs:label "has rhetorical feature"@en ;
     rdfs:comment "Links an LLM persona to a feature describing how it argues, explains, or attempts to persuade."@en ;
     rdfs:subPropertyOf llmp:hasCommunicationFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:hasArgumentationStyle
     a owl:ObjectProperty ;
@@ -1595,14 +1628,16 @@ llmp:hasLexicoSyntacticFeature
     rdfs:label "has lexico-syntactic feature"@en ;
     rdfs:comment "Links an LLM persona to a non-literal feature describing its vocabulary choice, sentence complexity, jargon use, or lexical diversity."@en ;
     rdfs:subPropertyOf llmp:hasCommunicationFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:hasLexicoSyntacticLiteralFeature
     a owl:DatatypeProperty ;
     rdfs:label "has lexico-syntactic literal feature"@en ;
     rdfs:comment "Links an LLM persona to a literal value describing its lexical or syntactic communication style."@en ;
     rdfs:subPropertyOf llmp:hasCommunicationLiteralFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range rdfs:Literal .
 
 llmp:hasVocabularyRegister
     a owl:ObjectProperty ;
@@ -1658,7 +1693,8 @@ llmp:hasAffectivePragmaticFeature
     rdfs:label "has affective-pragmatic feature"@en ;
     rdfs:comment "Links an LLM persona to a feature describing emotional tone, politeness, hedging, directness, or communicative stance."@en ;
     rdfs:subPropertyOf llmp:hasCommunicationFeature ;
-    rdfs:domain llmp:LLMPersona .
+    rdfs:domain llmp:LLMPersona ;
+    rdfs:range owl:Thing .
 
 llmp:hasEmotionalTone
     a owl:ObjectProperty ;
@@ -1722,3 +1758,63 @@ llmp:hasStanceStyle
 llmpv:User a schema:Person ;
     rdfs:label "The current user"@en ;
     rdfs:comment "The person who is currently interacting with the LLM."@en .
+
+#################################################################
+#    External Class Declarations
+#################################################################
+
+# FOAF
+foaf:Agent a owl:Class .
+foaf:Person a owl:Class .
+foaf:Group a owl:Class .
+foaf:Organization a owl:Class .
+
+# Schema.org
+schema:Person a owl:Class .
+schema:Place a owl:Class .
+schema:Country a owl:Class .
+schema:Occupation a owl:Class .
+schema:Role a owl:Class .
+schema:QuantitativeValue a owl:Class .
+
+# BIO
+bio:Event a owl:Class .
+bio:Birth a owl:Class .
+bio:Position a owl:Class .
+
+# SKOS
+skos:Concept a owl:Class .
+
+# PROV-O
+prov:Entity a owl:Class .
+
+#################################################################
+#    External Object Property Declarations
+#################################################################
+
+# Schema.org
+schema:birthPlace a owl:ObjectProperty .
+schema:homeLocation a owl:ObjectProperty .
+schema:gender a owl:ObjectProperty .
+schema:nationality a owl:ObjectProperty .
+schema:hasOccupation a owl:ObjectProperty .
+
+# BIO
+bio:event a owl:ObjectProperty .
+
+
+#################################################################
+#    External Datatype Property Declarations
+#################################################################
+
+# FOAF
+foaf:name a owl:DatatypeProperty .
+foaf:givenName a owl:DatatypeProperty .
+foaf:familyName a owl:DatatypeProperty .
+foaf:nick a owl:DatatypeProperty .
+
+# Schema.org
+schema:description a owl:DatatypeProperty .
+schema:alternateName a owl:DatatypeProperty .
+schema:birthDate a owl:DatatypeProperty .
+schema:deathDate a owl:DatatypeProperty .
