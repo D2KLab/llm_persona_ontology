@@ -157,8 +157,23 @@
         <https://doi.org/10.1109/AINIT59027.2023.10212566> ,
 
         # S24 - Nurrahman et al.
-        <https://ieeexplore.ieee.org/document/11160736> ;
+        <https://ieeexplore.ieee.org/document/11160736> ,
+        
+        # S25 - Nobrega et al.
+        <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+        # S26 - Agarwal et al.
+        <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+        # S27 - Asadi et al.
+        <https://doi.org/10.1145/3698062.3698096> ;
 
+    dcterms:references
+        <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ,
+        <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ,
+        <https://search.worldcat.org/title/43607370> ,
+        <https://doi.org/10.1017/CBO9780511814358> ,
+        <https://doi.org/10.1177/1461445605050365> ,
+        <https://doi.org/10.1002/9781118325001> ;
+    
     # Keywords
     dcterms:subject
         "Large Language Models"@en ,
@@ -205,6 +220,7 @@ dcterms:publisher a owl:AnnotationProperty .
 dcterms:license a owl:AnnotationProperty .
 dcterms:bibliographicCitation a owl:AnnotationProperty .
 dcterms:source a owl:AnnotationProperty .
+dcterms:references a owl:AnnotationProperty .
 dcterms:subject a owl:AnnotationProperty .
 
 # VANN

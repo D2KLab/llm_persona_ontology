@@ -1,0 +1,34 @@
+source_id,citation,year_as_supplied,identifier,source_type
+S1,Shin et al. (2024). Understanding Human-AI Workflows for Generating Personas. DIS 2024.,2024,https://doi.org/10.1145/3643834.3660729,literature_review
+S2,Jung et al. (2025). PersonaCraft: Leveraging language models for data-driven persona development. IJHCS.,2025,https://doi.org/10.1016/j.ijhcs.2025.103445,literature_review
+S3,Salminen et al. (2024). Deus Ex Machina and Personas from Large Language Models. CHI 2024.,2024,https://doi.org/10.1145/3613904.3642036,literature_review
+S4,Ilkka et al. (2025). Demographics do not matter? Exploring gender and ethnicity in AI-generated personas. IJHCS.,2025,https://doi.org/10.1016/j.ijhcs.2025.103548,literature_review
+S5,"Lazik et al. (2025). The Good, the Bad, and the Uncanny. RE 2025.",2025,https://hcistudio.org/publication/lazik2025good/,literature_review
+S6,Salminen et al. (2025). Using AI for User Representation: An Analysis of 83 Persona Prompts.,2025,https://arxiv.org/abs/2508.13047,literature_review
+S7,Pehar (2025). AI as Synthetic Users in Human-Centred Design: A Systematic Review.,2025,https://ieeexplore.ieee.org/document/11131969,literature_review
+S8,Wongabut et al. (2025). A Feature Engineering Approach to Improve Clustering-Based Persona Generation.,2025,https://doi.org/10.1109/SEAI65851.2025.11108775,literature_review
+S9,Li et al. (2025). APEE: Assessing the Personality Expressions of LLM-driven Role Play Agent beyond Self-Perception.,2025,https://doi.org/10.1109/CSCWD64889.2025.11033568,literature_review
+S10,Zhu et al. (2024). TraitsPrompt: Does Personality Traits Influence the Performance of a Large Language Model?,2024,https://doi.org/10.1109/CSCWD61410.2024.10580436,literature_review
+S11,Casoria et al. (2025). Evaluating LLMs for Synthetic Personas Generation.,2025,https://iris.cnr.it/handle/20.500.14243/559817,literature_review
+S12,Kovacevic et al. (2024). The Personality Dimensions GPT-3 Expresses During Human-Chatbot Interactions.,2024,https://cgl.ethz.ch/publications/papers/paperKov24a.php,literature_review
+S13,Feng et al. (2025). Exploring the Impact of LLM-Simulated Personalities on Recommendation.,2025,https://doi.org/10.1109/CSCWD64889.2025.11033598,literature_review
+S14,Han et al. (2024). Persona Extraction through Semantic Similarity for Emotional Support Conversation Generation.,2024,https://arxiv.org/abs/2403.04212,literature_review
+S15,Shi and Niu (2024). Enhancing Persona Consistency with Large Language Models.,2024,https://doi.org/10.1145/3670105.3670140,literature_review
+S16,Huang et al. (2024). Generating Persona-Aware Empathetic Responses with Retrieval-Augmented Prompt Learning.,2024,https://ieeexplore.ieee.org/document/10447417,literature_review
+S17,Gugliotta et al. (2025). PersonaGen: A Persona-Driven Open-Ended Machine-Generated Text Dataset.,2025,https://doi.org/10.1145/3746252.3761611,literature_review
+S18,Liu et al. (2025). PersonaFlow: Designing LLM-Simulated Expert Perspectives for Enhanced Research Ideation.,2025,https://doi.org/10.1145/3715336.3735789,literature_review
+S19,Benharrak et al. (2024). Writer-Defined AI Personas for On-Demand Feedback Generation. CHI 2024.,2024,https://doi.org/10.1145/3613904.3642406,literature_review
+S20,Sugiyama et al. (2025). Continuous Data-driven Personas Generation: An LLM-based Knowledge Graph Approach.,2025,https://doi.org/10.1109/RE63999.2025.00067,literature_review
+S21,Amin et al. (2025). Evolving Knowledge Graphs for Bias-Aware Synthetic Persona Representation.,2025,https://doi.org/10.1109/ICCAE64891.2025.10980546,literature_review
+S22,Liang et al. (2025). Surveying with AI: Simulating Human Responses Using Personalized LLM Agents and Social Media Data.,2025,https://doi.org/10.1109/SMC58881.2025.11343347,literature_review
+S23,Ji (2023). Based on Text Augmentation Personalized Dialog Generation With Persona-Sparse Data.,2023,https://doi.org/10.1109/AINIT59027.2023.10212566,literature_review
+S24,Nurrahman et al. (2025). Emotion Translator in Conversational AI Based on Big Five Personality Profiles.,2025,https://ieeexplore.ieee.org/document/11160736,literature_review
+S25,Nóbrega et al. (2025). Towards a Knowledge Management Framework for LLM-Generated Personas in Collaborative Systems. CSCWD 2025.,2025,https://doi.org/10.1109/CSCWD64889.2025.11033648,literature_review
+S26,Agarwal and Srinath (2025). RJ-AI: A Radio Jockey Agent developed using Markov Models and Personality Fine-tuning. ICCAI 2025.,2025,https://doi.org/10.1109/ICCAI66501.2025.00078,literature_review
+S27,Asadi and Kropczynski (2024). Qualitative Data-Driven Personas: Designing an Interactive System for Creating AI Personas. WSSE 2024.,2024,https://doi.org/10.1145/3698062.3698096,literature_review
+F1,"Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",2011,https://catalogue.bnf.fr/ark:/12148/cb42708522k,foundational_literature
+F2,"Holyoak, K. J., & Morrison, R. G. (Eds.) (2012). The Oxford Handbook of Thinking and Reasoning. Oxford University Press.",2012,https://doi.org/10.1093/oxfordhb/9780199734689.001.0001,foundational_literature
+F3,"Cialdini, R. B. (2001). Influence: Science and Practice (4th ed.). Allyn & Bacon.",2001,https://search.worldcat.org/title/43607370,foundational_literature
+F4,"Biber, D., & Conrad, S. (2009). Register, Genre, and Style. Cambridge University Press.",2009,https://doi.org/10.1017/CBO9780511814358,foundational_literature
+F5,"Hyland, K. (2005). Stance and engagement: A model of interaction in academic discourse. Discourse Studies, 7(2), 173–192.",2005,https://doi.org/10.1177/1461445605050365,foundational_literature
+F6,"Sidnell, J., & Stivers, T. (Eds.) (2013). The Handbook of Conversation Analysis. Wiley-Blackwell.",2013,https://doi.org/10.1002/9781118325001,foundational_literature
