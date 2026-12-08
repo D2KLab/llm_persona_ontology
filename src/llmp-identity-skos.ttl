@@ -8,6 +8,13 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 llmpv:AgentTypeScheme a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1145/3613904.3642036> ,
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://ieeexplore.ieee.org/document/11131969> ,
+        <https://doi.org/10.1145/3746252.3761611> ,
+        <https://doi.org/10.1145/3715336.3735789> ,
+        <https://doi.org/10.1145/3613904.3642406> ;
     skos:prefLabel "agent type scheme"@en ;
     dcterms:description "Controlled values for agent type."@en ;
     skos:hasTopConcept
@@ -77,6 +84,13 @@ llmpv:organizationRepresentative a skos:Concept ;
     skos:prefLabel "Organization representative"@en .
 
 llmpv:SocialAlignmentScheme a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1145/3643834.3660729> ,
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+        <https://doi.org/10.1145/3670105.3670140> ,
+        <https://doi.org/10.1145/3746252.3761611> ,
+        <https://doi.org/10.1145/3613904.3642406> ;
     skos:prefLabel "social alignment scheme"@en ;
     skos:definition "Controlled vocabulary describing an LLM persona's social orientation toward other agents, people, or groups."@en ;
     dcterms:description "Controlled values for social alignment."@en ;
@@ -121,6 +135,13 @@ llmpv:dependent a skos:Concept ;
     skos:prefLabel "dependent"@en .
 
 llmpv:GenderScheme a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1145/3613904.3642036> ,
+        <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://arxiv.org/abs/2508.13047> ,
+        <https://ieeexplore.ieee.org/document/11131969> ,
+        <https://doi.org/10.1109/ICCAE64891.2025.10980546> ;
     skos:definition "Controlled vocabulary of gender concepts that may be associated with an LLM persona."@en ;
     skos:prefLabel "LLMP gender vocabulary"@en .
 

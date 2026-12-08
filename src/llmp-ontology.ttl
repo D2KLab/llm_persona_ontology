@@ -246,6 +246,13 @@ skos:editorialNote a owl:AnnotationProperty .
 
 
 llmp:assessesTrait rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://doi.org/10.1109/CSCWD61410.2024.10580436> ,
+                       <https://iris.cnr.it/handle/20.500.14243/559817> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ;
                    rdfs:domain llmp:TraitAssessment ;
                    rdfs:range skos:Concept ;
                    rdfs:comment "Links a trait assessment to the Big Five trait being assessed. The value should normally be a concept from the LLMP Big Five trait vocabulary."@en ;
@@ -264,6 +271,13 @@ llmp:hasAchievementEvent rdf:type owl:ObjectProperty ;
 
 
 llmp:hasAffiliation rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ;
                     rdfs:subPropertyOf llmp:hasSocialIdentityFeature ;
                     rdfs:domain llmp:LLMPersona ;
                     rdfs:range [ rdf:type owl:Class ;
@@ -277,6 +291,13 @@ llmp:hasAffiliation rdf:type owl:ObjectProperty ;
 
 
 llmp:hasAgentType rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3613904.3642036> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
                   rdfs:subPropertyOf llmp:hasPersonalIdentityFeature ;
                   rdfs:domain llmp:LLMPersona ;
                   rdfs:range skos:Concept ;
@@ -288,6 +309,13 @@ llmp:hasAgentType rdf:type owl:ObjectProperty ;
 
 
 llmp:hasApparentAge rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3613904.3642036> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ;
                     rdfs:subPropertyOf llmp:hasPersonalIdentityFeature ;
                     rdfs:domain llmp:LLMPersona ;
                     rdfs:range schema:QuantitativeValue ;
@@ -296,6 +324,11 @@ llmp:hasApparentAge rdf:type owl:ObjectProperty ;
 
 
 llmp:hasBehaviorFeature rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ;
                         rdfs:subPropertyOf llmp:hasPersonaFeature ;
                         rdfs:domain llmp:LLMPersona ;
                         rdfs:range owl:Thing ;
@@ -305,6 +338,12 @@ llmp:hasBehaviorFeature rdf:type owl:ObjectProperty ;
 
 
 llmp:hasBiographicalIdentityFeature rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3613904.3642036> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://iris.cnr.it/handle/20.500.14243/559817> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://doi.org/10.1145/3746252.3761611> ;
                                     rdfs:subPropertyOf llmp:hasIdentityFeature ;
                                     rdfs:domain llmp:LLMPersona ;
                                     rdfs:range owl:Thing ;
@@ -333,6 +372,12 @@ llmp:hasBirthPlace rdf:type owl:ObjectProperty ;
 
 
 llmp:hasCareerPosition rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://iris.cnr.it/handle/20.500.14243/559817> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
                        rdfs:subPropertyOf llmp:hasBiographicalIdentityFeature ;
                        rdfs:domain llmp:LLMPersona ;
                        rdfs:range bio:Position ;
@@ -352,6 +397,13 @@ llmp:hasCollaborationPreference rdf:type owl:ObjectProperty ;
 
 
 llmp:hasCommunity rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ;
                   rdfs:subPropertyOf llmp:hasSocialIdentityFeature ;
                   rdfs:domain llmp:LLMPersona ;
                   rdfs:range llmp:Community ;
@@ -361,6 +413,12 @@ llmp:hasCommunity rdf:type owl:ObjectProperty ;
 
 
 llmp:hasDecisionFeature rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ;
                         rdfs:subPropertyOf llmp:hasBehaviorFeature ;
                         rdfs:domain llmp:LLMPersona ;
                         rdfs:range owl:Thing ;
@@ -380,6 +438,12 @@ llmp:hasDecisionSpeed rdf:type owl:ObjectProperty ;
 
 
 llmp:hasEducationTrainingEvent rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://iris.cnr.it/handle/20.500.14243/559817> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
                                rdfs:subPropertyOf llmp:hasLifeEvent ;
                                rdfs:domain llmp:LLMPersona ;
                                rdfs:range bio:Event ;
@@ -407,6 +471,13 @@ llmp:hasFormativeExperience rdf:type owl:ObjectProperty ;
 
 
 llmp:hasGender rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3613904.3642036> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ;
                rdfs:subPropertyOf llmp:hasPersonalIdentityFeature ,
                                   schema:gender ;
                rdfs:domain llmp:LLMPersona ;
@@ -419,6 +490,14 @@ llmp:hasGender rdf:type owl:ObjectProperty ;
 
 
 llmp:hasGoal rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
              rdfs:subPropertyOf llmp:hasBehaviorFeature ;
              rdfs:domain llmp:LLMPersona ;
              rdfs:range llmp:Goal ;
@@ -428,6 +507,17 @@ llmp:hasGoal rdf:type owl:ObjectProperty ;
 
 
 llmp:hasGoalType rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ;
                  rdfs:domain llmp:Goal ;
                  rdfs:range skos:Concept ;
                  rdfs:comment "Links a goal to a controlled type describing its function, such as primary goal, secondary goal, task goal, social goal, learning goal, product goal, or avoidance goal. Values should normally come from the LLMP goal type vocabulary."@en ;
@@ -465,6 +555,9 @@ llmp:hasInterest rdf:type owl:ObjectProperty ;
 
 
 llmp:hasLifeEvent rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1109/RE63999.2025.00067> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ;
                   rdfs:subPropertyOf llmp:hasBiographicalIdentityFeature ,
                                      bio:event ;
                   rdfs:domain llmp:LLMPersona ;
@@ -475,6 +568,13 @@ llmp:hasLifeEvent rdf:type owl:ObjectProperty ;
 
 
 llmp:hasNationality rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3613904.3642036> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ;
                     rdfs:subPropertyOf llmp:hasPersonalIdentityFeature ,
                                        schema:nationality ;
                     rdfs:domain llmp:LLMPersona ;
@@ -485,6 +585,13 @@ llmp:hasNationality rdf:type owl:ObjectProperty ;
 
 
 llmp:hasNeed rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ;
              rdfs:subPropertyOf llmp:hasBehaviorFeature ;
              rdfs:domain llmp:LLMPersona ;
              rdfs:range llmp:Need ;
@@ -494,6 +601,13 @@ llmp:hasNeed rdf:type owl:ObjectProperty ;
 
 
 llmp:hasNeedType rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ;
                  rdfs:domain llmp:Need ;
                  rdfs:range skos:Concept ;
                  rdfs:comment "Links a need to a controlled type describing its function, such as functional need, emotional need, social need, information need, accessibility need, or activation need. Values should normally come from the LLMP need type vocabulary."@en ;
@@ -503,6 +617,13 @@ llmp:hasNeedType rdf:type owl:ObjectProperty ;
 
 
 llmp:hasOccupation rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://doi.org/10.1145/3613904.3642036> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
                    rdfs:subPropertyOf llmp:hasPersonalIdentityFeature ,
                                       schema:hasOccupation ;
                    rdfs:domain llmp:LLMPersona ;
@@ -539,6 +660,13 @@ llmp:hasPersonalIdentityFeature rdf:type owl:ObjectProperty ;
 
 
 llmp:hasPreference rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://arxiv.org/abs/2403.04212> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ,
+                       <https://doi.org/10.1109/AINIT59027.2023.10212566> ;
                    rdfs:subPropertyOf llmp:hasBehaviorFeature ;
                    rdfs:domain llmp:LLMPersona ;
                    rdfs:range llmp:PreferenceStatement ;
@@ -557,6 +685,11 @@ llmp:hasPreferredInteractionMode rdf:type owl:ObjectProperty ;
 
 
 llmp:hasRelationship rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ;
                      rdfs:subPropertyOf llmp:hasSocialIdentityFeature ;
                      rdfs:domain llmp:LLMPersona ;
                      rdfs:range foaf:Person ;
@@ -604,6 +737,13 @@ llmp:hasSocialAlignment rdf:type owl:ObjectProperty ;
 
 
 llmp:hasSocialIdentityFeature rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
                               rdfs:subPropertyOf llmp:hasIdentityFeature ;
                               rdfs:domain llmp:LLMPersona ;
                               rdfs:range owl:Thing ;
@@ -613,6 +753,10 @@ llmp:hasSocialIdentityFeature rdf:type owl:ObjectProperty ;
 
 
 llmp:hasSocialRole rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
                    rdfs:subPropertyOf llmp:hasSocialIdentityFeature ;
                    rdfs:domain llmp:LLMPersona ;
                    rdfs:range schema:Role ;
@@ -631,6 +775,13 @@ llmp:hasSpecies rdf:type owl:ObjectProperty ;
 
 
 llmp:hasTraitAssessment rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://doi.org/10.1109/CSCWD61410.2024.10580436> ,
+                       <https://iris.cnr.it/handle/20.500.14243/559817> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ;
                         rdfs:subPropertyOf llmp:hasBehaviorFeature ;
                         rdfs:domain llmp:LLMPersona ;
                         rdfs:range llmp:TraitAssessment ;
@@ -670,6 +821,11 @@ llmp:usesDecisionCriterion rdf:type owl:ObjectProperty ;
 
 
 llmp:followsSocialNorm rdf:type owl:DatatypeProperty ;
+                   dcterms:references
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
                        rdfs:subPropertyOf llmp:hasSocialIdentityLiteralFeature ;
                        rdfs:domain llmp:LLMPersona ;
                        rdfs:range rdf:langString ;
@@ -718,6 +874,11 @@ llmp:hasBackstory rdf:type owl:DatatypeProperty ;
 
 
 llmp:hasBehaviorConstraintLiteralFeature rdf:type owl:DatatypeProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
                                          rdfs:subPropertyOf llmp:hasBehaviorLiteralFeature ;
                                          rdfs:domain llmp:LLMPersona ;
                                          rdfs:range rdfs:Literal ;
@@ -727,6 +888,12 @@ llmp:hasBehaviorConstraintLiteralFeature rdf:type owl:DatatypeProperty ;
 
 
 llmp:hasBehaviorDescription rdf:type owl:DatatypeProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://arxiv.org/abs/2403.04212> ,
+                       <https://doi.org/10.1145/3670105.3670140> ;
                             rdfs:subPropertyOf llmp:hasBehaviorLiteralFeature ;
                             rdfs:domain llmp:LLMPersona ;
                             rdfs:range rdf:langString ;
@@ -745,6 +912,12 @@ llmp:hasBehaviorLiteralFeature rdf:type owl:DatatypeProperty ;
 
 
 llmp:hasBiographicalIdentityLiteralFeature rdf:type owl:DatatypeProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3613904.3642036> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://iris.cnr.it/handle/20.500.14243/559817> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://doi.org/10.1145/3746252.3761611> ;
                                            rdfs:subPropertyOf llmp:hasIdentityLiteralFeature ;
                                            rdfs:domain llmp:LLMPersona ;
                                            rdfs:range rdfs:Literal ;
@@ -773,6 +946,9 @@ llmp:hasBirthName rdf:type owl:DatatypeProperty ;
 
 
 llmp:hasConfidenceLevel rdf:type owl:ObjectProperty ;
+                   dcterms:references
+                       <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
                         rdfs:subPropertyOf llmp:hasDecisionFeature ;
                         rdfs:domain llmp:LLMPersona ;
                         rdfs:range skos:Concept ;
@@ -793,6 +969,12 @@ llmp:hasDeathDate rdf:type owl:DatatypeProperty ;
 
 
 llmp:hasDecisionLiteralFeature rdf:type owl:DatatypeProperty ;
+                   dcterms:references
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ;
                                rdfs:subPropertyOf llmp:hasBehaviorLiteralFeature ;
                                rdfs:domain llmp:LLMPersona ;
                                rdfs:range rdfs:Literal ;
@@ -947,6 +1129,11 @@ llmp:hasResidenceDescription rdf:type owl:DatatypeProperty ;
 
 
 llmp:hasSocialBoundary rdf:type owl:DatatypeProperty ;
+                   dcterms:references
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
                        rdfs:subPropertyOf llmp:hasSocialIdentityLiteralFeature ;
                        rdfs:domain llmp:LLMPersona ;
                        rdfs:range rdf:langString ;
@@ -966,6 +1153,13 @@ llmp:hasSocialDescription rdf:type owl:DatatypeProperty ;
 
 
 llmp:hasSocialIdentityLiteralFeature rdf:type owl:DatatypeProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
                                      rdfs:subPropertyOf llmp:hasIdentityLiteralFeature ;
                                      rdfs:domain llmp:LLMPersona ;
                                      rdfs:range rdfs:Literal ;
@@ -984,6 +1178,12 @@ llmp:hasSocialStatus rdf:type owl:DatatypeProperty ;
 
 
 llmp:hasTaskBehaviorLiteralFeature rdf:type owl:DatatypeProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ;
                                    rdfs:subPropertyOf llmp:hasBehaviorLiteralFeature ;
                                    rdfs:domain llmp:LLMPersona ;
                                    rdfs:range rdfs:Literal ;
@@ -1002,6 +1202,14 @@ llmp:hasToolUseBehavior rdf:type owl:DatatypeProperty ;
 
 
 llmp:hasTraitExpression rdf:type owl:DatatypeProperty ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://arxiv.org/abs/2403.04212> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ;
                         rdfs:domain llmp:TraitAssessment ;
                         rdfs:range rdf:langString ;
                         rdfs:comment "Describes how the assessed Big Five trait appears in the persona's behaviour, language, interaction style, or task conduct."@en ;
@@ -1102,6 +1310,13 @@ llmp:shouldNotDo rdf:type owl:DatatypeProperty ;
 
 
 llmp:Community rdf:type owl:Class ;
+                   dcterms:references
+                       <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ;
                rdfs:subClassOf foaf:Group ;
                rdfs:comment "A broad social, cultural, professional, interest-based, geographic, or fictional community with which a persona identifies, participates, or is socially associated."@en ;
                rdfs:label "community"@en .
@@ -1109,6 +1324,14 @@ llmp:Community rdf:type owl:Class ;
 
 
 llmp:Goal rdf:type owl:Class ;
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ;
           owl:disjointWith llmp:Need ;
           rdfs:subClassOf llmp:PrioritizableBehaviorItem ;
           rdfs:comment "An outcome, state, action, or avoided condition that an LLM persona tends to pursue, support, prioritise, or avoid."@en ;
@@ -1132,6 +1355,13 @@ llmp:LLMPersona rdf:type owl:Class ;
 
 
 llmp:Need rdf:type owl:Class ;
+                   dcterms:references
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ;
           rdfs:subClassOf llmp:PrioritizableBehaviorItem ;
           rdfs:comment "A condition, requirement, support factor, or constraint that affects whether an LLM persona can act successfully, comfortably, accessibly, or appropriately."@en ;
           rdfs:label "need"@en .
@@ -1139,6 +1369,13 @@ llmp:Need rdf:type owl:Class ;
 
 
 llmp:PreferenceStatement rdf:type owl:Class ;
+                   dcterms:references
+                       <https://arxiv.org/abs/2403.04212> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ,
+                       <https://doi.org/10.1109/AINIT59027.2023.10212566> ;
                          rdfs:comment "A structured statement describing a persona's attitude toward a target, such as liking, disliking, preferring, avoiding, or being interested in something."@en ;
                          rdfs:label "preference statement"@en .
 
@@ -1151,6 +1388,13 @@ llmp:PrioritizableBehaviorItem rdf:type owl:Class ;
 
 
 llmp:TraitAssessment rdf:type owl:Class ;
+                   dcterms:references
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://doi.org/10.1109/CSCWD61410.2024.10580436> ,
+                       <https://iris.cnr.it/handle/20.500.14243/559817> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ;
                      rdfs:subClassOf prov:Entity ;
                      rdfs:comment "A structured assessment of one Big Five personality trait associated with an LLM persona. It can record the assessed trait, score, score scale, intensity, and textual expression of the trait in behaviour or communication."@en ;
                      rdfs:label "Trait assessment"@en .
@@ -1193,6 +1437,12 @@ llmp:hasCognitiveLiteralFeature
 #################################################################
 
 llmp:hasReasoningFeature
+                   dcterms:references
+                       <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ,
+                       <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     a owl:ObjectProperty ;
     rdfs:label "has reasoning feature"@en ;
     rdfs:comment "Links an LLM persona to a controlled feature describing how it reasons, evaluates claims, uses evidence, and reaches conclusions."@en ;
@@ -1201,6 +1451,10 @@ llmp:hasReasoningFeature
     rdfs:range owl:Thing .
 
 llmp:hasReasoningMode
+                   dcterms:references
+                       <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     a owl:ObjectProperty ;
     rdfs:label "has reasoning mode"@en ;
     rdfs:comment "Links an LLM persona to its predominant reasoning mode, such as analytical, intuitive, pragmatic, creative, skeptical, rule-based, or experience-based reasoning. Values should normally come from the LLMP reasoning mode vocabulary."@en ;
@@ -1210,6 +1464,10 @@ llmp:hasReasoningMode
     rdfs:range skos:Concept .
 
 llmp:hasReasoningDepth
+                   dcterms:references
+                       <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     a owl:ObjectProperty ;
     rdfs:label "has reasoning depth"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing the typical depth or elaboration of its reasoning. Values should normally come from the LLMP reasoning depth vocabulary."@en ;
@@ -1219,6 +1477,8 @@ llmp:hasReasoningDepth
     rdfs:range skos:Concept .
 
 llmp:hasEvidenceOrientation
+                   dcterms:references
+                       <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     a owl:ObjectProperty ;
     rdfs:label "has evidence orientation"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing the kind and degree of evidence it tends to require when evaluating claims or reaching conclusions. Values should normally come from the LLMP evidence orientation vocabulary."@en ;
@@ -1228,6 +1488,8 @@ llmp:hasEvidenceOrientation
     rdfs:range skos:Concept .
 
 llmp:hasAbstractionLevel
+                   dcterms:references
+                       <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     a owl:ObjectProperty ;
     rdfs:label "has abstraction level"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing whether it tends to reason concretely, at mixed levels of abstraction, abstractly, or theoretically. Values should normally come from the LLMP abstraction level vocabulary."@en ;
@@ -1242,6 +1504,8 @@ llmp:hasAbstractionLevel
 #################################################################
 
 llmp:hasInformationProcessingFeature
+                   dcterms:references
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     a owl:ObjectProperty ;
     rdfs:label "has information processing feature"@en ;
     rdfs:comment "Links an LLM persona to an entity describing how it receives, filters, compares, organises, and manages information."@en ;
@@ -1277,6 +1541,8 @@ llmp:hasAmbiguityTolerance
     rdfs:range skos:Concept .
 
 llmp:hasComparisonStyle
+                   dcterms:references
+                       <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     a owl:DatatypeProperty ;
     rdfs:label "has comparison style"@en ;
     rdfs:comment "Describes how an LLM persona compares alternatives, options, claims, or possible courses of action."@en ;
@@ -1290,6 +1556,25 @@ llmp:hasComparisonStyle
 #################################################################
 
 llmp:hasMentalModelFeature
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+                       <https://doi.org/10.1145/3698062.3698096> ;
     a owl:ObjectProperty ;
     rdfs:label "has mental model feature"@en ;
     rdfs:comment "Links an LLM persona to a structured feature describing how it understands or conceptualises a domain, system, situation, or context."@en ;
@@ -1298,6 +1583,25 @@ llmp:hasMentalModelFeature
     rdfs:range owl:Thing .
 
 llmp:hasMentalModelLiteralFeature
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+                       <https://doi.org/10.1145/3698062.3698096> ;
     a owl:DatatypeProperty ;
     rdfs:label "has mental model literal feature"@en ;
     rdfs:comment "Links an LLM persona to a textual feature describing how it understands and interprets a domain, system, product, situation, or social context."@en ;
@@ -1306,12 +1610,36 @@ llmp:hasMentalModelLiteralFeature
     rdfs:range rdfs:Literal .
 
 llmp:DomainUnderstanding
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ;
     a owl:Class ;
     rdfs:label "domain understanding"@en ;
     rdfs:comment "A structured description of an LLM persona's understanding of a particular domain, topic, system, product, or area of knowledge."@en ;
     skos:editorialNote "Use dcterms:subject to identify the domain or topic concerned by a DomainUnderstanding."@en .
 
 llmp:hasDomainUnderstanding
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ;
     a owl:ObjectProperty ;
     rdfs:label "has domain understanding"@en ;
     rdfs:comment "Links an LLM persona to a structured description of its understanding of a particular domain or topic."@en ;
@@ -1320,6 +1648,18 @@ llmp:hasDomainUnderstanding
     rdfs:range llmp:DomainUnderstanding .
 
 llmp:hasUnderstandingLevel
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ,
+                       <https://doi.org/10.1109/ICCAE64891.2025.10980546> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ;
     a owl:ObjectProperty ;
     rdfs:label "has understanding level"@en ;
     rdfs:comment "Links a domain understanding to a controlled level describing the persona's degree of understanding of the corresponding subject."@en ;
@@ -1328,6 +1668,14 @@ llmp:hasUnderstandingLevel
     rdfs:range skos:Concept .
 
 llmp:hasExpectation
+                   dcterms:references
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+                       <https://doi.org/10.1145/3698062.3698096> ;
     a owl:DatatypeProperty ;
     rdfs:label "has expectation"@en ;
     rdfs:comment "Describes what an LLM persona expects from a system, product, person, interaction, process, or situation."@en ;
@@ -1336,6 +1684,14 @@ llmp:hasExpectation
     rdfs:range rdf:langString .
 
 llmp:hasBeliefOrAssumption
+                   dcterms:references
+                       <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://doi.org/10.1109/RE63999.2025.00067> ,
+                       <https://doi.org/10.1109/SMC58881.2025.11343347> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+                       <https://doi.org/10.1145/3698062.3698096> ;
     a owl:DatatypeProperty ;
     rdfs:label "has belief or assumption"@en ;
     rdfs:comment "Describes something that an LLM persona treats as true, normal, likely, relevant, or important when interpreting information or making judgments."@en ;
@@ -1344,6 +1700,8 @@ llmp:hasBeliefOrAssumption
     rdfs:range rdf:langString .
 
 llmp:hasMisconception
+                   dcterms:references
+                       <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     a owl:DatatypeProperty ;
     rdfs:label "has misconception"@en ;
     rdfs:comment "Describes an incorrect or incomplete belief or assumption held by an LLM persona that may affect its reasoning, expectations, or behaviour."@en ;
@@ -1357,6 +1715,12 @@ llmp:hasMisconception
 #################################################################
 
 llmp:hasCognitiveDispositionFeature
+                   dcterms:references
+                       <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ,
+                       <https://search.worldcat.org/title/43607370> ,
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     a owl:ObjectProperty ;
     rdfs:label "has cognitive disposition feature"@en ;
     rdfs:comment "Links an LLM persona to a controlled cognitive tendency concerning confidence, flexibility, recurring judgment biases, or cognitive limitations."@en ;
@@ -1365,6 +1729,8 @@ llmp:hasCognitiveDispositionFeature
     rdfs:range owl:Thing .
 
 llmp:hasCognitiveFlexibility
+                   dcterms:references
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     a owl:ObjectProperty ;
     rdfs:label "has cognitive flexibility"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing how easily it changes perspective, revises interpretations, or updates assumptions in response to new information. Values should normally come from the LLMP cognitive flexibility vocabulary."@en ;
@@ -1375,12 +1741,18 @@ llmp:hasCognitiveFlexibility
 
 
 llmp:CognitiveBias
+                   dcterms:references
+                       <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ,
+                       <https://search.worldcat.org/title/43607370> ;
     a owl:Class ;
     rdfs:label "cognitive bias"@en ;
     rdfs:comment "A structured representation of a recurring cognitive tendency that may systematically influence an LLM persona's interpretation, judgement, reasoning, or decision-making."@en ;
     skos:editorialNote "Use dcterms:subject to identify the topic, domain, entity, or issue with respect to which the cognitive bias applies, and dcterms:description for a textual characterisation of the bias."@en .
 
 llmp:hasCognitiveBias
+                   dcterms:references
+                       <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ,
+                       <https://search.worldcat.org/title/43607370> ;
     a owl:ObjectProperty ;
     rdfs:label "has cognitive bias"@en ;
     rdfs:comment "Links an LLM persona to a structured cognitive bias that may influence its interpretation, judgement, reasoning, or decision-making."@en ;
@@ -1389,6 +1761,9 @@ llmp:hasCognitiveBias
     rdfs:range llmp:CognitiveBias .
 
 llmp:hasBiasType
+                   dcterms:references
+                       <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ,
+                       <https://search.worldcat.org/title/43607370> ;
     a owl:ObjectProperty ;
     rdfs:label "has bias type"@en ;
     rdfs:comment "Links a cognitive bias to a controlled concept identifying the type of bias, such as confirmation bias, anchoring bias, availability bias, or authority bias."@en ;
@@ -1417,12 +1792,18 @@ llmp:hasCognitiveBiasType
     ) .
 
 llmp:CognitiveLimitation
+                   dcterms:references
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     a owl:Class ;
     rdfs:label "cognitive limitation"@en ;
     rdfs:comment "A limitation affecting an LLM persona's cognitive capability, understanding, or processing."@en ;
     skos:editorialNote "The broad affected area can be specified with llmp:hasLimitationArea, while dcterms:subject can identify a more specific topic or domain to which the limitation applies."@en .
 
 llmp:hasCognitiveLimitation
+                   dcterms:references
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     a owl:ObjectProperty ;
     rdfs:label "has cognitive limitation"@en ;
     rdfs:comment "Links an LLM persona to a structured description of one of its cognitive limitations."@en ;
@@ -1431,6 +1812,9 @@ llmp:hasCognitiveLimitation
     rdfs:range llmp:CognitiveLimitation .
 
 llmp:hasLimitationArea
+                   dcterms:references
+                       <https://hcistudio.org/publication/lazik2025good/> ,
+                       <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     a owl:ObjectProperty ;
     rdfs:label "has limitation area"@en ;
     rdfs:comment "Identifies the broad cognitive capability or area affected by a cognitive limitation."@en ;
@@ -1461,6 +1845,19 @@ llmp:hasCommunicationFeature
     rdfs:range owl:Thing .
 
 llmp:hasCommunicationLiteralFeature
+                   dcterms:references
+                       <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://iris.cnr.it/handle/20.500.14243/559817> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+                       <https://doi.org/10.1145/3698062.3698096> ;
     a owl:DatatypeProperty ;
     rdfs:label "has communication literal feature"@en ;
     rdfs:comment "Links an LLM persona to a literal value describing an aspect of its communication style."@en ;
@@ -1474,6 +1871,24 @@ llmp:hasCommunicationLiteralFeature
 #################################################################
 
 llmp:hasRegisterFeature
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1145/3613904.3642036> ,
+                       <https://doi.org/10.1017/CBO9780511814358> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://arxiv.org/abs/2403.04212> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://doi.org/10.1145/3746252.3761611> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+                       <https://doi.org/10.1145/3698062.3698096> ;
     a owl:ObjectProperty ;
     rdfs:label "has register feature"@en ;
     rdfs:comment "Links an LLM persona to a feature describing the field, tenor, or mode of its communication."@en ;
@@ -1482,11 +1897,33 @@ llmp:hasRegisterFeature
     rdfs:range owl:Thing .
 
 llmp:CommunicativeTenor
+                   dcterms:references
+                       <https://doi.org/10.1017/CBO9780511814358> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://arxiv.org/abs/2403.04212> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+                       <https://doi.org/10.1145/3698062.3698096> ;
     a owl:Class ;
     rdfs:label "communicative tenor"@en ;
     rdfs:comment "A structured representation of the social and interactional relation assumed between an LLM persona and its interlocutor during communication."@en .
 
 llmp:hasTenor
+                   dcterms:references
+                       <https://doi.org/10.1017/CBO9780511814358> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://arxiv.org/abs/2403.04212> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+                       <https://doi.org/10.1145/3698062.3698096> ;
     a owl:ObjectProperty ;
     rdfs:label "has communicative tenor"@en ;
     rdfs:comment "Links an LLM persona to a communicative tenor describing the roles assumed by the persona and its interlocutor."@en ;
@@ -1495,6 +1932,17 @@ llmp:hasTenor
     rdfs:range llmp:CommunicativeTenor .
 
 llmp:hasSpeakerRole
+                   dcterms:references
+                       <https://doi.org/10.1017/CBO9780511814358> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://arxiv.org/abs/2403.04212> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+                       <https://doi.org/10.1145/3698062.3698096> ;
     a owl:ObjectProperty ;
     rdfs:label "has speaker role"@en ;
     rdfs:comment "Links a communicative tenor to a role assumed by the LLM persona in relation to its interlocutor."@en ;
@@ -1504,6 +1952,17 @@ llmp:hasSpeakerRole
     llmp:recommendedConceptScheme llmpv:CommunicativeRoleScheme .
 
 llmp:hasInterlocutorRole
+                   dcterms:references
+                       <https://doi.org/10.1017/CBO9780511814358> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+                       <https://arxiv.org/abs/2403.04212> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ,
+                       <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+                       <https://doi.org/10.1145/3698062.3698096> ;
     a owl:ObjectProperty ;
     rdfs:label "has interlocutor role"@en ;
     rdfs:comment "Links a communicative tenor to a role attributed to the interlocutor in relation to the LLM persona."@en ;
@@ -1513,6 +1972,14 @@ llmp:hasInterlocutorRole
     llmp:recommendedConceptScheme llmpv:CommunicativeRoleScheme .
 
 llmp:hasCommunicationChannel
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+                       <https://doi.org/10.1017/CBO9780511814358> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+                       <https://doi.org/10.1145/3698062.3698096> ;
     a owl:ObjectProperty ;
     rdfs:label "has communication channel"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing the channel or medium through which communication is realised, such as text chat, spoken dialogue, email, document, social media, or multimodal interaction."@en ;
@@ -1526,6 +1993,14 @@ llmp:hasCommunicationChannel
 #################################################################
 
 llmp:hasDiscourseFeature
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1017/CBO9780511814358> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     a owl:ObjectProperty ;
     rdfs:label "has discourse feature"@en ;
     rdfs:comment "Links an LLM persona to a feature describing the organisation, genre, or information density of its discourse."@en ;
@@ -1534,6 +2009,10 @@ llmp:hasDiscourseFeature
     rdfs:range owl:Thing .
 
 llmp:hasDiscourseMode
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1017/CBO9780511814358> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     a owl:ObjectProperty ;
     rdfs:label "has discourse mode"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing the general organisation of its discourse, such as narrative, explanatory, argumentative, or procedural."@en ;
@@ -1543,6 +2022,13 @@ llmp:hasDiscourseMode
     rdfs:range skos:Concept .
 
 llmp:hasInformationDensity
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1017/CBO9780511814358> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     a owl:ObjectProperty ;
     rdfs:label "has information density"@en ;
     rdfs:comment "Links an LLM persona to an ordered level describing how densely information is packed into its communication."@en ;
@@ -1557,6 +2043,12 @@ llmp:hasInformationDensity
 #################################################################
 
 llmp:hasInteractionalFeature
+                   dcterms:references
+                       <https://doi.org/10.1002/9781118325001> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3715336.3735789> ;
     a owl:ObjectProperty ;
     rdfs:label "has interactional feature"@en ;
     rdfs:comment "Links an LLM persona to a feature describing how it manages turns, questions, clarification, correction, and conversational repair."@en ;
@@ -1565,6 +2057,10 @@ llmp:hasInteractionalFeature
     rdfs:range owl:Thing .
 
 llmp:hasTurnTakingStyle
+                   dcterms:references
+                       <https://doi.org/10.1002/9781118325001> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ;
     a owl:ObjectProperty ;
     rdfs:label "has turn-taking style"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing the characteristic form and initiative of its conversational turns."@en ;
@@ -1574,6 +2070,10 @@ llmp:hasTurnTakingStyle
     rdfs:range skos:Concept .
 
 llmp:hasQuestionStyle
+                   dcterms:references
+                       <https://doi.org/10.1002/9781118325001> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ;
     a owl:ObjectProperty ;
     rdfs:label "has question style"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing how it uses questions in interaction."@en ;
@@ -1583,6 +2083,8 @@ llmp:hasQuestionStyle
     rdfs:range skos:Concept .
 
 llmp:hasRepairStyle
+                   dcterms:references
+                       <https://doi.org/10.1002/9781118325001> ;
     a owl:ObjectProperty ;
     rdfs:label "has repair style"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing how it handles misunderstanding, correction, clarification, or conversational breakdown."@en ;
@@ -1605,6 +2107,8 @@ llmp:hasRhetoricalFeature
     rdfs:range owl:Thing .
 
 llmp:hasArgumentationStyle
+                   dcterms:references
+                       <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     a owl:ObjectProperty ;
     rdfs:label "has argumentation style"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing how it tends to support claims, conclusions, or positions."@en ;
@@ -1615,6 +2119,8 @@ llmp:hasArgumentationStyle
     rdfs:range skos:Concept .
 
 llmp:hasExplanationStyle
+                   dcterms:references
+                       <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     a owl:ObjectProperty ;
     rdfs:label "has explanation style"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing how it tends to explain concepts or information."@en ;
@@ -1625,6 +2131,8 @@ llmp:hasExplanationStyle
     rdfs:range skos:Concept .
 
 llmp:hasPersuasionStyle
+                   dcterms:references
+                       <https://search.worldcat.org/title/43607370> ;
     a owl:ObjectProperty ;
     rdfs:label "has persuasion style"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing how it attempts to influence an interlocutor, when persuasion is applicable."@en ;
@@ -1640,6 +2148,12 @@ llmp:hasPersuasionStyle
 #################################################################
 
 llmp:hasLexicoSyntacticFeature
+                   dcterms:references
+                       <https://doi.org/10.1017/CBO9780511814358> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://iris.cnr.it/handle/20.500.14243/559817> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ;
     a owl:ObjectProperty ;
     rdfs:label "has lexico-syntactic feature"@en ;
     rdfs:comment "Links an LLM persona to a non-literal feature describing its vocabulary choice, sentence complexity, jargon use, or lexical diversity."@en ;
@@ -1648,6 +2162,12 @@ llmp:hasLexicoSyntacticFeature
     rdfs:range owl:Thing .
 
 llmp:hasLexicoSyntacticLiteralFeature
+                   dcterms:references
+                       <https://doi.org/10.1017/CBO9780511814358> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://iris.cnr.it/handle/20.500.14243/559817> ,
+                       <https://doi.org/10.1145/3715336.3735789> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ;
     a owl:DatatypeProperty ;
     rdfs:label "has lexico-syntactic literal feature"@en ;
     rdfs:comment "Links an LLM persona to a literal value describing its lexical or syntactic communication style."@en ;
@@ -1656,6 +2176,8 @@ llmp:hasLexicoSyntacticLiteralFeature
     rdfs:range rdfs:Literal .
 
 llmp:hasVocabularyRegister
+                   dcterms:references
+                       <https://doi.org/10.1017/CBO9780511814358> ;
     a owl:ObjectProperty ;
     rdfs:label "has vocabulary register"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing the lexical and social register of its word choice."@en ;
@@ -1665,6 +2187,8 @@ llmp:hasVocabularyRegister
     rdfs:range skos:Concept .
 
 llmp:hasSentenceComplexity
+                   dcterms:references
+                       <https://doi.org/10.1017/CBO9780511814358> ;
     a owl:ObjectProperty ;
     rdfs:label "has sentence complexity"@en ;
     rdfs:comment "Links an LLM persona to an ordered level describing typical sentence length, clause complexity, and syntactic density."@en ;
@@ -1674,6 +2198,8 @@ llmp:hasSentenceComplexity
     rdfs:range skos:Concept .
 
 llmp:hasJargonLevel
+                   dcterms:references
+                       <https://doi.org/10.1017/CBO9780511814358> ;
     a owl:ObjectProperty ;
     rdfs:label "has jargon level"@en ;
     rdfs:comment "Links an LLM persona to an ordered level describing its use of technical or domain-specific terminology."@en ;
@@ -1683,6 +2209,8 @@ llmp:hasJargonLevel
     rdfs:range skos:Concept .
 
 llmp:hasLexicalDiversity
+                   dcterms:references
+                       <https://iris.cnr.it/handle/20.500.14243/559817> ;
     a owl:ObjectProperty ;
     rdfs:label "has lexical diversity"@en ;
     rdfs:comment "Links an LLM persona to an ordered level describing the variety of vocabulary it typically uses."@en ;
@@ -1692,6 +2220,9 @@ llmp:hasLexicalDiversity
     rdfs:range skos:Concept .
 
 llmp:hasSignatureExpression
+                   dcterms:references
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ;
     a owl:DatatypeProperty ;
     rdfs:label "has signature expression"@en ;
     rdfs:comment "Associates an LLM persona with a catchphrase, repeated opening, idiom, or other characteristic expression."@en ;
@@ -1705,6 +2236,18 @@ llmp:hasSignatureExpression
 #################################################################
 
 llmp:hasAffectivePragmaticFeature
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://doi.org/10.1177/1461445605050365> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://arxiv.org/abs/2403.04212> ,
+                       <https://doi.org/10.1145/3670105.3670140> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     a owl:ObjectProperty ;
     rdfs:label "has affective-pragmatic feature"@en ;
     rdfs:comment "Links an LLM persona to a feature describing emotional tone, politeness, hedging, directness, or communicative stance."@en ;
@@ -1713,6 +2256,15 @@ llmp:hasAffectivePragmaticFeature
     rdfs:range owl:Thing .
 
 llmp:hasEmotionalTone
+                   dcterms:references
+                       <https://doi.org/10.1145/3643834.3660729> ,
+                       <https://arxiv.org/abs/2508.13047> ,
+                       <https://ieeexplore.ieee.org/document/11131969> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://ieeexplore.ieee.org/document/10447417> ,
+                       <https://doi.org/10.1145/3613904.3642406> ,
+                       <https://ieeexplore.ieee.org/document/11160736> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     a owl:ObjectProperty ;
     rdfs:label "has emotional tone"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing the emotional colouring of its language."@en ;
@@ -1722,6 +2274,9 @@ llmp:hasEmotionalTone
     rdfs:range skos:Concept .
 
 llmp:hasPolitenessStrategy
+                   dcterms:references
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1145/3670105.3670140> ;
     a owl:ObjectProperty ;
     rdfs:label "has politeness strategy"@en ;
     rdfs:comment "Links an LLM persona to a controlled value describing how it manages politeness, respect, face, and social distance."@en ;
@@ -1731,6 +2286,8 @@ llmp:hasPolitenessStrategy
     rdfs:range skos:Concept .
 
 llmp:hasHedgingLevel
+                   dcterms:references
+                       <https://doi.org/10.1177/1461445605050365> ;
     a owl:ObjectProperty ;
     rdfs:label "has hedging level"@en ;
     rdfs:comment "Links an LLM persona to an ordered level describing its use of uncertainty markers, qualifications, and hedging expressions (e.g. maybe, I think, it seems)."@en ;
@@ -1740,6 +2297,10 @@ llmp:hasHedgingLevel
     rdfs:range skos:Concept .
 
 llmp:hasDirectnessLevel
+                   dcterms:references
+                       <https://doi.org/10.1177/1461445605050365> ,
+                       <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+                       <https://doi.org/10.1145/3670105.3670140> ;
     a owl:ObjectProperty ;
     rdfs:label "has directness level"@en ;
     rdfs:comment "Links an LLM persona to an ordered level describing how directly or indirectly it communicates intentions, requests, claims, or evaluations."@en ;
@@ -1750,12 +2311,18 @@ llmp:hasDirectnessLevel
 
 
 llmp:Stance
+                   dcterms:references
+                       <https://doi.org/10.1177/1461445605050365> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     a owl:Class ;
     rdfs:label "stance"@en ;
     rdfs:comment "A structured representation of an LLM persona's characteristic position or attitude toward a particular subject, claim, topic, entity, or issue."@en ;
     skos:editorialNote "Use dcterms:subject to identify what the stance concerns."@en .
 
 llmp:hasStance
+                   dcterms:references
+                       <https://doi.org/10.1177/1461445605050365> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     a owl:ObjectProperty ;
     rdfs:label "has stance"@en ;
     rdfs:comment "Links an LLM persona to a structured stance toward a particular subject, claim, topic, entity, or issue."@en ;
@@ -1764,6 +2331,9 @@ llmp:hasStance
     rdfs:range llmp:Stance .
 
 llmp:hasStanceStyle
+                   dcterms:references
+                       <https://doi.org/10.1177/1461445605050365> ,
+                       <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     a owl:ObjectProperty ;
     rdfs:label "has stance style"@en ;
     rdfs:comment "Links a stance to a controlled value describing how the persona positions itself toward the subject of that stance."@en ;

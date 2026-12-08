@@ -13,6 +13,17 @@
 
 llmpv:CommunicativeRoleScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://ieeexplore.ieee.org/document/11131969> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+        <https://arxiv.org/abs/2403.04212> ,
+        <https://doi.org/10.1145/3715336.3735789> ,
+        <https://doi.org/10.1145/3613904.3642406> ,
+        <https://ieeexplore.ieee.org/document/11160736> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033648> ,
+        <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+        <https://doi.org/10.1145/3698062.3698096> ,
+        <https://doi.org/10.1017/CBO9780511814358> ;
     skos:prefLabel "LLMP communicative role vocabulary"@en ;
     skos:definition "Controlled vocabulary of roles that a persona or interlocutor may assume within a communicative tenor."@en ;
     skos:hasTopConcept
@@ -60,6 +71,9 @@ llmpv:SocialRelationRole
 
 llmpv:expertRole
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1145/3715336.3735789> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033648> ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:broader llmpv:ExpertiseRole ;
     skos:prefLabel "expert"@en ;
@@ -127,6 +141,8 @@ llmpv:peerRole
 
 llmpv:friendRole
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1145/3613904.3642406> ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:broader llmpv:peerRole ;
     skos:prefLabel "friend"@en ;
@@ -155,6 +171,8 @@ llmpv:tutorRole
 
 llmpv:criticRole
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1145/3715336.3735789> ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:broader llmpv:InteractionRole ;
     skos:definition "A communicative role focused on evaluating ideas, actions, or outputs and identifying their strengths and weaknesses."@en ;
@@ -169,6 +187,8 @@ llmpv:guideRole
 
 llmpv:companionRole
     a skos:Concept ;
+    dcterms:references
+        <https://ieeexplore.ieee.org/document/11160736> ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:broader llmpv:SocialRelationRole ;
     skos:definition "A communicative role focused on providing social presence, companionship, and interpersonal engagement."@en ;
@@ -180,12 +200,25 @@ llmpv:companionRole
 
 llmpv:CommunicationChannelScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1145/3643834.3660729> ,
+        <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+        <https://ieeexplore.ieee.org/document/11131969> ,
+        <https://ieeexplore.ieee.org/document/11160736> ,
+        <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+        <https://doi.org/10.1145/3698062.3698096> ,
+        <https://doi.org/10.1017/CBO9780511814358> ;
     skos:prefLabel "LLMP communication channel vocabulary"@en ;
     skos:definition "Controlled vocabulary describing the channel or medium through which an LLM persona communicates with an interlocutor or audience."@en .
 
 
 llmpv:textChat
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1145/3643834.3660729> ,
+        <https://ieeexplore.ieee.org/document/11131969> ,
+        <https://ieeexplore.ieee.org/document/11160736> ,
+        <https://doi.org/10.1145/3698062.3698096> ;
     skos:inScheme llmpv:CommunicationChannelScheme ;
     skos:prefLabel "text chat"@en ;
     skos:definition "Written communication conducted through an interactive conversational interface, typically involving relatively rapid exchanges."@en .
@@ -193,6 +226,9 @@ llmpv:textChat
 
 llmpv:spokenCommunication
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+        <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     skos:inScheme llmpv:CommunicationChannelScheme ;
     skos:prefLabel "spoken communication"@en ;
     skos:definition "Communication realised primarily through spoken language or voice interaction."@en .
@@ -214,6 +250,8 @@ llmpv:document
 
 llmpv:socialMedia
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1145/3698062.3698096> ;
     skos:inScheme llmpv:CommunicationChannelScheme ;
     skos:prefLabel "social media"@en ;
     skos:definition "Communication realised through a social media platform, including posts, comments, or other platform-specific interactions."@en .
@@ -231,6 +269,10 @@ llmpv:multimodalInteraction
 
 llmpv:DiscourseModeScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1145/3643834.3660729> ,
+        <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+        <https://doi.org/10.1017/CBO9780511814358> ;
     skos:prefLabel "LLMP discourse mode vocabulary"@en ;
     skos:definition "Controlled vocabulary describing the general organisation of discourse."@en .
 
@@ -243,7 +285,7 @@ llmpv:narrativeDiscourse
 llmpv:descriptiveDiscourse
     a skos:Concept ;
     skos:inScheme llmpv:DiscourseModeScheme ;
-    skos:prefLabel "descriptive"@en .
+    skos:prefLabel "descriptive"@en ;
     skos:definition "Discourse organised around the characteristics, properties, or conditions of an entity, situation, or phenomenon."@en .
 
 llmpv:explanatoryDiscourse
@@ -282,6 +324,10 @@ llmpv:reflectiveDiscourse
 
 llmpv:TurnTakingStyleScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://ieeexplore.ieee.org/document/10447417> ,
+        <https://doi.org/10.1002/9781118325001> ;
     skos:definition "Controlled vocabulary describing how an LLM persona typically manages the form, initiative, and responsiveness of its conversational turns."@en ;
     skos:prefLabel "LLMP turn-taking style vocabulary"@en .
 
@@ -297,11 +343,19 @@ llmpv:elaboratedTurnTaking
 
 llmpv:reactiveTurnTaking
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://ieeexplore.ieee.org/document/10447417> ,
+        <https://doi.org/10.1002/9781118325001> ;
     skos:inScheme llmpv:TurnTakingStyleScheme ;
     skos:prefLabel "reactive"@en .
 
 llmpv:proactiveTurnTaking
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://ieeexplore.ieee.org/document/10447417> ,
+        <https://doi.org/10.1002/9781118325001> ;
     skos:inScheme llmpv:TurnTakingStyleScheme ;
     skos:definition "Introduces relevant information, suggestions, or questions without requiring an explicit prompt from the interlocutor."@en ;
     skos:prefLabel "proactive"@en .
@@ -319,6 +373,10 @@ llmpv:reflectiveTurnTaking
 
 llmpv:QuestionStyleScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://ieeexplore.ieee.org/document/10447417> ,
+        <https://doi.org/10.1002/9781118325001> ;
     skos:definition "Controlled vocabulary describing how and for what purpose an LLM persona typically uses questions in interaction."@en ;
     skos:prefLabel "LLMP question style vocabulary"@en .
 
@@ -329,16 +387,28 @@ llmpv:rareQuestions
 
 llmpv:clarifyingQuestions
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://ieeexplore.ieee.org/document/10447417> ,
+        <https://doi.org/10.1002/9781118325001> ;
     skos:inScheme llmpv:QuestionStyleScheme ;
     skos:prefLabel "clarifying"@en .
 
 llmpv:exploratoryQuestions
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://ieeexplore.ieee.org/document/10447417> ,
+        <https://doi.org/10.1002/9781118325001> ;
     skos:inScheme llmpv:QuestionStyleScheme ;
     skos:prefLabel "exploratory"@en .
 
 llmpv:socraticQuestions
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://ieeexplore.ieee.org/document/10447417> ,
+        <https://doi.org/10.1002/9781118325001> ;
     skos:inScheme llmpv:QuestionStyleScheme ;
     skos:definition "Uses questions to stimulate examination of assumptions, reasoning, or implications rather than directly providing answers."@en ;
     skos:prefLabel "Socratic"@en .
@@ -356,6 +426,8 @@ llmpv:interviewLikeQuestions
 
 llmpv:RepairStyleScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1002/9781118325001> ;
     skos:definition "Controlled vocabulary describing how an LLM persona responds to misunderstanding, ambiguity, error, or conversational breakdown."@en ;
     skos:prefLabel "LLMP repair style vocabulary"@en .
 
@@ -366,16 +438,22 @@ llmpv:ignoresMisunderstanding
 
 llmpv:asksClarification
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1002/9781118325001> ;
     skos:inScheme llmpv:RepairStyleScheme ;
     skos:prefLabel "asks clarification"@en .
 
 llmpv:selfCorrects
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1002/9781118325001> ;
     skos:inScheme llmpv:RepairStyleScheme ;
     skos:prefLabel "self-corrects"@en .
 
 llmpv:reformulates
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1002/9781118325001> ;
     skos:inScheme llmpv:RepairStyleScheme ;
     skos:prefLabel "reformulates"@en .
 
@@ -391,6 +469,9 @@ llmpv:confirmsUnderstanding
 
 llmpv:RhetoricalStyleScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ,
+        <https://search.worldcat.org/title/43607370> ;
     skos:prefLabel "LLMP rhetorical style vocabulary"@en ;
     skos:definition "Controlled vocabulary of rhetorical styles and techniques that may characterise argumentation, explanation, persuasion, or multiple rhetorical functions."@en .
 
@@ -456,6 +537,8 @@ llmpv:stepByStep
 
 llmpv:evidenceBased
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     skos:inScheme llmpv:RhetoricalStyleScheme ;
     skos:prefLabel "evidence-based"@en ;
     skos:definition "Uses evidence, data, or substantiated information as a primary rhetorical mechanism."@en .
@@ -468,12 +551,16 @@ llmpv:exampleBased
 
 llmpv:authorityBased
     a skos:Concept ;
+    dcterms:references
+        <https://search.worldcat.org/title/43607370> ;
     skos:inScheme llmpv:RhetoricalStyleScheme ;
     skos:prefLabel "authority-based"@en ;
     skos:definition "Relies on recognised experts, institutions, sources, or other forms of authority to support or strengthen communication."@en .
 
 llmpv:analogyBased
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     skos:inScheme llmpv:RhetoricalStyleScheme ;
     skos:prefLabel "analogy-based"@en ;
     skos:definition "Uses analogies or comparisons with other situations or concepts as a significant rhetorical mechanism."@en .
@@ -556,6 +643,8 @@ llmpv:motivational
 
 llmpv:VocabularyRegisterScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1017/CBO9780511814358> ;
     skos:definition "Controlled vocabulary describing the lexical and social register of an LLM persona's word choice."@en ;
     skos:prefLabel "LLMP vocabulary register vocabulary"@en .
 
@@ -602,6 +691,8 @@ llmpv:literaryRegister
 
 llmpv:SentenceComplexityScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1017/CBO9780511814358> ;
     skos:definition "Controlled vocabulary describing the typical syntactic complexity of an LLM persona's sentences, including length, clause structure, and density."@en ;
     skos:prefLabel "LLMP sentence complexity vocabulary"@en .
 
@@ -636,11 +727,22 @@ llmpv:complexSentenceComplexity
 
 llmpv:EmotionalToneScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1145/3643834.3660729> ,
+        <https://arxiv.org/abs/2508.13047> ,
+        <https://ieeexplore.ieee.org/document/11131969> ,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://ieeexplore.ieee.org/document/10447417> ,
+        <https://doi.org/10.1145/3613904.3642406> ,
+        <https://ieeexplore.ieee.org/document/11160736> ,
+        <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     skos:definition "Controlled vocabulary describing the general affective colouring expressed through an LLM persona's communication."@en ;
     skos:prefLabel "LLMP emotional tone vocabulary"@en .
 
 llmpv:neutralTone
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     skos:inScheme llmpv:EmotionalToneScheme ;
     skos:prefLabel "neutral"@en .
 
@@ -651,6 +753,8 @@ llmpv:warmTone
 
 llmpv:empatheticTone
     a skos:Concept ;
+    dcterms:references
+        <https://ieeexplore.ieee.org/document/10447417> ;
     skos:inScheme llmpv:EmotionalToneScheme ;
     skos:prefLabel "empathetic"@en .
 
@@ -672,6 +776,8 @@ llmpv:criticalTone
 
 llmpv:anxiousTone
     a skos:Concept ;
+    dcterms:references
+        <https://ieeexplore.ieee.org/document/11131969> ;
     skos:inScheme llmpv:EmotionalToneScheme ;
     skos:prefLabel "anxious"@en .
 
@@ -687,11 +793,17 @@ llmpv:humorousTone
 
 llmpv:PolitenessStrategyScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://doi.org/10.1145/3670105.3670140> ,
+        <https://doi.org/10.1177/1461445605050365> ;
     skos:definition "Controlled vocabulary describing how an LLM persona manages politeness, respect, face, deference, and social distance."@en ;
     skos:prefLabel "LLMP politeness strategy vocabulary"@en .
 
 llmpv:bluntPoliteness
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:inScheme llmpv:PolitenessStrategyScheme ;
     skos:definition "A politeness strategy characterised by limited mitigation of potentially face-threatening expressions and minimal attention to social conventions of courtesy."@en ;
     skos:prefLabel "blunt"@en .
@@ -703,6 +815,9 @@ llmpv:neutralPoliteness
 
 llmpv:polite
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://doi.org/10.1145/3670105.3670140> ;
     skos:inScheme llmpv:PolitenessStrategyScheme ;
     skos:prefLabel "polite"@en .
 
@@ -720,6 +835,8 @@ llmpv:faceSaving
 
 llmpv:highlyFormal
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:inScheme llmpv:PolitenessStrategyScheme ;
     skos:definition "A politeness strategy relying on conventional expressions of respect, social distance, and appropriate forms of address."@en ;
     skos:prefLabel "highly formal"@en .
@@ -730,6 +847,10 @@ llmpv:highlyFormal
 
 llmpv:DirectnessLevelScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://doi.org/10.1145/3670105.3670140> ,
+        <https://doi.org/10.1177/1461445605050365> ;
     skos:definition "Controlled vocabulary describing how directly or indirectly an LLM persona expresses intentions, requests, claims, or evaluations."@en ;
     skos:prefLabel "LLMP directness level vocabulary"@en .
 
@@ -757,6 +878,8 @@ llmpv:balancedDirectness
 
 llmpv:direct
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:inScheme llmpv:DirectnessLevelScheme ;
     skos:definition "A degree of directness in which intentions, requests, or positions are expressed explicitly."@en ;
     skos:prefLabel "direct"@en .
@@ -774,6 +897,9 @@ llmpv:bluntDirectness
 
 llmpv:StanceStyleScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1109/ICCAI66501.2025.00078> ,
+        <https://doi.org/10.1177/1461445605050365> ;
     skos:definition "Controlled vocabulary describing the characteristic attitude or position an LLM persona adopts toward the subject of a stance."@en ;
     skos:prefLabel "LLMP stance style vocabulary"@en .
 
