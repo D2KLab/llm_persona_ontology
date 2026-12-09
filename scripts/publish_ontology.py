@@ -1,3 +1,19 @@
+# Release publishing runbook:
+# 1. From the repository root, install the dependency:
+#      python3 -m pip install -r requirements.txt
+# 2. Ensure owl:versionIRI and owl:versionInfo in src/llmp-ontology.ttl
+#    contain the version to release.
+# 3. Generate the current files and the immutable release snapshot:
+#      python3 scripts/publish_ontology.py --release 1.0.1
+#    The script refuses to overwrite docs/releases/1.0.1/.
+# 4. Review, commit, and push all generated docs/ changes, including the
+#    release directory. Pushing them to master deploys docs/ with GitHub
+#    Pages through .github/workflows/publish-ontology.yml.
+#
+# To refresh only the current files without creating a release, omit
+# --release. A successful local run does not publish anything to GitHub;
+# committing and pushing the generated files completes the publication.
+
 import argparse
 import re
 import shutil
