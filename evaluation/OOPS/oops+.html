@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>OOPS+ report</title><style>body{font-family:sans-serif;max-width:70rem;margin:2rem auto;padding:0 1rem}.accordion-item{border-top:1px solid #aaa;padding:1rem 0}.accordion-button{font-size:1.1em;font-weight:bold;text-align:left}.accordion-body{padding:1rem}.txt img{display:none}</style></head><body>
+<br>
+<div class="txt">
+There are three levels of importance in pitfalls according to their impact on the ontology:
+<ul>
+<li><span class="badge bg-danger" >Critical</span> It is crucial to correct the pitfall. Otherwise, it could affect the ontology consistency, reasoning, applicability, etc.</li>
+<li><span class="badge" style="background-color: #ff8000 !important;">Important</span> Though not critical for ontology function, it is important to correct this type of pitfall.</li>
+<li><span class="badge bg-warning" >Minor</span> It is not really a problem, but by correcting it we will make the ontology nicer.</li>
+</ul>
+</div>
+<br>
+<h3>Pitfalls detected:</h3>
+<br>
+<div class="accordion" id="accordionPanelsStayOpenExample">
+<div class="accordion-item">
+<h2 class="accordion-header" id="panelsStayOpen-headingP01">
+<button class="accordion-button collapsed" style="display:inline;" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseP01" aria-expanded="false" aria-controls="panelsStayOpen-collapseP01">
+Results for P01: Creating polysemous elements.
+<span class="badge bg-danger" style="float: right;">Critical</span><span style="float: right; padding-right:15px;">4 cases</span>
+</button>
+</h2>
+<div id="panelsStayOpen-collapseP01" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingP01">
+<div class="accordion-body">
+An ontology element (class, object property or datatype property) whose identifier has different senses is included in the ontology to represent more than one conceptual idea or property.
+<br>
+<br>
+&bull; This pitfall appears in the following elements:
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#Goal" target="_blank">Goal</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#TraitAssessment" target="_blank">TraitAssessment</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#Community" target="_blank">Community</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#LLMPersona" target="_blank">LLMPersona</a>
+<br>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="panelsStayOpen-headingP04">
+<button class="accordion-button collapsed" style="display:inline;" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseP04" aria-expanded="false" aria-controls="panelsStayOpen-collapseP04">
+Results for P04: Creating unconnected ontology elements.
+<span class="badge bg-warning" style="float: right;">Minor</span><span style="float: right; padding-right:15px;">3 cases</span>
+</button>
+</h2>
+<div id="panelsStayOpen-collapseP04" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingP04">
+<div class="accordion-body">
+Ontology elements (classes, object properties and datatype properties) exist in isolation, with no relation to the rest of the ontology.
+<br>
+<br>
+&bull; This pitfall appears in the following elements:
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/Agent" target="_blank">Agent</a>
+<br>
+ &rsaquo; <a href="http://www.w3.org/ns/prov#Entity" target="_blank">Entity</a>
+<br>
+ &rsaquo; <a href="https://schema.org/Person" target="_blank">Person</a>
+<br>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="panelsStayOpen-headingP08-A">
+<button class="accordion-button collapsed" style="display:inline;" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseP08-A" aria-expanded="false" aria-controls="panelsStayOpen-collapseP08-A">
+Results for P08-A: Missing annotations - Label &amp; Comment.
+<span class="badge bg-warning" style="float: right;">Minor</span><span style="float: right; padding-right:15px;">29 cases</span>
+</button>
+</h2>
+<div id="panelsStayOpen-collapseP08-A" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingP08-A">
+<div class="accordion-body">
+This pitfall consists in creating an ontology element and failing to provide human readable annotations attached to it. Consequently, ontology elements lack annotation properties that label them (e.g. rdfs:label, lemon:LexicalEntry, skos:prefLabel or skos:altLabel) or that define them (e.g. rdfs:comment or dc:description). This pitfall is related to the guidelines provided in [5].
+<br>
+<br>
+&bull; These resources have neither `rdfs:label` nor `rdfs:comment` (nor `skos:definition`) defined:
+<br>
+ &rsaquo; <a href="https://schema.org/homeLocation" target="_blank">homeLocation</a>
+<br>
+ &rsaquo; <a href="http://purl.org/vocab/bio/0.1/Birth" target="_blank">Birth</a>
+<br>
+ &rsaquo; <a href="https://schema.org/Role" target="_blank">Role</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/givenName" target="_blank">givenName</a>
+<br>
+ &rsaquo; <a href="http://purl.org/vocab/bio/0.1/event" target="_blank">event</a>
+<br>
+ &rsaquo; <a href="https://schema.org/Country" target="_blank">Country</a>
+<br>
+ &rsaquo; <a href="https://schema.org/Occupation" target="_blank">Occupation</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/Group" target="_blank">Group</a>
+<br>
+ &rsaquo; <a href="https://schema.org/nationality" target="_blank">nationality</a>
+<br>
+ &rsaquo; <a href="http://purl.org/vocab/bio/0.1/Event" target="_blank">Event</a>
+<br>
+ &rsaquo; <a href="http://www.w3.org/ns/prov#Entity" target="_blank">Entity</a>
+<br>
+ &rsaquo; <a href="https://schema.org/Person" target="_blank">Person</a>
+<br>
+ &rsaquo; <a href="https://schema.org/birthDate" target="_blank">birthDate</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/nick" target="_blank">nick</a>
+<br>
+ &rsaquo; <a href="https://schema.org/description" target="_blank">description</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/Person" target="_blank">Person</a>
+<br>
+ &rsaquo; <a href="https://schema.org/QuantitativeValue" target="_blank">QuantitativeValue</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/name" target="_blank">name</a>
+<br>
+ &rsaquo; <a href="http://purl.org/vocab/bio/0.1/Position" target="_blank">Position</a>
+<br>
+ &rsaquo; <a href="https://schema.org/deathDate" target="_blank">deathDate</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/Organization" target="_blank">Organization</a>
+<br>
+ &rsaquo; <a href="https://schema.org/gender" target="_blank">gender</a>
+<br>
+ &rsaquo; <a href="https://schema.org/Place" target="_blank">Place</a>
+<br>
+ &rsaquo; <a href="https://schema.org/alternateName" target="_blank">alternateName</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/Agent" target="_blank">Agent</a>
+<br>
+ &rsaquo; <a href="https://schema.org/birthPlace" target="_blank">birthPlace</a>
+<br>
+ &rsaquo; <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank">Concept</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/familyName" target="_blank">familyName</a>
+<br>
+ &rsaquo; <a href="https://schema.org/hasOccupation" target="_blank">hasOccupation</a>
+<br>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="panelsStayOpen-headingP11">
+<button class="accordion-button collapsed" style="display:inline;" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseP11" aria-expanded="false" aria-controls="panelsStayOpen-collapseP11">
+Results for P11: Missing domain or range in properties.
+<span class="badge" style="background-color: #ff8000 !important;float: right;">Important</span><span style="float: right; padding-right:15px;">14 cases</span>
+</button>
+</h2>
+<div id="panelsStayOpen-collapseP11" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingP11">
+<div class="accordion-body">
+Object and/or datatype properties missing domain or range (or both of them) are included in the ontology.
+<br>
+<br>
+&bull; This pitfall appears in the following elements:
+<br>
+ &rsaquo; <a href="https://schema.org/birthPlace" target="_blank">birthPlace</a>
+<br>
+ &rsaquo; <a href="https://schema.org/gender" target="_blank">gender</a>
+<br>
+ &rsaquo; <a href="http://purl.org/vocab/bio/0.1/event" target="_blank">event</a>
+<br>
+ &rsaquo; <a href="https://schema.org/homeLocation" target="_blank">homeLocation</a>
+<br>
+ &rsaquo; <a href="https://schema.org/hasOccupation" target="_blank">hasOccupation</a>
+<br>
+ &rsaquo; <a href="https://schema.org/nationality" target="_blank">nationality</a>
+<br>
+ &rsaquo; <a href="https://schema.org/birthDate" target="_blank">birthDate</a>
+<br>
+ &rsaquo; <a href="https://schema.org/deathDate" target="_blank">deathDate</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/familyName" target="_blank">familyName</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/name" target="_blank">name</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/nick" target="_blank">nick</a>
+<br>
+ &rsaquo; <a href="https://schema.org/alternateName" target="_blank">alternateName</a>
+<br>
+ &rsaquo; <a href="http://xmlns.com/foaf/0.1/givenName" target="_blank">givenName</a>
+<br>
+ &rsaquo; <a href="https://schema.org/description" target="_blank">description</a>
+<br>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="panelsStayOpen-headingP12">
+<button class="accordion-button collapsed" style="display:inline;" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseP12" aria-expanded="false" aria-controls="panelsStayOpen-collapseP12">
+Results for P12: Equivalent properties not explicitly declared.
+<span class="badge" style="background-color: #ff8000 !important;float: right;">Important</span><span style="float: right; padding-right:15px;">3 cases</span>
+</button>
+</h2>
+<div id="panelsStayOpen-collapseP12" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingP12">
+<div class="accordion-body">
+The ontology lacks information about equivalent properties (owl:equivalentProperty) in the cases of duplicated relationships and/or attributes.
+<br>
+ <br>&bull; The following relations could be defined as equivalent:<br> &nbsp;&nbsp;&nbsp;&rsaquo; <a href="https://w3id.org/llm-persona#mustNotDo" target="_blank">mustNotDo</a><br> &nbsp;&nbsp;&nbsp;&rsaquo; <a href="https://w3id.org/llm-persona#shouldNotDo" target="_blank">shouldNotDo</a><br> <br>&bull; The following relations could be defined as equivalent:<br> &nbsp;&nbsp;&nbsp;&rsaquo; <a href="http://xmlns.com/foaf/0.1/givenName" target="_blank">givenName</a><br> &nbsp;&nbsp;&nbsp;&rsaquo; <a href="http://xmlns.com/foaf/0.1/familyName" target="_blank">familyName</a><br> <br>&bull; The following relations could be defined as equivalent:<br> &nbsp;&nbsp;&nbsp;&rsaquo; <a href="https://w3id.org/llm-persona#hasBiographicalIdentityLiteralFeature" target="_blank">hasBiographicalIdentityLiteralFeature</a><br> &nbsp;&nbsp;&nbsp;&rsaquo; <a href="https://w3id.org/llm-persona#hasPersonalIdentityLiteralFeature" target="_blank">hasPersonalIdentityLiteralFeature</a><br></div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="panelsStayOpen-headingP13-N">
+<button class="accordion-button collapsed" style="display:inline;" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseP13-N" aria-expanded="false" aria-controls="panelsStayOpen-collapseP13-N">
+Results for P13-N: Inverse relationships not explicitly declared - No Suggestion.
+<span class="badge bg-warning" style="float: right;">Minor</span><span style="float: right; padding-right:15px;">102 cases</span>
+</button>
+</h2>
+<div id="panelsStayOpen-collapseP13-N" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingP13-N">
+<div class="accordion-body">
+This pitfall appears when any relationship (except for those that are defined as symmetric properties using owl:SymmetricProperty) does not have an inverse relationship (owl:inverseOf) defined within the ontology.
+<br>
+<br>
+&bull; No suggestions for these relationships without inverse:
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasMentalModelFeature" target="_blank">hasMentalModelFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveBiasType" target="_blank">hasCognitiveBiasType</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAbstractionLevel" target="_blank">hasAbstractionLevel</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#preferencePolarity" target="_blank">preferencePolarity</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#preferenceTarget" target="_blank">preferenceTarget</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasLifeEvent" target="_blank">hasLifeEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#usesDecisionCriterion" target="_blank">usesDecisionCriterion</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasRiskAttitude" target="_blank">hasRiskAttitude</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasBiographicalIdentityFeature" target="_blank">hasBiographicalIdentityFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasSocialRole" target="_blank">hasSocialRole</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPreferredInteractionMode" target="_blank">hasPreferredInteractionMode</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDomainUnderstanding" target="_blank">hasDomainUnderstanding</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPreference" target="_blank">hasPreference</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDecisionSpeed" target="_blank">hasDecisionSpeed</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveLimitation" target="_blank">hasCognitiveLimitation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasInteractionalFeature" target="_blank">hasInteractionalFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCollaborationPreference" target="_blank">hasCollaborationPreference</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDiscourseFeature" target="_blank">hasDiscourseFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasQuestionStyle" target="_blank">hasQuestionStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasOccupation" target="_blank">hasOccupation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasOriginEvent" target="_blank">hasOriginEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveDispositionFeature" target="_blank">hasCognitiveDispositionFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#assessesTrait" target="_blank">assessesTrait</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasLimitationSeverity" target="_blank">hasLimitationSeverity</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasLimitationArea" target="_blank">hasLimitationArea</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPolitenessStrategy" target="_blank">hasPolitenessStrategy</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasInterlocutorRole" target="_blank">hasInterlocutorRole</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCommunity" target="_blank">hasCommunity</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasTenor" target="_blank">hasTenor</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasNeedType" target="_blank">hasNeedType</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAffiliation" target="_blank">hasAffiliation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasFormativeExperience" target="_blank">hasFormativeExperience</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasVocabularyRegister" target="_blank">hasVocabularyRegister</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasStance" target="_blank">hasStance</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasTraitAssessment" target="_blank">hasTraitAssessment</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAchievementEvent" target="_blank">hasAchievementEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasLexicalDiversity" target="_blank">hasLexicalDiversity</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDirectnessLevel" target="_blank">hasDirectnessLevel</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasSocialAlignment" target="_blank">hasSocialAlignment</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCommunicationChannel" target="_blank">hasCommunicationChannel</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasRelationship" target="_blank">hasRelationship</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasNeed" target="_blank">hasNeed</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasArgumentationStyle" target="_blank">hasArgumentationStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasSentenceComplexity" target="_blank">hasSentenceComplexity</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasBirthEvent" target="_blank">hasBirthEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasEndingEvent" target="_blank">hasEndingEvent</a>
+<br>
+ &rsaquo; <a href="https://schema.org/birthPlace" target="_blank">birthPlace</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCareerPosition" target="_blank">hasCareerPosition</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCommunicationFeature" target="_blank">hasCommunicationFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasEmotionalTone" target="_blank">hasEmotionalTone</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPersuasionStyle" target="_blank">hasPersuasionStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasNationality" target="_blank">hasNationality</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasInterest" target="_blank">hasInterest</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPersonalIdentityFeature" target="_blank">hasPersonalIdentityFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasRhetoricalFeature" target="_blank">hasRhetoricalFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAffectivePragmaticFeature" target="_blank">hasAffectivePragmaticFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasConfidenceLevel" target="_blank">hasConfidenceLevel</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasBiasType" target="_blank">hasBiasType</a>
+<br>
+ &rsaquo; <a href="https://schema.org/gender" target="_blank">gender</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasHedgingLevel" target="_blank">hasHedgingLevel</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDiscourseMode" target="_blank">hasDiscourseMode</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasStanceStyle" target="_blank">hasStanceStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasBirthPlace" target="_blank">hasBirthPlace</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasBiasStrength" target="_blank">hasBiasStrength</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasGender" target="_blank">hasGender</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasRegisterFeature" target="_blank">hasRegisterFeature</a>
+<br>
+ &rsaquo; <a href="http://purl.org/vocab/bio/0.1/event" target="_blank">event</a>
+<br>
+ &rsaquo; <a href="https://schema.org/homeLocation" target="_blank">homeLocation</a>
+<br>
+ &rsaquo; <a href="https://schema.org/hasOccupation" target="_blank">hasOccupation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasHomeLocation" target="_blank">hasHomeLocation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasApparentAge" target="_blank">hasApparentAge</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAmbiguityTolerance" target="_blank">hasAmbiguityTolerance</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasRelationshipEvent" target="_blank">hasRelationshipEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasGoalType" target="_blank">hasGoalType</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasReasoningMode" target="_blank">hasReasoningMode</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasSpecies" target="_blank">hasSpecies</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveFeature" target="_blank">hasCognitiveFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasGoal" target="_blank">hasGoal</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasInformationDensity" target="_blank">hasInformationDensity</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasResidenceEvent" target="_blank">hasResidenceEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasReasoningFeature" target="_blank">hasReasoningFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasSpeakerRole" target="_blank">hasSpeakerRole</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasInformationProcessingFeature" target="_blank">hasInformationProcessingFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasBehaviorFeature" target="_blank">hasBehaviorFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasEvidenceOrientation" target="_blank">hasEvidenceOrientation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasIdentityFeature" target="_blank">hasIdentityFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPersonaFeature" target="_blank">hasPersonaFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasUnderstandingLevel" target="_blank">hasUnderstandingLevel</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAgentType" target="_blank">hasAgentType</a>
+<br>
+ &rsaquo; <a href="https://schema.org/nationality" target="_blank">nationality</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveBias" target="_blank">hasCognitiveBias</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasRepairStyle" target="_blank">hasRepairStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasSocialIdentityFeature" target="_blank">hasSocialIdentityFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasEducationTrainingEvent" target="_blank">hasEducationTrainingEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDetailOrientation" target="_blank">hasDetailOrientation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasExplanationStyle" target="_blank">hasExplanationStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasTurnTakingStyle" target="_blank">hasTurnTakingStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDecisionFeature" target="_blank">hasDecisionFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasLexicoSyntacticFeature" target="_blank">hasLexicoSyntacticFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveFlexibility" target="_blank">hasCognitiveFlexibility</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasReasoningDepth" target="_blank">hasReasoningDepth</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasJargonLevel" target="_blank">hasJargonLevel</a>
+<br>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="panelsStayOpen-headingP18">
+<button class="accordion-button collapsed" style="display:inline;" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseP18" aria-expanded="false" aria-controls="panelsStayOpen-collapseP18">
+Results for P18: Overspecializing the domain or range.
+<span class="badge" style="background-color: #ff8000 !important;float: right;">Important</span><span style="float: right; padding-right:15px;">79 cases</span>
+</button>
+</h2>
+<div id="panelsStayOpen-collapseP18" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingP18">
+<div class="accordion-body">
+This pitfall consists in defining a domain or range not general enough for a property, i.e no considering all the individuals or datatypes that might be involved in such a domain or range.<br>
+<br>
+This pitfall is related to the guidelines provided in [2] and [7].
+<br>
+<br>
+&bull; This pitfall appears in the following elements:
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasTraitAssessment" target="_blank">hasTraitAssessment</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasTraitAssessment" target="_blank">hasTraitAssessment</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCommunicationFeature" target="_blank">hasCommunicationFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasReasoningDepth" target="_blank">hasReasoningDepth</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasRegisterFeature" target="_blank">hasRegisterFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasTurnTakingStyle" target="_blank">hasTurnTakingStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAmbiguityTolerance" target="_blank">hasAmbiguityTolerance</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveLimitation" target="_blank">hasCognitiveLimitation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasExplanationStyle" target="_blank">hasExplanationStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasQuestionStyle" target="_blank">hasQuestionStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAffectivePragmaticFeature" target="_blank">hasAffectivePragmaticFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPersonaFeature" target="_blank">hasPersonaFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasLifeEvent" target="_blank">hasLifeEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasOccupation" target="_blank">hasOccupation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasNationality" target="_blank">hasNationality</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAchievementEvent" target="_blank">hasAchievementEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDetailOrientation" target="_blank">hasDetailOrientation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasInteractionalFeature" target="_blank">hasInteractionalFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasBirthEvent" target="_blank">hasBirthEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasReasoningMode" target="_blank">hasReasoningMode</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasIdentityFeature" target="_blank">hasIdentityFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDomainUnderstanding" target="_blank">hasDomainUnderstanding</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasEmotionalTone" target="_blank">hasEmotionalTone</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasGender" target="_blank">hasGender</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasJargonLevel" target="_blank">hasJargonLevel</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasMentalModelFeature" target="_blank">hasMentalModelFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAgentType" target="_blank">hasAgentType</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAbstractionLevel" target="_blank">hasAbstractionLevel</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveFeature" target="_blank">hasCognitiveFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasSocialRole" target="_blank">hasSocialRole</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveFlexibility" target="_blank">hasCognitiveFlexibility</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCommunity" target="_blank">hasCommunity</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCommunity" target="_blank">hasCommunity</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasSocialIdentityFeature" target="_blank">hasSocialIdentityFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasConfidenceLevel" target="_blank">hasConfidenceLevel</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPersonalIdentityFeature" target="_blank">hasPersonalIdentityFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasNeed" target="_blank">hasNeed</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasNeed" target="_blank">hasNeed</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasBirthPlace" target="_blank">hasBirthPlace</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasNeedType" target="_blank">hasNeedType</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDiscourseMode" target="_blank">hasDiscourseMode</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasInformationProcessingFeature" target="_blank">hasInformationProcessingFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasSpecies" target="_blank">hasSpecies</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasBiographicalIdentityFeature" target="_blank">hasBiographicalIdentityFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDiscourseFeature" target="_blank">hasDiscourseFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDecisionFeature" target="_blank">hasDecisionFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasOriginEvent" target="_blank">hasOriginEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasArgumentationStyle" target="_blank">hasArgumentationStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasVocabularyRegister" target="_blank">hasVocabularyRegister</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasTenor" target="_blank">hasTenor</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasApparentAge" target="_blank">hasApparentAge</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasAffiliation" target="_blank">hasAffiliation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasFormativeExperience" target="_blank">hasFormativeExperience</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveBias" target="_blank">hasCognitiveBias</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#usesDecisionCriterion" target="_blank">usesDecisionCriterion</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasResidenceEvent" target="_blank">hasResidenceEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPreference" target="_blank">hasPreference</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveBiasType" target="_blank">hasCognitiveBiasType</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasStance" target="_blank">hasStance</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasHomeLocation" target="_blank">hasHomeLocation</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCognitiveDispositionFeature" target="_blank">hasCognitiveDispositionFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPreferredInteractionMode" target="_blank">hasPreferredInteractionMode</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPersuasionStyle" target="_blank">hasPersuasionStyle</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCareerPosition" target="_blank">hasCareerPosition</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasInterest" target="_blank">hasInterest</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasRiskAttitude" target="_blank">hasRiskAttitude</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCommunicationChannel" target="_blank">hasCommunicationChannel</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasPolitenessStrategy" target="_blank">hasPolitenessStrategy</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasDecisionSpeed" target="_blank">hasDecisionSpeed</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasBehaviorFeature" target="_blank">hasBehaviorFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasEducationTrainingEvent" target="_blank">hasEducationTrainingEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#assessesTrait" target="_blank">assessesTrait</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasLexicoSyntacticFeature" target="_blank">hasLexicoSyntacticFeature</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasRelationship" target="_blank">hasRelationship</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasRelationshipEvent" target="_blank">hasRelationshipEvent</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasGoal" target="_blank">hasGoal</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasGoal" target="_blank">hasGoal</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasCollaborationPreference" target="_blank">hasCollaborationPreference</a>
+<br>
+ &rsaquo; <a href="https://w3id.org/llm-persona#hasSocialAlignment" target="_blank">hasSocialAlignment</a>
+<br>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="panelsStayOpen-headingP30">
+<button class="accordion-button collapsed" style="display:inline;" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseP30" aria-expanded="false" aria-controls="panelsStayOpen-collapseP30">
+Results for P30: Equivalent classes not explicitly declared.
+<span class="badge" style="background-color: #ff8000 !important;float: right;">Important</span><span style="float: right; padding-right:15px;">2 cases</span>
+</button>
+</h2>
+<div id="panelsStayOpen-collapseP30" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingP30">
+<div class="accordion-body">
+This pitfall consists in missing the definition of equivalent classes (owl:equivalentClass) in case of duplicated concepts. When an ontology reuses terms from other ontologies, classes that have the same meaning should be defined as equivalent in order to benefit the interoperability between both ontologies.
+<br>
+ <br>&bull; These classes might be equivalent:<br> &nbsp;&nbsp;&nbsp;&rsaquo; <a href="https://schema.org/Place" target="_blank">Place</a><br> &nbsp;&nbsp;&nbsp;&rsaquo; <a href="http://purl.org/vocab/bio/0.1/Position" target="_blank">Position</a><br> <br>&bull; These classes might be equivalent:<br> &nbsp;&nbsp;&nbsp;&rsaquo; <a href="http://purl.org/vocab/bio/0.1/Position" target="_blank">Position</a><br> &nbsp;&nbsp;&nbsp;&rsaquo; <a href="https://w3id.org/llm-persona#Stance" target="_blank">Stance</a><br></div>
+</div>
+</div>
+</div>
+<br>
+<h3>Warnings:</h3>
+<br>
+<div class="accordion" id="accordionPanelsStayOpenExample">
+<div class="accordion-item">
+<h2 class="accordion-header" id="panelsStayOpen-headingSug">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseSug" aria-expanded="false" aria-controls="panelsStayOpen-collapseSug">
+CLASS related warnings
+<span style="float: right; ">| 0 case</span>
+</button>
+</h2>
+<div id="panelsStayOpen-collapseSug" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingSug">
+<div class="accordion-body">
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="panelsStayOpen-headingSug">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseSug" aria-expanded="false" aria-controls="panelsStayOpen-collapseSug">
+ONTOLOGY related warnings
+<span style="float: right; ">| 3 cases</span>
+</button>
+</h2>
+<div id="panelsStayOpen-collapseSug" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingSug">
+<div class="accordion-body">
+P36: related cases: 0 - Ontology IRI is required to run this check. Skipping check.<br><br>
+Origin: Checker C36<br>
+P37: related cases: 0 - Ontology IRI is required to run this check. Skipping check.<br><br>
+Origin: Checker C37<br>
+P40: related cases: 0 - Ontology IRI is required to run this check. Skipping check.<br><br>
+Origin: Checker C40<br>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="panelsStayOpen-headingSug">
+<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseSug" aria-expanded="false" aria-controls="panelsStayOpen-collapseSug">
+PROPERTY related warnings
+<span style="float: right; ">| 0 case</span>
+</button>
+</h2>
+<div id="panelsStayOpen-collapseSug" class="accordion-collapse collapse" aria-labelledby="panelsStayOpen-headingSug">
+<div class="accordion-body">
+</div>
+</div>
+</div>
+</div>
+<br>
+<br>
+<div class=txt>
+<p>According to the highest importance level of pitfall found in your ontology, the conformance badge suggested is "CRITICAL pitfalls" (see below). You can use the following HTML code to insert the badge within your ontology documentation:</p>
+<div class=codeLogo>
+<a href="http://oops.linkeddata.es"><img src="images/conformance/oops_critical.png" alt="CRITICAL pitfalls were found" height="69.6" width="100" /></a><br>
+<div class=code>
+<pre>
+&lt;p&gt;
+&lt;a href="http://oops.linkeddata.es"&gt;
+&lt;img src="http://oops.linkeddata.es/resource/image/oops_critical.png"
+alt="CRITICAL pitfalls were found" height="69.6" width="100" /&gt;&lt;/a&gt;
+&lt;/p&gt;</pre>
+</div>
+</div>
+</div>
+<br>
+<br>
+
+</body></html>

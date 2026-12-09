@@ -930,7 +930,7 @@ llmp:hasBirthDate rdf:type owl:DatatypeProperty ;
                   rdfs:subPropertyOf llmp:hasPersonalIdentityLiteralFeature ,
                                      schema:birthDate ;
                   rdfs:domain llmp:LLMPersona ;
-                  rdfs:range xsd:date ;
+                  rdfs:range xsd:dateTime ;
                   rdfs:comment "Associates an LLM persona with the date on which the represented entity was born, created, activated, or otherwise originated."@en ;
                   rdfs:label "has birth date"@en .
 
@@ -962,7 +962,7 @@ llmp:hasDeathDate rdf:type owl:DatatypeProperty ;
                   rdfs:subPropertyOf llmp:hasPersonalIdentityLiteralFeature ,
                                      schema:deathDate ;
                   rdfs:domain llmp:LLMPersona ;
-                  rdfs:range xsd:date ;
+                  rdfs:range xsd:dateTime ;
                   rdfs:comment "Associates an LLM persona with the date on which the represented entity died, was deactivated, disappeared, retired, or otherwise ceased to exist in its represented form."@en ;
                   rdfs:label "has death date"@en .
 
