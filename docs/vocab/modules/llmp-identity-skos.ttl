@@ -8,6 +8,13 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 llmpv:AgentTypeScheme a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1145/3613904.3642036> ,
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://ieeexplore.ieee.org/document/11131969> ,
+        <https://doi.org/10.1145/3746252.3761611> ,
+        <https://doi.org/10.1145/3715336.3735789> ,
+        <https://doi.org/10.1145/3613904.3642406> ;
     skos:prefLabel "agent type scheme"@en ;
     dcterms:description "Controlled values for agent type."@en ;
     skos:hasTopConcept
@@ -61,11 +68,13 @@ llmpv:virtualCharacter a skos:Concept ;
 llmpv:compositePersona a skos:Concept ;
     skos:inScheme llmpv:AgentTypeScheme ;
     skos:topConceptOf llmpv:AgentTypeScheme ;
+    skos:definition "A persona constructed by combining characteristics derived from multiple individuals, characters, or persona profiles."@en ;
     skos:prefLabel "Composite persona"@en .
 
 llmpv:audienceSegmentPersona a skos:Concept ;
     skos:inScheme llmpv:AgentTypeScheme ;
     skos:topConceptOf llmpv:AgentTypeScheme ;
+    skos:definition "A persona representing the shared or representative characteristics of a particular audience or user segment."@en ;
     skos:prefLabel "Audience segment persona"@en .
 
 llmpv:organizationRepresentative a skos:Concept ;
@@ -75,6 +84,13 @@ llmpv:organizationRepresentative a skos:Concept ;
     skos:prefLabel "Organization representative"@en .
 
 llmpv:SocialAlignmentScheme a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1145/3643834.3660729> ,
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+        <https://doi.org/10.1145/3670105.3670140> ,
+        <https://doi.org/10.1145/3746252.3761611> ,
+        <https://doi.org/10.1145/3613904.3642406> ;
     skos:prefLabel "social alignment scheme"@en ;
     skos:definition "Controlled vocabulary describing an LLM persona's social orientation toward other agents, people, or groups."@en ;
     dcterms:description "Controlled values for social alignment."@en ;
@@ -86,7 +102,7 @@ llmpv:SocialAlignmentScheme a skos:ConceptScheme ;
         llmpv:neutral,
         llmpv:dependent .
 
-    llmpv:ally a skos:Concept ;
+llmpv:ally a skos:Concept ;
     skos:inScheme llmpv:SocialAlignmentScheme ;
     skos:topConceptOf llmpv:SocialAlignmentScheme ;
     skos:prefLabel "ally"@en .
@@ -109,14 +125,23 @@ llmpv:protector a skos:Concept ;
 llmpv:neutral a skos:Concept ;
     skos:inScheme llmpv:SocialAlignmentScheme ;
     skos:topConceptOf llmpv:SocialAlignmentScheme ;
+    skos:definition "A social alignment characterised by the absence of a particular allegiance or opposition towards another agent or group."@en ;
     skos:prefLabel "neutral"@en .
 
 llmpv:dependent a skos:Concept ;
     skos:inScheme llmpv:SocialAlignmentScheme ;
     skos:topConceptOf llmpv:SocialAlignmentScheme ;
+    skos:definition "A social alignment characterised by reliance on another agent or group for support, protection, resources, or guidance."@en ;
     skos:prefLabel "dependent"@en .
 
 llmpv:GenderScheme a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1145/3613904.3642036> ,
+        <https://doi.org/10.1016/j.ijhcs.2025.103548> ,
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://arxiv.org/abs/2508.13047> ,
+        <https://ieeexplore.ieee.org/document/11131969> ,
+        <https://doi.org/10.1109/ICCAE64891.2025.10980546> ;
     skos:definition "Controlled vocabulary of gender concepts that may be associated with an LLM persona."@en ;
     skos:prefLabel "LLMP gender vocabulary"@en .
 
@@ -130,12 +155,15 @@ llmpv:man a skos:Concept ;
 
 llmpv:nonBinary a skos:Concept ;
     skos:inScheme llmpv:GenderScheme ;
+    skos:definition "A gender identity that is not exclusively male or female."@en ;
     skos:prefLabel "non-binary"@en .
 
 llmpv:agender a skos:Concept ;
     skos:inScheme llmpv:GenderScheme ;
+    skos:definition "A gender identity characterised by identifying as having no gender."@en ;
     skos:prefLabel "agender"@en .
 
 llmpv:genderFluid a skos:Concept ;
     skos:inScheme llmpv:GenderScheme ;
+    skos:definition "A gender identity that may change over time or across contexts."@en ;
     skos:prefLabel "genderfluid"@en .

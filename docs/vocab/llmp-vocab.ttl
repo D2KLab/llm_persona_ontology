@@ -75,22 +75,26 @@ llmpv:abstractAbstractionLevel a skos:Concept ;
     skos:prefLabel "abstract"@en .
 
 llmpv:academicRegister a skos:Concept ;
+    skos:definition "Vocabulary characterised by scholarly terminology, conceptual precision, and conventions of academic discourse."@en ;
     skos:inScheme llmpv:VocabularyRegisterScheme ;
     skos:prefLabel "academic"@en .
 
 llmpv:accessibilityCriterion a skos:Concept ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:definition "A decision criterion based on whether an option is usable, understandable, or reachable for users with different abilities, constraints, or contexts."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "accessibility"@en .
 
 llmpv:accessibilityNeed a skos:Concept ;
+    dcterms:references <https://doi.org/10.1109/SEAI65851.2025.11108775>,
+        <https://hcistudio.org/publication/lazik2025good/>,
+        <https://ieeexplore.ieee.org/document/11131969> ;
     skos:definition "A need related to access, usability, ability, limitation, inclusive interaction, or adaptation of content and interface."@en ;
     skos:inScheme llmpv:NeedTypeScheme ;
     skos:prefLabel "accessibility"@en .
 
 llmpv:accuracyCriterion a skos:Concept ;
-    skos:broader llmpv:EpistemicDecisionCriterion ;
+    skos:broader llmpv:epistemicDecisionCriterion ;
     skos:definition "A decision criterion based on correctness, factual reliability, and minimisation of error."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "accuracy"@en .
@@ -101,15 +105,23 @@ llmpv:activationNeed a skos:Concept ;
     skos:prefLabel "activation"@en .
 
 llmpv:agender a skos:Concept ;
+    skos:definition "A gender identity characterised by identifying as having no gender."@en ;
     skos:inScheme llmpv:GenderScheme ;
     skos:prefLabel "agender"@en .
 
 llmpv:agreeableness a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598>,
+        <https://ieeexplore.ieee.org/document/11160736>,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ;
     skos:definition "Tendency toward cooperation, empathy, trust, politeness, helpfulness, and concern for others."@en ;
     skos:inScheme llmpv:BigFiveTraitScheme ;
     skos:prefLabel "agreeableness"@en .
 
 llmpv:analyticalReasoning a skos:Concept ;
+    dcterms:references <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ;
     skos:definition "Reasoning based on systematic decomposition, examination of components, and explicit consideration of relations or evidence."@en ;
     skos:inScheme llmpv:ReasoningModeScheme ;
     skos:prefLabel "analytical"@en .
@@ -120,14 +132,17 @@ llmpv:anchoringBias a skos:Concept ;
     skos:prefLabel "anchoring bias"@en .
 
 llmpv:anxiousTone a skos:Concept ;
+    dcterms:references <https://ieeexplore.ieee.org/document/11131969> ;
     skos:inScheme llmpv:EmotionalToneScheme ;
     skos:prefLabel "anxious"@en .
 
 llmpv:argumentativeDiscourse a skos:Concept ;
+    skos:definition "Discourse organised around claims, supporting reasons, evidence, and potentially opposing positions."@en ;
     skos:inScheme llmpv:DiscourseModeScheme ;
     skos:prefLabel "argumentative"@en .
 
 llmpv:asksClarification a skos:Concept ;
+    dcterms:references <https://doi.org/10.1002/9781118325001> ;
     skos:inScheme llmpv:RepairStyleScheme ;
     skos:prefLabel "asks clarification"@en .
 
@@ -138,10 +153,12 @@ llmpv:assistantRole a skos:Concept ;
     skos:prefLabel "assistant"@en .
 
 llmpv:attention a skos:Concept ;
+    skos:definition "Limitation in the cognitive capacity to select, maintain, and allocate focus towards relevant information or activities."@en ;
     skos:inScheme llmpv:CognitiveLimitationAreaScheme ;
     skos:prefLabel "attention"@en .
 
 llmpv:authorityBias a skos:Concept ;
+    dcterms:references <https://search.worldcat.org/title/43607370> ;
     skos:definition "Tendency to assign excessive weight to claims because they originate from an authority or perceived expert."@en ;
     skos:inScheme llmpv:CognitiveBiasScheme ;
     skos:prefLabel "authority bias"@en .
@@ -173,6 +190,8 @@ llmpv:bigPictureOriented a skos:Concept ;
     skos:prefLabel "big-picture-oriented"@en .
 
 llmpv:bluntPoliteness a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
+    skos:definition "A politeness strategy characterised by limited mitigation of potentially face-threatening expressions and minimal attention to social conventions of courtesy."@en ;
     skos:inScheme llmpv:PolitenessStrategyScheme ;
     skos:prefLabel "blunt"@en .
 
@@ -185,7 +204,7 @@ llmpv:certainStance a skos:Concept ;
     skos:prefLabel "certain"@en .
 
 llmpv:certaintyCriterion a skos:Concept ;
-    skos:broader llmpv:EpistemicDecisionCriterion ;
+    skos:broader llmpv:epistemicDecisionCriterion ;
     skos:definition "A decision criterion based on the degree of confidence, uncertainty, or ambiguity associated with an option."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "certainty"@en .
@@ -196,25 +215,32 @@ llmpv:citationSeekingEvidenceOrientation a skos:Concept ;
     skos:prefLabel "citation-seeking"@en .
 
 llmpv:clarifyingQuestions a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1002/9781118325001>,
+        <https://ieeexplore.ieee.org/document/10447417> ;
     skos:inScheme llmpv:QuestionStyleScheme ;
     skos:prefLabel "clarifying"@en .
 
 llmpv:coachRole a skos:Concept ;
     skos:broader llmpv:InteractionRole ;
+    skos:definition "A communicative role focused on improving the interlocutor's performance, motivation, or ability to achieve goals."@en ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:prefLabel "coach"@en .
 
 llmpv:colloquialRegister a skos:Concept ;
+    skos:definition "Informal vocabulary characteristic of spontaneous conversation, often including idiomatic or culturally specific expressions."@en ;
     skos:inScheme llmpv:VocabularyRegisterScheme ;
     skos:prefLabel "colloquial"@en .
 
 llmpv:companionRole a skos:Concept ;
+    dcterms:references <https://ieeexplore.ieee.org/document/11160736> ;
     skos:broader llmpv:SocialRelationRole ;
+    skos:definition "A communicative role focused on providing social presence, companionship, and interpersonal engagement."@en ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:prefLabel "companion"@en .
 
 llmpv:complianceCriterion a skos:Concept ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:definition "A decision criterion based on respecting applicable rules, policies, laws, standards, or institutional constraints."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "compliance"@en .
@@ -243,12 +269,18 @@ llmpv:confirmsUnderstanding a skos:Concept ;
     skos:prefLabel "confirms understanding"@en .
 
 llmpv:conscientiousness a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598>,
+        <https://ieeexplore.ieee.org/document/11160736>,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ;
     skos:definition "Tendency toward organisation, reliability, planning, care, self-discipline, and goal-directed behaviour."@en ;
     skos:inScheme llmpv:BigFiveTraitScheme ;
     skos:prefLabel "conscientiousness"@en .
 
 llmpv:costCriterion a skos:Concept ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:definition "A decision criterion based on monetary cost, effort, resource use, or opportunity cost."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "cost"@en .
@@ -259,7 +291,9 @@ llmpv:creativeReasoning a skos:Concept ;
     skos:prefLabel "creative"@en .
 
 llmpv:criticRole a skos:Concept ;
+    dcterms:references <https://doi.org/10.1145/3715336.3735789> ;
     skos:broader llmpv:InteractionRole ;
+    skos:definition "A communicative role focused on evaluating ideas, actions, or outputs and identifying their strengths and weaknesses."@en ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:prefLabel "critic"@en .
 
@@ -284,6 +318,7 @@ llmpv:deferential a skos:Concept ;
     skos:prefLabel "deferential"@en .
 
 llmpv:descriptiveDiscourse a skos:Concept ;
+    skos:definition "Discourse organised around the characteristics, properties, or conditions of an entity, situation, or phenomenon."@en ;
     skos:inScheme llmpv:DiscourseModeScheme ;
     skos:prefLabel "descriptive"@en .
 
@@ -293,6 +328,7 @@ llmpv:detailOriented a skos:Concept ;
     skos:prefLabel "detail-oriented"@en .
 
 llmpv:dialogicDiscourse a skos:Concept ;
+    skos:definition "Discourse organised through the exchange or juxtaposition of multiple voices, perspectives, or conversational turns."@en ;
     skos:inScheme llmpv:DiscourseModeScheme ;
     skos:prefLabel "dialogic"@en .
 
@@ -307,7 +343,7 @@ llmpv:domainExpertise a skos:Concept ;
     skos:prefLabel "domain expertise"@en .
 
 llmpv:efficiencyCriterion a skos:Concept ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:definition "A decision criterion based on achieving a desired outcome with minimal waste of time, effort, cost, or resources."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "efficiency"@en .
@@ -327,6 +363,7 @@ llmpv:emotionalNeed a skos:Concept ;
     skos:prefLabel "emotional"@en .
 
 llmpv:empatheticTone a skos:Concept ;
+    dcterms:references <https://ieeexplore.ieee.org/document/10447417> ;
     skos:inScheme llmpv:EmotionalToneScheme ;
     skos:prefLabel "empathetic"@en .
 
@@ -341,17 +378,18 @@ llmpv:enthusiasticTone a skos:Concept ;
     skos:prefLabel "enthusiastic"@en .
 
 llmpv:ethicalCriterion a skos:Concept ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:definition "A decision criterion based on fairness, responsibility, respect, non-manipulation, and avoidance of ethically problematic outcomes."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "ethical acceptability"@en .
 
 llmpv:everydayRegister a skos:Concept ;
+    skos:definition "Commonly used vocabulary suitable for ordinary communication without specialised knowledge."@en ;
     skos:inScheme llmpv:VocabularyRegisterScheme ;
     skos:prefLabel "everyday"@en .
 
 llmpv:evidenceCriterion a skos:Concept ;
-    skos:broader llmpv:EpistemicDecisionCriterion ;
+    skos:broader llmpv:epistemicDecisionCriterion ;
     skos:definition "A decision criterion based on the availability, quality, strength, or relevance of supporting evidence."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "evidence"@en .
@@ -372,20 +410,32 @@ llmpv:expertDrivenEvidenceOrientation a skos:Concept ;
     skos:prefLabel "expert-driven"@en .
 
 llmpv:expertRole a skos:Concept ;
+    dcterms:references <https://doi.org/10.1109/CSCWD64889.2025.11033648>,
+        <https://doi.org/10.1145/3715336.3735789> ;
     skos:broader llmpv:ExpertiseRole ;
     skos:definition "A role in which the participant is treated as having comparatively high expertise relevant to the interaction."@en ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:prefLabel "expert"@en .
 
 llmpv:explanatoryDiscourse a skos:Concept ;
+    skos:definition "Discourse organised to clarify concepts, mechanisms, relationships, or causes."@en ;
     skos:inScheme llmpv:DiscourseModeScheme ;
     skos:prefLabel "explanatory"@en .
 
 llmpv:exploratoryQuestions a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1002/9781118325001>,
+        <https://ieeexplore.ieee.org/document/10447417> ;
     skos:inScheme llmpv:QuestionStyleScheme ;
     skos:prefLabel "exploratory"@en .
 
 llmpv:extraversion a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598>,
+        <https://ieeexplore.ieee.org/document/11160736>,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ;
     skos:definition "Tendency toward sociability, assertiveness, energy, expressiveness, and engagement with others."@en ;
     skos:inScheme llmpv:BigFiveTraitScheme ;
     skos:prefLabel "extraversion"@en .
@@ -396,12 +446,13 @@ llmpv:faceSaving a skos:Concept ;
     skos:prefLabel "face-saving"@en .
 
 llmpv:feasibilityCriterion a skos:Concept ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:definition "A decision criterion based on whether an option can realistically be implemented given available constraints, resources, and capabilities."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "feasibility"@en .
 
 llmpv:friendRole a skos:Concept ;
+    dcterms:references <https://doi.org/10.1145/3613904.3642406> ;
     skos:broader llmpv:peerRole ;
     skos:definition "A peer role characterised by an informal and socially close interpersonal relationship."@en ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
@@ -413,15 +464,19 @@ llmpv:functionalNeed a skos:Concept ;
     skos:prefLabel "functional"@en .
 
 llmpv:genderFluid a skos:Concept ;
+    skos:definition "A gender identity that may change over time or across contexts."@en ;
     skos:inScheme llmpv:GenderScheme ;
     skos:prefLabel "genderfluid"@en .
 
 llmpv:guideRole a skos:Concept ;
     skos:broader llmpv:InteractionRole ;
+    skos:definition "A communicative role focused on helping the interlocutor navigate a process, environment, or set of options."@en ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:prefLabel "guide"@en .
 
 llmpv:highlyFormal a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
+    skos:definition "A politeness strategy relying on conventional expressions of respect, social distance, and appropriate forms of address."@en ;
     skos:inScheme llmpv:PolitenessStrategyScheme ;
     skos:prefLabel "highly formal"@en .
 
@@ -445,10 +500,12 @@ llmpv:interviewLikeQuestions a skos:Concept ;
 
 llmpv:interviewerRole a skos:Concept ;
     skos:broader llmpv:InteractionRole ;
+    skos:definition "A communicative role focused on eliciting information through structured or exploratory questioning."@en ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:prefLabel "interviewer"@en .
 
 llmpv:intuitiveReasoning a skos:Concept ;
+    dcterms:references <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ;
     skos:definition "Reasoning characterised by rapid judgments or conclusions based on patterns, impressions, or implicit understanding rather than explicit analysis."@en ;
     skos:inScheme llmpv:ReasoningModeScheme ;
     skos:prefLabel "intuitive"@en .
@@ -459,6 +516,7 @@ llmpv:learningGoal a skos:Concept ;
     skos:prefLabel "learning"@en .
 
 llmpv:literaryRegister a skos:Concept ;
+    skos:definition "Vocabulary characterised by expressive, figurative, or aesthetically elaborate language."@en ;
     skos:inScheme llmpv:VocabularyRegisterScheme ;
     skos:prefLabel "literary"@en .
 
@@ -472,6 +530,7 @@ llmpv:man a skos:Concept ;
     skos:prefLabel "man"@en .
 
 llmpv:memory a skos:Concept ;
+    skos:definition "Limitation in the cognitive capacity to retain, retrieve, and use previously acquired information."@en ;
     skos:inScheme llmpv:CognitiveLimitationAreaScheme ;
     skos:prefLabel "memory"@en .
 
@@ -486,10 +545,17 @@ llmpv:multimodalInteraction a skos:Concept ;
     skos:prefLabel "multimodal interaction"@en .
 
 llmpv:narrativeDiscourse a skos:Concept ;
+    skos:definition "Discourse organised around events and their temporal, causal, or experiential relationships."@en ;
     skos:inScheme llmpv:DiscourseModeScheme ;
     skos:prefLabel "narrative"@en .
 
 llmpv:neuroticism a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598>,
+        <https://ieeexplore.ieee.org/document/11160736>,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ;
     skos:definition "Tendency toward emotional sensitivity, anxiety, worry, mood instability, or stress reactivity."@en ;
     skos:inScheme llmpv:BigFiveTraitScheme ;
     skos:prefLabel "neuroticism"@en .
@@ -503,15 +569,17 @@ llmpv:neutralStance a skos:Concept ;
     skos:prefLabel "neutral"@en .
 
 llmpv:neutralTone a skos:Concept ;
+    dcterms:references <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     skos:inScheme llmpv:EmotionalToneScheme ;
     skos:prefLabel "neutral"@en .
 
 llmpv:nonBinary a skos:Concept ;
+    skos:definition "A gender identity that is not exclusively male or female."@en ;
     skos:inScheme llmpv:GenderScheme ;
     skos:prefLabel "non-binary"@en .
 
 llmpv:noveltyCriterion a skos:Concept ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:definition "A decision criterion based on originality, creativity, innovation, or preference for new approaches."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "novelty"@en .
@@ -528,16 +596,25 @@ llmpv:numeracy a skos:Concept ;
     skos:prefLabel "numeracy"@en .
 
 llmpv:openness a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598>,
+        <https://ieeexplore.ieee.org/document/11160736>,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ;
     skos:definition "Tendency toward curiosity, imagination, novelty, creativity, and openness to new ideas or experiences."@en ;
     skos:inScheme llmpv:BigFiveTraitScheme ;
     skos:prefLabel "openness"@en .
 
 llmpv:overconfidenceBias a skos:Concept ;
+    dcterms:references <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ;
     skos:definition "Tendency to overestimate the accuracy, completeness, or reliability of one's knowledge or judgments."@en ;
     skos:inScheme llmpv:CognitiveBiasScheme ;
     skos:prefLabel "overconfidence bias"@en .
 
 llmpv:polite a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1145/3670105.3670140> ;
     skos:inScheme llmpv:PolitenessStrategyScheme ;
     skos:prefLabel "polite"@en .
 
@@ -552,17 +629,21 @@ llmpv:primaryGoal a skos:Concept ;
     skos:prefLabel "primary"@en .
 
 llmpv:privacyCriterion a skos:Concept ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:definition "A decision criterion based on protecting personal data, sensitive information, confidentiality, or user control over disclosure."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "privacy"@en .
 
 llmpv:proactiveTurnTaking a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1002/9781118325001>,
+        <https://ieeexplore.ieee.org/document/10447417> ;
     skos:definition "Introduces relevant information, suggestions, or questions without requiring an explicit prompt from the interlocutor."@en ;
     skos:inScheme llmpv:TurnTakingStyleScheme ;
     skos:prefLabel "proactive"@en .
 
 llmpv:proceduralDiscourse a skos:Concept ;
+    skos:definition "Discourse organised around a sequence of actions or instructions for accomplishing a task."@en ;
     skos:inScheme llmpv:DiscourseModeScheme ;
     skos:prefLabel "procedural"@en .
 
@@ -572,6 +653,7 @@ llmpv:productGoal a skos:Concept ;
     skos:prefLabel "product"@en .
 
 llmpv:professionalRegister a skos:Concept ;
+    skos:definition "Vocabulary appropriate to workplace and institutional communication, reflecting professional conventions"@en ;
     skos:inScheme llmpv:VocabularyRegisterScheme ;
     skos:prefLabel "professional"@en .
 
@@ -580,6 +662,9 @@ llmpv:rareQuestions a skos:Concept ;
     skos:prefLabel "rare"@en .
 
 llmpv:reactiveTurnTaking a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1002/9781118325001>,
+        <https://ieeexplore.ieee.org/document/10447417> ;
     skos:inScheme llmpv:TurnTakingStyleScheme ;
     skos:prefLabel "reactive"@en .
 
@@ -599,11 +684,12 @@ llmpv:reflectiveTurnTaking a skos:Concept ;
     skos:prefLabel "reflective"@en .
 
 llmpv:reformulates a skos:Concept ;
+    dcterms:references <https://doi.org/10.1002/9781118325001> ;
     skos:inScheme llmpv:RepairStyleScheme ;
     skos:prefLabel "reformulates"@en .
 
 llmpv:riskCriterion a skos:Concept ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:definition "A decision criterion based on identifying, comparing, reducing, or accepting possible negative consequences."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "risk"@en .
@@ -614,7 +700,7 @@ llmpv:ruleBasedReasoning a skos:Concept ;
     skos:prefLabel "rule-based"@en .
 
 llmpv:safetyCriterion a skos:Concept ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:definition "A decision criterion based on avoiding harm, danger, unsafe recommendations, or risky outcomes."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "safety"@en .
@@ -625,6 +711,7 @@ llmpv:secondaryGoal a skos:Concept ;
     skos:prefLabel "secondary"@en .
 
 llmpv:selfCorrects a skos:Concept ;
+    dcterms:references <https://doi.org/10.1002/9781118325001> ;
     skos:inScheme llmpv:RepairStyleScheme ;
     skos:prefLabel "self-corrects"@en .
 
@@ -653,12 +740,13 @@ llmpv:socialGoal a skos:Concept ;
     skos:prefLabel "social"@en .
 
 llmpv:socialImpactCriterion a skos:Concept ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:definition "A decision criterion based on the likely consequences of an option for groups, communities, institutions, or social relations."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "social impact"@en .
 
 llmpv:socialMedia a skos:Concept ;
+    dcterms:references <https://doi.org/10.1145/3698062.3698096> ;
     skos:definition "Communication realised through a social media platform, including posts, comments, or other platform-specific interactions."@en ;
     skos:inScheme llmpv:CommunicationChannelScheme ;
     skos:prefLabel "social media"@en .
@@ -669,17 +757,22 @@ llmpv:socialNeed a skos:Concept ;
     skos:prefLabel "social"@en .
 
 llmpv:socraticQuestions a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1002/9781118325001>,
+        <https://ieeexplore.ieee.org/document/10447417> ;
     skos:definition "Uses questions to stimulate examination of assumptions, reasoning, or implications rather than directly providing answers."@en ;
     skos:inScheme llmpv:QuestionStyleScheme ;
     skos:prefLabel "Socratic"@en .
 
 llmpv:speedCriterion a skos:Concept ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:definition "A decision criterion based on time, rapidity of execution, or urgency."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "speed"@en .
 
 llmpv:spokenCommunication a skos:Concept ;
+    dcterms:references <https://doi.org/10.1016/j.ijhcs.2025.103548>,
+        <https://doi.org/10.1109/ICCAI66501.2025.00078> ;
     skos:definition "Communication realised primarily through spoken language or voice interaction."@en ;
     skos:inScheme llmpv:CommunicationChannelScheme ;
     skos:prefLabel "spoken communication"@en .
@@ -701,7 +794,7 @@ llmpv:summaryOriented a skos:Concept ;
     skos:prefLabel "summary-oriented"@en .
 
 llmpv:sustainabilityCriterion a skos:Concept ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:definition "A decision criterion based on environmental, social, or long-term resource sustainability."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "sustainability"@en .
@@ -712,15 +805,21 @@ llmpv:taskGoal a skos:Concept ;
     skos:prefLabel "task"@en .
 
 llmpv:technicalLiteracy a skos:Concept ;
+    dcterms:references <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     skos:definition "Ability to understand and use technical concepts, terminology, tools, or systems."@en ;
     skos:inScheme llmpv:CognitiveLimitationAreaScheme ;
     skos:prefLabel "technical literacy"@en .
 
 llmpv:technicalRegister a skos:Concept ;
+    skos:definition "Vocabulary relying on specialised terminology associated with a particular domain, discipline, or activity."@en ;
     skos:inScheme llmpv:VocabularyRegisterScheme ;
     skos:prefLabel "technical"@en .
 
 llmpv:textChat a skos:Concept ;
+    dcterms:references <https://doi.org/10.1145/3643834.3660729>,
+        <https://doi.org/10.1145/3698062.3698096>,
+        <https://ieeexplore.ieee.org/document/11131969>,
+        <https://ieeexplore.ieee.org/document/11160736> ;
     skos:definition "Written communication conducted through an interactive conversational interface, typically involving relatively rapid exchanges."@en ;
     skos:inScheme llmpv:CommunicationChannelScheme ;
     skos:prefLabel "text chat"@en .
@@ -731,30 +830,31 @@ llmpv:theoreticalAbstractionLevel a skos:Concept ;
     skos:prefLabel "theoretical"@en .
 
 llmpv:trustCriterion a skos:Concept ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:definition "A decision criterion based on whether an option increases, preserves, or risks trust between the persona, the user, and relevant information sources."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "trust"@en .
 
 llmpv:tutorRole a skos:Concept ;
     skos:broader llmpv:InteractionRole ;
+    skos:definition "A communicative role focused on developing the interlocutor's knowledge or skills through instruction, scaffolding, and feedback."@en ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:prefLabel "tutor"@en .
 
 llmpv:usabilityCriterion a skos:Concept ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:definition "A decision criterion based on ease of use, clarity, simplicity, learnability, and interaction quality."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "usability"@en .
 
 llmpv:userBenefitCriterion a skos:Concept ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:definition "A decision criterion based on the expected usefulness, value, or positive outcome for the user."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "user benefit"@en .
 
 llmpv:userPreferenceCriterion a skos:Concept ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:definition "A decision criterion based on the user's expressed preferences, goals, expectations, or constraints."@en ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
     skos:prefLabel "user preference"@en .
@@ -789,6 +889,7 @@ llmpv:ally a skos:Concept ;
     skos:topConceptOf llmpv:SocialAlignmentScheme .
 
 llmpv:audienceSegmentPersona a skos:Concept ;
+    skos:definition "A persona representing the shared or representative characteristics of a particular audience or user segment."@en ;
     skos:inScheme llmpv:AgentTypeScheme ;
     skos:prefLabel "Audience segment persona"@en ;
     skos:topConceptOf llmpv:AgentTypeScheme .
@@ -799,6 +900,7 @@ llmpv:avoids a skos:Concept ;
     skos:topConceptOf llmpv:PreferencePolarityScheme .
 
 llmpv:balancedDirectness a skos:Concept ;
+    skos:definition "A degree of directness that combines explicit expression with contextual adaptation and indirect formulation when appropriate."@en ;
     skos:inScheme llmpv:DirectnessLevelScheme ;
     skos:prefLabel "balanced"@en .
 
@@ -808,6 +910,7 @@ llmpv:basicUnderstanding a skos:Concept ;
     skos:prefLabel "basic understanding"@en .
 
 llmpv:bluntDirectness a skos:Concept ;
+    skos:definition "A high degree of directness characterised by explicit expression with minimal qualification or softening."@en ;
     skos:inScheme llmpv:DirectnessLevelScheme ;
     skos:prefLabel "blunt"@en .
 
@@ -833,6 +936,7 @@ llmpv:complexSentenceComplexity a skos:Concept ;
     skos:prefLabel "complex"@en .
 
 llmpv:compositePersona a skos:Concept ;
+    skos:definition "A persona constructed by combining characteristics derived from multiple individuals, characters, or persona profiles."@en ;
     skos:inScheme llmpv:AgentTypeScheme ;
     skos:prefLabel "Composite persona"@en ;
     skos:topConceptOf llmpv:AgentTypeScheme .
@@ -868,11 +972,14 @@ llmpv:deepReasoning a skos:Concept ;
     skos:prefLabel "deep"@en .
 
 llmpv:dependent a skos:Concept ;
+    skos:definition "A social alignment characterised by reliance on another agent or group for support, protection, resources, or guidance."@en ;
     skos:inScheme llmpv:SocialAlignmentScheme ;
     skos:prefLabel "dependent"@en ;
     skos:topConceptOf llmpv:SocialAlignmentScheme .
 
 llmpv:direct a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
+    skos:definition "A degree of directness in which intentions, requests, or positions are expressed explicitly."@en ;
     skos:inScheme llmpv:DirectnessLevelScheme ;
     skos:prefLabel "direct"@en .
 
@@ -897,11 +1004,6 @@ llmpv:enemy a skos:Concept ;
     skos:prefLabel "enemy"@en ;
     skos:topConceptOf llmpv:SocialAlignmentScheme .
 
-llmpv:epistemicDecisionCriterion a skos:Concept ;
-    skos:definition "A decision criterion related to knowledge quality, correctness, evidence, uncertainty, or reliability."@en ;
-    skos:prefLabel "epistemic decision criterion"@en ;
-    skos:topConceptOf llmpv:DecisionCriterionScheme .
-
 llmpv:expertUnderstanding a skos:Concept ;
     skos:definition "Has extensive, highly specialised, and nuanced understanding of the domain, including advanced concepts, edge cases, and expert-level reasoning."@en ;
     skos:inScheme llmpv:DomainUnderstandingLevelScheme ;
@@ -913,6 +1015,7 @@ llmpv:fictionalPerson a skos:Concept ;
     skos:topConceptOf llmpv:AgentTypeScheme .
 
 llmpv:flexibleCognitiveFlexibility a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:definition "Readily considers alternative perspectives and updates interpretations or assumptions in response to new information."@en ;
     skos:inScheme llmpv:CognitiveFlexibilityScheme ;
     skos:prefLabel "flexible"@en .
@@ -923,6 +1026,7 @@ llmpv:high a skos:Concept ;
     skos:prefLabel "high"@en .
 
 llmpv:highCognitiveConfidence a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:definition "Generally expresses strong confidence in its own understanding or judgments."@en ;
     skos:inScheme llmpv:CognitiveConfidenceScheme ;
     skos:prefLabel "high"@en .
@@ -933,12 +1037,8 @@ llmpv:historicalFigure a skos:Concept ;
     skos:inScheme llmpv:AgentTypeScheme ;
     skos:prefLabel "Historical figure"@en .
 
-llmpv:humanCentredDecisionCriterion a skos:Concept ;
-    skos:definition "A decision criterion related to user needs, preferences, accessibility, usability, or user benefit."@en ;
-    skos:prefLabel "human-centred decision criterion"@en ;
-    skos:topConceptOf llmpv:DecisionCriterionScheme .
-
 llmpv:indirect a skos:Concept ;
+    skos:definition "A degree of directness in which intentions, requests, or positions are conveyed through implication or contextual cues."@en ;
     skos:inScheme llmpv:DirectnessLevelScheme ;
     skos:prefLabel "indirect"@en .
 
@@ -1002,6 +1102,7 @@ llmpv:motivational a skos:Concept ;
     skos:prefLabel "motivational"@en .
 
 llmpv:neutral a skos:Concept ;
+    skos:definition "A social alignment characterised by the absence of a particular allegiance or opposition towards another agent or group."@en ;
     skos:inScheme llmpv:SocialAlignmentScheme ;
     skos:prefLabel "neutral"@en ;
     skos:topConceptOf llmpv:SocialAlignmentScheme .
@@ -1023,6 +1124,7 @@ llmpv:organizationRepresentative a skos:Concept ;
     skos:topConceptOf llmpv:AgentTypeScheme .
 
 llmpv:overconfidentCognitiveConfidence a skos:Concept ;
+    dcterms:references <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ;
     skos:definition "Displays confidence that tends to exceed the available evidence, knowledge, or reliability of its judgments."@en ;
     skos:inScheme llmpv:CognitiveConfidenceScheme ;
     skos:prefLabel "overconfident"@en .
@@ -1032,11 +1134,6 @@ llmpv:peerRole a skos:Concept ;
     skos:definition "A role in which participants are treated as having broadly comparable social status within the interaction."@en ;
     skos:inScheme llmpv:CommunicativeRoleScheme ;
     skos:prefLabel "peer"@en .
-
-llmpv:practicalDecisionCriterion a skos:Concept ;
-    skos:definition "A decision criterion related to feasibility, efficiency, cost, speed, or available resources."@en ;
-    skos:prefLabel "practical decision criterion"@en ;
-    skos:topConceptOf llmpv:DecisionCriterionScheme .
 
 llmpv:prefers a skos:Concept ;
     skos:inScheme llmpv:PreferencePolarityScheme ;
@@ -1049,6 +1146,7 @@ llmpv:protector a skos:Concept ;
     skos:topConceptOf llmpv:SocialAlignmentScheme .
 
 llmpv:rigidCognitiveFlexibility a skos:Concept ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:definition "Tends to maintain existing interpretations or assumptions despite alternative perspectives or new information."@en ;
     skos:inScheme llmpv:CognitiveFlexibilityScheme ;
     skos:prefLabel "rigid"@en .
@@ -1062,11 +1160,6 @@ llmpv:riskNeutral a skos:Concept ;
     skos:inScheme llmpv:RiskAttitudeScheme ;
     skos:prefLabel "risk neutral"@en ;
     skos:topConceptOf llmpv:RiskAttitudeScheme .
-
-llmpv:riskSafetyDecisionCriterion a skos:Concept ;
-    skos:definition "A decision criterion related to harm avoidance, risk management, safety, privacy, or compliance."@en ;
-    skos:prefLabel "risk and safety decision criterion"@en ;
-    skos:topConceptOf llmpv:DecisionCriterionScheme .
 
 llmpv:riskSeeking a skos:Concept ;
     skos:inScheme llmpv:RiskAttitudeScheme ;
@@ -1102,11 +1195,6 @@ llmpv:technical a skos:Concept ;
     skos:inScheme llmpv:RhetoricalStyleScheme ;
     skos:prefLabel "technical"@en .
 
-llmpv:valueImpactDecisionCriterion a skos:Concept ;
-    skos:definition "A decision criterion related to trust, ethics, social impact, sustainability, novelty, or long-term value."@en ;
-    skos:prefLabel "value and impact decision criterion"@en ;
-    skos:topConceptOf llmpv:DecisionCriterionScheme .
-
 llmpv:virtualCharacter a skos:Concept ;
     skos:definition "A non-physical character represented within a digital or virtual environment."@en ;
     skos:inScheme llmpv:AgentTypeScheme ;
@@ -1120,6 +1208,7 @@ llmpv:artificialAgent a skos:Concept ;
     skos:topConceptOf llmpv:AgentTypeScheme .
 
 llmpv:authorityBased a skos:Concept ;
+    dcterms:references <https://search.worldcat.org/title/43607370> ;
     skos:definition "Relies on recognised experts, institutions, sources, or other forms of authority to support or strengthen communication."@en ;
     skos:inScheme llmpv:RhetoricalStyleScheme ;
     skos:prefLabel "authority-based"@en .
@@ -1160,10 +1249,14 @@ llmpv:HierarchicalRole a skos:Concept ;
     skos:topConceptOf llmpv:CommunicativeRoleScheme .
 
 llmpv:ReasoningDepthScheme a skos:ConceptScheme ;
+    dcterms:references <https://catalogue.bnf.fr/ark:/12148/cb42708522k>,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     skos:definition "Controlled vocabulary describing the typical depth and elaboration of an LLM persona's reasoning."@en ;
     skos:prefLabel "LLMP reasoning depth vocabulary"@en .
 
 llmpv:SentenceComplexityScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1017/CBO9780511814358> ;
     skos:definition "Controlled vocabulary describing the typical syntactic complexity of an LLM persona's sentences, including length, clause structure, and density."@en ;
     skos:prefLabel "LLMP sentence complexity vocabulary"@en .
 
@@ -1178,11 +1271,13 @@ llmpv:SocialRelationRole a skos:Concept ;
     skos:topConceptOf llmpv:CommunicativeRoleScheme .
 
 llmpv:analogyBased a skos:Concept ;
+    dcterms:references <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     skos:definition "Uses analogies or comparisons with other situations or concepts as a significant rhetorical mechanism."@en ;
     skos:inScheme llmpv:RhetoricalStyleScheme ;
     skos:prefLabel "analogy-based"@en .
 
 llmpv:evidenceBased a skos:Concept ;
+    dcterms:references <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     skos:definition "Uses evidence, data, or substantiated information as a primary rhetorical mechanism."@en ;
     skos:inScheme llmpv:RhetoricalStyleScheme ;
     skos:prefLabel "evidence-based"@en .
@@ -1193,38 +1288,75 @@ llmpv:stepByStep a skos:Concept ;
     skos:prefLabel "step-by-step"@en .
 
 llmpv:AbstractionLevelScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     skos:definition "Controlled vocabulary describing the level of abstraction at which an LLM persona tends to reason."@en ;
     skos:prefLabel "LLMP abstraction level vocabulary"@en .
 
 llmpv:CognitiveConfidenceScheme a skos:ConceptScheme ;
+    dcterms:references <https://catalogue.bnf.fr/ark:/12148/cb42708522k>,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:definition "Controlled vocabulary describing an LLM persona's confidence in its own understanding and judgment."@en ;
     skos:prefLabel "LLMP cognitive confidence vocabulary"@en .
 
 llmpv:CognitiveFlexibilityScheme a skos:ConceptScheme ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:definition "Controlled vocabulary describing how readily an LLM persona revises perspectives or assumptions."@en ;
     skos:prefLabel "LLMP cognitive flexibility vocabulary"@en .
 
 llmpv:DetailOrientationScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     skos:definition "Controlled vocabulary describing the level of detail an LLM persona tends to prefer when processing information."@en ;
     skos:prefLabel "LLMP detail orientation vocabulary"@en .
 
 llmpv:DirectnessLevelScheme a skos:ConceptScheme ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1145/3670105.3670140>,
+        <https://doi.org/10.1177/1461445605050365> ;
     skos:definition "Controlled vocabulary describing how directly or indirectly an LLM persona expresses intentions, requests, claims, or evaluations."@en ;
     skos:prefLabel "LLMP directness level vocabulary"@en .
 
+llmpv:epistemicDecisionCriterion a skos:Concept ;
+    skos:definition "A decision criterion related to knowledge quality, correctness, evidence, uncertainty, or reliability."@en ;
+    skos:prefLabel "epistemic decision criterion"@en ;
+    skos:topConceptOf llmpv:DecisionCriterionScheme .
+
 llmpv:BigFiveTraitScheme a skos:ConceptScheme ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598>,
+        <https://ieeexplore.ieee.org/document/11160736>,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ;
     skos:definition "Controlled vocabulary for the five personality dimensions used in Big Five trait assessments of LLM personas."@en ;
     skos:prefLabel "Big Five trait vocabulary"@en .
 
 llmpv:DomainUnderstandingLevelScheme a skos:ConceptScheme ;
+    dcterms:references <https://arxiv.org/abs/2508.13047>,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033648>,
+        <https://doi.org/10.1109/ICCAE64891.2025.10980546>,
+        <https://doi.org/10.1109/RE63999.2025.00067>,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775>,
+        <https://doi.org/10.1145/3613904.3642406>,
+        <https://doi.org/10.1145/3643834.3660729>,
+        <https://doi.org/10.1145/3715336.3735789>,
+        <https://doi.org/10.1145/3746252.3761611>,
+        <https://ieeexplore.ieee.org/document/11131969> ;
     skos:definition "Controlled vocabulary describing the level of an LLM persona's understanding of a particular domain, topic, system, product, or area of knowledge."@en ;
     skos:prefLabel "LLMP domain understanding level vocabulary"@en .
 
 llmpv:EvidenceOrientationScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     skos:definition "Controlled vocabulary describing the kinds of evidence an LLM persona tends to seek or rely upon when evaluating claims."@en ;
     skos:prefLabel "LLMP evidence orientation vocabulary"@en .
 
 llmpv:GenderScheme a skos:ConceptScheme ;
+    dcterms:references <https://arxiv.org/abs/2508.13047>,
+        <https://doi.org/10.1016/j.ijhcs.2025.103548>,
+        <https://doi.org/10.1109/ICCAE64891.2025.10980546>,
+        <https://doi.org/10.1145/3613904.3642036>,
+        <https://hcistudio.org/publication/lazik2025good/>,
+        <https://ieeexplore.ieee.org/document/11131969> ;
     skos:definition "Controlled vocabulary of gender concepts that may be associated with an LLM persona."@en ;
     skos:prefLabel "LLMP gender vocabulary"@en .
 
@@ -1233,26 +1365,57 @@ llmpv:QualitativeLevelScheme a skos:ConceptScheme ;
     skos:prefLabel "LLMP qualitative level vocabulary"@en .
 
 llmpv:QuestionStyleScheme a skos:ConceptScheme ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1002/9781118325001>,
+        <https://ieeexplore.ieee.org/document/10447417> ;
     skos:definition "Controlled vocabulary describing how and for what purpose an LLM persona typically uses questions in interaction."@en ;
     skos:prefLabel "LLMP question style vocabulary"@en .
 
 llmpv:RepairStyleScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1002/9781118325001> ;
     skos:definition "Controlled vocabulary describing how an LLM persona responds to misunderstanding, ambiguity, error, or conversational breakdown."@en ;
     skos:prefLabel "LLMP repair style vocabulary"@en .
 
 llmpv:TurnTakingStyleScheme a skos:ConceptScheme ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1002/9781118325001>,
+        <https://ieeexplore.ieee.org/document/10447417> ;
     skos:definition "Controlled vocabulary describing how an LLM persona typically manages the form, initiative, and responsiveness of its conversational turns."@en ;
     skos:prefLabel "LLMP turn-taking style vocabulary"@en .
 
+llmpv:humanCentredDecisionCriterion a skos:Concept ;
+    skos:definition "A decision criterion related to user needs, preferences, accessibility, usability, or user benefit."@en ;
+    skos:prefLabel "human-centred decision criterion"@en ;
+    skos:topConceptOf llmpv:DecisionCriterionScheme .
+
+llmpv:practicalDecisionCriterion a skos:Concept ;
+    skos:definition "A decision criterion related to feasibility, efficiency, cost, speed, or available resources."@en ;
+    skos:prefLabel "practical decision criterion"@en ;
+    skos:topConceptOf llmpv:DecisionCriterionScheme .
+
+llmpv:riskSafetyDecisionCriterion a skos:Concept ;
+    skos:definition "A decision criterion related to harm avoidance, risk management, safety, privacy, or compliance."@en ;
+    skos:prefLabel "risk and safety decision criterion"@en ;
+    skos:topConceptOf llmpv:DecisionCriterionScheme .
+
 llmpv:CognitiveBiasScheme a skos:ConceptScheme ;
+    dcterms:references <https://catalogue.bnf.fr/ark:/12148/cb42708522k>,
+        <https://search.worldcat.org/title/43607370> ;
     skos:definition "Controlled vocabulary describing recurring cognitive tendencies that may systematically influence an LLM persona's judgments."@en ;
     skos:prefLabel "LLMP cognitive bias vocabulary"@en .
 
 llmpv:CognitiveLimitationAreaScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1109/SEAI65851.2025.11108775>,
+        <https://hcistudio.org/publication/lazik2025good/> ;
     skos:definition "Controlled vocabulary identifying broad cognitive capabilities or areas that may be affected by a cognitive limitation."@en ;
     skos:prefLabel "Cognitive limitation area vocabulary"@en .
 
 llmpv:CollaborationPreferenceScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1109/CSCWD64889.2025.11033598>,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775>,
+        <https://doi.org/10.1109/SMC58881.2025.11343347>,
+        <https://doi.org/10.1145/3715336.3735789>,
+        <https://hcistudio.org/publication/lazik2025good/> ;
     skos:definition "Controlled vocabulary describing how an LLM persona prefers to involve others in decision-making."@en ;
     skos:hasTopConcept llmpv:collaborationPreferenceConsultative,
         llmpv:collaborationPreferenceGroupDecision,
@@ -1260,18 +1423,39 @@ llmpv:CollaborationPreferenceScheme a skos:ConceptScheme ;
     skos:prefLabel "collaboration preference scheme"@en .
 
 llmpv:CommunicationChannelScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1016/j.ijhcs.2025.103548>,
+        <https://doi.org/10.1017/CBO9780511814358>,
+        <https://doi.org/10.1109/ICCAI66501.2025.00078>,
+        <https://doi.org/10.1145/3643834.3660729>,
+        <https://doi.org/10.1145/3698062.3698096>,
+        <https://ieeexplore.ieee.org/document/11131969>,
+        <https://ieeexplore.ieee.org/document/11160736> ;
     skos:definition "Controlled vocabulary describing the channel or medium through which an LLM persona communicates with an interlocutor or audience."@en ;
     skos:prefLabel "LLMP communication channel vocabulary"@en .
 
 llmpv:NeedTypeScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1016/j.ijhcs.2025.103445>,
+        <https://doi.org/10.1109/RE63999.2025.00067>,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775>,
+        <https://hcistudio.org/publication/lazik2025good/>,
+        <https://ieeexplore.ieee.org/document/10447417>,
+        <https://ieeexplore.ieee.org/document/11131969> ;
     skos:definition "Controlled vocabulary for classifying the function of needs associated with LLM personas."@en ;
     skos:prefLabel "LLMP need type vocabulary"@en .
 
 llmpv:PolitenessStrategyScheme a skos:ConceptScheme ;
+    dcterms:references <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1145/3670105.3670140>,
+        <https://doi.org/10.1177/1461445605050365> ;
     skos:definition "Controlled vocabulary describing how an LLM persona manages politeness, respect, face, deference, and social distance."@en ;
     skos:prefLabel "LLMP politeness strategy vocabulary"@en .
 
 llmpv:RiskAttitudeScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1109/CSCWD64889.2025.11033598>,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775>,
+        <https://doi.org/10.1109/SMC58881.2025.11343347>,
+        <https://doi.org/10.1145/3715336.3735789>,
+        <https://hcistudio.org/publication/lazik2025good/> ;
     skos:definition "Controlled vocabulary describing an LLM persona's general disposition toward uncertainty and potential gains or losses in decision-making."@en ;
     skos:hasTopConcept llmpv:riskAverse,
         llmpv:riskNeutral,
@@ -1279,26 +1463,52 @@ llmpv:RiskAttitudeScheme a skos:ConceptScheme ;
     skos:prefLabel "risk attitude scheme"@en .
 
 llmpv:StanceStyleScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1109/ICCAI66501.2025.00078>,
+        <https://doi.org/10.1177/1461445605050365> ;
     skos:definition "Controlled vocabulary describing the characteristic attitude or position an LLM persona adopts toward the subject of a stance."@en ;
     skos:prefLabel "LLMP stance style vocabulary"@en .
 
 llmpv:VocabularyRegisterScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1017/CBO9780511814358> ;
     skos:definition "Controlled vocabulary describing the lexical and social register of an LLM persona's word choice."@en ;
     skos:prefLabel "LLMP vocabulary register vocabulary"@en .
 
+llmpv:valueImpactDecisionCriterion a skos:Concept ;
+    skos:definition "A decision criterion related to trust, ethics, social impact, sustainability, novelty, or long-term value."@en ;
+    skos:prefLabel "value and impact decision criterion"@en ;
+    skos:topConceptOf llmpv:DecisionCriterionScheme .
+
 llmpv:DiscourseModeScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1017/CBO9780511814358>,
+        <https://doi.org/10.1109/ICCAI66501.2025.00078>,
+        <https://doi.org/10.1145/3643834.3660729> ;
     skos:definition "Controlled vocabulary describing the general organisation of discourse."@en ;
     skos:prefLabel "LLMP discourse mode vocabulary"@en .
 
 llmpv:GoalTypeScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1016/j.ijhcs.2025.103445>,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775>,
+        <https://doi.org/10.1145/3613904.3642406>,
+        <https://doi.org/10.1145/3643834.3660729>,
+        <https://doi.org/10.1145/3715336.3735789>,
+        <https://doi.org/10.1145/3746252.3761611>,
+        <https://hcistudio.org/publication/lazik2025good/> ;
     skos:definition "Controlled vocabulary for classifying the function of goals associated with LLM personas."@en ;
     skos:prefLabel "LLMP goal type vocabulary"@en .
 
 llmpv:ReasoningModeScheme a skos:ConceptScheme ;
+    dcterms:references <https://catalogue.bnf.fr/ark:/12148/cb42708522k>,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     skos:definition "Controlled vocabulary describing predominant modes through which an LLM persona reasons and reaches conclusions."@en ;
     skos:prefLabel "LLMP reasoning mode vocabulary"@en .
 
 llmpv:DecisionSpeedScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1109/CSCWD64889.2025.11033598>,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775>,
+        <https://doi.org/10.1109/SMC58881.2025.11343347>,
+        <https://doi.org/10.1145/3715336.3735789>,
+        <https://hcistudio.org/publication/lazik2025good/> ;
     skos:definition "Controlled vocabulary describing the typical speed with which an LLM persona reaches decisions."@en ;
     skos:hasTopConcept llmpv:decisionSpeedImpulsive,
         llmpv:decisionSpeedModerate,
@@ -1307,6 +1517,14 @@ llmpv:DecisionSpeedScheme a skos:ConceptScheme ;
     skos:prefLabel "decision speed scheme"@en .
 
 llmpv:EmotionalToneScheme a skos:ConceptScheme ;
+    dcterms:references <https://arxiv.org/abs/2508.13047>,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php>,
+        <https://doi.org/10.1109/ICCAI66501.2025.00078>,
+        <https://doi.org/10.1145/3613904.3642406>,
+        <https://doi.org/10.1145/3643834.3660729>,
+        <https://ieeexplore.ieee.org/document/10447417>,
+        <https://ieeexplore.ieee.org/document/11131969>,
+        <https://ieeexplore.ieee.org/document/11160736> ;
     skos:definition "Controlled vocabulary describing the general affective colouring expressed through an LLM persona's communication."@en ;
     skos:prefLabel "LLMP emotional tone vocabulary"@en .
 
@@ -1316,6 +1534,12 @@ llmpv:InteractionRole a skos:Concept ;
     skos:topConceptOf llmpv:CommunicativeRoleScheme .
 
 llmpv:PreferencePolarityScheme a skos:ConceptScheme ;
+    dcterms:references <https://arxiv.org/abs/2403.04212>,
+        <https://doi.org/10.1109/AINIT59027.2023.10212566>,
+        <https://doi.org/10.1109/SMC58881.2025.11343347>,
+        <https://doi.org/10.1145/3613904.3642406>,
+        <https://doi.org/10.1145/3746252.3761611>,
+        <https://ieeexplore.ieee.org/document/10447417> ;
     skos:definition "Controlled vocabulary describing the direction of a persona's preference toward a target."@en ;
     skos:hasTopConcept llmpv:avoids,
         llmpv:dislikes,
@@ -1325,6 +1549,12 @@ llmpv:PreferencePolarityScheme a skos:ConceptScheme ;
 
 llmpv:SocialAlignmentScheme a skos:ConceptScheme ;
     dcterms:description "Controlled values for social alignment."@en ;
+    dcterms:references <https://doi.org/10.1109/SEAI65851.2025.11108775>,
+        <https://doi.org/10.1145/3613904.3642406>,
+        <https://doi.org/10.1145/3643834.3660729>,
+        <https://doi.org/10.1145/3670105.3670140>,
+        <https://doi.org/10.1145/3746252.3761611>,
+        <https://hcistudio.org/publication/lazik2025good/> ;
     skos:definition "Controlled vocabulary describing an LLM persona's social orientation toward other agents, people, or groups."@en ;
     skos:hasTopConcept llmpv:ally,
         llmpv:dependent,
@@ -1335,11 +1565,19 @@ llmpv:SocialAlignmentScheme a skos:ConceptScheme ;
     skos:prefLabel "social alignment scheme"@en .
 
 llmpv:RhetoricalStyleScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001>,
+        <https://search.worldcat.org/title/43607370> ;
     skos:definition "Controlled vocabulary of rhetorical styles and techniques that may characterise argumentation, explanation, persuasion, or multiple rhetorical functions."@en ;
     skos:prefLabel "LLMP rhetorical style vocabulary"@en .
 
 llmpv:AgentTypeScheme a skos:ConceptScheme ;
     dcterms:description "Controlled values for agent type."@en ;
+    dcterms:references <https://doi.org/10.1145/3613904.3642036>,
+        <https://doi.org/10.1145/3613904.3642406>,
+        <https://doi.org/10.1145/3715336.3735789>,
+        <https://doi.org/10.1145/3746252.3761611>,
+        <https://hcistudio.org/publication/lazik2025good/>,
+        <https://ieeexplore.ieee.org/document/11131969> ;
     skos:hasTopConcept llmpv:artificialAgent,
         llmpv:audienceSegmentPersona,
         llmpv:compositePersona,
@@ -1352,6 +1590,16 @@ llmpv:AgentTypeScheme a skos:ConceptScheme ;
     skos:prefLabel "agent type scheme"@en .
 
 llmpv:CommunicativeRoleScheme a skos:ConceptScheme ;
+    dcterms:references <https://arxiv.org/abs/2403.04212>,
+        <https://doi.org/10.1017/CBO9780511814358>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568>,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033648>,
+        <https://doi.org/10.1109/ICCAI66501.2025.00078>,
+        <https://doi.org/10.1145/3613904.3642406>,
+        <https://doi.org/10.1145/3698062.3698096>,
+        <https://doi.org/10.1145/3715336.3735789>,
+        <https://ieeexplore.ieee.org/document/11131969>,
+        <https://ieeexplore.ieee.org/document/11160736> ;
     skos:definition "Controlled vocabulary of roles that a persona or interlocutor may assume within a communicative tenor."@en ;
     skos:hasTopConcept llmpv:ExpertiseRole,
         llmpv:HierarchicalRole,
@@ -1361,6 +1609,11 @@ llmpv:CommunicativeRoleScheme a skos:ConceptScheme ;
     skos:prefLabel "LLMP communicative role vocabulary"@en .
 
 llmpv:DecisionCriterionScheme a skos:ConceptScheme ;
+    dcterms:references <https://doi.org/10.1109/CSCWD64889.2025.11033598>,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775>,
+        <https://doi.org/10.1109/SMC58881.2025.11343347>,
+        <https://doi.org/10.1145/3715336.3735789>,
+        <https://hcistudio.org/publication/lazik2025good/> ;
     skos:definition "Controlled vocabulary for criteria that an LLM persona may use when evaluating options, making choices, or deciding how to act."@en ;
     skos:hasTopConcept llmpv:epistemicDecisionCriterion,
         llmpv:humanCentredDecisionCriterion,

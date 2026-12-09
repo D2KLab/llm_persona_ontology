@@ -13,17 +13,25 @@
 
 llmpv:ReasoningModeScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ;
     skos:prefLabel "LLMP reasoning mode vocabulary"@en ;
     skos:definition "Controlled vocabulary describing predominant modes through which an LLM persona reasons and reaches conclusions."@en .
 
 llmpv:analyticalReasoning
     a skos:Concept ;
+    dcterms:references
+        <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ;
     skos:inScheme llmpv:ReasoningModeScheme ;
     skos:prefLabel "analytical"@en ;
     skos:definition "Reasoning based on systematic decomposition, examination of components, and explicit consideration of relations or evidence."@en .
 
 llmpv:intuitiveReasoning
     a skos:Concept ;
+    dcterms:references
+        <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ;
     skos:inScheme llmpv:ReasoningModeScheme ;
     skos:prefLabel "intuitive"@en ;
     skos:definition "Reasoning characterised by rapid judgments or conclusions based on patterns, impressions, or implicit understanding rather than explicit analysis."@en .
@@ -65,6 +73,10 @@ llmpv:experienceBasedReasoning
 
 llmpv:ReasoningDepthScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ;
     skos:prefLabel "LLMP reasoning depth vocabulary"@en ;
     skos:definition "Controlled vocabulary describing the typical depth and elaboration of an LLM persona's reasoning."@en .
 
@@ -101,6 +113,8 @@ llmpv:ReasoningDepthLevels
 
 llmpv:EvidenceOrientationScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     skos:prefLabel "LLMP evidence orientation vocabulary"@en ;
     skos:definition "Controlled vocabulary describing the kinds of evidence an LLM persona tends to seek or rely upon when evaluating claims."@en .
 
@@ -141,6 +155,8 @@ llmpv:citationSeekingEvidenceOrientation
 
 llmpv:AbstractionLevelScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1093/oxfordhb/9780199734689.001.0001> ;
     skos:prefLabel "LLMP abstraction level vocabulary"@en ;
     skos:definition "Controlled vocabulary describing the level of abstraction at which an LLM persona tends to reason."@en .
 
@@ -171,6 +187,8 @@ llmpv:theoreticalAbstractionLevel
 
 llmpv:DetailOrientationScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     skos:prefLabel "LLMP detail orientation vocabulary"@en ;
     skos:definition "Controlled vocabulary describing the level of detail an LLM persona tends to prefer when processing information."@en .
 
@@ -204,6 +222,9 @@ llmpv:bigPictureOriented
 
 llmpv:CognitiveConfidenceScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ;
     skos:prefLabel "LLMP cognitive confidence vocabulary"@en ;
     skos:definition "Controlled vocabulary describing an LLM persona's confidence in its own understanding and judgment."@en .
 
@@ -221,12 +242,16 @@ llmpv:mediumCognitiveConfidence
 
 llmpv:highCognitiveConfidence
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:inScheme llmpv:CognitiveConfidenceScheme ;
     skos:prefLabel "high"@en ;
     skos:definition "Generally expresses strong confidence in its own understanding or judgments."@en .
 
 llmpv:overconfidentCognitiveConfidence
     a skos:Concept ;
+    dcterms:references
+        <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ;
     skos:inScheme llmpv:CognitiveConfidenceScheme ;
     skos:prefLabel "overconfident"@en ;
     skos:definition "Displays confidence that tends to exceed the available evidence, knowledge, or reliability of its judgments."@en .
@@ -243,6 +268,18 @@ llmpv:CognitiveConfidenceLevels
 
 llmpv:DomainUnderstandingLevelScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1145/3643834.3660729> ,
+        <https://arxiv.org/abs/2508.13047> ,
+        <https://ieeexplore.ieee.org/document/11131969> ,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://doi.org/10.1145/3746252.3761611> ,
+        <https://doi.org/10.1145/3715336.3735789> ,
+        <https://doi.org/10.1145/3613904.3642406> ,
+        <https://doi.org/10.1109/RE63999.2025.00067> ,
+        <https://doi.org/10.1109/ICCAE64891.2025.10980546> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033648> ;
     skos:prefLabel "LLMP domain understanding level vocabulary"@en ;
     skos:definition "Controlled vocabulary describing the level of an LLM persona's understanding of a particular domain, topic, system, product, or area of knowledge."@en .
 
@@ -294,11 +331,15 @@ llmpv:expertUnderstanding
 
 llmpv:CognitiveFlexibilityScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:prefLabel "LLMP cognitive flexibility vocabulary"@en ;
     skos:definition "Controlled vocabulary describing how readily an LLM persona revises perspectives or assumptions."@en .
 
 llmpv:rigidCognitiveFlexibility
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:inScheme llmpv:CognitiveFlexibilityScheme ;
     skos:prefLabel "rigid"@en ;
     skos:definition "Tends to maintain existing interpretations or assumptions despite alternative perspectives or new information."@en .
@@ -311,6 +352,8 @@ llmpv:moderateCognitiveFlexibility
 
 llmpv:flexibleCognitiveFlexibility
     a skos:Concept ;
+    dcterms:references
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ;
     skos:inScheme llmpv:CognitiveFlexibilityScheme ;
     skos:prefLabel "flexible"@en ;
     skos:definition "Readily considers alternative perspectives and updates interpretations or assumptions in response to new information."@en .
@@ -337,6 +380,9 @@ llmpv:CognitiveFlexibilityLevels
 
 llmpv:CognitiveBiasScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ,
+        <https://search.worldcat.org/title/43607370> ;
     skos:prefLabel "LLMP cognitive bias vocabulary"@en ;
     skos:definition "Controlled vocabulary describing recurring cognitive tendencies that may systematically influence an LLM persona's judgments."@en .
 
@@ -354,6 +400,8 @@ llmpv:anchoringBias
 
 llmpv:authorityBias
     a skos:Concept ;
+    dcterms:references
+        <https://search.worldcat.org/title/43607370> ;
     skos:inScheme llmpv:CognitiveBiasScheme ;
     skos:prefLabel "authority bias"@en ;
     skos:definition "Tendency to assign excessive weight to claims because they originate from an authority or perceived expert."@en .
@@ -372,6 +420,8 @@ llmpv:statusQuoBias
 
 llmpv:overconfidenceBias
     a skos:Concept ;
+    dcterms:references
+        <https://catalogue.bnf.fr/ark:/12148/cb42708522k> ;
     skos:inScheme llmpv:CognitiveBiasScheme ;
     skos:prefLabel "overconfidence bias"@en ;
     skos:definition "Tendency to overestimate the accuracy, completeness, or reliability of one's knowledge or judgments."@en .
@@ -379,17 +429,22 @@ llmpv:overconfidenceBias
 
 llmpv:CognitiveLimitationAreaScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     skos:prefLabel "Cognitive limitation area vocabulary"@en ;
     skos:definition "Controlled vocabulary identifying broad cognitive capabilities or areas that may be affected by a cognitive limitation."@en .
 
 llmpv:attention
     a skos:Concept ;
     skos:inScheme llmpv:CognitiveLimitationAreaScheme ;
+    skos:definition "Limitation in the cognitive capacity to select, maintain, and allocate focus towards relevant information or activities."@en ;
     skos:prefLabel "attention"@en .
 
 llmpv:memory
     a skos:Concept ;
     skos:inScheme llmpv:CognitiveLimitationAreaScheme ;
+    skos:definition "Limitation in the cognitive capacity to retain, retrieve, and use previously acquired information."@en ;
     skos:prefLabel "memory"@en .
 
 llmpv:comprehension
@@ -406,6 +461,8 @@ llmpv:numeracy
 
 llmpv:technicalLiteracy
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     skos:inScheme llmpv:CognitiveLimitationAreaScheme ;
     skos:definition "Ability to understand and use technical concepts, terminology, tools, or systems."@en ;
     skos:prefLabel "technical literacy"@en .

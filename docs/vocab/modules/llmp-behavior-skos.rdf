@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 >
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/socialImpactCriterion">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/feasibilityCriterion">
     <skos:inScheme>
       <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme">
+        <dcterms:references rdf:resource="https://hcistudio.org/publication/lazik2025good/"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033598"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3715336.3735789"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SMC58881.2025.11343347"/>
         <skos:prefLabel xml:lang="en">LLMP decision criterion vocabulary</skos:prefLabel>
         <skos:definition xml:lang="en">Controlled vocabulary for criteria that an LLM persona may use when evaluating options, making choices, or deciding how to act.</skos:definition>
         <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/epistemicDecisionCriterion"/>
@@ -15,77 +21,225 @@
         <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/valueImpactDecisionCriterion"/>
       </skos:ConceptScheme>
     </skos:inScheme>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/ValueImpactDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">social impact</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on the likely consequences of an option for groups, communities, institutions, or social relations.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/feasibilityCriterion">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/PracticalDecisionCriterion"/>
+    <skos:broader>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/practicalDecisionCriterion">
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+        <skos:prefLabel xml:lang="en">practical decision criterion</skos:prefLabel>
+        <skos:definition xml:lang="en">A decision criterion related to feasibility, efficiency, cost, speed, or available resources.</skos:definition>
+      </skos:Concept>
+    </skos:broader>
     <skos:prefLabel xml:lang="en">feasibility</skos:prefLabel>
     <skos:definition xml:lang="en">A decision criterion based on whether an option can realistically be implemented given available constraints, resources, and capabilities.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/userBenefitCriterion">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/HumanCentredDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">user benefit</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on the expected usefulness, value, or positive outcome for the user.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/noveltyCriterion">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/ValueImpactDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">novelty</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on originality, creativity, innovation, or preference for new approaches.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/trustCriterion">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/ValueImpactDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">trust</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on whether an option increases, preserves, or risks trust between the persona, the user, and relevant information sources.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/ethicalCriterion">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/ValueImpactDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">ethical acceptability</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on fairness, responsibility, respect, non-manipulation, and avoidance of ethically problematic outcomes.</skos:definition>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/openness">
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033568"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD61410.2024.10580436"/>
+    <dcterms:references rdf:resource="https://iris.cnr.it/handle/20.500.14243/559817"/>
+    <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033598"/>
+    <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/11160736"/>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/BigFiveTraitScheme">
+        <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033568"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD61410.2024.10580436"/>
+        <dcterms:references rdf:resource="https://iris.cnr.it/handle/20.500.14243/559817"/>
+        <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033598"/>
+        <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/11160736"/>
+        <skos:prefLabel xml:lang="en">Big Five trait vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary for the five personality dimensions used in Big Five trait assessments of LLM personas.</skos:definition>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">openness</skos:prefLabel>
+    <skos:definition xml:lang="en">Tendency toward curiosity, imagination, novelty, creativity, and openness to new ideas or experiences.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/evidenceCriterion">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/EpistemicDecisionCriterion"/>
+    <skos:broader>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/epistemicDecisionCriterion">
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+        <skos:prefLabel xml:lang="en">epistemic decision criterion</skos:prefLabel>
+        <skos:definition xml:lang="en">A decision criterion related to knowledge quality, correctness, evidence, uncertainty, or reliability.</skos:definition>
+      </skos:Concept>
+    </skos:broader>
     <skos:prefLabel xml:lang="en">evidence</skos:prefLabel>
     <skos:definition xml:lang="en">A decision criterion based on the availability, quality, strength, or relevance of supporting evidence.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/userPreferenceCriterion">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/HumanCentredDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">user preference</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on the user's expressed preferences, goals, expectations, or constraints.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/taskGoal">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/avoidanceGoal">
     <skos:inScheme>
       <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/GoalTypeScheme">
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3643834.3660729"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1016/j.ijhcs.2025.103445"/>
+        <dcterms:references rdf:resource="https://hcistudio.org/publication/lazik2025good/"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3746252.3761611"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3715336.3735789"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3613904.3642406"/>
         <skos:prefLabel xml:lang="en">LLMP goal type vocabulary</skos:prefLabel>
         <skos:definition xml:lang="en">Controlled vocabulary for classifying the function of goals associated with LLM personas.</skos:definition>
       </skos:ConceptScheme>
     </skos:inScheme>
-    <skos:prefLabel xml:lang="en">task</skos:prefLabel>
-    <skos:definition xml:lang="en">A goal related to completing a task, solving a problem, producing an output, or achieving an operational result.</skos:definition>
+    <skos:prefLabel xml:lang="en">avoidance</skos:prefLabel>
+    <skos:definition xml:lang="en">A goal describing an outcome, behaviour, situation, risk, or state that the persona seeks to avoid.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/sustainabilityCriterion">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/userBenefitCriterion">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/ValueImpactDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">sustainability</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on environmental, social, or long-term resource sustainability.</skos:definition>
+    <skos:broader>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/humanCentredDecisionCriterion">
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+        <skos:prefLabel xml:lang="en">human-centred decision criterion</skos:prefLabel>
+        <skos:definition xml:lang="en">A decision criterion related to user needs, preferences, accessibility, usability, or user benefit.</skos:definition>
+      </skos:Concept>
+    </skos:broader>
+    <skos:prefLabel xml:lang="en">user benefit</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on the expected usefulness, value, or positive outcome for the user.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/functionalNeed">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/neuroticism">
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033568"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD61410.2024.10580436"/>
+    <dcterms:references rdf:resource="https://iris.cnr.it/handle/20.500.14243/559817"/>
+    <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033598"/>
+    <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/11160736"/>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/BigFiveTraitScheme"/>
+    <skos:prefLabel xml:lang="en">neuroticism</skos:prefLabel>
+    <skos:definition xml:lang="en">Tendency toward emotional sensitivity, anxiety, worry, mood instability, or stress reactivity.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/agreeableness">
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033568"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD61410.2024.10580436"/>
+    <dcterms:references rdf:resource="https://iris.cnr.it/handle/20.500.14243/559817"/>
+    <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033598"/>
+    <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/11160736"/>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/BigFiveTraitScheme"/>
+    <skos:prefLabel xml:lang="en">agreeableness</skos:prefLabel>
+    <skos:definition xml:lang="en">Tendency toward cooperation, empathy, trust, politeness, helpfulness, and concern for others.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/activationNeed">
     <skos:inScheme>
       <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/NeedTypeScheme">
+        <dcterms:references rdf:resource="https://doi.org/10.1016/j.ijhcs.2025.103445"/>
+        <dcterms:references rdf:resource="https://hcistudio.org/publication/lazik2025good/"/>
+        <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/11131969"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+        <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/10447417"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/RE63999.2025.00067"/>
         <skos:prefLabel xml:lang="en">LLMP need type vocabulary</skos:prefLabel>
         <skos:definition xml:lang="en">Controlled vocabulary for classifying the function of needs associated with LLM personas.</skos:definition>
       </skos:ConceptScheme>
     </skos:inScheme>
-    <skos:prefLabel xml:lang="en">functional</skos:prefLabel>
-    <skos:definition xml:lang="en">A practical need required to complete a task, use a system, access a service, or act successfully.</skos:definition>
+    <skos:prefLabel xml:lang="en">activation</skos:prefLabel>
+    <skos:definition xml:lang="en">A condition or support factor that activates, enables, motivates, or makes possible the persona's behaviour.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/conscientiousness">
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033568"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD61410.2024.10580436"/>
+    <dcterms:references rdf:resource="https://iris.cnr.it/handle/20.500.14243/559817"/>
+    <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033598"/>
+    <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/11160736"/>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/BigFiveTraitScheme"/>
+    <skos:prefLabel xml:lang="en">conscientiousness</skos:prefLabel>
+    <skos:definition xml:lang="en">Tendency toward organisation, reliability, planning, care, self-discipline, and goal-directed behaviour.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/taskGoal">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GoalTypeScheme"/>
+    <skos:prefLabel xml:lang="en">task</skos:prefLabel>
+    <skos:definition xml:lang="en">A goal related to completing a task, solving a problem, producing an output, or achieving an operational result.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/accessibilityCriterion">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/humanCentredDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">accessibility</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on whether an option is usable, understandable, or reachable for users with different abilities, constraints, or contexts.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/efficiencyCriterion">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/practicalDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">efficiency</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on achieving a desired outcome with minimal waste of time, effort, cost, or resources.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/usabilityCriterion">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/humanCentredDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">usability</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on ease of use, clarity, simplicity, learnability, and interaction quality.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/secondaryGoal">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GoalTypeScheme"/>
+    <skos:prefLabel xml:lang="en">secondary</skos:prefLabel>
+    <skos:definition xml:lang="en">A supporting goal that is relevant to the persona but less central than a primary goal.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/certaintyCriterion">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/epistemicDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">certainty</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on the degree of confidence, uncertainty, or ambiguity associated with an option.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/learningGoal">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GoalTypeScheme"/>
+    <skos:prefLabel xml:lang="en">learning</skos:prefLabel>
+    <skos:definition xml:lang="en">A goal related to acquiring, improving, explaining, transferring, or supporting knowledge, skill, or understanding.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/socialImpactCriterion">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+    <skos:broader>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/valueImpactDecisionCriterion">
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+        <skos:prefLabel xml:lang="en">value and impact decision criterion</skos:prefLabel>
+        <skos:definition xml:lang="en">A decision criterion related to trust, ethics, social impact, sustainability, novelty, or long-term value.</skos:definition>
+      </skos:Concept>
+    </skos:broader>
+    <skos:prefLabel xml:lang="en">social impact</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on the likely consequences of an option for groups, communities, institutions, or social relations.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/extraversion">
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033568"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD61410.2024.10580436"/>
+    <dcterms:references rdf:resource="https://iris.cnr.it/handle/20.500.14243/559817"/>
+    <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033598"/>
+    <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/11160736"/>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/BigFiveTraitScheme"/>
+    <skos:prefLabel xml:lang="en">extraversion</skos:prefLabel>
+    <skos:definition xml:lang="en">Tendency toward sociability, assertiveness, energy, expressiveness, and engagement with others.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/accessibilityNeed">
+    <dcterms:references rdf:resource="https://hcistudio.org/publication/lazik2025good/"/>
+    <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/11131969"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/NeedTypeScheme"/>
+    <skos:prefLabel xml:lang="en">accessibility</skos:prefLabel>
+    <skos:definition xml:lang="en">A need related to access, usability, ability, limitation, inclusive interaction, or adaptation of content and interface.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/speedCriterion">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/practicalDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">speed</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on time, rapidity of execution, or urgency.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/complianceCriterion">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+    <skos:broader>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/riskSafetyDecisionCriterion">
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+        <skos:prefLabel xml:lang="en">risk and safety decision criterion</skos:prefLabel>
+        <skos:definition xml:lang="en">A decision criterion related to harm avoidance, risk management, safety, privacy, or compliance.</skos:definition>
+      </skos:Concept>
+    </skos:broader>
+    <skos:prefLabel xml:lang="en">compliance</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on respecting applicable rules, policies, laws, standards, or institutional constraints.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/productGoal">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GoalTypeScheme"/>
+    <skos:prefLabel xml:lang="en">product</skos:prefLabel>
+    <skos:definition xml:lang="en">A goal related to using, evaluating, buying, adopting, configuring, improving, or recommending a product or service.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/socialGoal">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GoalTypeScheme"/>
+    <skos:prefLabel xml:lang="en">social</skos:prefLabel>
+    <skos:definition xml:lang="en">A goal related to social relation, impression, belonging, cooperation, support, recognition, or interaction with others.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/socialNeed">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/NeedTypeScheme"/>
@@ -94,165 +248,90 @@
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/costCriterion">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/PracticalDecisionCriterion"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/practicalDecisionCriterion"/>
     <skos:prefLabel xml:lang="en">cost</skos:prefLabel>
     <skos:definition xml:lang="en">A decision criterion based on monetary cost, effort, resource use, or opportunity cost.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/privacyCriterion">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/RiskSafetyDecisionCriterion"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/riskSafetyDecisionCriterion"/>
     <skos:prefLabel xml:lang="en">privacy</skos:prefLabel>
     <skos:definition xml:lang="en">A decision criterion based on protecting personal data, sensitive information, confidentiality, or user control over disclosure.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/agreeableness">
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/BigFiveTraitScheme">
-        <skos:prefLabel xml:lang="en">Big Five trait vocabulary</skos:prefLabel>
-        <skos:definition xml:lang="en">Controlled vocabulary for the five personality dimensions used in Big Five trait assessments of LLM personas.</skos:definition>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:prefLabel xml:lang="en">agreeableness</skos:prefLabel>
-    <skos:definition xml:lang="en">Tendency toward cooperation, empathy, trust, politeness, helpfulness, and concern for others.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/usabilityCriterion">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/noveltyCriterion">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/HumanCentredDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">usability</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on ease of use, clarity, simplicity, learnability, and interaction quality.</skos:definition>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/valueImpactDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">novelty</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on originality, creativity, innovation, or preference for new approaches.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/learningGoal">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GoalTypeScheme"/>
-    <skos:prefLabel xml:lang="en">learning</skos:prefLabel>
-    <skos:definition xml:lang="en">A goal related to acquiring, improving, explaining, transferring, or supporting knowledge, skill, or understanding.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/emotionalNeed">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/NeedTypeScheme"/>
-    <skos:prefLabel xml:lang="en">emotional</skos:prefLabel>
-    <skos:definition xml:lang="en">A need related to feelings, reassurance, confidence, safety, comfort, trust, or emotional support.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/certaintyCriterion">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/trustCriterion">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/EpistemicDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">certainty</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on the degree of confidence, uncertainty, or ambiguity associated with an option.</skos:definition>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/valueImpactDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">trust</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on whether an option increases, preserves, or risks trust between the persona, the user, and relevant information sources.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/avoidanceGoal">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GoalTypeScheme"/>
-    <skos:prefLabel xml:lang="en">avoidance</skos:prefLabel>
-    <skos:definition xml:lang="en">A goal describing an outcome, behaviour, situation, risk, or state that the persona seeks to avoid.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/neuroticism">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/BigFiveTraitScheme"/>
-    <skos:prefLabel xml:lang="en">neuroticism</skos:prefLabel>
-    <skos:definition xml:lang="en">Tendency toward emotional sensitivity, anxiety, worry, mood instability, or stress reactivity.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/riskCriterion">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/userPreferenceCriterion">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/RiskSafetyDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">risk</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on identifying, comparing, reducing, or accepting possible negative consequences.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/activationNeed">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/NeedTypeScheme"/>
-    <skos:prefLabel xml:lang="en">activation</skos:prefLabel>
-    <skos:definition xml:lang="en">A condition or support factor that activates, enables, motivates, or makes possible the persona's behaviour.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/productGoal">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GoalTypeScheme"/>
-    <skos:prefLabel xml:lang="en">product</skos:prefLabel>
-    <skos:definition xml:lang="en">A goal related to using, evaluating, buying, adopting, configuring, improving, or recommending a product or service.</skos:definition>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/humanCentredDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">user preference</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on the user's expressed preferences, goals, expectations, or constraints.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/informationNeed">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/NeedTypeScheme"/>
     <skos:prefLabel xml:lang="en">information</skos:prefLabel>
     <skos:definition xml:lang="en">A need for explanation, facts, evidence, guidance, comparison, clarification, examples, or supporting information.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/efficiencyCriterion">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/sustainabilityCriterion">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/PracticalDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">efficiency</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on achieving a desired outcome with minimal waste of time, effort, cost, or resources.</skos:definition>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/valueImpactDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">sustainability</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on environmental, social, or long-term resource sustainability.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/secondaryGoal">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GoalTypeScheme"/>
-    <skos:prefLabel xml:lang="en">secondary</skos:prefLabel>
-    <skos:definition xml:lang="en">A supporting goal that is relevant to the persona but less central than a primary goal.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/conscientiousness">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/BigFiveTraitScheme"/>
-    <skos:prefLabel xml:lang="en">conscientiousness</skos:prefLabel>
-    <skos:definition xml:lang="en">Tendency toward organisation, reliability, planning, care, self-discipline, and goal-directed behaviour.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/speedCriterion">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/safetyCriterion">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/PracticalDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">speed</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on time, rapidity of execution, or urgency.</skos:definition>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/riskSafetyDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">safety</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on avoiding harm, danger, unsafe recommendations, or risky outcomes.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/riskCriterion">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/riskSafetyDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">risk</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on identifying, comparing, reducing, or accepting possible negative consequences.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/functionalNeed">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/NeedTypeScheme"/>
+    <skos:prefLabel xml:lang="en">functional</skos:prefLabel>
+    <skos:definition xml:lang="en">A practical need required to complete a task, use a system, access a service, or act successfully.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/emotionalNeed">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/NeedTypeScheme"/>
+    <skos:prefLabel xml:lang="en">emotional</skos:prefLabel>
+    <skos:definition xml:lang="en">A need related to feelings, reassurance, confidence, safety, comfort, trust, or emotional support.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/ethicalCriterion">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/valueImpactDecisionCriterion"/>
+    <skos:prefLabel xml:lang="en">ethical acceptability</skos:prefLabel>
+    <skos:definition xml:lang="en">A decision criterion based on fairness, responsibility, respect, non-manipulation, and avoidance of ethically problematic outcomes.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/accuracyCriterion">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/EpistemicDecisionCriterion"/>
+    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/epistemicDecisionCriterion"/>
     <skos:prefLabel xml:lang="en">accuracy</skos:prefLabel>
     <skos:definition xml:lang="en">A decision criterion based on correctness, factual reliability, and minimisation of error.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/openness">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/BigFiveTraitScheme"/>
-    <skos:prefLabel xml:lang="en">openness</skos:prefLabel>
-    <skos:definition xml:lang="en">Tendency toward curiosity, imagination, novelty, creativity, and openness to new ideas or experiences.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/primaryGoal">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GoalTypeScheme"/>
     <skos:prefLabel xml:lang="en">primary</skos:prefLabel>
     <skos:definition xml:lang="en">A central goal that strongly drives the persona's behaviour or decision-making.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/socialGoal">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GoalTypeScheme"/>
-    <skos:prefLabel xml:lang="en">social</skos:prefLabel>
-    <skos:definition xml:lang="en">A goal related to social relation, impression, belonging, cooperation, support, recognition, or interaction with others.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/safetyCriterion">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/RiskSafetyDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">safety</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on avoiding harm, danger, unsafe recommendations, or risky outcomes.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/accessibilityCriterion">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/HumanCentredDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">accessibility</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on whether an option is usable, understandable, or reachable for users with different abilities, constraints, or contexts.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/extraversion">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/BigFiveTraitScheme"/>
-    <skos:prefLabel xml:lang="en">extraversion</skos:prefLabel>
-    <skos:definition xml:lang="en">Tendency toward sociability, assertiveness, energy, expressiveness, and engagement with others.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/accessibilityNeed">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/NeedTypeScheme"/>
-    <skos:prefLabel xml:lang="en">accessibility</skos:prefLabel>
-    <skos:definition xml:lang="en">A need related to access, usability, ability, limitation, inclusive interaction, or adaptation of content and interface.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/complianceCriterion">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/RiskSafetyDecisionCriterion"/>
-    <skos:prefLabel xml:lang="en">compliance</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion based on respecting applicable rules, policies, laws, standards, or institutional constraints.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/collaborationPreferenceConsultative">
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/CollaborationPreferenceScheme">
-        <skos:prefLabel xml:lang="en">collaboration preference scheme</skos:prefLabel>
-        <skos:definition xml:lang="en">Controlled vocabulary describing how an LLM persona prefers to involve others in decision-making.</skos:definition>
-        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/collaborationPreferenceIndependent"/>
-        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/collaborationPreferenceConsultative"/>
-        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/collaborationPreferenceGroupDecision"/>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/CollaborationPreferenceScheme"/>
-    <skos:prefLabel xml:lang="en">consultative</skos:prefLabel>
-    <skos:definition xml:lang="en">Prefers to seek input from others while retaining responsibility for the final decision.</skos:definition>
-  </skos:Concept>
   <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/RiskAttitudeScheme">
+    <dcterms:references rdf:resource="https://hcistudio.org/publication/lazik2025good/"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033598"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1145/3715336.3735789"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/SMC58881.2025.11343347"/>
     <skos:prefLabel xml:lang="en">risk attitude scheme</skos:prefLabel>
     <skos:definition xml:lang="en">Controlled vocabulary describing an LLM persona's general disposition toward uncertainty and potential gains or losses in decision-making.</skos:definition>
     <skos:hasTopConcept>
@@ -277,28 +356,33 @@
       </skos:Concept>
     </skos:hasTopConcept>
   </skos:ConceptScheme>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/epistemicDecisionCriterion">
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:prefLabel xml:lang="en">epistemic decision criterion</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion related to knowledge quality, correctness, evidence, uncertainty, or reliability.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/avoids">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/collaborationPreferenceConsultative">
     <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme">
-        <skos:prefLabel xml:lang="en">preference polarity scheme</skos:prefLabel>
-        <skos:definition xml:lang="en">Controlled vocabulary describing the direction of a persona's preference toward a target.</skos:definition>
-        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/likes"/>
-        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/dislikes"/>
-        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/prefers"/>
-        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/avoids"/>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/CollaborationPreferenceScheme">
+        <dcterms:references rdf:resource="https://hcistudio.org/publication/lazik2025good/"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033598"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3715336.3735789"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SMC58881.2025.11343347"/>
+        <skos:prefLabel xml:lang="en">collaboration preference scheme</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary describing how an LLM persona prefers to involve others in decision-making.</skos:definition>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/collaborationPreferenceIndependent"/>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/collaborationPreferenceConsultative"/>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/collaborationPreferenceGroupDecision"/>
       </skos:ConceptScheme>
     </skos:inScheme>
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
-    <skos:prefLabel xml:lang="en">avoids</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/CollaborationPreferenceScheme"/>
+    <skos:prefLabel xml:lang="en">consultative</skos:prefLabel>
+    <skos:definition xml:lang="en">Prefers to seek input from others while retaining responsibility for the final decision.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/decisionSpeedImpulsive">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/decisionSpeedQuick">
     <skos:inScheme>
       <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/DecisionSpeedScheme">
+        <dcterms:references rdf:resource="https://hcistudio.org/publication/lazik2025good/"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033598"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3715336.3735789"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SMC58881.2025.11343347"/>
         <skos:prefLabel xml:lang="en">decision speed scheme</skos:prefLabel>
         <skos:definition xml:lang="en">Controlled vocabulary describing the typical speed with which an LLM persona reaches decisions.</skos:definition>
         <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/decisionSpeedSlow"/>
@@ -308,27 +392,50 @@
       </skos:ConceptScheme>
     </skos:inScheme>
     <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionSpeedScheme"/>
-    <skos:prefLabel xml:lang="en">impulsive</skos:prefLabel>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/collaborationPreferenceIndependent">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CollaborationPreferenceScheme"/>
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/CollaborationPreferenceScheme"/>
-    <skos:prefLabel xml:lang="en">independent</skos:prefLabel>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/decisionSpeedQuick">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionSpeedScheme"/>
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionSpeedScheme"/>
     <skos:prefLabel xml:lang="en">quick</skos:prefLabel>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/practicalDecisionCriterion">
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:prefLabel xml:lang="en">practical decision criterion</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion related to feasibility, efficiency, cost, speed, or available resources.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/riskSafetyDecisionCriterion">
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:prefLabel xml:lang="en">risk and safety decision criterion</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion related to harm avoidance, risk management, safety, privacy, or compliance.</skos:definition>
+  <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme">
+    <dcterms:references rdf:resource="https://arxiv.org/abs/2403.04212"/>
+    <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/10447417"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1145/3746252.3761611"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1145/3613904.3642406"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/SMC58881.2025.11343347"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/AINIT59027.2023.10212566"/>
+    <skos:prefLabel xml:lang="en">preference polarity scheme</skos:prefLabel>
+    <skos:definition xml:lang="en">Controlled vocabulary describing the direction of a persona's preference toward a target.</skos:definition>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/likes">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
+        <skos:prefLabel xml:lang="en">likes</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/dislikes">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
+        <skos:prefLabel xml:lang="en">dislikes</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/prefers">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
+        <skos:prefLabel xml:lang="en">prefers</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/avoids">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
+        <skos:prefLabel xml:lang="en">avoids</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+  </skos:ConceptScheme>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/decisionSpeedModerate">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionSpeedScheme"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionSpeedScheme"/>
+    <skos:prefLabel xml:lang="en">moderate</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/collaborationPreferenceGroupDecision">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CollaborationPreferenceScheme"/>
@@ -336,39 +443,19 @@
     <skos:definition xml:lang="en">Prefers decisions to be reached collectively with other participants.</skos:definition>
     <skos:prefLabel xml:lang="en">group decision</skos:prefLabel>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/dislikes">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
-    <skos:prefLabel xml:lang="en">dislikes</skos:prefLabel>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/prefers">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
-    <skos:prefLabel xml:lang="en">prefers</skos:prefLabel>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/valueImpactDecisionCriterion">
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:prefLabel xml:lang="en">value and impact decision criterion</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion related to trust, ethics, social impact, sustainability, novelty, or long-term value.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/decisionSpeedModerate">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/decisionSpeedImpulsive">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionSpeedScheme"/>
     <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionSpeedScheme"/>
-    <skos:prefLabel xml:lang="en">moderate</skos:prefLabel>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/likes">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/PreferencePolarityScheme"/>
-    <skos:prefLabel xml:lang="en">likes</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">impulsive</skos:prefLabel>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/decisionSpeedSlow">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DecisionSpeedScheme"/>
     <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionSpeedScheme"/>
     <skos:prefLabel xml:lang="en">slow</skos:prefLabel>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/humanCentredDecisionCriterion">
-    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/DecisionCriterionScheme"/>
-    <skos:prefLabel xml:lang="en">human-centred decision criterion</skos:prefLabel>
-    <skos:definition xml:lang="en">A decision criterion related to user needs, preferences, accessibility, usability, or user benefit.</skos:definition>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/collaborationPreferenceIndependent">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CollaborationPreferenceScheme"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/CollaborationPreferenceScheme"/>
+    <skos:prefLabel xml:lang="en">independent</skos:prefLabel>
   </skos:Concept>
 </rdf:RDF>

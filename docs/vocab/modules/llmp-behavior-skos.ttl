@@ -7,41 +7,91 @@
 
 llmpv:BigFiveTraitScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436> ,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+        <https://ieeexplore.ieee.org/document/11160736> ;
     skos:prefLabel "Big Five trait vocabulary"@en ;
     skos:definition "Controlled vocabulary for the five personality dimensions used in Big Five trait assessments of LLM personas."@en .
 
 llmpv:openness
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436> ,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+        <https://ieeexplore.ieee.org/document/11160736> ;
     skos:inScheme llmpv:BigFiveTraitScheme ;
     skos:prefLabel "openness"@en ;
     skos:definition "Tendency toward curiosity, imagination, novelty, creativity, and openness to new ideas or experiences."@en .
 
 llmpv:conscientiousness
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436> ,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+        <https://ieeexplore.ieee.org/document/11160736> ;
     skos:inScheme llmpv:BigFiveTraitScheme ;
     skos:prefLabel "conscientiousness"@en ;
     skos:definition "Tendency toward organisation, reliability, planning, care, self-discipline, and goal-directed behaviour."@en .
 
 llmpv:extraversion
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436> ,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+        <https://ieeexplore.ieee.org/document/11160736> ;
     skos:inScheme llmpv:BigFiveTraitScheme ;
     skos:prefLabel "extraversion"@en ;
     skos:definition "Tendency toward sociability, assertiveness, energy, expressiveness, and engagement with others."@en .
 
 llmpv:agreeableness
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436> ,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+        <https://ieeexplore.ieee.org/document/11160736> ;
     skos:inScheme llmpv:BigFiveTraitScheme ;
     skos:prefLabel "agreeableness"@en ;
     skos:definition "Tendency toward cooperation, empathy, trust, politeness, helpfulness, and concern for others."@en .
 
 llmpv:neuroticism
     a skos:Concept ;
+    dcterms:references
+        <https://doi.org/10.1109/CSCWD64889.2025.11033568> ,
+        <https://doi.org/10.1109/CSCWD61410.2024.10580436> ,
+        <https://iris.cnr.it/handle/20.500.14243/559817> ,
+        <https://cgl.ethz.ch/publications/papers/paperKov24a.php> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+        <https://ieeexplore.ieee.org/document/11160736> ;
     skos:inScheme llmpv:BigFiveTraitScheme ;
     skos:prefLabel "neuroticism"@en ;
     skos:definition "Tendency toward emotional sensitivity, anxiety, worry, mood instability, or stress reactivity."@en .
 
 llmpv:GoalTypeScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1145/3643834.3660729> ,
+        <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+        <https://doi.org/10.1145/3746252.3761611> ,
+        <https://doi.org/10.1145/3715336.3735789> ,
+        <https://doi.org/10.1145/3613904.3642406> ;
     skos:prefLabel "LLMP goal type vocabulary"@en ;
     skos:definition "Controlled vocabulary for classifying the function of goals associated with LLM personas."@en .
 
@@ -89,6 +139,13 @@ llmpv:avoidanceGoal
 
 llmpv:NeedTypeScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://doi.org/10.1016/j.ijhcs.2025.103445> ,
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://ieeexplore.ieee.org/document/11131969> ,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+        <https://ieeexplore.ieee.org/document/10447417> ,
+        <https://doi.org/10.1109/RE63999.2025.00067> ;
     skos:prefLabel "LLMP need type vocabulary"@en ;
     skos:definition "Controlled vocabulary for classifying the function of needs associated with LLM personas."@en .
 
@@ -118,6 +175,10 @@ llmpv:informationNeed
 
 llmpv:accessibilityNeed
     a skos:Concept ;
+    dcterms:references
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://ieeexplore.ieee.org/document/11131969> ,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ;
     skos:inScheme llmpv:NeedTypeScheme ;
     skos:prefLabel "accessibility"@en ;
     skos:definition "A need related to access, usability, ability, limitation, inclusive interaction, or adaptation of content and interface."@en .
@@ -129,6 +190,13 @@ llmpv:activationNeed
     skos:definition "A condition or support factor that activates, enables, motivates, or makes possible the persona's behaviour."@en .
 
 llmpv:PreferencePolarityScheme a skos:ConceptScheme ;
+    dcterms:references
+        <https://arxiv.org/abs/2403.04212> ,
+        <https://ieeexplore.ieee.org/document/10447417> ,
+        <https://doi.org/10.1145/3746252.3761611> ,
+        <https://doi.org/10.1145/3613904.3642406> ,
+        <https://doi.org/10.1109/SMC58881.2025.11343347> ,
+        <https://doi.org/10.1109/AINIT59027.2023.10212566> ;
     skos:prefLabel "preference polarity scheme"@en ;
     skos:definition "Controlled vocabulary describing the direction of a persona's preference toward a target."@en ;
     skos:hasTopConcept llmpv:likes, llmpv:dislikes, llmpv:prefers, llmpv:avoids .
@@ -154,6 +222,12 @@ llmpv:avoids a skos:Concept ;
     skos:prefLabel "avoids"@en .
 
 llmpv:RiskAttitudeScheme a skos:ConceptScheme ;
+    dcterms:references
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+        <https://doi.org/10.1145/3715336.3735789> ,
+        <https://doi.org/10.1109/SMC58881.2025.11343347> ;
     skos:prefLabel "risk attitude scheme"@en ;
     skos:definition "Controlled vocabulary describing an LLM persona's general disposition toward uncertainty and potential gains or losses in decision-making."@en ;
     skos:hasTopConcept llmpv:riskAverse, llmpv:riskNeutral, llmpv:riskSeeking .
@@ -174,6 +248,12 @@ llmpv:riskSeeking a skos:Concept ;
     skos:prefLabel "risk seeking"@en .
 
 llmpv:DecisionSpeedScheme a skos:ConceptScheme ;
+    dcterms:references
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+        <https://doi.org/10.1145/3715336.3735789> ,
+        <https://doi.org/10.1109/SMC58881.2025.11343347> ;
     skos:prefLabel "decision speed scheme"@en ;
     skos:definition "Controlled vocabulary describing the typical speed with which an LLM persona reaches decisions."@en ;
     skos:hasTopConcept llmpv:decisionSpeedSlow, llmpv:decisionSpeedModerate, llmpv:decisionSpeedQuick, llmpv:decisionSpeedImpulsive .
@@ -199,6 +279,12 @@ llmpv:decisionSpeedImpulsive a skos:Concept ;
     skos:prefLabel "impulsive"@en .
 
 llmpv:CollaborationPreferenceScheme a skos:ConceptScheme ;
+    dcterms:references
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+        <https://doi.org/10.1145/3715336.3735789> ,
+        <https://doi.org/10.1109/SMC58881.2025.11343347> ;
     skos:prefLabel "collaboration preference scheme"@en ;
     skos:definition "Controlled vocabulary describing how an LLM persona prefers to involve others in decision-making."@en ;
     skos:hasTopConcept llmpv:collaborationPreferenceIndependent, llmpv:collaborationPreferenceConsultative, llmpv:collaborationPreferenceGroupDecision .
@@ -222,6 +308,12 @@ llmpv:collaborationPreferenceGroupDecision a skos:Concept ;
 
 llmpv:DecisionCriterionScheme
     a skos:ConceptScheme ;
+    dcterms:references
+        <https://hcistudio.org/publication/lazik2025good/> ,
+        <https://doi.org/10.1109/SEAI65851.2025.11108775> ,
+        <https://doi.org/10.1109/CSCWD64889.2025.11033598> ,
+        <https://doi.org/10.1145/3715336.3735789> ,
+        <https://doi.org/10.1109/SMC58881.2025.11343347> ;
     skos:prefLabel "LLMP decision criterion vocabulary"@en ;
     skos:definition "Controlled vocabulary for criteria that an LLM persona may use when evaluating options, making choices, or deciding how to act."@en ;
     skos:hasTopConcept
@@ -231,7 +323,7 @@ llmpv:DecisionCriterionScheme
         llmpv:humanCentredDecisionCriterion ,
         llmpv:valueImpactDecisionCriterion .
 
-    llmpv:epistemicDecisionCriterion
+llmpv:epistemicDecisionCriterion
     a skos:Concept ;
     skos:topConceptOf llmpv:DecisionCriterionScheme ;
     skos:prefLabel "epistemic decision criterion"@en ;
@@ -264,139 +356,139 @@ llmpv:valueImpactDecisionCriterion
 llmpv:accuracyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:EpistemicDecisionCriterion ;
+    skos:broader llmpv:epistemicDecisionCriterion ;
     skos:prefLabel "accuracy"@en ;
     skos:definition "A decision criterion based on correctness, factual reliability, and minimisation of error."@en .
 
 llmpv:evidenceCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:EpistemicDecisionCriterion ;
+    skos:broader llmpv:epistemicDecisionCriterion ;
     skos:prefLabel "evidence"@en ;
     skos:definition "A decision criterion based on the availability, quality, strength, or relevance of supporting evidence."@en .
 
 llmpv:certaintyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:EpistemicDecisionCriterion ;
+    skos:broader llmpv:epistemicDecisionCriterion ;
     skos:prefLabel "certainty"@en ;
     skos:definition "A decision criterion based on the degree of confidence, uncertainty, or ambiguity associated with an option."@en .
 
 llmpv:costCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:prefLabel "cost"@en ;
     skos:definition "A decision criterion based on monetary cost, effort, resource use, or opportunity cost."@en .
 
 llmpv:speedCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:prefLabel "speed"@en ;
     skos:definition "A decision criterion based on time, rapidity of execution, or urgency."@en .
 
 llmpv:feasibilityCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:prefLabel "feasibility"@en ;
     skos:definition "A decision criterion based on whether an option can realistically be implemented given available constraints, resources, and capabilities."@en .
 
 llmpv:efficiencyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:PracticalDecisionCriterion ;
+    skos:broader llmpv:practicalDecisionCriterion ;
     skos:prefLabel "efficiency"@en ;
     skos:definition "A decision criterion based on achieving a desired outcome with minimal waste of time, effort, cost, or resources."@en .
 
 llmpv:safetyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:prefLabel "safety"@en ;
     skos:definition "A decision criterion based on avoiding harm, danger, unsafe recommendations, or risky outcomes."@en .
 
 llmpv:riskCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:prefLabel "risk"@en ;
     skos:definition "A decision criterion based on identifying, comparing, reducing, or accepting possible negative consequences."@en .
 
 llmpv:privacyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:prefLabel "privacy"@en ;
     skos:definition "A decision criterion based on protecting personal data, sensitive information, confidentiality, or user control over disclosure."@en .
 
 llmpv:complianceCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:RiskSafetyDecisionCriterion ;
+    skos:broader llmpv:riskSafetyDecisionCriterion ;
     skos:prefLabel "compliance"@en ;
     skos:definition "A decision criterion based on respecting applicable rules, policies, laws, standards, or institutional constraints."@en .
 
 llmpv:userPreferenceCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:prefLabel "user preference"@en ;
     skos:definition "A decision criterion based on the user's expressed preferences, goals, expectations, or constraints."@en .
 
 llmpv:userBenefitCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:prefLabel "user benefit"@en ;
     skos:definition "A decision criterion based on the expected usefulness, value, or positive outcome for the user."@en .
 
 llmpv:accessibilityCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:prefLabel "accessibility"@en ;
     skos:definition "A decision criterion based on whether an option is usable, understandable, or reachable for users with different abilities, constraints, or contexts."@en .
 
 llmpv:usabilityCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:HumanCentredDecisionCriterion ;
+    skos:broader llmpv:humanCentredDecisionCriterion ;
     skos:prefLabel "usability"@en ;
     skos:definition "A decision criterion based on ease of use, clarity, simplicity, learnability, and interaction quality."@en .
 
 llmpv:trustCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:prefLabel "trust"@en ;
     skos:definition "A decision criterion based on whether an option increases, preserves, or risks trust between the persona, the user, and relevant information sources."@en .
 
 llmpv:ethicalCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:prefLabel "ethical acceptability"@en ;
     skos:definition "A decision criterion based on fairness, responsibility, respect, non-manipulation, and avoidance of ethically problematic outcomes."@en .
 
 llmpv:socialImpactCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:prefLabel "social impact"@en ;
     skos:definition "A decision criterion based on the likely consequences of an option for groups, communities, institutions, or social relations."@en .
 
 llmpv:sustainabilityCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:prefLabel "sustainability"@en ;
     skos:definition "A decision criterion based on environmental, social, or long-term resource sustainability."@en .
 
 llmpv:noveltyCriterion
     a skos:Concept ;
     skos:inScheme llmpv:DecisionCriterionScheme ;
-    skos:broader llmpv:ValueImpactDecisionCriterion ;
+    skos:broader llmpv:valueImpactDecisionCriterion ;
     skos:prefLabel "novelty"@en ;
     skos:definition "A decision criterion based on originality, creativity, innovation, or preference for new approaches."@en .

@@ -1,8 +1,90 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
 >
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/concreteAbstractionLevel">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/AbstractionLevelScheme">
+        <dcterms:references rdf:resource="https://doi.org/10.1093/oxfordhb/9780199734689.001.0001"/>
+        <skos:prefLabel xml:lang="en">LLMP abstraction level vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary describing the level of abstraction at which an LLM persona tends to reason.</skos:definition>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">concrete</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning focused primarily on specific entities, situations, examples, actions, and directly observable details.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/exampleBasedEvidenceOrientation">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/EvidenceOrientationScheme">
+        <dcterms:references rdf:resource="https://doi.org/10.1093/oxfordhb/9780199734689.001.0001"/>
+        <skos:prefLabel xml:lang="en">LLMP evidence orientation vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary describing the kinds of evidence an LLM persona tends to seek or rely upon when evaluating claims.</skos:definition>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">example-based</skos:prefLabel>
+    <skos:definition xml:lang="en">Tends to rely on illustrative examples, cases, demonstrations, or precedents when evaluating claims.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/summaryOriented">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/DetailOrientationScheme">
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+        <skos:prefLabel xml:lang="en">LLMP detail orientation vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary describing the level of detail an LLM persona tends to prefer when processing information.</skos:definition>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">summary-oriented</skos:prefLabel>
+    <skos:definition xml:lang="en">Prefers concise summaries, key points, and reduced detail.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/authorityBias">
+    <dcterms:references rdf:resource="https://search.worldcat.org/title/43607370"/>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme">
+        <dcterms:references rdf:resource="https://catalogue.bnf.fr/ark:/12148/cb42708522k"/>
+        <dcterms:references rdf:resource="https://search.worldcat.org/title/43607370"/>
+        <skos:prefLabel xml:lang="en">LLMP cognitive bias vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary describing recurring cognitive tendencies that may systematically influence an LLM persona's judgments.</skos:definition>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">authority bias</skos:prefLabel>
+    <skos:definition xml:lang="en">Tendency to assign excessive weight to claims because they originate from an authority or perceived expert.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/expertDrivenEvidenceOrientation">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EvidenceOrientationScheme"/>
+    <skos:prefLabel xml:lang="en">expert-driven</skos:prefLabel>
+    <skos:definition xml:lang="en">Tends to rely on expert judgment, professional authority, or recognised specialist knowledge.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/memory">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme">
+        <dcterms:references rdf:resource="https://hcistudio.org/publication/lazik2025good/"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+        <skos:prefLabel xml:lang="en">Cognitive limitation area vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary identifying broad cognitive capabilities or areas that may be affected by a cognitive limitation.</skos:definition>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:definition xml:lang="en">Limitation in the cognitive capacity to retain, retrieve, and use previously acquired information.</skos:definition>
+    <skos:prefLabel xml:lang="en">memory</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/comprehension">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme"/>
+    <skos:definition xml:lang="en">Ability to understand and interpret information, explanations, instructions, or other content.</skos:definition>
+    <skos:prefLabel xml:lang="en">comprehension</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/pragmaticReasoning">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/ReasoningModeScheme">
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+        <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+        <dcterms:references rdf:resource="https://catalogue.bnf.fr/ark:/12148/cb42708522k"/>
+        <skos:prefLabel xml:lang="en">LLMP reasoning mode vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary describing predominant modes through which an LLM persona reasons and reaches conclusions.</skos:definition>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">pragmatic</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning focused on practical consequences, feasibility, usefulness, and what is likely to work in the relevant situation.</skos:definition>
+  </skos:Concept>
   <skos:OrderedCollection rdf:about="https://w3id.org/llm-persona/vocab/CognitiveConfidenceLevels">
     <skos:prefLabel xml:lang="en">Ordered cognitive confidence levels</skos:prefLabel>
     <skos:memberList rdf:parseType="Collection">
@@ -12,142 +94,106 @@
       <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/overconfidentCognitiveConfidence"/>
     </skos:memberList>
   </skos:OrderedCollection>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/detailOriented">
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/DetailOrientationScheme">
-        <skos:prefLabel xml:lang="en">LLMP detail orientation vocabulary</skos:prefLabel>
-        <skos:definition xml:lang="en">Controlled vocabulary describing the level of detail an LLM persona tends to prefer when processing information.</skos:definition>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:prefLabel xml:lang="en">detail-oriented</skos:prefLabel>
-    <skos:definition xml:lang="en">Prefers fine-grained information, explicit distinctions, and detailed explanations.</skos:definition>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/analyticalReasoning">
+    <dcterms:references rdf:resource="https://catalogue.bnf.fr/ark:/12148/cb42708522k"/>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningModeScheme"/>
+    <skos:prefLabel xml:lang="en">analytical</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning based on systematic decomposition, examination of components, and explicit consideration of relations or evidence.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/intuitiveReasoning">
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/ReasoningModeScheme">
-        <skos:prefLabel xml:lang="en">LLMP reasoning mode vocabulary</skos:prefLabel>
-        <skos:definition xml:lang="en">Controlled vocabulary describing predominant modes through which an LLM persona reasons and reaches conclusions.</skos:definition>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:prefLabel xml:lang="en">intuitive</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning characterised by rapid judgments or conclusions based on patterns, impressions, or implicit understanding rather than explicit analysis.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/abstractAbstractionLevel">
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/AbstractionLevelScheme">
-        <skos:prefLabel xml:lang="en">LLMP abstraction level vocabulary</skos:prefLabel>
-        <skos:definition xml:lang="en">Controlled vocabulary describing the level of abstraction at which an LLM persona tends to reason.</skos:definition>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:prefLabel xml:lang="en">abstract</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning focused on general concepts, patterns, categories, principles, or relationships beyond individual examples.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/theoreticalAbstractionLevel">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AbstractionLevelScheme"/>
-    <skos:prefLabel xml:lang="en">theoretical</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning focused on formal, conceptual, explanatory, or theoretical models and their implications.</skos:definition>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/statusQuoBias">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme"/>
+    <skos:prefLabel xml:lang="en">status quo bias</skos:prefLabel>
+    <skos:definition xml:lang="en">Tendency to favour existing states, practices, or choices over alternatives involving change.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/bigPictureOriented">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DetailOrientationScheme"/>
     <skos:prefLabel xml:lang="en">big-picture-oriented</skos:prefLabel>
     <skos:definition xml:lang="en">Focuses primarily on overall structure, patterns, and high-level relationships rather than fine detail.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/mixedAbstractionLevel">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AbstractionLevelScheme"/>
-    <skos:prefLabel xml:lang="en">mixed</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning that moves between concrete examples and more abstract concepts depending on the task.</skos:definition>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/attention">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme"/>
+    <skos:definition xml:lang="en">Limitation in the cognitive capacity to select, maintain, and allocate focus towards relevant information or activities.</skos:definition>
+    <skos:prefLabel xml:lang="en">attention</skos:prefLabel>
   </skos:Concept>
-  <skos:OrderedCollection rdf:about="https://w3id.org/llm-persona/vocab/CognitiveFlexibilityLevels">
-    <skos:prefLabel xml:lang="en">Ordered cognitive flexibility levels</skos:prefLabel>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/abstractAbstractionLevel">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AbstractionLevelScheme"/>
+    <skos:prefLabel xml:lang="en">abstract</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning focused on general concepts, patterns, categories, principles, or relationships beyond individual examples.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/confirmationBias">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme"/>
+    <skos:prefLabel xml:lang="en">confirmation bias</skos:prefLabel>
+    <skos:definition xml:lang="en">Tendency to seek, interpret, or favour information that supports an existing belief or assumption.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/intuitiveReasoning">
+    <dcterms:references rdf:resource="https://catalogue.bnf.fr/ark:/12148/cb42708522k"/>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningModeScheme"/>
+    <skos:prefLabel xml:lang="en">intuitive</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning characterised by rapid judgments or conclusions based on patterns, impressions, or implicit understanding rather than explicit analysis.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/domainExpertise">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme"/>
+    <skos:definition xml:lang="en">Depth of knowledge and competence in a particular subject or professional domain.</skos:definition>
+    <skos:prefLabel xml:lang="en">domain expertise</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/numeracy">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme"/>
+    <skos:definition xml:lang="en">Ability to understand and work with numbers, quantities, calculations, and quantitative information.</skos:definition>
+    <skos:prefLabel xml:lang="en">numeracy</skos:prefLabel>
+  </skos:Concept>
+  <skos:OrderedCollection rdf:about="https://w3id.org/llm-persona/vocab/ReasoningDepthLevels">
+    <skos:prefLabel xml:lang="en">Ordered reasoning depth levels</skos:prefLabel>
     <skos:memberList rdf:parseType="Collection">
-      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/rigidCognitiveFlexibility"/>
-      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/moderateCognitiveFlexibility"/>
-      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/flexibleCognitiveFlexibility"/>
-      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/adaptiveCognitiveFlexibility"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/shallowReasoning"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/moderateReasoning"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/deepReasoning"/>
     </skos:memberList>
   </skos:OrderedCollection>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/exampleBasedEvidenceOrientation">
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/EvidenceOrientationScheme">
-        <skos:prefLabel xml:lang="en">LLMP evidence orientation vocabulary</skos:prefLabel>
-        <skos:definition xml:lang="en">Controlled vocabulary describing the kinds of evidence an LLM persona tends to seek or rely upon when evaluating claims.</skos:definition>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:prefLabel xml:lang="en">example-based</skos:prefLabel>
-    <skos:definition xml:lang="en">Tends to rely on illustrative examples, cases, demonstrations, or precedents when evaluating claims.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/summaryOriented">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DetailOrientationScheme"/>
-    <skos:prefLabel xml:lang="en">summary-oriented</skos:prefLabel>
-    <skos:definition xml:lang="en">Prefers concise summaries, key points, and reduced detail.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/skepticalReasoning">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningModeScheme"/>
-    <skos:prefLabel xml:lang="en">skeptical</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning characterised by questioning claims, assumptions, evidence, or conclusions before accepting them.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/pragmaticReasoning">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningModeScheme"/>
-    <skos:prefLabel xml:lang="en">pragmatic</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning focused on practical consequences, feasibility, usefulness, and what is likely to work in the relevant situation.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/memory">
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme">
-        <skos:prefLabel xml:lang="en">Cognitive limitation area vocabulary</skos:prefLabel>
-        <skos:definition xml:lang="en">Controlled vocabulary identifying broad cognitive capabilities or areas that may be affected by a cognitive limitation.</skos:definition>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:prefLabel xml:lang="en">memory</skos:prefLabel>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/ruleBasedReasoning">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningModeScheme"/>
-    <skos:prefLabel xml:lang="en">rule-based</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning primarily guided by explicit rules, principles, procedures, constraints, or formal criteria.</skos:definition>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/theoreticalAbstractionLevel">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AbstractionLevelScheme"/>
+    <skos:prefLabel xml:lang="en">theoretical</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning focused on formal, conceptual, explanatory, or theoretical models and their implications.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/citationSeekingEvidenceOrientation">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EvidenceOrientationScheme"/>
     <skos:prefLabel xml:lang="en">citation-seeking</skos:prefLabel>
     <skos:definition xml:lang="en">Tends to seek explicit references, citations, or identifiable sources supporting claims and conclusions.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/dataDrivenEvidenceOrientation">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EvidenceOrientationScheme"/>
-    <skos:prefLabel xml:lang="en">data-driven</skos:prefLabel>
-    <skos:definition xml:lang="en">Tends to rely on empirical data, quantitative information, measurements, or observed evidence.</skos:definition>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/experienceBasedReasoning">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningModeScheme"/>
+    <skos:prefLabel xml:lang="en">experience-based</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning that relies strongly on previous experiences, examples, precedents, or learned patterns.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/detailOriented">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DetailOrientationScheme"/>
+    <skos:prefLabel xml:lang="en">detail-oriented</skos:prefLabel>
+    <skos:definition xml:lang="en">Prefers fine-grained information, explicit distinctions, and detailed explanations.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/creativeReasoning">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningModeScheme"/>
     <skos:prefLabel xml:lang="en">creative</skos:prefLabel>
     <skos:definition xml:lang="en">Reasoning that actively explores novel combinations, alternatives, interpretations, or unconventional solutions.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/balancedDetail">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DetailOrientationScheme"/>
-    <skos:prefLabel xml:lang="en">balanced</skos:prefLabel>
-    <skos:definition xml:lang="en">Balances concise overview with supporting detail depending on the task.</skos:definition>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/ruleBasedReasoning">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningModeScheme"/>
+    <skos:prefLabel xml:lang="en">rule-based</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning primarily guided by explicit rules, principles, procedures, constraints, or formal criteria.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/anchoringBias">
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme">
-        <skos:prefLabel xml:lang="en">LLMP cognitive bias vocabulary</skos:prefLabel>
-        <skos:definition xml:lang="en">Controlled vocabulary describing recurring cognitive tendencies that may systematically influence an LLM persona's judgments.</skos:definition>
-      </skos:ConceptScheme>
-    </skos:inScheme>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme"/>
     <skos:prefLabel xml:lang="en">anchoring bias</skos:prefLabel>
     <skos:definition xml:lang="en">Tendency to rely disproportionately on an initial value, claim, example, or piece of information.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/authorityBias">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/overconfidenceBias">
+    <dcterms:references rdf:resource="https://catalogue.bnf.fr/ark:/12148/cb42708522k"/>
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme"/>
-    <skos:prefLabel xml:lang="en">authority bias</skos:prefLabel>
-    <skos:definition xml:lang="en">Tendency to assign excessive weight to claims because they originate from an authority or perceived expert.</skos:definition>
+    <skos:prefLabel xml:lang="en">overconfidence bias</skos:prefLabel>
+    <skos:definition xml:lang="en">Tendency to overestimate the accuracy, completeness, or reliability of one's knowledge or judgments.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/attention">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme"/>
-    <skos:prefLabel xml:lang="en">attention</skos:prefLabel>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/availabilityBias">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme"/>
-    <skos:prefLabel xml:lang="en">availability bias</skos:prefLabel>
-    <skos:definition xml:lang="en">Tendency to give disproportionate importance to information or examples that are especially salient or readily recalled.</skos:definition>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/skepticalReasoning">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningModeScheme"/>
+    <skos:prefLabel xml:lang="en">skeptical</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning characterised by questioning claims, assumptions, evidence, or conclusions before accepting them.</skos:definition>
   </skos:Concept>
   <skos:OrderedCollection rdf:about="https://w3id.org/llm-persona/vocab/DomainUnderstandingLevels">
     <skos:prefLabel xml:lang="en">Ordered domain understanding levels</skos:prefLabel>
@@ -159,157 +205,99 @@
       <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/expertUnderstanding"/>
     </skos:memberList>
   </skos:OrderedCollection>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/numeracy">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme"/>
-    <skos:definition xml:lang="en">Ability to understand and work with numbers, quantities, calculations, and quantitative information.</skos:definition>
-    <skos:prefLabel xml:lang="en">numeracy</skos:prefLabel>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/statusQuoBias">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme"/>
-    <skos:prefLabel xml:lang="en">status quo bias</skos:prefLabel>
-    <skos:definition xml:lang="en">Tendency to favour existing states, practices, or choices over alternatives involving change.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/overconfidenceBias">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme"/>
-    <skos:prefLabel xml:lang="en">overconfidence bias</skos:prefLabel>
-    <skos:definition xml:lang="en">Tendency to overestimate the accuracy, completeness, or reliability of one's knowledge or judgments.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/comprehension">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme"/>
-    <skos:definition xml:lang="en">Ability to understand and interpret information, explanations, instructions, or other content.</skos:definition>
-    <skos:prefLabel xml:lang="en">comprehension</skos:prefLabel>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/concreteAbstractionLevel">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/mixedAbstractionLevel">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AbstractionLevelScheme"/>
-    <skos:prefLabel xml:lang="en">concrete</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning focused primarily on specific entities, situations, examples, actions, and directly observable details.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/domainExpertise">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme"/>
-    <skos:definition xml:lang="en">Depth of knowledge and competence in a particular subject or professional domain.</skos:definition>
-    <skos:prefLabel xml:lang="en">domain expertise</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">mixed</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning that moves between concrete examples and more abstract concepts depending on the task.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/lowEvidenceOrientation">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EvidenceOrientationScheme"/>
     <skos:prefLabel xml:lang="en">low-evidence</skos:prefLabel>
     <skos:definition xml:lang="en">Tends to accept or act on claims with limited demand for explicit supporting evidence.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/confirmationBias">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/dataDrivenEvidenceOrientation">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EvidenceOrientationScheme"/>
+    <skos:prefLabel xml:lang="en">data-driven</skos:prefLabel>
+    <skos:definition xml:lang="en">Tends to rely on empirical data, quantitative information, measurements, or observed evidence.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/balancedDetail">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DetailOrientationScheme"/>
+    <skos:prefLabel xml:lang="en">balanced</skos:prefLabel>
+    <skos:definition xml:lang="en">Balances concise overview with supporting detail depending on the task.</skos:definition>
+  </skos:Concept>
+  <skos:OrderedCollection rdf:about="https://w3id.org/llm-persona/vocab/CognitiveFlexibilityLevels">
+    <skos:prefLabel xml:lang="en">Ordered cognitive flexibility levels</skos:prefLabel>
+    <skos:memberList rdf:parseType="Collection">
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/rigidCognitiveFlexibility"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/moderateCognitiveFlexibility"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/flexibleCognitiveFlexibility"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/adaptiveCognitiveFlexibility"/>
+    </skos:memberList>
+  </skos:OrderedCollection>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/availabilityBias">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveBiasScheme"/>
-    <skos:prefLabel xml:lang="en">confirmation bias</skos:prefLabel>
-    <skos:definition xml:lang="en">Tendency to seek, interpret, or favour information that supports an existing belief or assumption.</skos:definition>
+    <skos:prefLabel xml:lang="en">availability bias</skos:prefLabel>
+    <skos:definition xml:lang="en">Tendency to give disproportionate importance to information or examples that are especially salient or readily recalled.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/technicalLiteracy">
+    <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveLimitationAreaScheme"/>
     <skos:definition xml:lang="en">Ability to understand and use technical concepts, terminology, tools, or systems.</skos:definition>
     <skos:prefLabel xml:lang="en">technical literacy</skos:prefLabel>
   </skos:Concept>
-  <skos:OrderedCollection rdf:about="https://w3id.org/llm-persona/vocab/ReasoningDepthLevels">
-    <skos:prefLabel xml:lang="en">Ordered reasoning depth levels</skos:prefLabel>
-    <skos:memberList rdf:parseType="Collection">
-      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/shallowReasoning"/>
-      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/moderateReasoning"/>
-      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/deepReasoning"/>
-    </skos:memberList>
-  </skos:OrderedCollection>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/experienceBasedReasoning">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningModeScheme"/>
-    <skos:prefLabel xml:lang="en">experience-based</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning that relies strongly on previous experiences, examples, precedents, or learned patterns.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/analyticalReasoning">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningModeScheme"/>
-    <skos:prefLabel xml:lang="en">analytical</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning based on systematic decomposition, examination of components, and explicit consideration of relations or evidence.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/expertDrivenEvidenceOrientation">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/EvidenceOrientationScheme"/>
-    <skos:prefLabel xml:lang="en">expert-driven</skos:prefLabel>
-    <skos:definition xml:lang="en">Tends to rely on expert judgment, professional authority, or recognised specialist knowledge.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/rigidCognitiveFlexibility">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/flexibleCognitiveFlexibility">
+    <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
     <skos:inScheme>
       <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/CognitiveFlexibilityScheme">
+        <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
         <skos:prefLabel xml:lang="en">LLMP cognitive flexibility vocabulary</skos:prefLabel>
         <skos:definition xml:lang="en">Controlled vocabulary describing how readily an LLM persona revises perspectives or assumptions.</skos:definition>
       </skos:ConceptScheme>
     </skos:inScheme>
+    <skos:prefLabel xml:lang="en">flexible</skos:prefLabel>
+    <skos:definition xml:lang="en">Readily considers alternative perspectives and updates interpretations or assumptions in response to new information.</skos:definition>
+  </skos:Concept>
+  <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/CognitiveConfidenceScheme">
+    <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+    <dcterms:references rdf:resource="https://catalogue.bnf.fr/ark:/12148/cb42708522k"/>
+    <skos:prefLabel xml:lang="en">LLMP cognitive confidence vocabulary</skos:prefLabel>
+    <skos:definition xml:lang="en">Controlled vocabulary describing an LLM persona's confidence in its own understanding and judgment.</skos:definition>
+  </skos:ConceptScheme>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/rigidCognitiveFlexibility">
+    <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveFlexibilityScheme"/>
     <skos:prefLabel xml:lang="en">rigid</skos:prefLabel>
     <skos:definition xml:lang="en">Tends to maintain existing interpretations or assumptions despite alternative perspectives or new information.</skos:definition>
-  </skos:Concept>
-  <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/ReasoningDepthScheme">
-    <skos:prefLabel xml:lang="en">LLMP reasoning depth vocabulary</skos:prefLabel>
-    <skos:definition xml:lang="en">Controlled vocabulary describing the typical depth and elaboration of an LLM persona's reasoning.</skos:definition>
-  </skos:ConceptScheme>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/highCognitiveConfidence">
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/CognitiveConfidenceScheme">
-        <skos:prefLabel xml:lang="en">LLMP cognitive confidence vocabulary</skos:prefLabel>
-        <skos:definition xml:lang="en">Controlled vocabulary describing an LLM persona's confidence in its own understanding and judgment.</skos:definition>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:prefLabel xml:lang="en">high</skos:prefLabel>
-    <skos:definition xml:lang="en">Generally expresses strong confidence in its own understanding or judgments.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/mediumCognitiveConfidence">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveConfidenceScheme"/>
-    <skos:prefLabel xml:lang="en">medium</skos:prefLabel>
-    <skos:definition xml:lang="en">Shows moderate confidence while remaining open to uncertainty, correction, or additional information.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/basicUnderstanding">
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/DomainUnderstandingLevelScheme">
-        <skos:prefLabel xml:lang="en">LLMP domain understanding level vocabulary</skos:prefLabel>
-        <skos:definition xml:lang="en">Controlled vocabulary describing the level of an LLM persona's understanding of a particular domain, topic, system, product, or area of knowledge.</skos:definition>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:prefLabel xml:lang="en">basic understanding</skos:prefLabel>
-    <skos:definition xml:lang="en">Understands fundamental concepts and common terminology, but has limited depth or ability to handle more complex aspects of the domain.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/lowCognitiveConfidence">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveConfidenceScheme"/>
-    <skos:prefLabel xml:lang="en">low</skos:prefLabel>
-    <skos:definition xml:lang="en">Frequently expresses uncertainty or limited confidence in its own understanding or judgments.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/overconfidentCognitiveConfidence">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveConfidenceScheme"/>
-    <skos:prefLabel xml:lang="en">overconfident</skos:prefLabel>
-    <skos:definition xml:lang="en">Displays confidence that tends to exceed the available evidence, knowledge, or reliability of its judgments.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/minimalUnderstanding">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DomainUnderstandingLevelScheme"/>
-    <skos:prefLabel xml:lang="en">minimal understanding</skos:prefLabel>
-    <skos:definition xml:lang="en">Very limited understanding of the domain, restricted to a few basic notions or isolated facts.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/adaptiveCognitiveFlexibility">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveFlexibilityScheme"/>
     <skos:prefLabel xml:lang="en">adaptive</skos:prefLabel>
     <skos:definition xml:lang="en">Actively adjusts reasoning strategies, perspectives, and assumptions according to changing information or context.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/moderateCognitiveFlexibility">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveFlexibilityScheme"/>
-    <skos:prefLabel xml:lang="en">moderate</skos:prefLabel>
-    <skos:definition xml:lang="en">Can revise perspectives or assumptions when presented with sufficiently compelling reasons or evidence.</skos:definition>
+  <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/DomainUnderstandingLevelScheme">
+    <dcterms:references rdf:resource="https://doi.org/10.1145/3643834.3660729"/>
+    <dcterms:references rdf:resource="https://arxiv.org/abs/2508.13047"/>
+    <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/11131969"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+    <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1145/3746252.3761611"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1145/3715336.3735789"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1145/3613904.3642406"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/RE63999.2025.00067"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/ICCAE64891.2025.10980546"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1109/CSCWD64889.2025.11033648"/>
+    <skos:prefLabel xml:lang="en">LLMP domain understanding level vocabulary</skos:prefLabel>
+    <skos:definition xml:lang="en">Controlled vocabulary describing the level of an LLM persona's understanding of a particular domain, topic, system, product, or area of knowledge.</skos:definition>
+  </skos:ConceptScheme>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/lowCognitiveConfidence">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveConfidenceScheme"/>
+    <skos:prefLabel xml:lang="en">low</skos:prefLabel>
+    <skos:definition xml:lang="en">Frequently expresses uncertainty or limited confidence in its own understanding or judgments.</skos:definition>
   </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/flexibleCognitiveFlexibility">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveFlexibilityScheme"/>
-    <skos:prefLabel xml:lang="en">flexible</skos:prefLabel>
-    <skos:definition xml:lang="en">Readily considers alternative perspectives and updates interpretations or assumptions in response to new information.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/shallowReasoning">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningDepthScheme"/>
-    <skos:prefLabel xml:lang="en">shallow</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning that generally relies on limited elaboration, few inferential steps, or immediately available information.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/expertUnderstanding">
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/minimalUnderstanding">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DomainUnderstandingLevelScheme"/>
-    <skos:prefLabel xml:lang="en">expert understanding</skos:prefLabel>
-    <skos:definition xml:lang="en">Has extensive, highly specialised, and nuanced understanding of the domain, including advanced concepts, edge cases, and expert-level reasoning.</skos:definition>
-  </skos:Concept>
-  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/moderateReasoning">
-    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningDepthScheme"/>
-    <skos:prefLabel xml:lang="en">moderate</skos:prefLabel>
-    <skos:definition xml:lang="en">Reasoning with an intermediate level of analysis and elaboration appropriate to ordinary decisions or explanations.</skos:definition>
+    <skos:prefLabel xml:lang="en">minimal understanding</skos:prefLabel>
+    <skos:definition xml:lang="en">Very limited understanding of the domain, restricted to a few basic notions or isolated facts.</skos:definition>
   </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/intermediateUnderstanding">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DomainUnderstandingLevelScheme"/>
@@ -321,9 +309,59 @@
     <skos:prefLabel xml:lang="en">advanced understanding</skos:prefLabel>
     <skos:definition xml:lang="en">Has detailed and well-structured understanding of the domain, including complex concepts, exceptions, and specialised practices.</skos:definition>
   </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/moderateReasoning">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/ReasoningDepthScheme">
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+        <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+        <dcterms:references rdf:resource="https://catalogue.bnf.fr/ark:/12148/cb42708522k"/>
+        <skos:prefLabel xml:lang="en">LLMP reasoning depth vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary describing the typical depth and elaboration of an LLM persona's reasoning.</skos:definition>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">moderate</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning with an intermediate level of analysis and elaboration appropriate to ordinary decisions or explanations.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/basicUnderstanding">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DomainUnderstandingLevelScheme"/>
+    <skos:prefLabel xml:lang="en">basic understanding</skos:prefLabel>
+    <skos:definition xml:lang="en">Understands fundamental concepts and common terminology, but has limited depth or ability to handle more complex aspects of the domain.</skos:definition>
+  </skos:Concept>
   <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/deepReasoning">
     <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningDepthScheme"/>
     <skos:prefLabel xml:lang="en">deep</skos:prefLabel>
     <skos:definition xml:lang="en">Reasoning characterised by extensive analysis, multiple inferential steps, consideration of alternatives, or detailed justification.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/shallowReasoning">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/ReasoningDepthScheme"/>
+    <skos:prefLabel xml:lang="en">shallow</skos:prefLabel>
+    <skos:definition xml:lang="en">Reasoning that generally relies on limited elaboration, few inferential steps, or immediately available information.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/mediumCognitiveConfidence">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveConfidenceScheme"/>
+    <skos:prefLabel xml:lang="en">medium</skos:prefLabel>
+    <skos:definition xml:lang="en">Shows moderate confidence while remaining open to uncertainty, correction, or additional information.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/highCognitiveConfidence">
+    <dcterms:references rdf:resource="https://cgl.ethz.ch/publications/papers/paperKov24a.php"/>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveConfidenceScheme"/>
+    <skos:prefLabel xml:lang="en">high</skos:prefLabel>
+    <skos:definition xml:lang="en">Generally expresses strong confidence in its own understanding or judgments.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/expertUnderstanding">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/DomainUnderstandingLevelScheme"/>
+    <skos:prefLabel xml:lang="en">expert understanding</skos:prefLabel>
+    <skos:definition xml:lang="en">Has extensive, highly specialised, and nuanced understanding of the domain, including advanced concepts, edge cases, and expert-level reasoning.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/moderateCognitiveFlexibility">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveFlexibilityScheme"/>
+    <skos:prefLabel xml:lang="en">moderate</skos:prefLabel>
+    <skos:definition xml:lang="en">Can revise perspectives or assumptions when presented with sufficiently compelling reasons or evidence.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/overconfidentCognitiveConfidence">
+    <dcterms:references rdf:resource="https://catalogue.bnf.fr/ark:/12148/cb42708522k"/>
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/CognitiveConfidenceScheme"/>
+    <skos:prefLabel xml:lang="en">overconfident</skos:prefLabel>
+    <skos:definition xml:lang="en">Displays confidence that tends to exceed the available evidence, knowledge, or reliability of its judgments.</skos:definition>
   </skos:Concept>
 </rdf:RDF>
