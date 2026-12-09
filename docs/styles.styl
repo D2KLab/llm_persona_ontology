@@ -56,19 +56,24 @@ h1
   .inside
     display flex
     align-items center
-    justify-content space-between
+    gap 3em
 
     max-width 900px
     margin auto
 
     +below('m')
       flex-direction column
+      gap 0
+
+  .description
+    flex 1
 
   h1
     font-size 3em
     font-weight 300
 
   .logo
+    flex 0 0 auto
     width 15em
     height 15em
     +below('m')
@@ -78,8 +83,10 @@ h1
       height 70vw
       margin-top 2em
     img
-      max-width: 100%
-      max-height: 100%
+      display block
+      max-width 100%
+      max-height 100%
+      object-fit contain
 
 .model-pics
   img
@@ -187,6 +194,22 @@ tbody td,
   vertical-align top
 
 tbody
+  &.pillar-identity
+    --pillar-color #FCB203
+    --pillar-soft rgba(252, 178, 3, 0.2)
+    --pillar-text #17233c
+  &.pillar-behavior
+    --pillar-color #01A7AF
+    --pillar-soft rgba(1, 167, 175, 0.2)
+    --pillar-text #fff
+  &.pillar-cognitive
+    --pillar-color #AA1B5F
+    --pillar-soft rgba(170, 27, 95, 0.2)
+    --pillar-text #fff
+  &.pillar-communication
+    --pillar-color #02316D
+    --pillar-soft rgba(2, 49, 109, 0.2)
+    --pillar-text #fff
   &:last-child
     tr
       &:last-child
@@ -195,13 +218,13 @@ tbody
   & + tbody
     .major-row
       th
-        border-top 12px solid materialBlue
+        border-top 12px solid var(--pillar-color)
 
 .major-row
   th
     padding 14px 20px
-    background materialYellow
-    color #fff
+    background var(--pillar-color, materialYellow)
+    color var(--pillar-text, #fff)
     font-size 0.8rem
     letter-spacing 0.075em
   a
@@ -212,7 +235,7 @@ tbody
   position relative
   font-size 0.95rem
   &.subgroup
-    background rgba(materialYellow, 0.2)
+    background var(--pillar-soft, rgba(materialYellow, 0.2))
     font-size 0.79rem
     font-weight 800
     letter-spacing 0.055em
@@ -244,6 +267,11 @@ tbody
   padding-left 21px !important
   &:before
     content none !important
+
+tbody[class*="pillar-"]
+  td,
+  th
+    border-color var(--pillar-color)
 
 .property-link
   color materialBlue

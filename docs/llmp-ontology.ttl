@@ -38,8 +38,10 @@
     vann:preferredNamespaceUri "https://w3id.org/llm-persona#" ;
 
     # Versioning
-    owl:versionIRI <https://w3id.org/llm-persona/1.0.1> ;
-    owl:versionInfo "1.0.1" ;
+    bibo:doi "10.5281/zenodo.25009110" ;
+    owl:priorVersion <https://w3id.org/llm-persona/1.0.1> ;
+    owl:versionIRI <https://w3id.org/llm-persona/1.0.2> ;
+    owl:versionInfo "1.0.2" ;
 
     # Dates
     dcterms:created "2026-06-12"^^xsd:date ;
@@ -75,6 +77,7 @@
     # Online resources
     foaf:homepage
         <https://d2klab.github.io/llm_persona_ontology/> ;
+    foaf:logo <https://d2klab.github.io/llm_persona_ontology/img/llmp_logo.png> ;
 
     schema:codeRepository
         <https://github.com/D2KLab/llm_persona_ontology> ;
@@ -229,9 +232,11 @@ vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 # BIBO
 bibo:status a owl:AnnotationProperty .
+bibo:doi a owl:AnnotationProperty .
 
 # FOAF
 foaf:homepage a owl:AnnotationProperty .
+foaf:logo a owl:AnnotationProperty .
 
 # Schema.org
 schema:codeRepository a owl:AnnotationProperty .

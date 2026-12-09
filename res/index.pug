@@ -2,6 +2,7 @@ doctype html
 html(lang="en")
   head
     title LLM Persona Ontology
+    link(rel='icon', type='image/png', sizes='64x64', href='img/favicon.png')
     link(rel='stylesheet', href='styles.css')
     meta(charset='UTF-8')
     meta(name="viewport", content="width=device-width, initial-scale=1.0")
@@ -11,15 +12,14 @@ html(lang="en")
 
     section.cover
       .inside
+        .logo
+          img(src='img/llmp_logo.png', alt='LLM Persona Ontology logo')
         .description
           h1 LLM Persona Ontology
           p The LLM Persona Ontology provides a structured model for representing personas used to guide, configure, describe, or evaluate LLM-based agents and roles. It organises persona information around the identity and behaviour pillars.
           p This ontology defines #{classes.length} classes and #{properties.length} properties.
           a.btn(href="https://github.com/D2KLab/llm_persona_ontology", rel="external", target="_blank")
             span See it on GitHub
-
-        //- .logo
-          img(src='https://www.doremus.org/wp-content/uploads/2015/06/Logotype-Doremus-VA-Couleurs.png')
 
     section
       | The LLM Persona Ontology provides a structured model for representing personas used to guide, configure, describe, or evaluate LLM-based agents and roles. It models both Identity (demographic, biographical, and social characteristics) and Behaviour (personality, goals, preferences, reasoning styles, and behavioural constraints), enabling personas to be represented, queried, compared, and edited independently of natural-language prompts.

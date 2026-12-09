@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:OrderedCollection rdf:about="https://w3id.org/llm-persona/vocab/QualitativeLevels">
+    <skos:prefLabel xml:lang="en">Ordered qualitative levels</skos:prefLabel>
+    <skos:memberList rdf:parseType="Collection">
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/none"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/low"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/medium"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/high"/>
+      <rdf:Description rdf:about="https://w3id.org/llm-persona/vocab/maximum"/>
+    </skos:memberList>
+  </skos:OrderedCollection>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/maximum">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme">
+        <skos:prefLabel xml:lang="en">LLMP qualitative level vocabulary</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary of generic qualitative levels used to express the relative degree or intensity of a characteristic.</skos:definition>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">maximum</skos:prefLabel>
+    <skos:definition xml:lang="en">Indicates the highest level or intensity defined for the characteristic being described.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/none">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme"/>
+    <skos:prefLabel xml:lang="en">none</skos:prefLabel>
+    <skos:definition xml:lang="en">Indicates the absence, or effectively zero degree, of the characteristic being described.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/high">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme"/>
+    <skos:prefLabel xml:lang="en">high</skos:prefLabel>
+    <skos:definition xml:lang="en">Indicates a comparatively high degree or intensity of the characteristic being described.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/medium">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme"/>
+    <skos:prefLabel xml:lang="en">medium</skos:prefLabel>
+    <skos:definition xml:lang="en">Indicates an intermediate degree or intensity of the characteristic being described.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/low">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/QualitativeLevelScheme"/>
+    <skos:prefLabel xml:lang="en">low</skos:prefLabel>
+    <skos:definition xml:lang="en">Indicates a comparatively low degree or intensity of the characteristic being described.</skos:definition>
+  </skos:Concept>
+</rdf:RDF>

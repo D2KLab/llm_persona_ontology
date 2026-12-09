@@ -1,0 +1,57 @@
+{
+  "title": "LLM Persona Ontology (LLMP)",
+  "description": "The LLM Persona Ontology (LLMP) provides a structured, machine-interpretable model for representing personas used to guide, configure, describe, and evaluate Large Language Model (LLM)-based agents. LLMP is formalised in OWL and complemented by SKOS controlled vocabularies, organised around four pillars: Identity, Behaviour, Cognition, and Communication.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Sillano, Andrea",
+      "affiliation": "Politecnico di Torino; EURECOM",
+      "orcid": "0009-0007-2485-4042"
+    },
+    {
+      "name": "Lisena, Pasquale",
+      "affiliation": "EURECOM",
+      "orcid": "0000-0003-3094-5585"
+    },
+    {
+      "name": "Troncy, Raphaël",
+      "affiliation": "EURECOM",
+      "orcid": "0000-0003-0457-1436"
+    },
+    {
+      "name": "De Russis, Luigi",
+      "affiliation": "Politecnico di Torino",
+      "orcid": "0000-0001-7647-6652"
+    }
+  ],
+  "keywords": [
+    "Large Language Models",
+    "Persona",
+    "Ontology",
+    "Knowledge Representation",
+    "Semantic Web",
+    "Knowledge Graphs",
+    "OWL",
+    "SKOS",
+    "Personalisation",
+    "FAIR"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://w3id.org/llm-persona",
+      "relation": "isIdenticalTo"
+    },
+    {
+      "identifier": "https://github.com/D2KLab/llm_persona_ontology",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://ceur-ws.org/Vol-4348/paper43.pdf",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-conferencepaper"
+    }
+  ]
+}

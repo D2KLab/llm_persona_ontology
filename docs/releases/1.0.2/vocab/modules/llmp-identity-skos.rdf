@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/woman">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/GenderScheme">
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3613904.3642036"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1016/j.ijhcs.2025.103548"/>
+        <dcterms:references rdf:resource="https://hcistudio.org/publication/lazik2025good/"/>
+        <dcterms:references rdf:resource="https://arxiv.org/abs/2508.13047"/>
+        <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/11131969"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/ICCAE64891.2025.10980546"/>
+        <skos:definition xml:lang="en">Controlled vocabulary of gender concepts that may be associated with an LLM persona.</skos:definition>
+        <skos:prefLabel xml:lang="en">LLMP gender vocabulary</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">woman</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/nonBinary">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GenderScheme"/>
+    <skos:definition xml:lang="en">A gender identity that is not exclusively male or female.</skos:definition>
+    <skos:prefLabel xml:lang="en">non-binary</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/genderFluid">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GenderScheme"/>
+    <skos:definition xml:lang="en">A gender identity that may change over time or across contexts.</skos:definition>
+    <skos:prefLabel xml:lang="en">genderfluid</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/agender">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GenderScheme"/>
+    <skos:definition xml:lang="en">A gender identity characterised by identifying as having no gender.</skos:definition>
+    <skos:prefLabel xml:lang="en">agender</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/man">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/GenderScheme"/>
+    <skos:prefLabel xml:lang="en">man</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/dependent">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme">
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3643834.3660729"/>
+        <dcterms:references rdf:resource="https://hcistudio.org/publication/lazik2025good/"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1109/SEAI65851.2025.11108775"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3670105.3670140"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3746252.3761611"/>
+        <dcterms:references rdf:resource="https://doi.org/10.1145/3613904.3642406"/>
+        <skos:prefLabel xml:lang="en">social alignment scheme</skos:prefLabel>
+        <skos:definition xml:lang="en">Controlled vocabulary describing an LLM persona's social orientation toward other agents, people, or groups.</skos:definition>
+        <dcterms:description xml:lang="en">Controlled values for social alignment.</dcterms:description>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/ally"/>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/enemy"/>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/rival"/>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/protector"/>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/neutral"/>
+        <skos:hasTopConcept rdf:resource="https://w3id.org/llm-persona/vocab/dependent"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme"/>
+    <skos:definition xml:lang="en">A social alignment characterised by reliance on another agent or group for support, protection, resources, or guidance.</skos:definition>
+    <skos:prefLabel xml:lang="en">dependent</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/ally">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme"/>
+    <skos:prefLabel xml:lang="en">ally</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/protector">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme"/>
+    <skos:prefLabel xml:lang="en">protector</skos:prefLabel>
+  </skos:Concept>
+  <skos:ConceptScheme rdf:about="https://w3id.org/llm-persona/vocab/AgentTypeScheme">
+    <dcterms:references rdf:resource="https://doi.org/10.1145/3613904.3642036"/>
+    <dcterms:references rdf:resource="https://hcistudio.org/publication/lazik2025good/"/>
+    <dcterms:references rdf:resource="https://ieeexplore.ieee.org/document/11131969"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1145/3746252.3761611"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1145/3715336.3735789"/>
+    <dcterms:references rdf:resource="https://doi.org/10.1145/3613904.3642406"/>
+    <skos:prefLabel xml:lang="en">agent type scheme</skos:prefLabel>
+    <dcterms:description xml:lang="en">Controlled values for agent type.</dcterms:description>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/naturalPerson">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:prefLabel xml:lang="en">Natural person</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/fictionalPerson">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:prefLabel xml:lang="en">Fictional person</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/historicalFigure">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/naturalPerson"/>
+        <skos:definition xml:lang="en">A persona representing a real person primarily situated in a past historical context.</skos:definition>
+        <skos:prefLabel xml:lang="en">Historical figure</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/artificialAgent">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:definition xml:lang="en">A non-human computational or synthetic agent capable of autonomous or semi-autonomous interaction.</skos:definition>
+        <skos:prefLabel xml:lang="en">Artificial agent</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/embodiedRobot">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:broader rdf:resource="https://w3id.org/llm-persona/vocab/artificialAgent"/>
+        <skos:definition xml:lang="en">An artificial agent represented as having a physical robotic embodiment.</skos:definition>
+        <skos:prefLabel xml:lang="en">Embodied robot</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/virtualCharacter">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:definition xml:lang="en">A non-physical character represented within a digital or virtual environment.</skos:definition>
+        <skos:prefLabel xml:lang="en">Virtual character</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/compositePersona">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:definition xml:lang="en">A persona constructed by combining characteristics derived from multiple individuals, characters, or persona profiles.</skos:definition>
+        <skos:prefLabel xml:lang="en">Composite persona</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/audienceSegmentPersona">
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:definition xml:lang="en">A persona representing the shared or representative characteristics of a particular audience or user segment.</skos:definition>
+        <skos:prefLabel xml:lang="en">Audience segment persona</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/organizationRepresentative">
+        <skos:definition xml:lang="en">A persona that speaks or acts in a role representing an organisation rather than solely as an individual.</skos:definition>
+        <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/AgentTypeScheme"/>
+        <skos:prefLabel xml:lang="en">Organization representative</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+  </skos:ConceptScheme>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/enemy">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme"/>
+    <skos:prefLabel xml:lang="en">enemy</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/neutral">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme"/>
+    <skos:definition xml:lang="en">A social alignment characterised by the absence of a particular allegiance or opposition towards another agent or group.</skos:definition>
+    <skos:prefLabel xml:lang="en">neutral</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="https://w3id.org/llm-persona/vocab/rival">
+    <skos:inScheme rdf:resource="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/llm-persona/vocab/SocialAlignmentScheme"/>
+    <skos:prefLabel xml:lang="en">rival</skos:prefLabel>
+  </skos:Concept>
+</rdf:RDF>

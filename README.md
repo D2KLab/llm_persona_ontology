@@ -232,6 +232,28 @@ owlcoat generate
 
 Generated documentation is stored in `docs/`.
 
+### Publishing a release
+
+Official releases are created by the **Publish ontology and vocabularies**
+GitHub Actions workflow:
+
+1. Update `owl:versionIRI` and `owl:versionInfo` in
+   `src/llmp-ontology.ttl` to the semantic version to publish, then merge
+   the changes into the default branch.
+2. Open the workflow in the GitHub Actions tab and choose **Run workflow** on
+   the default branch.
+3. Enter the same semantic version in the optional `release_version` input,
+   and run the workflow.
+
+The workflow runs `scripts/publish_ontology.py --release VERSION`. It verifies
+that both ontology version properties match the requested version and refuses
+to continue if the release snapshot, `vVERSION` tag, or GitHub release already
+exists. It then commits and pushes the generated current files and immutable
+snapshot, deploys GitHub Pages, tags the resulting commit as `vVERSION`, and
+creates a regular GitHub release with automatically generated notes. Zenodo
+archival remains managed by the repository's existing GitHub-Zenodo
+integration.
+
 ## Evaluation
 
 Ontology evaluation and validation material is stored in the `evaluation/` directory.

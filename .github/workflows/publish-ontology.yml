@@ -10,6 +10,11 @@ on:
       - 'requirements.txt'
       - '.github/workflows/publish-ontology.yml'
   workflow_dispatch:
+    inputs:
+      release_version:
+        description: 'Semantic version to publish, for example 1.0.2'
+        required: false
+        type: string
 
 concurrency:
   group: publish-ontology
@@ -17,8 +22,10 @@ concurrency:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/master'
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
+    outputs:
+      commit_sha: ${{ steps.commit.outputs.commit_sha }}
 
     permissions:
       contents: write
@@ -27,7 +34,8 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: master
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
 
       - uses: actions/setup-python@v6
         with:
@@ -35,20 +43,72 @@ jobs:
 
       - run: python -m pip install -r requirements.txt
 
+      - name: Check release availability
+        if: inputs.release_version != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_VERSION: ${{ inputs.release_version }}
+        run: |
+          set -euo pipefail
+
+          tag="v${RELEASE_VERSION}"
+          release_dir="docs/releases/${RELEASE_VERSION}"
+
+          if [[ -e "$release_dir" ]]; then
+            echo "::error::Release snapshot $release_dir already exists"
+            exit 1
+          fi
+
+          existing_tag="$(git ls-remote --tags origin "refs/tags/${tag}")"
+          if [[ -n "$existing_tag" ]]; then
+            echo "::error::Tag $tag already exists"
+            exit 1
+          fi
+
+          existing_releases="$(
+            gh api --paginate "repos/${GITHUB_REPOSITORY}/releases?per_page=100" \
+              --jq '.[].tag_name'
+          )"
+          if grep -Fqx "$tag" <<<"$existing_releases"; then
+            echo "::error::GitHub release $tag already exists"
+            exit 1
+          fi
+
       - name: Generate RDF files
-        run: python scripts/publish_ontology.py
+        env:
+          RELEASE_VERSION: ${{ inputs.release_version }}
+        run: |
+          if [[ -n "$RELEASE_VERSION" ]]; then
+            python scripts/publish_ontology.py --release "$RELEASE_VERSION"
+          else
+            python scripts/publish_ontology.py
+          fi
 
       - name: Commit generated resources
+        id: commit
+        env:
+          RELEASE_VERSION: ${{ inputs.release_version }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
+          set -euo pipefail
+
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
           git add -- docs/llmp-ontology.ttl docs/llmp-ontology.rdf docs/vocab/
+          if [[ -n "$RELEASE_VERSION" ]]; then
+            git add -- "docs/releases/${RELEASE_VERSION}"
+          fi
 
           if ! git diff --cached --quiet; then
-            git commit -m 'Update published RDF serializations'
-            git push origin master
+            if [[ -n "$RELEASE_VERSION" ]]; then
+              git commit -m "Publish ontology release ${RELEASE_VERSION}"
+            else
+              git commit -m 'Update published RDF serializations'
+            fi
+            git push origin "HEAD:${DEFAULT_BRANCH}"
           fi
+          echo "commit_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - uses: actions/configure-pages@v5
 
@@ -72,3 +132,53 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+
+  release:
+    if: inputs.release_version != '' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.build.outputs.commit_sha }}
+          fetch-depth: 0
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_VERSION: ${{ inputs.release_version }}
+          PUBLISHED_SHA: ${{ needs.build.outputs.commit_sha }}
+        run: |
+          set -euo pipefail
+
+          tag="v${RELEASE_VERSION}"
+
+          existing_tag="$(git ls-remote --tags origin "refs/tags/${tag}")"
+          if [[ -n "$existing_tag" ]]; then
+            echo "::error::Tag $tag already exists"
+            exit 1
+          fi
+
+          existing_releases="$(
+            gh api --paginate "repos/${GITHUB_REPOSITORY}/releases?per_page=100" \
+              --jq '.[].tag_name'
+          )"
+          if grep -Fqx "$tag" <<<"$existing_releases"; then
+            echo "::error::GitHub release $tag already exists"
+            exit 1
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git tag -a "$tag" -m "$tag" "$PUBLISHED_SHA"
+          git push origin "refs/tags/${tag}"
+
+          gh release create "$tag" \
+            --verify-tag \
+            --target "$PUBLISHED_SHA" \
+            --title "$tag" \
+            --generate-notes

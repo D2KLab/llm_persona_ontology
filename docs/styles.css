@@ -166,20 +166,25 @@ h1 {
 .cover .inside {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 3em;
   max-width: 900px;
   margin: auto;
 }
 @media only screen and (max-width: 800px) {
   .cover .inside {
     flex-direction: column;
+    gap: 0;
   }
+}
+.cover .description {
+  flex: 1;
 }
 .cover h1 {
   font-size: 3em;
   font-weight: 300;
 }
 .cover .logo {
+  flex: 0 0 auto;
   width: 15em;
   height: 15em;
 }
@@ -193,8 +198,10 @@ h1 {
   }
 }
 .cover .logo img {
+  display: block;
   max-width: 100%;
   max-height: 100%;
+  object-fit: contain;
 }
 .model-pics img {
   max-width: 100%;
@@ -309,13 +316,33 @@ tbody th {
 tbody:last-child tr:last-child td {
   border-bottom: 0;
 }
+tbody.pillar-identity {
+  --pillar-color: #fcb203;
+  --pillar-soft: rgba(252,178,3,0.2);
+  --pillar-text: #17233c;
+}
+tbody.pillar-behavior {
+  --pillar-color: #01a7af;
+  --pillar-soft: rgba(1,167,175,0.2);
+  --pillar-text: #fff;
+}
+tbody.pillar-cognitive {
+  --pillar-color: #aa1b5f;
+  --pillar-soft: rgba(170,27,95,0.2);
+  --pillar-text: #fff;
+}
+tbody.pillar-communication {
+  --pillar-color: #02316d;
+  --pillar-soft: rgba(2,49,109,0.2);
+  --pillar-text: #fff;
+}
 tbody + tbody .major-row th {
-  border-top: 12px solid #2196f3;
+  border-top: 12px solid var(--pillar-color);
 }
 .major-row th {
   padding: 14px 20px;
-  background: #223d97;
-  color: #fff;
+  background: var(--pillar-color, #223d97);
+  color: var(--pillar-text, #fff);
   font-size: 0.8rem;
   letter-spacing: 0.075em;
 }
@@ -328,7 +355,7 @@ tbody + tbody .major-row th {
   font-size: 0.95rem;
 }
 .property-cell.subgroup {
-  background: rgba(34,61,151,0.2);
+  background: var(--pillar-soft, rgba(34,61,151,0.2));
   font-size: 0.79rem;
   font-weight: 800;
   letter-spacing: 0.055em;
@@ -369,6 +396,10 @@ tbody + tbody .major-row th {
 }
 .property-cell.collapsible:before {
   content: none !important;
+}
+tbody[class*="pillar-"] td,
+tbody[class*="pillar-"] th {
+  border-color: var(--pillar-color);
 }
 .property-link {
   color: #2196f3;

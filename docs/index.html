@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <title>LLM Persona Ontology</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
     <link rel="stylesheet" href="styles.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +10,7 @@
   <body>
     <section class="cover">
       <div class="inside">
+        <div class="logo"><img src="img/llmp_logo.png" alt="LLM Persona Ontology logo"></div>
         <div class="description">
           <h1>LLM Persona Ontology</h1>
           <p>The LLM Persona Ontology provides a structured model for representing personas used to guide, configure, describe, or evaluate LLM-based agents and roles. It organises persona information around the identity and behaviour pillars.</p>
@@ -66,7 +68,7 @@
               <th>Datatype properties · has persona literal feature</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody class="pillar-identity">
             <tr class="major-row">
               <th><a href="#llmp:hasPersonaFeature">HAS PERSONA FEATURE</a><br><a href="#llmp:hasIdentityFeature">HAS IDENTITY FEATURE</a></th>
               <th><a href="#llmp:hasPersonaLiteralFeature">HAS PERSONA LITERAL FEATURE</a><br><a href="#llmp:hasIdentityLiteralFeature">HAS IDENTITY LITERAL FEATURE</a></th>
@@ -179,7 +181,7 @@
               <td class="empty" aria-hidden="true"></td>
             </tr>
           </tbody>
-          <tbody>
+          <tbody class="pillar-behavior">
             <tr class="major-row">
               <th><a href="#llmp:hasBehaviorFeature">HAS BEHAVIOR FEATURE</a></th>
               <th><a href="#llmp:hasBehaviorLiteralFeature">HAS BEHAVIOR LITERAL FEATURE</a></th>
@@ -299,7 +301,7 @@
               <td class="property-cell property depth-1"><a class="property-link" href="#llmp:hasToolUseBehavior" title="https://w3id.org/llm-persona/hasToolUseBehavior">has tool-use behavior</a><span class="range">(string)</span></td>
             </tr>
           </tbody>
-          <tbody>
+          <tbody class="pillar-cognitive">
             <tr class="major-row">
               <th><a href="#llmp:hasCognitiveFeature">HAS COGNITIVE FEATURE</a></th>
               <th><a href="#llmp:hasCognitiveLiteralFeature">HAS COGNITIVE LITERAL FEATURE</a></th>
@@ -374,7 +376,7 @@
               <td class="empty" aria-hidden="true"></td>
             </tr>
           </tbody>
-          <tbody>
+          <tbody class="pillar-communication">
             <tr class="major-row">
               <th><a href="#llmp:hasCommunicationFeature">HAS COMMUNICATION FEATURE</a></th>
               <th><a href="#llmp:hasCommunicationLiteralFeature">HAS COMMUNICATION LITERAL FEATURE</a></th>
