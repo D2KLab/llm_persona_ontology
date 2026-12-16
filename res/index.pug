@@ -95,7 +95,7 @@ html(lang="en")
             h2(id=utils.getHash(c))
               a(href='#'+utils.getHash(c))
                 span= utils.getLabelOrHash(c)
-                small= ontology.namespace + utils.getHash(c)
+                small= ontology.namespace + utils.getHash(c).replace(/^llmp:/, '')
             ul.features
               each obj, prop in c
                 if utils.isSignificative(prop)
@@ -113,7 +113,7 @@ html(lang="en")
             h2(id=utils.getHash(p))
               a(href='#'+utils.getHash(p))
                 span= utils.getLabelOrHash(p)
-                small= ontology.namespace + utils.getHash(p)
+                small= ontology.namespace + utils.getHash(p).replace(/^llmp:/, '')
             ul.features
               each obj, prop in p
                 if utils.isSignificative(prop)

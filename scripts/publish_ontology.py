@@ -126,6 +126,22 @@ def publish_all():
     return ontology, files
 
 
+def normalize_html_ids():
+    for path in DOCS.rglob("*.html"):
+        if not path.is_file():
+            continue
+        content = path.read_bytes()
+        try:
+            html = content.decode("utf-8")
+        except UnicodeDecodeError:
+            continue
+        normalized = html.replace('id="llmp:', 'id="')
+        normalized = normalized.replace('#llmp:', '#')
+        normalized_bytes = normalized.encode("utf-8")
+        if normalized_bytes != content:
+            write(path, normalized_bytes)
+
+
 def create_release(version, ontology, files):
     release = DOCS / "releases" / version
     expected = URIRef(f"{ONTOLOGY}/{version}")
@@ -164,6 +180,7 @@ def main():
         if (DOCS / "releases" / args.release).exists():
             parser.error(f"Release {args.release} already exists")
     ontology, files = publish_all()
+    normalize_html_ids()
     if args.release:
         create_release(args.release, ontology, files)
 

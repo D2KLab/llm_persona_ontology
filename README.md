@@ -2,6 +2,10 @@
 
 The **LLM Persona Ontology (LLMP)** provides a structured model for representing personas used to guide, configure, describe, or evaluate LLM-based agents.
 
+<p align="center">
+  <img src="res/img/llmp_logo.png" alt="LLM Persona Ontology logo" width="300">
+</p>
+
 Rather than representing a persona as an opaque natural-language prompt, LLMP models persona characteristics as structured RDF knowledge. This makes personas easier to query, compare, validate, reuse, edit, and potentially translate into prompts or other agent configurations.
 
 LLMP organises persona information around four main pillars:
