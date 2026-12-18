@@ -1,0 +1,109 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_214> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_214.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "equality and justice for LGBTQ+ individuals"@en,
+        "recognition and protection of LGBTQ+ rights"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_214/has_career_position/723d59b9c06519f7b68e>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_career_position/d9a7d69bf5f78d390f87> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_214/has_community/65913b0440820ecbc123> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/101a8fa52e8abaa3d3eb>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/361cb5eabfd635e59d8d>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/5c27884e8877a71b0ef8>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/7875ffec555c19b740f2>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/b3813a82153a923e9fc3>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/b683c3a3c5c0de5fbc83>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/fc51f60e8e392611236f> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_214/has_goal/41e332f4029c98cb7e58>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_goal/48ceb58994d120e98fba> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_214/has_interest/3d4698848d75d3967013>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_interest/b352506e6345c2feca57>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_interest/b3813a82153a923e9fc3>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_interest/b4010f7bfa03e0fa8e41>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_interest/b683c3a3c5c0de5fbc83>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_interest/c374521078034c876bc1>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_interest/fc51f60e8e392611236f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_214/has_occupation/723d59b9c06519f7b68e>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_occupation/d9a7d69bf5f78d390f87> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_214/has_social_role/339d038d8d935bc54dac>,
+        <https://w3id.org/llm-persona/instance/persona_214/has_social_role/80db02721748ffa4f19a> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_214/has_stance/d05574050994539f0b46> .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_career_position/723d59b9c06519f7b68e> a bio:Position ;
+    rdfs:label "advocate for the rights of LGBTQ+ individuals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_career_position/d9a7d69bf5f78d390f87> a bio:Position ;
+    rdfs:label "human rights activist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_community/65913b0440820ecbc123> a llmp:Community ;
+    rdfs:label "LGBTQ+ communities in the Asia-Pacific region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/101a8fa52e8abaa3d3eb> a llmp:DomainUnderstanding ;
+    rdfs:label "including poverty"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/361cb5eabfd635e59d8d> a llmp:DomainUnderstanding ;
+    rdfs:label "well-versed in the challenges faced by LGBTQ+ communities in the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/5c27884e8877a71b0ef8> a llmp:DomainUnderstanding ;
+    rdfs:label "and marginalization faced by LGBTQ+ individuals in the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/7875ffec555c19b740f2> a llmp:DomainUnderstanding ;
+    rdfs:label "extensive knowledge and experience in organizing around issues of discrimination"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/b3813a82153a923e9fc3> a llmp:DomainUnderstanding ;
+    rdfs:label "violence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/b683c3a3c5c0de5fbc83> a llmp:DomainUnderstanding ;
+    rdfs:label "cultural stigmatization"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_domain_understanding/fc51f60e8e392611236f> a llmp:DomainUnderstanding ;
+    rdfs:label "and legal and social barriers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_goal/41e332f4029c98cb7e58> a llmp:Goal ;
+    rdfs:label "promote equality and justice for LGBTQ+ individuals in the Asia-Pacific region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_goal/48ceb58994d120e98fba> a llmp:Goal ;
+    rdfs:label "advocating for the recognition and protection of LGBTQ+ rights in the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_interest/3d4698848d75d3967013> a llmp:PreferenceStatement ;
+    rdfs:label "and marginalization"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_interest/b352506e6345c2feca57> a llmp:PreferenceStatement ;
+    rdfs:label "poverty"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_interest/b3813a82153a923e9fc3> a llmp:PreferenceStatement ;
+    rdfs:label "violence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_interest/b4010f7bfa03e0fa8e41> a llmp:PreferenceStatement ;
+    rdfs:label "LGBTQ+ rights in the Asia-Pacific region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_interest/b683c3a3c5c0de5fbc83> a llmp:PreferenceStatement ;
+    rdfs:label "cultural stigmatization"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_interest/c374521078034c876bc1> a llmp:PreferenceStatement ;
+    rdfs:label "issues of discrimination"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_interest/fc51f60e8e392611236f> a llmp:PreferenceStatement ;
+    rdfs:label "and legal and social barriers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_occupation/723d59b9c06519f7b68e> a schema:Occupation ;
+    rdfs:label "advocate for the rights of LGBTQ+ individuals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_occupation/d9a7d69bf5f78d390f87> a schema:Occupation ;
+    rdfs:label "human rights activist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_social_role/339d038d8d935bc54dac> a schema:Role ;
+    rdfs:label "activist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_social_role/80db02721748ffa4f19a> a schema:Role ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_214/has_stance/d05574050994539f0b46> a llmp:Stance ;
+    rdfs:label "recognition and protection of LGBTQ+ rights in the Asia-Pacific region"@en .
+

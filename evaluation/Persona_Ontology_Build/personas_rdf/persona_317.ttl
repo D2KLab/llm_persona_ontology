@@ -1,0 +1,78 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_317> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_317.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_317/has_career_position/ceba8f1d272776d1bb22>,
+        <https://w3id.org/llm-persona/instance/persona_317/has_career_position/de10874b8e939b0f67d4> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/10ded2ed121ea2f69944>,
+        <https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/38fd4191597aae0104b9>,
+        <https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/40e1715b8360466a9b01>,
+        <https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/41f6c235fcaeac08f93d>,
+        <https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/5be4cd6cc65279b18135>,
+        <https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/9284282dc475c45e019c>,
+        <https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/f6ecff27b2475404eb94> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_317/has_goal/2e60bb57b41097f77af2>,
+        <https://w3id.org/llm-persona/instance/persona_317/has_goal/6a3384f4cbb3fdeb6dc1> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_317/has_interest/365d07c6ca13287c2890>,
+        <https://w3id.org/llm-persona/instance/persona_317/has_interest/a68207d009913aa40798>,
+        <https://w3id.org/llm-persona/instance/persona_317/has_interest/cea7f488f0948f9d63f6> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_317/has_occupation/ceba8f1d272776d1bb22>,
+        <https://w3id.org/llm-persona/instance/persona_317/has_occupation/de10874b8e939b0f67d4> ;
+    llmp:mayDo "development"@en,
+        "or implementation of nanotechnology in clean energy applications"@en,
+        "research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_career_position/de10874b8e939b0f67d4> a bio:Position ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/10ded2ed121ea2f69944> a llmp:DomainUnderstanding ;
+    rdfs:label "clean energy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/38fd4191597aae0104b9> a llmp:DomainUnderstanding ;
+    rdfs:label "nanotechnology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/40e1715b8360466a9b01> a llmp:DomainUnderstanding ;
+    rdfs:label "titanium disilicide"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/41f6c235fcaeac08f93d> a llmp:DomainUnderstanding ;
+    rdfs:label "iron oxide"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/5be4cd6cc65279b18135> a llmp:DomainUnderstanding ;
+    rdfs:label "nanomaterials"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/9284282dc475c45e019c> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental challenges"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_domain_understanding/f6ecff27b2475404eb94> a llmp:DomainUnderstanding ;
+    rdfs:label "water splitting"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_goal/2e60bb57b41097f77af2> a llmp:Goal ;
+    rdfs:label "creation of efficient and sustainable energy sources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_goal/6a3384f4cbb3fdeb6dc1> a llmp:Goal ;
+    rdfs:label "address environmental challenges such as water pollution and climate change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_interest/365d07c6ca13287c2890> a llmp:PreferenceStatement ;
+    rdfs:label "particularly titanium disilicide and iron oxide"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_interest/a68207d009913aa40798> a llmp:PreferenceStatement ;
+    rdfs:label "use of nanomaterials"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_interest/cea7f488f0948f9d63f6> a llmp:PreferenceStatement ;
+    rdfs:label "potential of nanotechnology to address environmental challenges such as water pollution and climate change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_317/has_occupation/de10874b8e939b0f67d4> a schema:Occupation ;
+    rdfs:label "engineer"@en .
+

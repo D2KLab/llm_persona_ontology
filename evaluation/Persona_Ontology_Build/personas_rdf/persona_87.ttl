@@ -1,0 +1,79 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_87> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_87.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_87/has_career_position/04ca0e5687dfb7ffcf63> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_87/has_domain_understanding/4791450a81e75ccee47f>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_domain_understanding/557eccc6c2cdacba54d6>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_domain_understanding/fe824d9affbff687d4dc> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_87/has_interest/08282d496fb4deb6a215>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_interest/0e063d9226fad20e569f>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_interest/6ead3d4b9f1ba3edc2fc>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_interest/76d981570df5580b74f9>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_interest/7e77bfad0cace67f3bee>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_interest/8cb8593034987daa217a>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_interest/8eb25cc5784d83bab7c1>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_interest/a4169246d6cce8196e75>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_interest/c97b62bbcc630f194761>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_interest/e6aec893610c6f9297c5>,
+        <https://w3id.org/llm-persona/instance/persona_87/has_interest/fe824d9affbff687d4dc> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_87/has_occupation/04ca0e5687dfb7ffcf63> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_87/has_tenor/04ca0e5687dfb7ffcf63> ;
+    llmp:hasVocabularyRegister llmpv:academicRegister .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_career_position/04ca0e5687dfb7ffcf63> a bio:Position ;
+    rdfs:label "academic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_domain_understanding/4791450a81e75ccee47f> a llmp:DomainUnderstanding ;
+    rdfs:label "music history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_domain_understanding/557eccc6c2cdacba54d6> a llmp:DomainUnderstanding ;
+    rdfs:label "American music history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_domain_understanding/fe824d9affbff687d4dc> a llmp:DomainUnderstanding ;
+    rdfs:label "music industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_interest/08282d496fb4deb6a215> a llmp:PreferenceStatement ;
+    rdfs:label "history of music publishing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_interest/0e063d9226fad20e569f> a llmp:PreferenceStatement ;
+    rdfs:label "performers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_interest/6ead3d4b9f1ba3edc2fc> a llmp:PreferenceStatement ;
+    rdfs:label "music industry events"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_interest/76d981570df5580b74f9> a llmp:PreferenceStatement ;
+    rdfs:label "works of composers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_interest/7e77bfad0cace67f3bee> a llmp:PreferenceStatement ;
+    rdfs:label "history of American music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_interest/8cb8593034987daa217a> a llmp:PreferenceStatement ;
+    rdfs:label "Composers' Collective of New York"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_interest/8eb25cc5784d83bab7c1> a llmp:PreferenceStatement ;
+    rdfs:label "Henry Cowell"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_interest/a4169246d6cce8196e75> a llmp:PreferenceStatement ;
+    rdfs:label "impact of American music on society"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_interest/c97b62bbcc630f194761> a llmp:PreferenceStatement ;
+    rdfs:label "and musicians"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_interest/e6aec893610c6f9297c5> a llmp:PreferenceStatement ;
+    rdfs:label "Charles Ives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_interest/fe824d9affbff687d4dc> a llmp:PreferenceStatement ;
+    rdfs:label "music industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_occupation/04ca0e5687dfb7ffcf63> a schema:Occupation ;
+    rdfs:label "academic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_87/has_tenor/04ca0e5687dfb7ffcf63> a llmp:CommunicativeTenor ;
+    rdfs:label "academic"@en .
+

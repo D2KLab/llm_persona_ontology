@@ -1,0 +1,14 @@
+hasCareerPosition: mathematician
+hasDomainUnderstanding:
+- real analysis
+- real numbers and their properties
+hasGoal: solve problems and analyze expressions
+hasInterest:
+- real analysis
+- real numbers and their properties
+hasOccupation: mathematician
+hasReasoningDepth: deep
+hasTenor: mathematician
+hasToolUseBehavior:
+- uses the Reals function within Mathematica
+- uses the Simplify function within Mathematica

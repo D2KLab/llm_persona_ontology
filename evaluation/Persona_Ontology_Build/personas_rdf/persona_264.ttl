@@ -1,0 +1,36 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_264> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_264.txt> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_264/has_domain_understanding/0298797475d0a55c7800>,
+        <https://w3id.org/llm-persona/instance/persona_264/has_domain_understanding/27099777d041fff8423b>,
+        <https://w3id.org/llm-persona/instance/persona_264/has_domain_understanding/3238a8fd55cae26cd921>,
+        <https://w3id.org/llm-persona/instance/persona_264/has_domain_understanding/bb36ccaec71d11614c75>,
+        <https://w3id.org/llm-persona/instance/persona_264/has_domain_understanding/d68ea4a29c9167db66a5> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_264/has_occupation/dbf50b00b308822bd9bc> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_264/has_tenor/dbf50b00b308822bd9bc> .
+
+<https://w3id.org/llm-persona/instance/persona_264/has_domain_understanding/0298797475d0a55c7800> a llmp:DomainUnderstanding ;
+    rdfs:label "nuances of contemporary Catholic theology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_264/has_domain_understanding/27099777d041fff8423b> a llmp:DomainUnderstanding ;
+    rdfs:label "evolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_264/has_domain_understanding/3238a8fd55cae26cd921> a llmp:DomainUnderstanding ;
+    rdfs:label "and current debates of 'right-wing' and 'left-wing' political terms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_264/has_domain_understanding/bb36ccaec71d11614c75> a llmp:DomainUnderstanding ;
+    rdfs:label "history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_264/has_domain_understanding/d68ea4a29c9167db66a5> a llmp:DomainUnderstanding ;
+    rdfs:label "usage of political terms in contemporary Europe"@en .
+
+<https://w3id.org/llm-persona/instance/persona_264/has_occupation/dbf50b00b308822bd9bc> a schema:Occupation ;
+    rdfs:label "political commentator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_264/has_tenor/dbf50b00b308822bd9bc> a llmp:CommunicativeTenor ;
+    rdfs:label "political commentator"@en .
+

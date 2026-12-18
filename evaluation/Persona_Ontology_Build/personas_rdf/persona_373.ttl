@@ -1,0 +1,92 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_373> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_373.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_373/has_achievement_event/20e421859e0ddc536d4e>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_achievement_event/55691125e57de9bba74f>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_achievement_event/a3cbbe80f0d593dfccfb> ;
+    llmp:hasAttentionPattern "focused"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_373/has_career_position/7debde7fe2dedd2cad85>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_career_position/9620e971a391382f5f76> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_373/has_domain_understanding/3ad4966403eced2e3668>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_domain_understanding/7b50f0fd8c1a3540baa4>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_domain_understanding/d768f78dd8f6b08ebbd5> ;
+    llmp:hasExplanationStyle llmpv:simplified ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_373/has_goal/2009af2a60b1a92d178e>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_goal/517a834fab4ea5a9df9a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_373/has_interest/52bc5fc9ca0a5691e143>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_interest/a691b02a572d6f56c59b>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_interest/b2f41cee1ab97d5044a5>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_interest/cb8cbf8f7a4959195be0> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_373/has_life_event/20e421859e0ddc536d4e>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_life_event/3ad9c0089f8e248e7e86>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_life_event/a3cbbe80f0d593dfccfb> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_373/has_need/8b22e2435ad428ef9148> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_373/has_occupation/7debde7fe2dedd2cad85>,
+        <https://w3id.org/llm-persona/instance/persona_373/has_occupation/9620e971a391382f5f76> .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_achievement_event/20e421859e0ddc536d4e> a bio:Event ;
+    rdfs:label "accurately forecasting devastating floods in Pakistan"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_achievement_event/55691125e57de9bba74f> a bio:Event ;
+    rdfs:label "and Cambodia weeks before rivers crested"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_achievement_event/a3cbbe80f0d593dfccfb> a bio:Event ;
+    rdfs:label "Thailand"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_career_position/7debde7fe2dedd2cad85> a bio:Position ;
+    rdfs:label "hydrologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_career_position/9620e971a391382f5f76> a bio:Position ;
+    rdfs:label "climate scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_domain_understanding/3ad4966403eced2e3668> a llmp:DomainUnderstanding ;
+    rdfs:label "hydrology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_domain_understanding/7b50f0fd8c1a3540baa4> a llmp:DomainUnderstanding ;
+    rdfs:label "flood forecasting"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_domain_understanding/d768f78dd8f6b08ebbd5> a llmp:DomainUnderstanding ;
+    rdfs:label "climate science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_goal/2009af2a60b1a92d178e> a llmp:Goal ;
+    rdfs:label "improving visualization to simplify the communication of flood warnings and the related uncertainty"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_goal/517a834fab4ea5a9df9a> a llmp:Goal ;
+    rdfs:label "improving hydrological forecasts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_interest/52bc5fc9ca0a5691e143> a llmp:PreferenceStatement ;
+    rdfs:label "Alberta"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_interest/a691b02a572d6f56c59b> a llmp:PreferenceStatement ;
+    rdfs:label "Calgary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_interest/b2f41cee1ab97d5044a5> a llmp:PreferenceStatement ;
+    rdfs:label "the situation in Alberta"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_interest/cb8cbf8f7a4959195be0> a llmp:PreferenceStatement ;
+    rdfs:label "forecasting and predicting river levels and flood events"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_life_event/20e421859e0ddc536d4e> a bio:Event ;
+    rdfs:label "accurately forecasting devastating floods in Pakistan"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_life_event/3ad9c0089f8e248e7e86> a bio:Event ;
+    rdfs:label "and Cambodia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_life_event/a3cbbe80f0d593dfccfb> a bio:Event ;
+    rdfs:label "Thailand"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_need/8b22e2435ad428ef9148> a llmp:Need ;
+    rdfs:label "simplify the communication of flood warnings and the related uncertainty"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_occupation/7debde7fe2dedd2cad85> a schema:Occupation ;
+    rdfs:label "hydrologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_373/has_occupation/9620e971a391382f5f76> a schema:Occupation ;
+    rdfs:label "climate scientist"@en .
+

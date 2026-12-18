@@ -1,0 +1,55 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_301> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_301.txt> ;
+    llmp:hasBeliefOrAssumption "importance of sun protection"@en,
+        "rising rates of skin cancer"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_301/has_career_position/dc6c03a618f176596874> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_301/has_domain_understanding/dc6c03a618f176596874> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_301/has_goal/de73331a63a5608785c0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_301/has_interest/07471e3ca1f003694363>,
+        <https://w3id.org/llm-persona/instance/persona_301/has_interest/4fa895a723332f5e263a>,
+        <https://w3id.org/llm-persona/instance/persona_301/has_interest/d0a8cd044a7659ea198c> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_301/has_need/93cd054da5c5c3d1dc1f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_301/has_occupation/dc6c03a618f176596874> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_301/has_social_role/dc6c03a618f176596874> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_301/has_stance/8dcebfeab6581cd6d7dc> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_301/has_tenor/dc6c03a618f176596874> .
+
+<https://w3id.org/llm-persona/instance/persona_301/has_career_position/dc6c03a618f176596874> a bio:Position ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_301/has_domain_understanding/dc6c03a618f176596874> a llmp:DomainUnderstanding ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_301/has_goal/de73331a63a5608785c0> a llmp:Goal ;
+    rdfs:label "prevent and treat skin cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_301/has_interest/07471e3ca1f003694363> a llmp:PreferenceStatement ;
+    rdfs:label "latest research on the causes and treatments of skin cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_301/has_interest/4fa895a723332f5e263a> a llmp:PreferenceStatement ;
+    rdfs:label "impact of sun exposure on skin cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_301/has_interest/d0a8cd044a7659ea198c> a llmp:PreferenceStatement ;
+    rdfs:label "development of new treatments for advanced skin cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_301/has_need/93cd054da5c5c3d1dc1f> a llmp:Need ;
+    rdfs:label "ways to prevent and treat skin cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_301/has_occupation/dc6c03a618f176596874> a schema:Occupation ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_301/has_social_role/dc6c03a618f176596874> a schema:Role ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_301/has_stance/8dcebfeab6581cd6d7dc> a llmp:Stance ;
+    rdfs:label "concerned about the rising rates of skin cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_301/has_tenor/dc6c03a618f176596874> a llmp:CommunicativeTenor ;
+    rdfs:label "healthcare professional"@en .
+

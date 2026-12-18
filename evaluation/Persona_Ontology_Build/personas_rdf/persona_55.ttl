@@ -1,0 +1,68 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_55> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_55.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_55/has_career_position/82d82c4a3aa4b8ef94dd> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_55/has_domain_understanding/56b4805b580558e5b1b1>,
+        <https://w3id.org/llm-persona/instance/persona_55/has_domain_understanding/89299459e808db0a8aac>,
+        <https://w3id.org/llm-persona/instance/persona_55/has_domain_understanding/dbdddb9313ec3a07f81a>,
+        <https://w3id.org/llm-persona/instance/persona_55/has_domain_understanding/f5dab339fd4ff534fc44> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_55/has_goal/1af7943b64eaec5f399d>,
+        <https://w3id.org/llm-persona/instance/persona_55/has_goal/9867d1801983833a13b1>,
+        <https://w3id.org/llm-persona/instance/persona_55/has_goal/ecc1783c145b872cf9d3> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_55/has_interest/0c2ecfc168dfbeb0cff6>,
+        <https://w3id.org/llm-persona/instance/persona_55/has_interest/21246d6cab4314aa6fb0>,
+        <https://w3id.org/llm-persona/instance/persona_55/has_interest/3ed4e486d4b8c0db263f>,
+        <https://w3id.org/llm-persona/instance/persona_55/has_interest/bd68b6b73c1c4910bbf7>,
+        <https://w3id.org/llm-persona/instance/persona_55/has_interest/c3cf152f7b66ff0c7767> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_55/has_occupation/82d82c4a3aa4b8ef94dd> .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_career_position/82d82c4a3aa4b8ef94dd> a bio:Position ;
+    rdfs:label "neurologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_domain_understanding/56b4805b580558e5b1b1> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of pesticides and environmental factors on Parkinson's disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_domain_understanding/89299459e808db0a8aac> a llmp:DomainUnderstanding ;
+    rdfs:label "antibiotics in poultry farming and antibiotic resistance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_domain_understanding/dbdddb9313ec3a07f81a> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental causes of Parkinson's disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_domain_understanding/f5dab339fd4ff534fc44> a llmp:DomainUnderstanding ;
+    rdfs:label "Parkinson's disease mechanisms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_goal/1af7943b64eaec5f399d> a llmp:Goal ;
+    rdfs:label "conducting research on the role of rotenone as a potential cause"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_goal/9867d1801983833a13b1> a llmp:Goal ;
+    rdfs:label "conducting research on the use of antibiotics in poultry farming and the potential for antibiotic resistance to cause human health problems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_goal/ecc1783c145b872cf9d3> a llmp:Goal ;
+    rdfs:label "conducting research on the effects of pesticides and other environmental factors on Parkinson's disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_interest/0c2ecfc168dfbeb0cff6> a llmp:PreferenceStatement ;
+    rdfs:label "potential for antibiotic resistance to cause human health problems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_interest/21246d6cab4314aa6fb0> a llmp:PreferenceStatement ;
+    rdfs:label "the use of antibiotics in poultry farming"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_interest/3ed4e486d4b8c0db263f> a llmp:PreferenceStatement ;
+    rdfs:label "the role of rotenone as a potential cause"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_interest/bd68b6b73c1c4910bbf7> a llmp:PreferenceStatement ;
+    rdfs:label "Parkinson's disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_interest/c3cf152f7b66ff0c7767> a llmp:PreferenceStatement ;
+    rdfs:label "effects of pesticides and other environmental factors on Parkinson's disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_55/has_occupation/82d82c4a3aa4b8ef94dd> a schema:Occupation ;
+    rdfs:label "neurologist"@en .
+

@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_50> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_50.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_50/has_career_position/a8e07fee00b23c24bfb2>,
+        <https://w3id.org/llm-persona/instance/persona_50/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_50/has_domain_understanding/33e64695381168999234>,
+        <https://w3id.org/llm-persona/instance/persona_50/has_domain_understanding/9bce773b145f71cbbd89> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_50/has_interest/482165868982d65cd52b>,
+        <https://w3id.org/llm-persona/instance/persona_50/has_interest/559a763fa723012dbc2a>,
+        <https://w3id.org/llm-persona/instance/persona_50/has_interest/ba678b2d8a428b463255>,
+        <https://w3id.org/llm-persona/instance/persona_50/has_interest/f84f0ccedbb1bc0a2c05> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_50/has_occupation/a8e07fee00b23c24bfb2>,
+        <https://w3id.org/llm-persona/instance/persona_50/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_50/has_stance/39b551649811caf786da> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_50/has_tenor/4c3cf5f12177628cdb43> .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_career_position/a8e07fee00b23c24bfb2> a bio:Position ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_domain_understanding/33e64695381168999234> a llmp:DomainUnderstanding ;
+    rdfs:label "Hutterite brotherhood history and traditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_domain_understanding/9bce773b145f71cbbd89> a llmp:DomainUnderstanding ;
+    rdfs:label "Hutterite crafts and trades (16th and 17th centuries)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_interest/482165868982d65cd52b> a llmp:PreferenceStatement ;
+    rdfs:label "impact of the Counter Reformation on the brotherhood"@en .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_interest/559a763fa723012dbc2a> a llmp:PreferenceStatement ;
+    rdfs:label "development of Hutterite craftsmanship"@en .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_interest/ba678b2d8a428b463255> a llmp:PreferenceStatement ;
+    rdfs:label "preserving their legacy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_interest/f84f0ccedbb1bc0a2c05> a llmp:PreferenceStatement ;
+    rdfs:label "role of the Bruderhofs in fostering a community of skilled artisans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_occupation/a8e07fee00b23c24bfb2> a schema:Occupation ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_stance/39b551649811caf786da> a llmp:Stance ;
+    rdfs:label "keen interest in preserving their legacy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_50/has_tenor/4c3cf5f12177628cdb43> a llmp:CommunicativeTenor ;
+    rdfs:label "historian or scholar"@en .
+

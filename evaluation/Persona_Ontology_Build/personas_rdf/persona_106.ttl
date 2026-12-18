@@ -1,0 +1,47 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_106> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_106.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCollaborationPreference llmpv:collaborationPreferenceConsultative ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_106/has_goal/5480a43eec95ad2fe6a5>,
+        <https://w3id.org/llm-persona/instance/persona_106/has_goal/a4eaed5fa566b1f3352b>,
+        <https://w3id.org/llm-persona/instance/persona_106/has_goal/d4fc65ec5eabf4422376>,
+        <https://w3id.org/llm-persona/instance/persona_106/has_goal/fd5b2ac1678a2adc0f0a> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_106/has_home_location/84b10fd45d203360fc9c> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_106/has_interest/5480a43eec95ad2fe6a5>,
+        <https://w3id.org/llm-persona/instance/persona_106/has_interest/a4eaed5fa566b1f3352b>,
+        <https://w3id.org/llm-persona/instance/persona_106/has_interest/fd5b2ac1678a2adc0f0a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_106/has_occupation/15806c42d89fd7bf9be9> .
+
+<https://w3id.org/llm-persona/instance/persona_106/has_goal/5480a43eec95ad2fe6a5> a llmp:Goal ;
+    rdfs:label "learning more about their migration patterns and distribution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_106/has_goal/a4eaed5fa566b1f3352b> a llmp:Goal ;
+    rdfs:label "sharing their research and findings with the public"@en .
+
+<https://w3id.org/llm-persona/instance/persona_106/has_goal/d4fc65ec5eabf4422376> a llmp:Goal ;
+    rdfs:label "improve our understanding of these species"@en .
+
+<https://w3id.org/llm-persona/instance/persona_106/has_goal/fd5b2ac1678a2adc0f0a> a llmp:Goal ;
+    rdfs:label "developing better methods for monitoring and tracking saltmarsh sparrows"@en .
+
+<https://w3id.org/llm-persona/instance/persona_106/has_home_location/84b10fd45d203360fc9c> a schema:Place ;
+    rdfs:label "Connecticut coast"@en .
+
+<https://w3id.org/llm-persona/instance/persona_106/has_interest/5480a43eec95ad2fe6a5> a llmp:PreferenceStatement ;
+    rdfs:label "learning more about their migration patterns and distribution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_106/has_interest/a4eaed5fa566b1f3352b> a llmp:PreferenceStatement ;
+    rdfs:label "sharing their research and findings with the public"@en .
+
+<https://w3id.org/llm-persona/instance/persona_106/has_interest/fd5b2ac1678a2adc0f0a> a llmp:PreferenceStatement ;
+    rdfs:label "developing better methods for monitoring and tracking saltmarsh sparrows"@en .
+
+<https://w3id.org/llm-persona/instance/persona_106/has_occupation/15806c42d89fd7bf9be9> a schema:Occupation ;
+    rdfs:label "biologist"@en .
+

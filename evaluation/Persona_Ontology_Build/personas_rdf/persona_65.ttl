@@ -1,0 +1,62 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_65> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_65.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/031e08130f21e2e579de>,
+        <https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/082626f3ee81c73a334e>,
+        <https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/0a601684c05a2c699f02>,
+        <https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/0a97ea80a5fa7a000445>,
+        <https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/8116b0011e63872cf298>,
+        <https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/aa7bbfca727aa773b690>,
+        <https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/cf1ad743cda76762e6a0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_65/has_interest/5094230b5afbe5ad5875>,
+        <https://w3id.org/llm-persona/instance/persona_65/has_interest/8116b0011e63872cf298>,
+        <https://w3id.org/llm-persona/instance/persona_65/has_interest/b56791abddc347588ce6>,
+        <https://w3id.org/llm-persona/instance/persona_65/has_interest/e11887afc327ed44e872>,
+        <https://w3id.org/llm-persona/instance/persona_65/has_interest/ee18b0099fea3bc8a8f9> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_65/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/031e08130f21e2e579de> a llmp:DomainUnderstanding ;
+    rdfs:label "or a related field"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/082626f3ee81c73a334e> a llmp:DomainUnderstanding ;
+    rdfs:label "specialization in signal transmission or energy transfer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/0a601684c05a2c699f02> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about various aspects of human behavior (disease transmission"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/0a97ea80a5fa7a000445> a llmp:DomainUnderstanding ;
+    rdfs:label "and energy transfer)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/8116b0011e63872cf298> a llmp:DomainUnderstanding ;
+    rdfs:label "inheritance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/aa7bbfca727aa773b690> a llmp:DomainUnderstanding ;
+    rdfs:label "psychology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_domain_understanding/cf1ad743cda76762e6a0> a llmp:DomainUnderstanding ;
+    rdfs:label "background in biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_interest/5094230b5afbe5ad5875> a llmp:PreferenceStatement ;
+    rdfs:label "signal transmission"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_interest/8116b0011e63872cf298> a llmp:PreferenceStatement ;
+    rdfs:label "inheritance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_interest/b56791abddc347588ce6> a llmp:PreferenceStatement ;
+    rdfs:label "disease transmission"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_interest/e11887afc327ed44e872> a llmp:PreferenceStatement ;
+    rdfs:label "human behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_interest/ee18b0099fea3bc8a8f9> a llmp:PreferenceStatement ;
+    rdfs:label "energy transfer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_65/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

@@ -1,0 +1,65 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_365> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_365.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_365/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_365/has_domain_understanding/060297f5d07dd6cba2a5>,
+        <https://w3id.org/llm-persona/instance/persona_365/has_domain_understanding/0e1ea7aabcf93faff5a9>,
+        <https://w3id.org/llm-persona/instance/persona_365/has_domain_understanding/7811cd302af2c0e2789b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_365/has_interest/1076afb0b7264afe9dfc>,
+        <https://w3id.org/llm-persona/instance/persona_365/has_interest/636ef59e22c7614ba1b0>,
+        <https://w3id.org/llm-persona/instance/persona_365/has_interest/7811cd302af2c0e2789b>,
+        <https://w3id.org/llm-persona/instance/persona_365/has_interest/7d892bb679167589a233>,
+        <https://w3id.org/llm-persona/instance/persona_365/has_interest/a6712cd9678b91eacfbe>,
+        <https://w3id.org/llm-persona/instance/persona_365/has_interest/ab79fa82265ea5aaec23>,
+        <https://w3id.org/llm-persona/instance/persona_365/has_interest/e93d3d67bc120e1aebc1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_365/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_365/has_preference/ab79fa82265ea5aaec23> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_365/has_social_role/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_domain_understanding/060297f5d07dd6cba2a5> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of slavery on American society"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_domain_understanding/0e1ea7aabcf93faff5a9> a llmp:DomainUnderstanding ;
+    rdfs:label "role of slavery in shaping the United States"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_domain_understanding/7811cd302af2c0e2789b> a llmp:DomainUnderstanding ;
+    rdfs:label "historical context of the American Civil War"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_interest/1076afb0b7264afe9dfc> a llmp:PreferenceStatement ;
+    rdfs:label "the impact of slavery on American society"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_interest/636ef59e22c7614ba1b0> a llmp:PreferenceStatement ;
+    rdfs:label "historical figures such as George Washington"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_interest/7811cd302af2c0e2789b> a llmp:PreferenceStatement ;
+    rdfs:label "historical context of the American Civil War"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_interest/7d892bb679167589a233> a llmp:PreferenceStatement ;
+    rdfs:label "the role of slavery in shaping the United States"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_interest/a6712cd9678b91eacfbe> a llmp:PreferenceStatement ;
+    rdfs:label "reasons behind the film's creative choices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_interest/ab79fa82265ea5aaec23> a llmp:PreferenceStatement ;
+    rdfs:label "film adaptation of '12 Years a Slave"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_interest/e93d3d67bc120e1aebc1> a llmp:PreferenceStatement ;
+    rdfs:label "the Capitol"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_preference/ab79fa82265ea5aaec23> a llmp:PreferenceStatement ;
+    rdfs:label "film adaptation of '12 Years a Slave"@en .
+
+<https://w3id.org/llm-persona/instance/persona_365/has_social_role/eb936d191c1484f714af> a schema:Role ;
+    rdfs:label "historian"@en .
+

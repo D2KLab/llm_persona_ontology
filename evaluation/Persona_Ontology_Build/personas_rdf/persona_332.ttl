@@ -1,0 +1,65 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_332> a llmp:LLMPersona ;
+    rdfs:label "Nathaniel Egleston"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_332.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_332/has_achievement_event/29535fe16c6cc78e2df3>,
+        <https://w3id.org/llm-persona/instance/persona_332/has_achievement_event/b1067dac12735fdc9e34>,
+        <https://w3id.org/llm-persona/instance/persona_332/has_achievement_event/dcf4cb1a27ea20d8ff10> ;
+    llmp:hasAgentType llmpv:historicalFigure ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_332/has_career_position/3029659301bac07ecc73> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_332/has_education_training_event/feae61786651b9123ca9> ;
+    llmp:hasFamilyName "Egleston"@en ;
+    llmp:hasFullName "Nathaniel Egleston"@en ;
+    llmp:hasGivenName "Nathaniel"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_332/has_goal/990790c311daa581227b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_332/has_interest/96b3e1b39db3ebc1898b> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_332/has_life_event/b3d10ae17a1eb227dc34> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_332/has_nationality/ebd398400e9e011e9260> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_332/has_occupation/3029659301bac07ecc73> ;
+    llmp:hasRelationship <https://w3id.org/llm-persona/instance/persona_332/has_relationship/f2e9ab22f0137f2c2b15> ;
+    llmp:hasRelationshipEvent <https://w3id.org/llm-persona/instance/persona_332/has_relationship_event/b3d10ae17a1eb227dc34> ;
+    llmp:hasSocialStatus "lacked administrative success"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_achievement_event/29535fe16c6cc78e2df3> a bio:Event ;
+    rdfs:label "wrote numerous essays and pamphlets"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_achievement_event/b1067dac12735fdc9e34> a bio:Event ;
+    rdfs:label "helped establish the field as a legitimate and important part of environmental management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_achievement_event/dcf4cb1a27ea20d8ff10> a bio:Event ;
+    rdfs:label "played a significant role in the development of American forestry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_career_position/3029659301bac07ecc73> a bio:Position ;
+    rdfs:label "forester"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_education_training_event/feae61786651b9123ca9> a bio:Event ;
+    rdfs:label "scientific training"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_goal/990790c311daa581227b> a llmp:Goal ;
+    rdfs:label "advocacy for trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_interest/96b3e1b39db3ebc1898b> a llmp:PreferenceStatement ;
+    rdfs:label "trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_life_event/b3d10ae17a1eb227dc34> a bio:Event ;
+    rdfs:label "replaced by Bernard Fernow"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_nationality/ebd398400e9e011e9260> a schema:Country ;
+    rdfs:label "American"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_occupation/3029659301bac07ecc73> a schema:Occupation ;
+    rdfs:label "forester"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_relationship/f2e9ab22f0137f2c2b15> a foaf:Person ;
+    rdfs:label "Bernard Fernow"@en .
+
+<https://w3id.org/llm-persona/instance/persona_332/has_relationship_event/b3d10ae17a1eb227dc34> a bio:Event ;
+    rdfs:label "replaced by Bernard Fernow"@en .
+

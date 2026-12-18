@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_323> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_323.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_323/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_323/has_domain_understanding/095ca3995df8b5727a90>,
+        <https://w3id.org/llm-persona/instance/persona_323/has_domain_understanding/dceb8cddeb40f3ea2da6>,
+        <https://w3id.org/llm-persona/instance/persona_323/has_domain_understanding/e497b736f7e3086073d9>,
+        <https://w3id.org/llm-persona/instance/persona_323/has_domain_understanding/f5b8540a12d5c44701f7> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_323/has_goal/2930584a19d323514f5c> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_323/has_interest/095ca3995df8b5727a90>,
+        <https://w3id.org/llm-persona/instance/persona_323/has_interest/0e7b9175db33cb5ea4d7>,
+        <https://w3id.org/llm-persona/instance/persona_323/has_interest/b10aaab5cb8b12c9c6b2>,
+        <https://w3id.org/llm-persona/instance/persona_323/has_interest/cdb1e938eaa3ddf301cc>,
+        <https://w3id.org/llm-persona/instance/persona_323/has_interest/dceb8cddeb40f3ea2da6>,
+        <https://w3id.org/llm-persona/instance/persona_323/has_interest/e497b736f7e3086073d9>,
+        <https://w3id.org/llm-persona/instance/persona_323/has_interest/f5b8540a12d5c44701f7> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_323/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_323/has_preference/9fc80cdaae5f1959f6f8> .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_domain_understanding/095ca3995df8b5727a90> a llmp:DomainUnderstanding ;
+    rdfs:label "Trinitarian order"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_domain_understanding/dceb8cddeb40f3ea2da6> a llmp:DomainUnderstanding ;
+    rdfs:label "history of the priory's domestic buildings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_domain_understanding/e497b736f7e3086073d9> a llmp:DomainUnderstanding ;
+    rdfs:label "the Reformation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_domain_understanding/f5b8540a12d5c44701f7> a llmp:DomainUnderstanding ;
+    rdfs:label "history of religious institutions in Scotland"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_goal/2930584a19d323514f5c> a llmp:Goal ;
+    rdfs:label "learn more about the history of the site"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_interest/095ca3995df8b5727a90> a llmp:PreferenceStatement ;
+    rdfs:label "Trinitarian order"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_interest/0e7b9175db33cb5ea4d7> a llmp:PreferenceStatement ;
+    rdfs:label "history of Cross Kirk"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_interest/b10aaab5cb8b12c9c6b2> a llmp:PreferenceStatement ;
+    rdfs:label "founding of the priory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_interest/cdb1e938eaa3ddf301cc> a llmp:PreferenceStatement ;
+    rdfs:label "story of the discovery of St Nicholas's relics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_interest/dceb8cddeb40f3ea2da6> a llmp:PreferenceStatement ;
+    rdfs:label "history of the priory's domestic buildings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_interest/e497b736f7e3086073d9> a llmp:PreferenceStatement ;
+    rdfs:label "the Reformation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_interest/f5b8540a12d5c44701f7> a llmp:PreferenceStatement ;
+    rdfs:label "history of religious institutions in Scotland"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_323/has_preference/9fc80cdaae5f1959f6f8> a llmp:PreferenceStatement ;
+    rdfs:label "tranquil grassy glade"@en .
+

@@ -1,0 +1,64 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_188> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_188.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_188/has_career_position/30960f974fed0c2154c5>,
+        <https://w3id.org/llm-persona/instance/persona_188/has_career_position/69fd267602941fb8d4f7> ;
+    llmp:hasComparisonStyle "comparing the results of SDB with other survey methods"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_188/has_domain_understanding/4dbfb6da6a3a1dee6725>,
+        <https://w3id.org/llm-persona/instance/persona_188/has_domain_understanding/6f8c5bf368f4bb460fa5>,
+        <https://w3id.org/llm-persona/instance/persona_188/has_domain_understanding/ac66a1a0b4592c1636d1>,
+        <https://w3id.org/llm-persona/instance/persona_188/has_domain_understanding/b9487a770ea7d5cabedb>,
+        <https://w3id.org/llm-persona/instance/persona_188/has_domain_understanding/e39464291016d0bd464c> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_188/has_goal/2ea803b303d47e5aba63> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_188/has_interest/9fbd808fcb024c5a7196> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_188/has_occupation/30960f974fed0c2154c5>,
+        <https://w3id.org/llm-persona/instance/persona_188/has_occupation/69fd267602941fb8d4f7> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_188/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasToolUseBehavior "ENC S-57 format"@en,
+        "geodetic software"@en,
+        "satellite imagery"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_career_position/30960f974fed0c2154c5> a bio:Position ;
+    rdfs:label "coastal surveyor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_career_position/69fd267602941fb8d4f7> a bio:Position ;
+    rdfs:label "hydrographer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_domain_understanding/4dbfb6da6a3a1dee6725> a llmp:DomainUnderstanding ;
+    rdfs:label "satellite imagery for bathymetric surveys"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_domain_understanding/6f8c5bf368f4bb460fa5> a llmp:DomainUnderstanding ;
+    rdfs:label "SDB method"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_domain_understanding/ac66a1a0b4592c1636d1> a llmp:DomainUnderstanding ;
+    rdfs:label "ENC S-57 format"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_domain_understanding/b9487a770ea7d5cabedb> a llmp:DomainUnderstanding ;
+    rdfs:label "geodetic software"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_domain_understanding/e39464291016d0bd464c> a llmp:DomainUnderstanding ;
+    rdfs:label "Hramina Bay"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_goal/2ea803b303d47e5aba63> a llmp:Goal ;
+    rdfs:label "using satellite imagery for bathymetric surveys in shallow coastal areas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_interest/9fbd808fcb024c5a7196> a llmp:PreferenceStatement ;
+    rdfs:label "satellite imagery for bathymetric surveys in shallow coastal areas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_occupation/30960f974fed0c2154c5> a schema:Occupation ;
+    rdfs:label "coastal surveyor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_occupation/69fd267602941fb8d4f7> a schema:Occupation ;
+    rdfs:label "hydrographer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_188/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

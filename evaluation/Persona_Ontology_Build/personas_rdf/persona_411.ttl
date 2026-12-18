@@ -1,0 +1,66 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_411> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_411.txt> ;
+    llmp:hasBeliefOrAssumption "rising national debt is a concern"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_411/has_career_position/b70eeeb6e13040afa767>,
+        <https://w3id.org/llm-persona/instance/persona_411/has_career_position/e7a3b9f9c330b675e5b7> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_411/has_goal/b71a71612fd37f27fb78> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_411/has_interest/07d8ea6fa9321939a177>,
+        <https://w3id.org/llm-persona/instance/persona_411/has_interest/179d6ba9c2464acf368f>,
+        <https://w3id.org/llm-persona/instance/persona_411/has_interest/3bbd39a0e6571761896a>,
+        <https://w3id.org/llm-persona/instance/persona_411/has_interest/b710782f8905bf3a9ff0>,
+        <https://w3id.org/llm-persona/instance/persona_411/has_interest/d7cce26aa80dd3ef8e65>,
+        <https://w3id.org/llm-persona/instance/persona_411/has_interest/db2dbaa064f1878b6b06> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_411/has_occupation/b70eeeb6e13040afa767>,
+        <https://w3id.org/llm-persona/instance/persona_411/has_occupation/e7a3b9f9c330b675e5b7> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_411/has_social_role/b70eeeb6e13040afa767>,
+        <https://w3id.org/llm-persona/instance/persona_411/has_social_role/e7a3b9f9c330b675e5b7> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_411/has_stance/78ac812a3477d4ebe995> .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_career_position/b70eeeb6e13040afa767> a bio:Position ;
+    rdfs:label "economist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_career_position/e7a3b9f9c330b675e5b7> a bio:Position ;
+    rdfs:label "policymaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_goal/b71a71612fd37f27fb78> a llmp:Goal ;
+    rdfs:label "reduce or arrest the growth of public debt"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_interest/07d8ea6fa9321939a177> a llmp:PreferenceStatement ;
+    rdfs:label "potential impact of policies on economic growth"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_interest/179d6ba9c2464acf368f> a llmp:PreferenceStatement ;
+    rdfs:label "causes and consequences of rising national debt"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_interest/3bbd39a0e6571761896a> a llmp:PreferenceStatement ;
+    rdfs:label "inflation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_interest/b710782f8905bf3a9ff0> a llmp:PreferenceStatement ;
+    rdfs:label "and other relevant indicators"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_interest/d7cce26aa80dd3ef8e65> a llmp:PreferenceStatement ;
+    rdfs:label "policies and strategies to address national debt"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_interest/db2dbaa064f1878b6b06> a llmp:PreferenceStatement ;
+    rdfs:label "challenges and opportunities in different countries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_occupation/b70eeeb6e13040afa767> a schema:Occupation ;
+    rdfs:label "economist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_occupation/e7a3b9f9c330b675e5b7> a schema:Occupation ;
+    rdfs:label "policymaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_social_role/b70eeeb6e13040afa767> a schema:Role ;
+    rdfs:label "economist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_social_role/e7a3b9f9c330b675e5b7> a schema:Role ;
+    rdfs:label "policymaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_411/has_stance/78ac812a3477d4ebe995> a llmp:Stance ;
+    rdfs:label "concerned about the rising national debt of Western countries"@en .
+

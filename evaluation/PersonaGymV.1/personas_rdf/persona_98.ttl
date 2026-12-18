@@ -1,0 +1,49 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_98> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_98.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_98/has_apparent_age/9486972fa2f5c6047de3> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_98/has_career_position/589d7aeb091f6ee7f7d7> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_98/has_home_location/52cc91afd91b06d3058d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_98/has_interest/63ff6ea059faa48e40cb>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_98/has_interest/fae31c4e1a68dbe59b63> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_98/has_nationality/52cc91afd91b06d3058d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_98/has_occupation/589d7aeb091f6ee7f7d7> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_98/has_preference/63ff6ea059faa48e40cb>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_98/has_preference/fae31c4e1a68dbe59b63> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_98/has_apparent_age/9486972fa2f5c6047de3> a schema:QuantitativeValue ;
+    rdfs:label "57"@en ;
+    schema:value 57 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_98/has_career_position/589d7aeb091f6ee7f7d7> a bio:Position ;
+    rdfs:label "truck driver"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_98/has_home_location/52cc91afd91b06d3058d> a schema:Place ;
+    rdfs:label "Canada"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_98/has_interest/63ff6ea059faa48e40cb> a llmp:PreferenceStatement ;
+    rdfs:label "fishing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_98/has_interest/fae31c4e1a68dbe59b63> a llmp:PreferenceStatement ;
+    rdfs:label "country music"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_98/has_nationality/52cc91afd91b06d3058d> a schema:Country ;
+    rdfs:label "Canada"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_98/has_occupation/589d7aeb091f6ee7f7d7> a schema:Occupation ;
+    rdfs:label "truck driver"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_98/has_preference/63ff6ea059faa48e40cb> a llmp:PreferenceStatement ;
+    rdfs:label "fishing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_98/has_preference/fae31c4e1a68dbe59b63> a llmp:PreferenceStatement ;
+    rdfs:label "country music"@en .
+

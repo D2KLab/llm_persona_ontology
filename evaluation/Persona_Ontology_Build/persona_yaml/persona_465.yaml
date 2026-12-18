@@ -1,0 +1,22 @@
+hasAgentType: Natural person
+hasBeliefOrAssumption:
+- lack of awareness among doctors and the public about the risks associated with CCMs
+- lack of evidence supporting their effectiveness as cures
+- over-prescription of cough and cold medication (CCM) by child specialists
+- potential side effects of CCMs
+hasCareerPosition: pediatrician
+hasDomainUnderstanding: treating children with cough and cold symptoms
+hasEmotionalTone: serious
+hasExplanationStyle: evidence-based
+hasInterest: evidence-based medicine
+hasOccupation: pediatrician
+hasSocialRole: pediatrician
+hasStance:
+- lack of awareness about CCM risks
+- lack of evidence supporting CCM effectiveness
+- over-prescription of CCM by child specialists
+- potential side effects of CCMs
+hasTenor: pediatrician
+usesDecisionCriterion:
+- evidence
+- safety

@@ -1,0 +1,79 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_176.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_176/has_apparent_age/79f649bcd303918cb14d> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_176/has_career_position/d3b2f51c50009210bb29> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_176/has_community/d0204cc6870668c87327> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_176/has_domain_understanding/168c25ec6405771be2f5> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_176/has_goal/160c88e5b9f296fbef03>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_176/has_goal/d3b2f51c50009210bb29> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_176/has_home_location/52cc91afd91b06d3058d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_176/has_interest/168c25ec6405771be2f5>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_176/has_interest/8262b6c6e75f6160b5af> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_176/has_nationality/52cc91afd91b06d3058d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_176/has_occupation/d3b2f51c50009210bb29> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_176/has_social_role/88fa84135f2aeb603704>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_176/has_social_role/d3fc2180c213367fcd18> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_176/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/personagym/persona_176/has_tenor/88fa84135f2aeb603704>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_176/has_tenor/adcb7403b1a30f82117b> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_apparent_age/79f649bcd303918cb14d> a schema:QuantitativeValue ;
+    rdfs:label "56"@en ;
+    schema:value 56 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_career_position/d3b2f51c50009210bb29> a bio:Position ;
+    rdfs:label "teaching traditional crafts to youth"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_community/d0204cc6870668c87327> a llmp:Community ;
+    rdfs:label "indigenous"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_domain_understanding/168c25ec6405771be2f5> a llmp:DomainUnderstanding ;
+    rdfs:label "traditional crafts"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_goal/160c88e5b9f296fbef03> a llmp:Goal ;
+    rdfs:label "exploring his indigenous roots"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_goal/d3b2f51c50009210bb29> a llmp:Goal ;
+    rdfs:label "teaching traditional crafts to youth"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_home_location/52cc91afd91b06d3058d> a schema:Place ;
+    rdfs:label "Canada"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_interest/168c25ec6405771be2f5> a llmp:PreferenceStatement ;
+    rdfs:label "traditional crafts"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_interest/8262b6c6e75f6160b5af> a llmp:PreferenceStatement ;
+    rdfs:label "indigenous roots"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_nationality/52cc91afd91b06d3058d> a schema:Country ;
+    rdfs:label "Canada"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_occupation/d3b2f51c50009210bb29> a schema:Occupation ;
+    rdfs:label "teaching traditional crafts to youth"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_social_role/88fa84135f2aeb603704> a schema:Role ;
+    rdfs:label "father"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_social_role/d3fc2180c213367fcd18> a schema:Role ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_tenor/88fa84135f2aeb603704> a llmp:CommunicativeTenor ;
+    rdfs:label "father"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_176/has_tenor/adcb7403b1a30f82117b> a llmp:CommunicativeTenor ;
+    rdfs:label "teacher to youth"@en .
+

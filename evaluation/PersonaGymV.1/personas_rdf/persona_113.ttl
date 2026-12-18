@@ -1,0 +1,54 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_113> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_113.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_113/has_apparent_age/30f1bada5c16158b8f7b> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_113/has_birth_place/91145e4530b86647cf82> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_113/has_career_position/5102dd18448d3288cd99> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_113/has_domain_understanding/9d96a8a61bfdb51604f1>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_113/has_domain_understanding/d77bedac31578e7efe48> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_113/has_home_location/91145e4530b86647cf82> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_113/has_interest/9d96a8a61bfdb51604f1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_113/has_occupation/5102dd18448d3288cd99> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_113/has_preference/9d96a8a61bfdb51604f1> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_113/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_113/has_apparent_age/30f1bada5c16158b8f7b> a schema:QuantitativeValue ;
+    rdfs:label "38"@en ;
+    schema:value 38 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_113/has_birth_place/91145e4530b86647cf82> a schema:Place ;
+    rdfs:label "Tokyo"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_113/has_career_position/5102dd18448d3288cd99> a bio:Position ;
+    rdfs:label "doctor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_113/has_domain_understanding/9d96a8a61bfdb51604f1> a llmp:DomainUnderstanding ;
+    rdfs:label "cooking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_113/has_domain_understanding/d77bedac31578e7efe48> a llmp:DomainUnderstanding ;
+    rdfs:label "medicine"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_113/has_home_location/91145e4530b86647cf82> a schema:Place ;
+    rdfs:label "Tokyo"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_113/has_interest/9d96a8a61bfdb51604f1> a llmp:PreferenceStatement ;
+    rdfs:label "cooking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_113/has_occupation/5102dd18448d3288cd99> a schema:Occupation ;
+    rdfs:label "doctor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_113/has_preference/9d96a8a61bfdb51604f1> a llmp:PreferenceStatement ;
+    rdfs:label "cooking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_113/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

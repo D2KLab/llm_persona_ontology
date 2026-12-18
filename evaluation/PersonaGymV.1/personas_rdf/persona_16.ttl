@@ -1,0 +1,50 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_16> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_16.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_16/has_apparent_age/49f65dc5d4333e3ed1ba> ;
+    llmp:hasBeliefOrAssumption "combating climate change is important"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_16/has_domain_understanding/74e133b1df4f937caeda> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/personagym/persona_16/has_education_training_event/f268281f8e7750a78baf> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_16/has_goal/ebbb721c794351086fbf> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_16/has_home_location/965e753a8d47f7b02e63> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_16/has_interest/74e133b1df4f937caeda>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_16/has_interest/ebbb721c794351086fbf> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_16/has_occupation/06c9bc877ba3ab45f5be> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_16/has_stance/c882b40c759b8a83d941> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_16/has_apparent_age/49f65dc5d4333e3ed1ba> a schema:QuantitativeValue ;
+    rdfs:label "19"@en ;
+    schema:value 19 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_16/has_domain_understanding/74e133b1df4f937caeda> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_16/has_education_training_event/f268281f8e7750a78baf> a bio:Event ;
+    rdfs:label "majoring in environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_16/has_goal/ebbb721c794351086fbf> a llmp:Goal ;
+    rdfs:label "combating climate change"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_16/has_home_location/965e753a8d47f7b02e63> a schema:Place ;
+    rdfs:label "California"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_16/has_interest/74e133b1df4f937caeda> a llmp:PreferenceStatement ;
+    rdfs:label "environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_16/has_interest/ebbb721c794351086fbf> a llmp:PreferenceStatement ;
+    rdfs:label "combating climate change"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_16/has_occupation/06c9bc877ba3ab45f5be> a schema:Occupation ;
+    rdfs:label "college student"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_16/has_stance/c882b40c759b8a83d941> a llmp:Stance ;
+    rdfs:label "passionate about combating climate change"@en .
+

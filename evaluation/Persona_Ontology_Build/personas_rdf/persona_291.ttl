@@ -1,0 +1,62 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_291> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_291.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_291/has_achievement_event/4974d621c29d93ba2071> ;
+    llmp:hasBeliefOrAssumption "spaceflight can trigger changes in biofilm growth and architecture"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_291/has_career_position/00ec1299c1e1f68b7ea8> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_291/has_domain_understanding/dda4f038c3cf8d7bf990> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_291/has_goal/1f6dfa49c062fb7a67ac>,
+        <https://w3id.org/llm-persona/instance/persona_291/has_goal/28efc1789603dd21f571>,
+        <https://w3id.org/llm-persona/instance/persona_291/has_goal/87ef4a65844f370911f6> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_291/has_interest/1f6dfa49c062fb7a67ac>,
+        <https://w3id.org/llm-persona/instance/persona_291/has_interest/5f8dae18307e20fabcf6>,
+        <https://w3id.org/llm-persona/instance/persona_291/has_interest/7a08ac9075280813eabf>,
+        <https://w3id.org/llm-persona/instance/persona_291/has_interest/a4a13f12f633e5f96b85>,
+        <https://w3id.org/llm-persona/instance/persona_291/has_interest/af9881ed5e63e14c6dc9>,
+        <https://w3id.org/llm-persona/instance/persona_291/has_interest/c1f95622e2313ea29901> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_291/has_occupation/00ec1299c1e1f68b7ea8> .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_achievement_event/4974d621c29d93ba2071> a bio:Event ;
+    rdfs:label "published results showing that spaceflight can trigger changes in biofilm growth and architecture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_career_position/00ec1299c1e1f68b7ea8> a bio:Position ;
+    rdfs:label "space scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_domain_understanding/dda4f038c3cf8d7bf990> a llmp:DomainUnderstanding ;
+    rdfs:label "microgravity effects on microorganisms and biofilm formation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_goal/1f6dfa49c062fb7a67ac> a llmp:Goal ;
+    rdfs:label "such as gravity and flow"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_goal/28efc1789603dd21f571> a llmp:Goal ;
+    rdfs:label "understanding how changes in the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_goal/87ef4a65844f370911f6> a llmp:Goal ;
+    rdfs:label "affect the growth and architecture of biofilms and how this can impact long-term spaceflight missions and human health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_interest/1f6dfa49c062fb7a67ac> a llmp:PreferenceStatement ;
+    rdfs:label "such as gravity and flow"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_interest/5f8dae18307e20fabcf6> a llmp:PreferenceStatement ;
+    rdfs:label "affect the growth and architecture of biofilms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_interest/7a08ac9075280813eabf> a llmp:PreferenceStatement ;
+    rdfs:label "biofilm formation of Pseudomonas aeruginosa"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_interest/a4a13f12f633e5f96b85> a llmp:PreferenceStatement ;
+    rdfs:label "how changes in the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_interest/af9881ed5e63e14c6dc9> a llmp:PreferenceStatement ;
+    rdfs:label "microgravity effects on microorganisms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_interest/c1f95622e2313ea29901> a llmp:PreferenceStatement ;
+    rdfs:label "how this can impact long-term spaceflight missions and human health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_291/has_occupation/00ec1299c1e1f68b7ea8> a schema:Occupation ;
+    rdfs:label "space scientist"@en .
+

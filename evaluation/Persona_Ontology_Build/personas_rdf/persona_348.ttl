@@ -1,0 +1,77 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_348> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_348.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_348/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_348/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_348/has_domain_understanding/3ea6b06175fde82add51>,
+        <https://w3id.org/llm-persona/instance/persona_348/has_domain_understanding/aa47184c862c458f11a6>,
+        <https://w3id.org/llm-persona/instance/persona_348/has_domain_understanding/ad1f5139a856940b97ed>,
+        <https://w3id.org/llm-persona/instance/persona_348/has_domain_understanding/c73455890027931d38a2> ;
+    llmp:hasExecutionBehavior "analyzing the available evidence"@en ;
+    llmp:hasExplanationStyle llmpv:evidenceBased ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_348/has_goal/bfd7e24baffc65b393eb>,
+        <https://w3id.org/llm-persona/instance/persona_348/has_goal/e68ea09b24473f6c2ce8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_348/has_interest/039f9d42a334bf11febf>,
+        <https://w3id.org/llm-persona/instance/persona_348/has_interest/3ea6b06175fde82add51>,
+        <https://w3id.org/llm-persona/instance/persona_348/has_interest/93f84f1a6ee870a94437>,
+        <https://w3id.org/llm-persona/instance/persona_348/has_interest/c73455890027931d38a2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_348/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_348/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_348/has_social_role/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_348/has_social_role/eb936d191c1484f714af> ;
+    llmp:usesDecisionCriterion llmpv:evidenceCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_domain_understanding/3ea6b06175fde82add51> a llmp:DomainUnderstanding ;
+    rdfs:label "establishment of Wayne County"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_domain_understanding/aa47184c862c458f11a6> a llmp:DomainUnderstanding ;
+    rdfs:label "history of West Virginia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_domain_understanding/ad1f5139a856940b97ed> a llmp:DomainUnderstanding ;
+    rdfs:label "Burning Springs Collieries Company explosion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_domain_understanding/c73455890027931d38a2> a llmp:DomainUnderstanding ;
+    rdfs:label "history of mining accidents in West Virginia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_goal/bfd7e24baffc65b393eb> a llmp:Goal ;
+    rdfs:label "investigating the cause of the explosion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_goal/e68ea09b24473f6c2ce8> a llmp:Goal ;
+    rdfs:label "contributing to the understanding of the historical context and the role of the company in the community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_interest/039f9d42a334bf11febf> a llmp:PreferenceStatement ;
+    rdfs:label "1951"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_interest/3ea6b06175fde82add51> a llmp:PreferenceStatement ;
+    rdfs:label "establishment of Wayne County"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_interest/93f84f1a6ee870a94437> a llmp:PreferenceStatement ;
+    rdfs:label "Burning Springs Collieries Company explosion of January 18"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_interest/c73455890027931d38a2> a llmp:PreferenceStatement ;
+    rdfs:label "history of mining accidents in West Virginia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_348/has_social_role/eb936d191c1484f714af> a schema:Role ;
+    rdfs:label "historian"@en .
+

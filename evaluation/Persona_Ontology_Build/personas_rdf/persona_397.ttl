@@ -1,0 +1,49 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_397> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_397.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_397/has_career_position/6da3d8ec5f0d600190aa> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/11de2b33797bdd5356ba>,
+        <https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/17b9fc6b76bef3f7dc04>,
+        <https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/285f3a5f70f1bbeb188e>,
+        <https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/9fc6c109148206fe9530>,
+        <https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/a132441ca76e8717bec3>,
+        <https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/c08204b078bad684ad4f>,
+        <https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/fe18442e0457420970d7> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_397/has_occupation/6da3d8ec5f0d600190aa> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_397/has_social_role/9e5d19e0a8e124f6d222> .
+
+<https://w3id.org/llm-persona/instance/persona_397/has_career_position/6da3d8ec5f0d600190aa> a bio:Position ;
+    rdfs:label "lawyer specializing in civil litigation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/11de2b33797bdd5356ba> a llmp:DomainUnderstanding ;
+    rdfs:label "role of trial by jury in civil cases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/17b9fc6b76bef3f7dc04> a llmp:DomainUnderstanding ;
+    rdfs:label "types of remedies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/285f3a5f70f1bbeb188e> a llmp:DomainUnderstanding ;
+    rdfs:label "differences between law and equity courts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/9fc6c109148206fe9530> a llmp:DomainUnderstanding ;
+    rdfs:label "contracts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/a132441ca76e8717bec3> a llmp:DomainUnderstanding ;
+    rdfs:label "and torts)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/c08204b078bad684ad4f> a llmp:DomainUnderstanding ;
+    rdfs:label "civil litigation (property rights"@en .
+
+<https://w3id.org/llm-persona/instance/persona_397/has_domain_understanding/fe18442e0457420970d7> a llmp:DomainUnderstanding ;
+    rdfs:label "US federal court system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_397/has_occupation/6da3d8ec5f0d600190aa> a schema:Occupation ;
+    rdfs:label "lawyer specializing in civil litigation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_397/has_social_role/9e5d19e0a8e124f6d222> a schema:Role ;
+    rdfs:label "lawyer"@en .
+

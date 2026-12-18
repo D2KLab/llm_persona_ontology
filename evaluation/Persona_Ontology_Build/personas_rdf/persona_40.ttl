@@ -1,0 +1,129 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_40> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_40.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_40/has_career_position/55b015ebca85ac79204c>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/051323e7d94a1b11423a>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/1a03bd576653b947667b>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/20d4afed8680472cea37>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/628bd8736da98a62c1d3>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/b4644934c19d42a96619>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/df2e9be58eb679389322>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/dfa2c2d42841e1948654> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_40/has_education_training_event/1a03bd576653b947667b>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_education_training_event/2a74e9ba2bfa32771c61>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_education_training_event/ba3979aca145eae80824> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_40/has_goal/4965a9af41ad2caedf3c>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_goal/a32b2fa98a868046aa94>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_goal/a478d384070913d77050>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_goal/a63d709b36e325beaf27>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_goal/b103f26b8711b782b32f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_40/has_interest/051323e7d94a1b11423a>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_interest/4965a9af41ad2caedf3c>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_interest/5005a197d77a71828229>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_interest/628bd8736da98a62c1d3>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_interest/7909881d3f18a74287e6>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_interest/a63d709b36e325beaf27>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_interest/b4644934c19d42a96619>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_interest/c7789537cac58aa916bb>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_interest/db4fb87f9f14f7899557> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_40/has_occupation/55b015ebca85ac79204c>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_40/has_social_role/55b015ebca85ac79204c>,
+        <https://w3id.org/llm-persona/instance/persona_40/has_social_role/a5e436fba614b79fa50e> .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_career_position/55b015ebca85ac79204c> a bio:Position ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/051323e7d94a1b11423a> a llmp:DomainUnderstanding ;
+    rdfs:label "metalinguistic maturity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/1a03bd576653b947667b> a llmp:DomainUnderstanding ;
+    rdfs:label "education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/20d4afed8680472cea37> a llmp:DomainUnderstanding ;
+    rdfs:label "subtitling for the deaf and hard of hearing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/628bd8736da98a62c1d3> a llmp:DomainUnderstanding ;
+    rdfs:label "linguistics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/b4644934c19d42a96619> a llmp:DomainUnderstanding ;
+    rdfs:label "literacy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/df2e9be58eb679389322> a llmp:DomainUnderstanding ;
+    rdfs:label "deaf studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_domain_understanding/dfa2c2d42841e1948654> a llmp:DomainUnderstanding ;
+    rdfs:label "subtitling techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_education_training_event/1a03bd576653b947667b> a bio:Event ;
+    rdfs:label "education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_education_training_event/2a74e9ba2bfa32771c61> a bio:Event ;
+    rdfs:label "background in linguistics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_education_training_event/ba3979aca145eae80824> a bio:Event ;
+    rdfs:label "or deaf studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_goal/4965a9af41ad2caedf3c> a llmp:Goal ;
+    rdfs:label "development of efficient subtitling techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_goal/a32b2fa98a868046aa94> a llmp:Goal ;
+    rdfs:label "exploring the linguistic peculiarities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_goal/a478d384070913d77050> a llmp:Goal ;
+    rdfs:label "and applications of subtitles for the deaf and hard of hearing community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_goal/a63d709b36e325beaf27> a llmp:Goal ;
+    rdfs:label "subtitling criteria"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_goal/b103f26b8711b782b32f> a llmp:Goal ;
+    rdfs:label "study of subtitling for the deaf and hard of hearing population"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_interest/051323e7d94a1b11423a> a llmp:PreferenceStatement ;
+    rdfs:label "metalinguistic maturity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_interest/4965a9af41ad2caedf3c> a llmp:PreferenceStatement ;
+    rdfs:label "development of efficient subtitling techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_interest/5005a197d77a71828229> a llmp:PreferenceStatement ;
+    rdfs:label "applications of subtitles for the deaf and hard of hearing community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_interest/628bd8736da98a62c1d3> a llmp:PreferenceStatement ;
+    rdfs:label "linguistics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_interest/7909881d3f18a74287e6> a llmp:PreferenceStatement ;
+    rdfs:label "subtitling for the deaf and hard of hearing population"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_interest/a63d709b36e325beaf27> a llmp:PreferenceStatement ;
+    rdfs:label "subtitling criteria"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_interest/b4644934c19d42a96619> a llmp:PreferenceStatement ;
+    rdfs:label "literacy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_interest/c7789537cac58aa916bb> a llmp:PreferenceStatement ;
+    rdfs:label "linguistic peculiarities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_interest/db4fb87f9f14f7899557> a llmp:PreferenceStatement ;
+    rdfs:label "impact of generalization on the implementation of subtitling for the deaf and hard of hearing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_occupation/55b015ebca85ac79204c> a schema:Occupation ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_social_role/55b015ebca85ac79204c> a schema:Role ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_40/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+

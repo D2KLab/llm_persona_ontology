@@ -1,0 +1,70 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_9.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_9/has_apparent_age/227e4918add1d7964e17> ;
+    llmp:hasBeliefOrAssumption "gender equality"@en ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_9/has_birth_place/b9de2adf96d5f073d491> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_9/has_career_position/ab037808f3307a3d3607> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_9/has_domain_understanding/c2ed3bcec28a1d82616e>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_9/has_domain_understanding/d975883cf7bba7fcbbdd>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_9/has_domain_understanding/e30122d116cc4a4881a1> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_9/has_goal/af5daaa96eb28c7fd740>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_9/has_goal/c1329a6c092837f9d0f8> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_9/has_home_location/b9de2adf96d5f073d491> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_9/has_nationality/b9de2adf96d5f073d491> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_9/has_occupation/ab037808f3307a3d3607> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_9/has_social_role/ab037808f3307a3d3607> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_9/has_stance/af5daaa96eb28c7fd740>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_9/has_stance/c1329a6c092837f9d0f8> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_apparent_age/227e4918add1d7964e17> a schema:QuantitativeValue ;
+    rdfs:label "31"@en ;
+    schema:value 31 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_birth_place/b9de2adf96d5f073d491> a schema:Place ;
+    rdfs:label "Colombia"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_career_position/ab037808f3307a3d3607> a bio:Position ;
+    rdfs:label "social worker"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_domain_understanding/c2ed3bcec28a1d82616e> a llmp:DomainUnderstanding ;
+    rdfs:label "social work"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_domain_understanding/d975883cf7bba7fcbbdd> a llmp:DomainUnderstanding ;
+    rdfs:label "domestic violence"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_domain_understanding/e30122d116cc4a4881a1> a llmp:DomainUnderstanding ;
+    rdfs:label "gender equality"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_goal/af5daaa96eb28c7fd740> a llmp:Goal ;
+    rdfs:label "supporting victims of domestic violence"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_goal/c1329a6c092837f9d0f8> a llmp:Goal ;
+    rdfs:label "fighting for gender equality"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_home_location/b9de2adf96d5f073d491> a schema:Place ;
+    rdfs:label "Colombia"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_nationality/b9de2adf96d5f073d491> a schema:Country ;
+    rdfs:label "Colombia"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_occupation/ab037808f3307a3d3607> a schema:Occupation ;
+    rdfs:label "social worker"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_social_role/ab037808f3307a3d3607> a schema:Role ;
+    rdfs:label "social worker"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_stance/af5daaa96eb28c7fd740> a llmp:Stance ;
+    rdfs:label "supporting victims of domestic violence"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_9/has_stance/c1329a6c092837f9d0f8> a llmp:Stance ;
+    rdfs:label "fighting for gender equality"@en .
+

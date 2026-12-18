@@ -1,0 +1,69 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_440> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_440.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_440/has_achievement_event/cd569c4bb7762d8b08ca> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_440/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_440/has_community/a8f893a702d69a95b379> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_440/has_domain_understanding/1e5fc851f54a14c419ef>,
+        <https://w3id.org/llm-persona/instance/persona_440/has_domain_understanding/b658153fa137bcaa5531>,
+        <https://w3id.org/llm-persona/instance/persona_440/has_domain_understanding/f90264de6508180ed445> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_440/has_goal/22572a87c407ea6c467b>,
+        <https://w3id.org/llm-persona/instance/persona_440/has_goal/408c191de953cc7d32c1> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_440/has_interest/022917c7cc4367dc3662>,
+        <https://w3id.org/llm-persona/instance/persona_440/has_interest/408c191de953cc7d32c1>,
+        <https://w3id.org/llm-persona/instance/persona_440/has_interest/b658153fa137bcaa5531>,
+        <https://w3id.org/llm-persona/instance/persona_440/has_interest/ff2bc14dc8ebcbd67fc2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_440/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_440/has_social_role/ceba8f1d272776d1bb22> ;
+    llmp:hasSocialStatus "recognized with several awards"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_achievement_event/cd569c4bb7762d8b08ca> a bio:Event ;
+    rdfs:label "discovery of the RD1 region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_community/a8f893a702d69a95b379> a llmp:Community ;
+    rdfs:label "infectious diseases research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_domain_understanding/1e5fc851f54a14c419ef> a llmp:DomainUnderstanding ;
+    rdfs:label "infectious diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_domain_understanding/b658153fa137bcaa5531> a llmp:DomainUnderstanding ;
+    rdfs:label "interaction between bacterial pathogens and their hosts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_domain_understanding/f90264de6508180ed445> a llmp:DomainUnderstanding ;
+    rdfs:label "Mycobacterium tuberculosis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_goal/22572a87c407ea6c467b> a llmp:Goal ;
+    rdfs:label "developing new treatments and vaccines"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_goal/408c191de953cc7d32c1> a llmp:Goal ;
+    rdfs:label "understanding the complex strategies used by pathogens to evade the host's defenses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_interest/022917c7cc4367dc3662> a llmp:PreferenceStatement ;
+    rdfs:label "how these strategies can be exploited to develop new treatments and vaccines"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_interest/408c191de953cc7d32c1> a llmp:PreferenceStatement ;
+    rdfs:label "understanding the complex strategies used by pathogens to evade the host's defenses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_interest/b658153fa137bcaa5531> a llmp:PreferenceStatement ;
+    rdfs:label "interaction between bacterial pathogens and their hosts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_interest/ff2bc14dc8ebcbd67fc2> a llmp:PreferenceStatement ;
+    rdfs:label "study of infectious diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_440/has_social_role/ceba8f1d272776d1bb22> a schema:Role ;
+    rdfs:label "scientist"@en .
+

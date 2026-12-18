@@ -1,0 +1,57 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_174.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_174/has_apparent_age/e4bb04eec661be0b6c4c> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_174/has_birth_place/3aff223a6849dc08ac1c> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_174/has_career_position/c2327c61ee3328f94dfd> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_174/has_domain_understanding/fbebb4a2ca76e6c04357> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_174/has_goal/a60b227426b21824c120> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_174/has_home_location/3aff223a6849dc08ac1c> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_174/has_interest/78882f8f70cf62bc9eb2>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_174/has_interest/fbebb4a2ca76e6c04357> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_174/has_nationality/3aff223a6849dc08ac1c> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_174/has_occupation/c2327c61ee3328f94dfd> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_174/has_social_role/c2327c61ee3328f94dfd> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174/has_apparent_age/e4bb04eec661be0b6c4c> a schema:QuantitativeValue ;
+    rdfs:label "17"@en ;
+    schema:value 17 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174/has_birth_place/3aff223a6849dc08ac1c> a schema:Place ;
+    rdfs:label "New Zealand"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174/has_career_position/c2327c61ee3328f94dfd> a bio:Position ;
+    rdfs:label "high school student"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174/has_domain_understanding/fbebb4a2ca76e6c04357> a llmp:DomainUnderstanding ;
+    rdfs:label "robotics"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174/has_goal/a60b227426b21824c120> a llmp:Goal ;
+    rdfs:label "study artificial intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174/has_home_location/3aff223a6849dc08ac1c> a schema:Place ;
+    rdfs:label "New Zealand"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174/has_interest/78882f8f70cf62bc9eb2> a llmp:PreferenceStatement ;
+    rdfs:label "artificial intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174/has_interest/fbebb4a2ca76e6c04357> a llmp:PreferenceStatement ;
+    rdfs:label "robotics"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174/has_nationality/3aff223a6849dc08ac1c> a schema:Country ;
+    rdfs:label "New Zealand"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174/has_occupation/c2327c61ee3328f94dfd> a schema:Occupation ;
+    rdfs:label "high school student"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_174/has_social_role/c2327c61ee3328f94dfd> a schema:Role ;
+    rdfs:label "high school student"@en .
+

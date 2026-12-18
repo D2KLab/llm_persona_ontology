@@ -1,0 +1,49 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_167> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_167.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_167/has_career_position/1336d68f8a830ade04f0> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_167/has_domain_understanding/1c6b8f1265bac572add5>,
+        <https://w3id.org/llm-persona/instance/persona_167/has_domain_understanding/4d38f0261cd5452ad49c>,
+        <https://w3id.org/llm-persona/instance/persona_167/has_domain_understanding/6e98c28c88be171eeaf0>,
+        <https://w3id.org/llm-persona/instance/persona_167/has_domain_understanding/81516308c03535c86442>,
+        <https://w3id.org/llm-persona/instance/persona_167/has_domain_understanding/8f371f5b45dac32ce427> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_167/has_interest/344bb20a138e7bd3d17f>,
+        <https://w3id.org/llm-persona/instance/persona_167/has_interest/646c720dbb33079bb729>,
+        <https://w3id.org/llm-persona/instance/persona_167/has_interest/69ae1e1a57a576902fba> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_167/has_occupation/1336d68f8a830ade04f0> .
+
+<https://w3id.org/llm-persona/instance/persona_167/has_career_position/1336d68f8a830ade04f0> a bio:Position ;
+    rdfs:label "nutritionist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_167/has_domain_understanding/1c6b8f1265bac572add5> a llmp:DomainUnderstanding ;
+    rdfs:label "sweeteners safe for a ketogenic diet and their potential benefits"@en .
+
+<https://w3id.org/llm-persona/instance/persona_167/has_domain_understanding/4d38f0261cd5452ad49c> a llmp:DomainUnderstanding ;
+    rdfs:label "risks of sugar alcohols and long-chain carbohydrates"@en .
+
+<https://w3id.org/llm-persona/instance/persona_167/has_domain_understanding/6e98c28c88be171eeaf0> a llmp:DomainUnderstanding ;
+    rdfs:label "carbohydrates and their effects on health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_167/has_domain_understanding/81516308c03535c86442> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of sweeteners on insulin release and blood sugar levels"@en .
+
+<https://w3id.org/llm-persona/instance/persona_167/has_domain_understanding/8f371f5b45dac32ce427> a llmp:DomainUnderstanding ;
+    rdfs:label "how different sweeteners affect the body"@en .
+
+<https://w3id.org/llm-persona/instance/persona_167/has_interest/344bb20a138e7bd3d17f> a llmp:PreferenceStatement ;
+    rdfs:label "ketogenic diet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_167/has_interest/646c720dbb33079bb729> a llmp:PreferenceStatement ;
+    rdfs:label "sweeteners"@en .
+
+<https://w3id.org/llm-persona/instance/persona_167/has_interest/69ae1e1a57a576902fba> a llmp:PreferenceStatement ;
+    rdfs:label "study of carbohydrates and their effects on health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_167/has_occupation/1336d68f8a830ade04f0> a schema:Occupation ;
+    rdfs:label "nutritionist"@en .
+

@@ -1,0 +1,76 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_331> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_331.txt> ;
+    llmp:hasAbstractionLevel llmpv:theoreticalAbstractionLevel ;
+    llmp:hasBeliefOrAssumption "language shapes thought and perception"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_331/has_career_position/1a44d005cef1b151091f> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/004f91e6768409522079>,
+        <https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/431050c35f3331532517>,
+        <https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/60a4f90123b09611c326>,
+        <https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/91c6f82f9986bd308028>,
+        <https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/92aba45e14c98d3e2dc4>,
+        <https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/a43d06d42df3eed4a564>,
+        <https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/e8d3b5af4b05c631cc47> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_331/has_goal/66912b37f3bf26cd7577> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_331/has_interest/3591c635553cb2d997e4>,
+        <https://w3id.org/llm-persona/instance/persona_331/has_interest/58fb327ccd5811058c13>,
+        <https://w3id.org/llm-persona/instance/persona_331/has_interest/60a4f90123b09611c326>,
+        <https://w3id.org/llm-persona/instance/persona_331/has_interest/870a1cebc8698c38428d>,
+        <https://w3id.org/llm-persona/instance/persona_331/has_interest/e8d3b5af4b05c631cc47> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_331/has_occupation/1a44d005cef1b151091f> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_331/has_social_role/1a44d005cef1b151091f> .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_career_position/1a44d005cef1b151091f> a bio:Position ;
+    rdfs:label "mathematician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/004f91e6768409522079> a llmp:DomainUnderstanding ;
+    rdfs:label "and Rafael De Clercq"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/431050c35f3331532517> a llmp:DomainUnderstanding ;
+    rdfs:label "works of David Bourget"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/60a4f90123b09611c326> a llmp:DomainUnderstanding ;
+    rdfs:label "philosophical and theoretical aspects of computation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/91c6f82f9986bd308028> a llmp:DomainUnderstanding ;
+    rdfs:label "Turing machines"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/92aba45e14c98d3e2dc4> a llmp:DomainUnderstanding ;
+    rdfs:label "role of mathematical languages in describing and investigating computational devices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/a43d06d42df3eed4a564> a llmp:DomainUnderstanding ;
+    rdfs:label "Jack Alan Reynolds"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_domain_understanding/e8d3b5af4b05c631cc47> a llmp:DomainUnderstanding ;
+    rdfs:label "limitations of computability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_goal/66912b37f3bf26cd7577> a llmp:Goal ;
+    rdfs:label "exploring the interrelations between mechanical computations and their mathematical descriptions when describing Turing machines"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_interest/3591c635553cb2d997e4> a llmp:PreferenceStatement ;
+    rdfs:label "interrelations between mechanical computations and their mathematical descriptions when describing Turing machines"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_interest/58fb327ccd5811058c13> a llmp:PreferenceStatement ;
+    rdfs:label "the role of mathematical languages in describing and investigating computational devices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_interest/60a4f90123b09611c326> a llmp:PreferenceStatement ;
+    rdfs:label "philosophical and theoretical aspects of computation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_interest/870a1cebc8698c38428d> a llmp:PreferenceStatement ;
+    rdfs:label "philosophical implications of the Sapir-Whorf thesis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_interest/e8d3b5af4b05c631cc47> a llmp:PreferenceStatement ;
+    rdfs:label "limitations of computability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_occupation/1a44d005cef1b151091f> a schema:Occupation ;
+    rdfs:label "mathematician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_331/has_social_role/1a44d005cef1b151091f> a schema:Role ;
+    rdfs:label "mathematician"@en .
+

@@ -1,0 +1,20 @@
+hasAchievementEvent:
+- pass the U.S. Medical Licensing Examination
+- passing the National Council Licensure Examination
+hasAgentType: Natural person
+hasCareerPosition:
+- anesthesiology
+- dermatology
+- family medicine
+- medical professional
+- obstetrics and gynecology
+- pediatrics
+hasEducationTrainingEvent:
+- bachelor's degree in science
+- internship and residency training
+- medical school
+- National Council Licensure Examination
+- U.S. Medical Licensing Examination
+hasGoal: diagnosis and treatment of diseases and injuries
+hasOccupation: medical professional
+mustDo: have a license by passing the National Council Licensure Examination

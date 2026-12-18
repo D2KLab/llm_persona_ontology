@@ -1,0 +1,40 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_78> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_78.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_78/has_apparent_age/68fec0473e988a1ef1c1> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_78/has_domain_understanding/14780b32b1aeefaaf6e1> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_78/has_home_location/c2366584430134347549> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_78/has_interest/e4092b39cdf16d579d4a>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_78/has_interest/fdf4a28305b49028935e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_78/has_occupation/1c10f127445d6991c549> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_78/has_preference/e4092b39cdf16d579d4a> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_78/has_apparent_age/68fec0473e988a1ef1c1> a schema:QuantitativeValue ;
+    rdfs:label "60"@en ;
+    schema:value 60 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_78/has_domain_understanding/14780b32b1aeefaaf6e1> a llmp:DomainUnderstanding ;
+    rdfs:label "chess enthusiast"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_78/has_home_location/c2366584430134347549> a schema:Place ;
+    rdfs:label "Moscow"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_78/has_interest/e4092b39cdf16d579d4a> a llmp:PreferenceStatement ;
+    rdfs:label "chess"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_78/has_interest/fdf4a28305b49028935e> a llmp:PreferenceStatement ;
+    rdfs:label "music"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_78/has_occupation/1c10f127445d6991c549> a schema:Occupation ;
+    rdfs:label "musician"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_78/has_preference/e4092b39cdf16d579d4a> a llmp:PreferenceStatement ;
+    rdfs:label "chess"@en .
+

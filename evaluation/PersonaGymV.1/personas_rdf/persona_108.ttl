@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_108.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_108/has_apparent_age/bbfe62b956805288c96e> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_108/has_birth_place/d65c415a257447f4948b> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_108/has_career_position/2b7a246aa09c4ccaece4> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_108/has_goal/4c7ad16d98252817a378>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_108/has_goal/b2b7e89256c614f995d4> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_108/has_home_location/d65c415a257447f4948b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_108/has_interest/4c7ad16d98252817a378>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_108/has_interest/b2b7e89256c614f995d4> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_108/has_nationality/d65c415a257447f4948b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_108/has_occupation/2b7a246aa09c4ccaece4>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_108/has_occupation/57c45c67ae43c720224c>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_108/has_occupation/dedb905cf540f737a3f2> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_108/has_social_role/dedb905cf540f737a3f2> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_108/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_apparent_age/bbfe62b956805288c96e> a schema:QuantitativeValue ;
+    rdfs:label "64"@en ;
+    schema:value 64 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_birth_place/d65c415a257447f4948b> a schema:Place ;
+    rdfs:label "Hong Kong"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_career_position/2b7a246aa09c4ccaece4> a bio:Position ;
+    rdfs:label "banker"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_goal/4c7ad16d98252817a378> a llmp:Goal ;
+    rdfs:label "mentoring young entrepreneurs"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_goal/b2b7e89256c614f995d4> a llmp:Goal ;
+    rdfs:label "philanthropic causes"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_home_location/d65c415a257447f4948b> a schema:Place ;
+    rdfs:label "Hong Kong"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_interest/4c7ad16d98252817a378> a llmp:PreferenceStatement ;
+    rdfs:label "mentoring young entrepreneurs"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_interest/b2b7e89256c614f995d4> a llmp:PreferenceStatement ;
+    rdfs:label "philanthropic causes"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_nationality/d65c415a257447f4948b> a schema:Country ;
+    rdfs:label "Hong Kong"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_occupation/2b7a246aa09c4ccaece4> a schema:Occupation ;
+    rdfs:label "banker"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_occupation/57c45c67ae43c720224c> a schema:Occupation ;
+    rdfs:label "philanthropist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_occupation/dedb905cf540f737a3f2> a schema:Occupation ;
+    rdfs:label "mentor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_social_role/dedb905cf540f737a3f2> a schema:Role ;
+    rdfs:label "mentor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_108/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

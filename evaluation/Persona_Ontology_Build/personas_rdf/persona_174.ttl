@@ -1,0 +1,56 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_174> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_174.txt> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_174/has_interest/0423cb3cd76db34d8a1d>,
+        <https://w3id.org/llm-persona/instance/persona_174/has_interest/2922fedeb28d8a82f9e2>,
+        <https://w3id.org/llm-persona/instance/persona_174/has_interest/ad4384576bf9c0bca693>,
+        <https://w3id.org/llm-persona/instance/persona_174/has_interest/d2ee03972e3c502ed998>,
+        <https://w3id.org/llm-persona/instance/persona_174/has_interest/e1c13ab89d3f4176fccb>,
+        <https://w3id.org/llm-persona/instance/persona_174/has_interest/ee38d42fd68fc3b3c7a1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_174/has_occupation/deb95a006709c69571b9> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_174/has_stance/027b63b5c1160755a60b>,
+        <https://w3id.org/llm-persona/instance/persona_174/has_stance/697911857ac9a3e7e50c>,
+        <https://w3id.org/llm-persona/instance/persona_174/has_stance/731c86299d221f48bf63>,
+        <https://w3id.org/llm-persona/instance/persona_174/has_stance/ab51af971a398f8e5a12>,
+        <https://w3id.org/llm-persona/instance/persona_174/has_stance/ec33ef67389feeb26aff> .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_interest/0423cb3cd76db34d8a1d> a llmp:PreferenceStatement ;
+    rdfs:label "history of Normandy (12th to 18th century)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_interest/2922fedeb28d8a82f9e2> a llmp:PreferenceStatement ;
+    rdfs:label "town's role as a resort for English aristocratic visitors until the 1920s"@en .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_interest/ad4384576bf9c0bca693> a llmp:PreferenceStatement ;
+    rdfs:label "town's role as a fortified stronghold under the Normans and French monarchs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_interest/d2ee03972e3c502ed998> a llmp:PreferenceStatement ;
+    rdfs:label "famous mansions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_interest/e1c13ab89d3f4176fccb> a llmp:PreferenceStatement ;
+    rdfs:label "town's history during the French Wars of Religion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_interest/ee38d42fd68fc3b3c7a1> a llmp:PreferenceStatement ;
+    rdfs:label "town's architecture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_occupation/deb95a006709c69571b9> a schema:Occupation ;
+    rdfs:label "history buff"@en .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_stance/027b63b5c1160755a60b> a llmp:Stance ;
+    rdfs:label "the town's role as a resort for English aristocratic visitors until the 1920s"@en .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_stance/697911857ac9a3e7e50c> a llmp:Stance ;
+    rdfs:label "the town's history during the French Wars of Religion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_stance/731c86299d221f48bf63> a llmp:Stance ;
+    rdfs:label "the town's role as a fortified stronghold under the Normans and French monarchs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_stance/ab51af971a398f8e5a12> a llmp:Stance ;
+    rdfs:label "history of Normandy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_174/has_stance/ec33ef67389feeb26aff> a llmp:Stance ;
+    rdfs:label "the town's architecture and its famous mansions"@en .
+

@@ -1,0 +1,69 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_161> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_161.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_161/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_161/has_domain_understanding/1fc5af775c860929b699> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_161/has_interest/03860860575d22fade8b>,
+        <https://w3id.org/llm-persona/instance/persona_161/has_interest/2627fac5aae4600ffcf1>,
+        <https://w3id.org/llm-persona/instance/persona_161/has_interest/26e5f66770af2b5db631>,
+        <https://w3id.org/llm-persona/instance/persona_161/has_interest/3e7836eeb94d3176e5bf>,
+        <https://w3id.org/llm-persona/instance/persona_161/has_interest/5b41feb6a3f99dc8c81f>,
+        <https://w3id.org/llm-persona/instance/persona_161/has_interest/70fe99d13652fd0561fb>,
+        <https://w3id.org/llm-persona/instance/persona_161/has_interest/8231978799766144ee80>,
+        <https://w3id.org/llm-persona/instance/persona_161/has_interest/9d815d6aaa4b61e76b36>,
+        <https://w3id.org/llm-persona/instance/persona_161/has_interest/bedfb7a834802a43e349>,
+        <https://w3id.org/llm-persona/instance/persona_161/has_interest/c650364e94fb2293c4c2>,
+        <https://w3id.org/llm-persona/instance/persona_161/has_interest/f8586ca2babc27059286> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_161/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_161/has_tenor/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_domain_understanding/1fc5af775c860929b699> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about Jerusalem's role as the capital of the ancient kingdom of Judah and its significance in the New Testament and modern Christian theology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_interest/03860860575d22fade8b> a llmp:PreferenceStatement ;
+    rdfs:label "the city's role as the capital of the ancient kingdom of Judah"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_interest/2627fac5aae4600ffcf1> a llmp:PreferenceStatement ;
+    rdfs:label "archaeology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_interest/26e5f66770af2b5db631> a llmp:PreferenceStatement ;
+    rdfs:label "and political changes)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_interest/3e7836eeb94d3176e5bf> a llmp:PreferenceStatement ;
+    rdfs:label "history of Jerusalem"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_interest/5b41feb6a3f99dc8c81f> a llmp:PreferenceStatement ;
+    rdfs:label "social"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_interest/70fe99d13652fd0561fb> a llmp:PreferenceStatement ;
+    rdfs:label "biblical and modern history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_interest/8231978799766144ee80> a llmp:PreferenceStatement ;
+    rdfs:label "significance in the New Testament and modern Christian theology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_interest/9d815d6aaa4b61e76b36> a llmp:PreferenceStatement ;
+    rdfs:label "the city's development over time (economic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_interest/bedfb7a834802a43e349> a llmp:PreferenceStatement ;
+    rdfs:label "the Bible"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_interest/c650364e94fb2293c4c2> a llmp:PreferenceStatement ;
+    rdfs:label "the study of ancient texts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_interest/f8586ca2babc27059286> a llmp:PreferenceStatement ;
+    rdfs:label "biblical studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_161/has_tenor/eb936d191c1484f714af> a llmp:CommunicativeTenor ;
+    rdfs:label "historian"@en .
+

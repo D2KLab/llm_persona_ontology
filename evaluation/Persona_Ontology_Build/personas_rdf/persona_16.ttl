@@ -1,0 +1,52 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_16> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_16.txt> ;
+    llmp:hasBeliefOrAssumption "artificial intelligence and robotics can improve our lives"@en ;
+    llmp:hasEmotionalTone llmpv:enthusiasticTone ;
+    llmp:hasExpectation "eager to see how technologies will shape the future"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_16/has_goal/734ce7e3a29709433e64> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_16/has_interest/31ff8cb358fb0aa1f251>,
+        <https://w3id.org/llm-persona/instance/persona_16/has_interest/78882f8f70cf62bc9eb2>,
+        <https://w3id.org/llm-persona/instance/persona_16/has_interest/7f3e3c245c495ba905bd>,
+        <https://w3id.org/llm-persona/instance/persona_16/has_interest/85193530544596b48735>,
+        <https://w3id.org/llm-persona/instance/persona_16/has_interest/fbebb4a2ca76e6c04357>,
+        <https://w3id.org/llm-persona/instance/persona_16/has_interest/fe36155c96297a3914ac> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_16/has_occupation/d23b5ecfb9e7f5735e1e> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_16/has_stance/8e170418fdafd6b013da> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_16/has_tenor/d23b5ecfb9e7f5735e1e> .
+
+<https://w3id.org/llm-persona/instance/persona_16/has_goal/734ce7e3a29709433e64> a llmp:Goal ;
+    rdfs:label "improve our lives through artificial intelligence and robotics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_16/has_interest/31ff8cb358fb0aa1f251> a llmp:PreferenceStatement ;
+    rdfs:label "social and emotional aspects of robots"@en .
+
+<https://w3id.org/llm-persona/instance/persona_16/has_interest/78882f8f70cf62bc9eb2> a llmp:PreferenceStatement ;
+    rdfs:label "artificial intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_16/has_interest/7f3e3c245c495ba905bd> a llmp:PreferenceStatement ;
+    rdfs:label "robots improving their performance over time"@en .
+
+<https://w3id.org/llm-persona/instance/persona_16/has_interest/85193530544596b48735> a llmp:PreferenceStatement ;
+    rdfs:label "robots' ability to read human emotions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_16/has_interest/fbebb4a2ca76e6c04357> a llmp:PreferenceStatement ;
+    rdfs:label "robotics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_16/has_interest/fe36155c96297a3914ac> a llmp:PreferenceStatement ;
+    rdfs:label "building robots that can understand and interact with the complex environment of the home"@en .
+
+<https://w3id.org/llm-persona/instance/persona_16/has_occupation/d23b5ecfb9e7f5735e1e> a schema:Occupation ;
+    rdfs:label "technology enthusiast"@en .
+
+<https://w3id.org/llm-persona/instance/persona_16/has_stance/8e170418fdafd6b013da> a llmp:Stance ;
+    rdfs:label "fascinated by the potential of artificial intelligence and robotics to improve our lives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_16/has_tenor/d23b5ecfb9e7f5735e1e> a llmp:CommunicativeTenor ;
+    rdfs:label "technology enthusiast"@en .
+

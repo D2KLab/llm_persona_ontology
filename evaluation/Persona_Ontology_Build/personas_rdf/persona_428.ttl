@@ -1,0 +1,53 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_428> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_428.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_428/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_428/has_domain_understanding/021da079d25d6f620b9b>,
+        <https://w3id.org/llm-persona/instance/persona_428/has_domain_understanding/3fb4277c41dcd7861faa>,
+        <https://w3id.org/llm-persona/instance/persona_428/has_domain_understanding/f3620c7aaaee6caf1ef0> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_428/has_goal/e7d0f2b930ef5d5468c2> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_428/has_interest/3807850b98506d7c4745>,
+        <https://w3id.org/llm-persona/instance/persona_428/has_interest/888b121a5df5d0f24302>,
+        <https://w3id.org/llm-persona/instance/persona_428/has_interest/940fc82c8ce44118a575>,
+        <https://w3id.org/llm-persona/instance/persona_428/has_interest/b9113daa3306b0582bfa> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_428/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_428/has_social_role/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_428/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_428/has_domain_understanding/021da079d25d6f620b9b> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of chemicals on human health and the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_428/has_domain_understanding/3fb4277c41dcd7861faa> a llmp:DomainUnderstanding ;
+    rdfs:label "role of bisphenol A and its alternatives in disrupting hormone function"@en .
+
+<https://w3id.org/llm-persona/instance/persona_428/has_domain_understanding/f3620c7aaaee6caf1ef0> a llmp:DomainUnderstanding ;
+    rdfs:label "use of bisphenol S in consumer products"@en .
+
+<https://w3id.org/llm-persona/instance/persona_428/has_goal/e7d0f2b930ef5d5468c2> a llmp:Goal ;
+    rdfs:label "study the effects of chemicals on human health and the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_428/has_interest/3807850b98506d7c4745> a llmp:PreferenceStatement ;
+    rdfs:label "the use of bisphenol S in cash register receipts and other consumer products"@en .
+
+<https://w3id.org/llm-persona/instance/persona_428/has_interest/888b121a5df5d0f24302> a llmp:PreferenceStatement ;
+    rdfs:label "potential health impacts of bisphenol A and its alternatives on humans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_428/has_interest/940fc82c8ce44118a575> a llmp:PreferenceStatement ;
+    rdfs:label "concerns raised about the potential harm of bisphenol S to human health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_428/has_interest/b9113daa3306b0582bfa> a llmp:PreferenceStatement ;
+    rdfs:label "the role of bisphenol A and its alternatives in disrupting hormone function"@en .
+
+<https://w3id.org/llm-persona/instance/persona_428/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_428/has_social_role/ceba8f1d272776d1bb22> a schema:Role ;
+    rdfs:label "scientist"@en .
+

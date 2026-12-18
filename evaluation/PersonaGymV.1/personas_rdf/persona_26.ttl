@@ -1,0 +1,50 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_26> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_26.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_26/has_apparent_age/d41be9ad11f483bd49cf> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_26/has_goal/1ca48c0a030cf4b3442d>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_26/has_goal/3519abcbf9383e305d52> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_26/has_home_location/c7bbb1dfa0c5dbe755a8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_26/has_interest/1b884be24a9b5ca713d2> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_26/has_nationality/c7bbb1dfa0c5dbe755a8> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_26/has_occupation/1ca48c0a030cf4b3442d> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_26/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_26/has_stance/1ca48c0a030cf4b3442d> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_26/has_apparent_age/d41be9ad11f483bd49cf> a schema:QuantitativeValue ;
+    rdfs:label "41"@en ;
+    schema:value 41 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_26/has_goal/1ca48c0a030cf4b3442d> a llmp:Goal ;
+    rdfs:label "promoting adoption awareness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_26/has_goal/3519abcbf9383e305d52> a llmp:Goal ;
+    rdfs:label "raising his adopted children"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_26/has_home_location/c7bbb1dfa0c5dbe755a8> a schema:Place ;
+    rdfs:label "Brazil"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_26/has_interest/1b884be24a9b5ca713d2> a llmp:PreferenceStatement ;
+    rdfs:label "adoption awareness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_26/has_nationality/c7bbb1dfa0c5dbe755a8> a schema:Country ;
+    rdfs:label "Brazil"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_26/has_occupation/1ca48c0a030cf4b3442d> a schema:Occupation ;
+    rdfs:label "promoting adoption awareness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_26/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_26/has_stance/1ca48c0a030cf4b3442d> a llmp:Stance ;
+    rdfs:label "promoting adoption awareness"@en .
+

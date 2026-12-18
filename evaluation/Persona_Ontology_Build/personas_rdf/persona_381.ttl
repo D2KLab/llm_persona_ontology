@@ -1,0 +1,32 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_381> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_381.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_381/has_career_position/a8a591bdc290cf2a9ca2> ;
+    llmp:hasComparisonStyle "comparing advantages and disadvantages"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_381/has_goal/1c56437a07fe38375a1e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_381/has_interest/5c87c8cca0d0f2d05f5b>,
+        <https://w3id.org/llm-persona/instance/persona_381/has_interest/79a7817c2746d797ec6a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_381/has_occupation/a8a591bdc290cf2a9ca2> ;
+    llmp:usesDecisionCriterion llmpv:costCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_381/has_career_position/a8a591bdc290cf2a9ca2> a bio:Position ;
+    rdfs:label "product designer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_381/has_goal/1c56437a07fe38375a1e> a llmp:Goal ;
+    rdfs:label "choose the best material for a project"@en .
+
+<https://w3id.org/llm-persona/instance/persona_381/has_interest/5c87c8cca0d0f2d05f5b> a llmp:PreferenceStatement ;
+    rdfs:label "comparing PMMA and PVC"@en .
+
+<https://w3id.org/llm-persona/instance/persona_381/has_interest/79a7817c2746d797ec6a> a llmp:PreferenceStatement ;
+    rdfs:label "specific applications and industries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_381/has_occupation/a8a591bdc290cf2a9ca2> a schema:Occupation ;
+    rdfs:label "product designer"@en .
+

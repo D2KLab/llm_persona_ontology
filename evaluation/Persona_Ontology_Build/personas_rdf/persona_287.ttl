@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_287> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_287.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_287/has_career_position/025b3c080ebe4cc1aeef>,
+        <https://w3id.org/llm-persona/instance/persona_287/has_career_position/bb9203e4285c56d84d9f> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_287/has_domain_understanding/6b7839cc637343d1e85b>,
+        <https://w3id.org/llm-persona/instance/persona_287/has_domain_understanding/724456fde9246e3d9edb> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_287/has_goal/c74693b95792643659d5>,
+        <https://w3id.org/llm-persona/instance/persona_287/has_goal/d96b34e6b1105bf9d5c5> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_287/has_interest/6b7839cc637343d1e85b>,
+        <https://w3id.org/llm-persona/instance/persona_287/has_interest/724456fde9246e3d9edb>,
+        <https://w3id.org/llm-persona/instance/persona_287/has_interest/b9a6c1b9a0ebf4c203f1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_287/has_occupation/025b3c080ebe4cc1aeef>,
+        <https://w3id.org/llm-persona/instance/persona_287/has_occupation/bb9203e4285c56d84d9f> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_287/has_tenor/66c76bc7f39de955fc52> ;
+    llmp:mayDo "be interested in applying knowledge to real-world applications"@en,
+        "have a particular interest in the theory of sexual competition and selection"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_career_position/025b3c080ebe4cc1aeef> a bio:Position ;
+    rdfs:label "zoologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_career_position/bb9203e4285c56d84d9f> a bio:Position ;
+    rdfs:label "entomologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_domain_understanding/6b7839cc637343d1e85b> a llmp:DomainUnderstanding ;
+    rdfs:label "particularly male Australian redback spiders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_domain_understanding/724456fde9246e3d9edb> a llmp:DomainUnderstanding ;
+    rdfs:label "behavior and biology of spiders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_goal/c74693b95792643659d5> a llmp:Goal ;
+    rdfs:label "understanding the complex social and reproductive behaviors of spiders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_goal/d96b34e6b1105bf9d5c5> a llmp:Goal ;
+    rdfs:label "applying knowledge to real-world applications such as improving breeding success in captivity or controlling species spread"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_interest/6b7839cc637343d1e85b> a llmp:PreferenceStatement ;
+    rdfs:label "particularly male Australian redback spiders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_interest/724456fde9246e3d9edb> a llmp:PreferenceStatement ;
+    rdfs:label "behavior and biology of spiders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_interest/b9a6c1b9a0ebf4c203f1> a llmp:PreferenceStatement ;
+    rdfs:label "theory of sexual competition and selection"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_occupation/025b3c080ebe4cc1aeef> a schema:Occupation ;
+    rdfs:label "zoologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_occupation/bb9203e4285c56d84d9f> a schema:Occupation ;
+    rdfs:label "entomologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_287/has_tenor/66c76bc7f39de955fc52> a llmp:CommunicativeTenor ;
+    rdfs:label "zoologist or entomologist"@en .
+

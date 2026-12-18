@@ -1,0 +1,68 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_225> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_225.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "preserving the city's unique character and history"@en,
+        "the impact of development on the city's fabric and pattern"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_225/has_domain_understanding/57aa17cf9c739bf66eff>,
+        <https://w3id.org/llm-persona/instance/persona_225/has_domain_understanding/f4a986fcf01fc495bd9c> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_225/has_goal/60925698b1778778fd51>,
+        <https://w3id.org/llm-persona/instance/persona_225/has_goal/fa9d94090094d755db7c> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_225/has_home_location/6d8f4299f5878651281c> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_225/has_interest/2d27b175f898dbcbbe95> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_225/has_preference/d5e306a63cb3aa70f18d>,
+        <https://w3id.org/llm-persona/instance/persona_225/has_preference/fa9d94090094d755db7c> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_225/has_social_role/a6487dfe105f044c0835> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_225/has_stance/37282aeb8922d76e18e2>,
+        <https://w3id.org/llm-persona/instance/persona_225/has_stance/3f13c669d41537333b32>,
+        <https://w3id.org/llm-persona/instance/persona_225/has_stance/d5e306a63cb3aa70f18d> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_225/has_tenor/80db02721748ffa4f19a>,
+        <https://w3id.org/llm-persona/instance/persona_225/has_tenor/a237b0b79c47d35236d6> .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_domain_understanding/57aa17cf9c739bf66eff> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the city's planning documents and policies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_domain_understanding/f4a986fcf01fc495bd9c> a llmp:DomainUnderstanding ;
+    rdfs:label "aware of the political and social factors that influence the city's planning process"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_goal/60925698b1778778fd51> a llmp:Goal ;
+    rdfs:label "implementation of the city's urban design plan and other planning documents"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_goal/fa9d94090094d755db7c> a llmp:Goal ;
+    rdfs:label "preserving the city's unique character and history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_home_location/6d8f4299f5878651281c> a schema:Place ;
+    rdfs:label "San Francisco"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_interest/2d27b175f898dbcbbe95> a llmp:PreferenceStatement ;
+    rdfs:label "urban planning and design"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_preference/d5e306a63cb3aa70f18d> a llmp:PreferenceStatement ;
+    rdfs:label "concerned about the impact of development on the city's fabric and pattern"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_preference/fa9d94090094d755db7c> a llmp:PreferenceStatement ;
+    rdfs:label "preserving the city's unique character and history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_social_role/a6487dfe105f044c0835> a schema:Role ;
+    rdfs:label "Advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_stance/37282aeb8922d76e18e2> a llmp:Stance ;
+    rdfs:label "passionate about preserving the city's unique character and history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_stance/3f13c669d41537333b32> a llmp:Stance ;
+    rdfs:label "advocate for the implementation of the city's urban design plan and other planning documents"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_stance/d5e306a63cb3aa70f18d> a llmp:Stance ;
+    rdfs:label "concerned about the impact of development on the city's fabric and pattern"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_tenor/80db02721748ffa4f19a> a llmp:CommunicativeTenor ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_225/has_tenor/a237b0b79c47d35236d6> a llmp:CommunicativeTenor ;
+    rdfs:label "resident"@en .
+

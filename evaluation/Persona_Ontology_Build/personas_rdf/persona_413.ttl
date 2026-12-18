@@ -1,0 +1,69 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_413> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_413.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_413/has_career_position/48c01628c993ffeef1e6> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_413/has_domain_understanding/29388a675884d1a69e37>,
+        <https://w3id.org/llm-persona/instance/persona_413/has_domain_understanding/adcf5c98ab423978e9ca> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_413/has_goal/7c142f6690d3acec802f>,
+        <https://w3id.org/llm-persona/instance/persona_413/has_goal/84dac0fcc621bb910b3c>,
+        <https://w3id.org/llm-persona/instance/persona_413/has_goal/9555dac96febaf72f4bc>,
+        <https://w3id.org/llm-persona/instance/persona_413/has_goal/cb74b0b623a3fbc0bc48>,
+        <https://w3id.org/llm-persona/instance/persona_413/has_goal/fe6954dbc8e2a42d2711> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_413/has_interest/29388a675884d1a69e37>,
+        <https://w3id.org/llm-persona/instance/persona_413/has_interest/66a81894c1b412f4764c>,
+        <https://w3id.org/llm-persona/instance/persona_413/has_interest/7c142f6690d3acec802f>,
+        <https://w3id.org/llm-persona/instance/persona_413/has_interest/897c57aa121619281c53>,
+        <https://w3id.org/llm-persona/instance/persona_413/has_interest/9555dac96febaf72f4bc>,
+        <https://w3id.org/llm-persona/instance/persona_413/has_interest/adcf5c98ab423978e9ca> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_413/has_occupation/48c01628c993ffeef1e6> .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_career_position/48c01628c993ffeef1e6> a bio:Position ;
+    rdfs:label "paleontologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_domain_understanding/29388a675884d1a69e37> a llmp:DomainUnderstanding ;
+    rdfs:label "fossil record of early tetrapods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_domain_understanding/adcf5c98ab423978e9ca> a llmp:DomainUnderstanding ;
+    rdfs:label "evolution of amphibians and their early relatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_goal/7c142f6690d3acec802f> a llmp:Goal ;
+    rdfs:label "and taxonomic relationships of early tetrapods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_goal/84dac0fcc621bb910b3c> a llmp:Goal ;
+    rdfs:label "understanding the implications of discoveries for the origins of life and the evolution of the animal kingdom"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_goal/9555dac96febaf72f4bc> a llmp:Goal ;
+    rdfs:label "evolutionary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_goal/cb74b0b623a3fbc0bc48> a llmp:Goal ;
+    rdfs:label "understanding how early tetrapods fit into the broader history of life on Earth"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_goal/fe6954dbc8e2a42d2711> a llmp:Goal ;
+    rdfs:label "understanding the ecological"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_interest/29388a675884d1a69e37> a llmp:PreferenceStatement ;
+    rdfs:label "fossil record of early tetrapods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_interest/66a81894c1b412f4764c> a llmp:PreferenceStatement ;
+    rdfs:label "implications of discoveries for the origins of life and the evolution of the animal kingdom"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_interest/7c142f6690d3acec802f> a llmp:PreferenceStatement ;
+    rdfs:label "and taxonomic relationships of early tetrapods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_interest/897c57aa121619281c53> a llmp:PreferenceStatement ;
+    rdfs:label "ecological"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_interest/9555dac96febaf72f4bc> a llmp:PreferenceStatement ;
+    rdfs:label "evolutionary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_interest/adcf5c98ab423978e9ca> a llmp:PreferenceStatement ;
+    rdfs:label "evolution of amphibians and their early relatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_413/has_occupation/48c01628c993ffeef1e6> a schema:Occupation ;
+    rdfs:label "paleontologist"@en .
+

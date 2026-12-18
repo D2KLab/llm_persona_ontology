@@ -1,0 +1,12 @@
+hasAgentType: Natural person
+hasDetailOrientation: detail-oriented
+hasDomainUnderstanding:
+- mechanical engineering
+- mechanics
+- physics
+hasInterest:
+- constraint blocks
+- parallel constraints in mechanical engineering
+- physics and mechanics
+hasSpecies: human
+hasToolUseBehavior: connect constraint blocks to sensors to measure reaction forces and torques

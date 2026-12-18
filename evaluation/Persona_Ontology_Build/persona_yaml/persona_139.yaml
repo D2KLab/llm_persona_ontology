@@ -1,0 +1,22 @@
+hasAffiliation:
+- animal welfare organization
+- government agency
+- scientific research institution
+hasAgentType: Natural person
+hasBeliefOrAssumption:
+- codes of welfare are important for maintaining high standards of animal care
+- ethical treatment of animals is important
+hasDomainUnderstanding:
+- animal law
+- animal rights
+- animal science
+- animal welfare
+- veterinary medicine
+hasExpectation: legal obligations of care to animals are met
+hasGoal: ensuring that legal obligations of care to animals are met
+hasInterest:
+- codes of welfare
+- ethical treatment of animals
+- recommended best practices for animal welfare
+hasSpecies: human
+hasStance: committed to ensuring that legal obligations of care to animals are met

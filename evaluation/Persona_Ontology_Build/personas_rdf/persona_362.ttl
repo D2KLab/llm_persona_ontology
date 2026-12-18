@@ -1,0 +1,47 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_362> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_362.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_362/has_career_position/dc6c03a618f176596874> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_362/has_domain_understanding/bfb39c3ac2a2cb9ef9db>,
+        <https://w3id.org/llm-persona/instance/persona_362/has_domain_understanding/d2b0c60111ff1a89424b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_362/has_interest/3b5eccd1f3688557717a>,
+        <https://w3id.org/llm-persona/instance/persona_362/has_interest/9d3d52ecc875766ab256>,
+        <https://w3id.org/llm-persona/instance/persona_362/has_interest/bd5e15eff58a94d0ccc8>,
+        <https://w3id.org/llm-persona/instance/persona_362/has_interest/cf3c057eb9c56356613a>,
+        <https://w3id.org/llm-persona/instance/persona_362/has_interest/dad9a8839e77b055ff2d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_362/has_occupation/dc6c03a618f176596874> .
+
+<https://w3id.org/llm-persona/instance/persona_362/has_career_position/dc6c03a618f176596874> a bio:Position ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_362/has_domain_understanding/bfb39c3ac2a2cb9ef9db> a llmp:DomainUnderstanding ;
+    rdfs:label "cancer diagnosis and treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_362/has_domain_understanding/d2b0c60111ff1a89424b> a llmp:DomainUnderstanding ;
+    rdfs:label "lymphatic system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_362/has_interest/3b5eccd1f3688557717a> a llmp:PreferenceStatement ;
+    rdfs:label "latest advancements in lymph node imaging and treatment strategies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_362/has_interest/9d3d52ecc875766ab256> a llmp:PreferenceStatement ;
+    rdfs:label "role of lymph nodes in the immune system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_362/has_interest/bd5e15eff58a94d0ccc8> a llmp:PreferenceStatement ;
+    rdfs:label "structure and function of lymph nodes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_362/has_interest/cf3c057eb9c56356613a> a llmp:PreferenceStatement ;
+    rdfs:label "mechanisms by which cancer cells can infiltrate and metastasize"@en .
+
+<https://w3id.org/llm-persona/instance/persona_362/has_interest/dad9a8839e77b055ff2d> a llmp:PreferenceStatement ;
+    rdfs:label "use of lymph nodes as diagnostic tools in cancer detection"@en .
+
+<https://w3id.org/llm-persona/instance/persona_362/has_occupation/dc6c03a618f176596874> a schema:Occupation ;
+    rdfs:label "healthcare professional"@en .
+

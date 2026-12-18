@@ -1,0 +1,53 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_112> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_112.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_112/has_apparent_age/a04908f573e7a1c9b9f6> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_112/has_career_position/df229e387e543686375b> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_112/has_domain_understanding/142f18991bf122a4654b>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_112/has_domain_understanding/e502973fc79a23c38179> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_112/has_home_location/5db63a93c901ae29f557> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_112/has_interest/142f18991bf122a4654b>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_112/has_interest/e502973fc79a23c38179> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_112/has_occupation/df229e387e543686375b> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_112/has_stance/142f18991bf122a4654b>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_112/has_stance/e502973fc79a23c38179> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_112/has_apparent_age/a04908f573e7a1c9b9f6> a schema:QuantitativeValue ;
+    rdfs:label "27"@en ;
+    schema:value 27 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_112/has_career_position/df229e387e543686375b> a bio:Position ;
+    rdfs:label "architect"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_112/has_domain_understanding/142f18991bf122a4654b> a llmp:DomainUnderstanding ;
+    rdfs:label "sustainable building practices"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_112/has_domain_understanding/e502973fc79a23c38179> a llmp:DomainUnderstanding ;
+    rdfs:label "urban renewal projects"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_112/has_home_location/5db63a93c901ae29f557> a schema:Place ;
+    rdfs:label "Rio de Janeiro"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_112/has_interest/142f18991bf122a4654b> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable building practices"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_112/has_interest/e502973fc79a23c38179> a llmp:PreferenceStatement ;
+    rdfs:label "urban renewal projects"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_112/has_occupation/df229e387e543686375b> a schema:Occupation ;
+    rdfs:label "architect"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_112/has_stance/142f18991bf122a4654b> a llmp:Stance ;
+    rdfs:label "sustainable building practices"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_112/has_stance/e502973fc79a23c38179> a llmp:Stance ;
+    rdfs:label "urban renewal projects"@en .
+

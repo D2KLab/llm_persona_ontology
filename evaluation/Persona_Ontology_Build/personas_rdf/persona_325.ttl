@@ -1,0 +1,53 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_325> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_325.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_325/has_career_position/a2282148da5656e127ef>,
+        <https://w3id.org/llm-persona/instance/persona_325/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_325/has_domain_understanding/74c36016249bb3d5fada>,
+        <https://w3id.org/llm-persona/instance/persona_325/has_domain_understanding/9a015e82d568eb7778d8>,
+        <https://w3id.org/llm-persona/instance/persona_325/has_domain_understanding/d7357d6427dc74211cf7>,
+        <https://w3id.org/llm-persona/instance/persona_325/has_domain_understanding/eee179b7ea6194638076> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_325/has_interest/19e4887977e8d6abd8ce>,
+        <https://w3id.org/llm-persona/instance/persona_325/has_interest/74c36016249bb3d5fada>,
+        <https://w3id.org/llm-persona/instance/persona_325/has_interest/eee179b7ea6194638076> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_325/has_occupation/a2282148da5656e127ef>,
+        <https://w3id.org/llm-persona/instance/persona_325/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_325/has_career_position/a2282148da5656e127ef> a bio:Position ;
+    rdfs:label "military analyst"@en .
+
+<https://w3id.org/llm-persona/instance/persona_325/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_325/has_domain_understanding/74c36016249bb3d5fada> a llmp:DomainUnderstanding ;
+    rdfs:label "the Battle of the Somme"@en .
+
+<https://w3id.org/llm-persona/instance/persona_325/has_domain_understanding/9a015e82d568eb7778d8> a llmp:DomainUnderstanding ;
+    rdfs:label "role of individual commanders and their decisions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_325/has_domain_understanding/d7357d6427dc74211cf7> a llmp:DomainUnderstanding ;
+    rdfs:label "military history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_325/has_domain_understanding/eee179b7ea6194638076> a llmp:DomainUnderstanding ;
+    rdfs:label "tactics and strategies used in World War I"@en .
+
+<https://w3id.org/llm-persona/instance/persona_325/has_interest/19e4887977e8d6abd8ce> a llmp:PreferenceStatement ;
+    rdfs:label "the long-term effects of the battle on the war and the world"@en .
+
+<https://w3id.org/llm-persona/instance/persona_325/has_interest/74c36016249bb3d5fada> a llmp:PreferenceStatement ;
+    rdfs:label "the Battle of the Somme"@en .
+
+<https://w3id.org/llm-persona/instance/persona_325/has_interest/eee179b7ea6194638076> a llmp:PreferenceStatement ;
+    rdfs:label "tactics and strategies used in World War I"@en .
+
+<https://w3id.org/llm-persona/instance/persona_325/has_occupation/a2282148da5656e127ef> a schema:Occupation ;
+    rdfs:label "military analyst"@en .
+
+<https://w3id.org/llm-persona/instance/persona_325/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

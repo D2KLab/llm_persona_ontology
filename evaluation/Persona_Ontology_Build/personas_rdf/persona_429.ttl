@@ -1,0 +1,92 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_429> a llmp:LLMPersona ;
+    rdfs:label "Buysse"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_429.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_429/has_achievement_event/5499f45aba2fa1ae8f29>,
+        <https://w3id.org/llm-persona/instance/persona_429/has_achievement_event/d352b20950249de9d843> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_429/has_career_position/55b015ebca85ac79204c>,
+        <https://w3id.org/llm-persona/instance/persona_429/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_429/has_career_position/be569a2d963a064e3d99> ;
+    llmp:hasCommunicationChannel llmpv:document,
+        llmpv:spokenCommunication ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_429/has_domain_understanding/7499296b7e6394f7becb>,
+        <https://w3id.org/llm-persona/instance/persona_429/has_domain_understanding/9d81b90d30026092d01a> ;
+    llmp:hasFamilyName "Buysse"@en ;
+    llmp:hasFullName "Buysse"@en ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_429/has_interest/7499296b7e6394f7becb>,
+        <https://w3id.org/llm-persona/instance/persona_429/has_interest/9d81b90d30026092d01a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_429/has_occupation/55b015ebca85ac79204c>,
+        <https://w3id.org/llm-persona/instance/persona_429/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_429/has_occupation/be569a2d963a064e3d99> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_429/has_social_role/55b015ebca85ac79204c>,
+        <https://w3id.org/llm-persona/instance/persona_429/has_social_role/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_429/has_social_role/be569a2d963a064e3d99> ;
+    llmp:hasSocialStatus "expert"@en,
+        "sought-after speaker"@en ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_429/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_429/has_tenor/55b015ebca85ac79204c>,
+        <https://w3id.org/llm-persona/instance/persona_429/has_tenor/a5e436fba614b79fa50e> .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_achievement_event/5499f45aba2fa1ae8f29> a bio:Event ;
+    rdfs:label "work featured in The Future of Children"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_achievement_event/d352b20950249de9d843> a bio:Event ;
+    rdfs:label "research and recommendations widely recognized and implemented in schools"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_career_position/55b015ebca85ac79204c> a bio:Position ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_career_position/be569a2d963a064e3d99> a bio:Position ;
+    rdfs:label "speaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_domain_understanding/7499296b7e6394f7becb> a llmp:DomainUnderstanding ;
+    rdfs:label "holistic approach to targeting struggling students"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_domain_understanding/9d81b90d30026092d01a> a llmp:DomainUnderstanding ;
+    rdfs:label "Response to Intervention (RTI) for pre-K students"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_interest/7499296b7e6394f7becb> a llmp:PreferenceStatement ;
+    rdfs:label "holistic approach to targeting struggling students"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_interest/9d81b90d30026092d01a> a llmp:PreferenceStatement ;
+    rdfs:label "Response to Intervention (RTI) for pre-K students"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_occupation/55b015ebca85ac79204c> a schema:Occupation ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_occupation/be569a2d963a064e3d99> a schema:Occupation ;
+    rdfs:label "speaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_social_role/55b015ebca85ac79204c> a schema:Role ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_social_role/be569a2d963a064e3d99> a schema:Role ;
+    rdfs:label "speaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_tenor/55b015ebca85ac79204c> a llmp:CommunicativeTenor ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_429/has_tenor/a5e436fba614b79fa50e> a llmp:CommunicativeTenor ;
+    rdfs:label "researcher"@en .
+

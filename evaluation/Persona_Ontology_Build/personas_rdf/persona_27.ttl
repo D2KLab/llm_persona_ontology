@@ -1,0 +1,75 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_27> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_27.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_27/has_domain_understanding/133b872ecd859b5f9e6c> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_27/has_interest/144400e93fdf5f7de7f8>,
+        <https://w3id.org/llm-persona/instance/persona_27/has_interest/1bd2978848804637001e>,
+        <https://w3id.org/llm-persona/instance/persona_27/has_interest/2d391b37fbab4ed83cb7>,
+        <https://w3id.org/llm-persona/instance/persona_27/has_interest/4cc6f28bbde559fff946>,
+        <https://w3id.org/llm-persona/instance/persona_27/has_interest/610b765fe5f4f6367d1f>,
+        <https://w3id.org/llm-persona/instance/persona_27/has_interest/80b493086da8ca1c73bb>,
+        <https://w3id.org/llm-persona/instance/persona_27/has_interest/8143aef5e0d36408a06c>,
+        <https://w3id.org/llm-persona/instance/persona_27/has_interest/bd5e566125e4c4f29033>,
+        <https://w3id.org/llm-persona/instance/persona_27/has_interest/cb0b6267fc024fead2b5>,
+        <https://w3id.org/llm-persona/instance/persona_27/has_interest/e87893f5e7f2cdbd5fe1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_27/has_occupation/5563536fe27ab5aced23>,
+        <https://w3id.org/llm-persona/instance/persona_27/has_occupation/d4ac2bb6e17a0d39560c> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_27/has_preference/144400e93fdf5f7de7f8>,
+        <https://w3id.org/llm-persona/instance/persona_27/has_preference/610b765fe5f4f6367d1f> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_27/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_domain_understanding/133b872ecd859b5f9e6c> a llmp:DomainUnderstanding ;
+    rdfs:label "English language and its literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_interest/144400e93fdf5f7de7f8> a llmp:PreferenceStatement ;
+    rdfs:label "reading books"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_interest/1bd2978848804637001e> a llmp:PreferenceStatement ;
+    rdfs:label "reading and writing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_interest/2d391b37fbab4ed83cb7> a llmp:PreferenceStatement ;
+    rdfs:label "literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_interest/4cc6f28bbde559fff946> a llmp:PreferenceStatement ;
+    rdfs:label "understanding and interpreting words"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_interest/610b765fe5f4f6367d1f> a llmp:PreferenceStatement ;
+    rdfs:label "poetry readings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_interest/80b493086da8ca1c73bb> a llmp:PreferenceStatement ;
+    rdfs:label "texts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_interest/8143aef5e0d36408a06c> a llmp:PreferenceStatement ;
+    rdfs:label "English language and literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_interest/bd5e566125e4c4f29033> a llmp:PreferenceStatement ;
+    rdfs:label "or situations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_interest/cb0b6267fc024fead2b5> a llmp:PreferenceStatement ;
+    rdfs:label "poetry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_interest/e87893f5e7f2cdbd5fe1> a llmp:PreferenceStatement ;
+    rdfs:label "cognitive processes involved in reading and interpreting text"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_occupation/5563536fe27ab5aced23> a schema:Occupation ;
+    rdfs:label "Education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_occupation/d4ac2bb6e17a0d39560c> a schema:Occupation ;
+    rdfs:label "Psychology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_preference/144400e93fdf5f7de7f8> a llmp:PreferenceStatement ;
+    rdfs:label "reading books"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_preference/610b765fe5f4f6367d1f> a llmp:PreferenceStatement ;
+    rdfs:label "poetry readings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_27/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

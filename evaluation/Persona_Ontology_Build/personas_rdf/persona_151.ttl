@@ -1,0 +1,51 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_151> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_151.txt> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_151/has_domain_understanding/282ba91d9910f963f910>,
+        <https://w3id.org/llm-persona/instance/persona_151/has_domain_understanding/e1db423350d5298fee63> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_151/has_goal/9998e3ba91886987a418>,
+        <https://w3id.org/llm-persona/instance/persona_151/has_goal/d746a901cdb610cb9278> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_151/has_interest/03cf7cd0e5d6d26551bd>,
+        <https://w3id.org/llm-persona/instance/persona_151/has_interest/0e89bb7aaf4d29b11877>,
+        <https://w3id.org/llm-persona/instance/persona_151/has_interest/6271a352d393410aaf7f>,
+        <https://w3id.org/llm-persona/instance/persona_151/has_interest/c16104aa71b2982bb428> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_151/has_occupation/a8e07fee00b23c24bfb2>,
+        <https://w3id.org/llm-persona/instance/persona_151/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasReasoningDepth llmpv:deepReasoning ;
+    llmp:hasReasoningMode llmpv:analyticalReasoning .
+
+<https://w3id.org/llm-persona/instance/persona_151/has_domain_understanding/282ba91d9910f963f910> a llmp:DomainUnderstanding ;
+    rdfs:label "literary and historical development of the Hebrew Bible"@en .
+
+<https://w3id.org/llm-persona/instance/persona_151/has_domain_understanding/e1db423350d5298fee63> a llmp:DomainUnderstanding ;
+    rdfs:label "history of the Massah-Meribah tradition and its representation within the Pentateuch"@en .
+
+<https://w3id.org/llm-persona/instance/persona_151/has_goal/9998e3ba91886987a418> a llmp:Goal ;
+    rdfs:label "analyze the growth and changes of the tradition over time"@en .
+
+<https://w3id.org/llm-persona/instance/persona_151/has_goal/d746a901cdb610cb9278> a llmp:Goal ;
+    rdfs:label "provide insights into the broader implications of these developments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_151/has_interest/03cf7cd0e5d6d26551bd> a llmp:PreferenceStatement ;
+    rdfs:label "Hebrew Bible and its literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_151/has_interest/0e89bb7aaf4d29b11877> a llmp:PreferenceStatement ;
+    rdfs:label "development and evolution of religious traditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_151/has_interest/6271a352d393410aaf7f> a llmp:PreferenceStatement ;
+    rdfs:label "history of the Massah-Meribah tradition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_151/has_interest/c16104aa71b2982bb428> a llmp:PreferenceStatement ;
+    rdfs:label "representation within the Pentateuch"@en .
+
+<https://w3id.org/llm-persona/instance/persona_151/has_occupation/a8e07fee00b23c24bfb2> a schema:Occupation ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_151/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

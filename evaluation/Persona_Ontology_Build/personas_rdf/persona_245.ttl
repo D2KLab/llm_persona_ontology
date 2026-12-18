@@ -1,0 +1,56 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_245> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_245.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_245/has_career_position/dc6c03a618f176596874> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_245/has_goal/2d7202416bf3ce2749b6>,
+        <https://w3id.org/llm-persona/instance/persona_245/has_goal/42c9ddee5ba974a7e71e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_245/has_interest/277041493b6cb1cffc4d>,
+        <https://w3id.org/llm-persona/instance/persona_245/has_interest/2b13dc94fbd35fdf6152>,
+        <https://w3id.org/llm-persona/instance/persona_245/has_interest/38c11fc10aace8309174>,
+        <https://w3id.org/llm-persona/instance/persona_245/has_interest/bcfad072117b8d21b2d8>,
+        <https://w3id.org/llm-persona/instance/persona_245/has_interest/c322cd8a0481552954dd> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_245/has_need/42c9ddee5ba974a7e71e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_245/has_occupation/dc6c03a618f176596874> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_245/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/persona_245/has_career_position/dc6c03a618f176596874> a bio:Position ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_245/has_goal/2d7202416bf3ce2749b6> a llmp:Goal ;
+    rdfs:label "improve quality of life for people with anxiety disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_245/has_goal/42c9ddee5ba974a7e71e> a llmp:Goal ;
+    rdfs:label "information on the use of anxiolytics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_245/has_interest/277041493b6cb1cffc4d> a llmp:PreferenceStatement ;
+    rdfs:label "and long-term effects of anxiolytics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_245/has_interest/2b13dc94fbd35fdf6152> a llmp:PreferenceStatement ;
+    rdfs:label "use of anxiolytics in combination with psychotherapy and cognitive behavioral therapy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_245/has_interest/38c11fc10aace8309174> a llmp:PreferenceStatement ;
+    rdfs:label "potential for addiction and habit formation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_245/has_interest/bcfad072117b8d21b2d8> a llmp:PreferenceStatement ;
+    rdfs:label "side effects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_245/has_interest/c322cd8a0481552954dd> a llmp:PreferenceStatement ;
+    rdfs:label "dosages"@en .
+
+<https://w3id.org/llm-persona/instance/persona_245/has_need/42c9ddee5ba974a7e71e> a llmp:Need ;
+    rdfs:label "information on the use of anxiolytics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_245/has_occupation/dc6c03a618f176596874> a schema:Occupation ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_245/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

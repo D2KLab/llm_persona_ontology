@@ -1,0 +1,65 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_17> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_17.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_17/has_career_position/218b8d5983fccf9fbbff> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_17/has_domain_understanding/06c24594c8fc4c176d57>,
+        <https://w3id.org/llm-persona/instance/persona_17/has_domain_understanding/e763ff20583bece7a1ef> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_17/has_goal/783a83f9cebf11917ea4>,
+        <https://w3id.org/llm-persona/instance/persona_17/has_goal/9522478abf48f9766c4b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_17/has_interest/196c022657c284c2d13a>,
+        <https://w3id.org/llm-persona/instance/persona_17/has_interest/a98531e8c939f1c2e467>,
+        <https://w3id.org/llm-persona/instance/persona_17/has_interest/df32dd22c333f34b6546>,
+        <https://w3id.org/llm-persona/instance/persona_17/has_interest/ed73abac8ae8a9e81403> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_17/has_occupation/218b8d5983fccf9fbbff> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_17/has_social_role/218b8d5983fccf9fbbff> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_17/has_stance/882ae924dd4e388f18ce>,
+        <https://w3id.org/llm-persona/instance/persona_17/has_stance/cb6d13b8efd8ea8c2703> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_17/has_tenor/218b8d5983fccf9fbbff> .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_career_position/218b8d5983fccf9fbbff> a bio:Position ;
+    rdfs:label "system operator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_domain_understanding/06c24594c8fc4c176d57> a llmp:DomainUnderstanding ;
+    rdfs:label "familiar with methods to calculate the cost of integrating renewables"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_domain_understanding/e763ff20583bece7a1ef> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about technologies for flexibility and their impact on renewable integration costs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_goal/783a83f9cebf11917ea4> a llmp:Goal ;
+    rdfs:label "ensuring that the grid is flexible enough to handle the variability of renewables and demand"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_goal/9522478abf48f9766c4b> a llmp:Goal ;
+    rdfs:label "improving operational planning methods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_interest/196c022657c284c2d13a> a llmp:PreferenceStatement ;
+    rdfs:label "cost implications of integrating renewables into the power grid"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_interest/a98531e8c939f1c2e467> a llmp:PreferenceStatement ;
+    rdfs:label "integration of renewable energy sources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_interest/df32dd22c333f34b6546> a llmp:PreferenceStatement ;
+    rdfs:label "technologies available for flexibility"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_interest/ed73abac8ae8a9e81403> a llmp:PreferenceStatement ;
+    rdfs:label "methods used to calculate the cost of integrating renewables"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_occupation/218b8d5983fccf9fbbff> a schema:Occupation ;
+    rdfs:label "system operator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_social_role/218b8d5983fccf9fbbff> a schema:Role ;
+    rdfs:label "system operator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_stance/882ae924dd4e388f18ce> a llmp:Stance ;
+    rdfs:label "interested in the integration of renewable energy sources and the cost implications of integrating them into the power grid"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_stance/cb6d13b8efd8ea8c2703> a llmp:Stance ;
+    rdfs:label "passion for improving operational planning methods and ensuring that the grid is flexible enough to handle the variability of renewables and demand"@en .
+
+<https://w3id.org/llm-persona/instance/persona_17/has_tenor/218b8d5983fccf9fbbff> a llmp:CommunicativeTenor ;
+    rdfs:label "system operator"@en .
+

@@ -1,0 +1,32 @@
+hasAgentType: Natural person
+hasBeliefOrAssumption:
+- AI can be used for discrimination
+- AI can be used for surveillance
+- AI has potential to harm individuals
+- lack of clear ethical guidelines for AI researchers
+hasCareerPosition:
+- involved in ethical review processes
+- social scientist
+hasDomainUnderstanding:
+- data science
+- ethical implications of AI
+- psychology
+hasEducationTrainingEvent:
+- background in psychology
+- expertise in data science
+hasInterest:
+- AI discrimination
+- AI surveillance
+- ethical implications of AI
+- potential harm to vulnerable or marginalized individuals
+hasOccupation: social scientist
+hasSocialRole:
+- involved in ethical review processes
+- social scientist
+hasStance:
+- concerned about the lack of clear ethical guidelines for researchers using AI
+- concerned about the potential for AI to be used for surveillance or to discriminate against certain groups of people
+- interested in the ethical implications of AI and its potential to harm individuals
+mayDo:
+- have a background in psychology
+- involved in ethical review processes

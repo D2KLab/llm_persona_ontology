@@ -1,0 +1,49 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_456> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_456.txt> ;
+    llmp:hasBeliefOrAssumption "addressing emotional damage from past traumas empowers parents to make better choices"@en,
+        "there is a window of time to help parents break free from negative patterns"@en,
+        "trauma impacts parents"@en,
+        "unhelpful cycles of behavior can be broken"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_456/has_career_position/ab037808f3307a3d3607> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_456/has_domain_understanding/1faaec369ac4003aa7d2>,
+        <https://w3id.org/llm-persona/instance/persona_456/has_domain_understanding/4cb12a80949cc57a3c0a> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_456/has_goal/0a982f0a938780c4f1ea>,
+        <https://w3id.org/llm-persona/instance/persona_456/has_goal/959a44dd8f00382e7b73>,
+        <https://w3id.org/llm-persona/instance/persona_456/has_goal/a4961596955b98646399> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_456/has_interest/4cb12a80949cc57a3c0a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_456/has_occupation/ab037808f3307a3d3607> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_456/has_tenor/ab037808f3307a3d3607> .
+
+<https://w3id.org/llm-persona/instance/persona_456/has_career_position/ab037808f3307a3d3607> a bio:Position ;
+    rdfs:label "social worker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_456/has_domain_understanding/1faaec369ac4003aa7d2> a llmp:DomainUnderstanding ;
+    rdfs:label "high-risk families"@en .
+
+<https://w3id.org/llm-persona/instance/persona_456/has_domain_understanding/4cb12a80949cc57a3c0a> a llmp:DomainUnderstanding ;
+    rdfs:label "trauma and its impact on parents"@en .
+
+<https://w3id.org/llm-persona/instance/persona_456/has_goal/0a982f0a938780c4f1ea> a llmp:Goal ;
+    rdfs:label "empowering parents to make better choices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_456/has_goal/959a44dd8f00382e7b73> a llmp:Goal ;
+    rdfs:label "helping parents break free from negative patterns"@en .
+
+<https://w3id.org/llm-persona/instance/persona_456/has_goal/a4961596955b98646399> a llmp:Goal ;
+    rdfs:label "breaking unhelpful cycles of behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_456/has_interest/4cb12a80949cc57a3c0a> a llmp:PreferenceStatement ;
+    rdfs:label "trauma and its impact on parents"@en .
+
+<https://w3id.org/llm-persona/instance/persona_456/has_occupation/ab037808f3307a3d3607> a schema:Occupation ;
+    rdfs:label "social worker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_456/has_tenor/ab037808f3307a3d3607> a llmp:CommunicativeTenor ;
+    rdfs:label "social worker"@en .
+

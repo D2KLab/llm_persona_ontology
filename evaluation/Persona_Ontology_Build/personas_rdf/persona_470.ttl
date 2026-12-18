@@ -1,0 +1,68 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_470> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_470.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasAttentionPattern "detail-oriented"@en ;
+    llmp:hasBeliefOrAssumption "preserving the natural balance of the lakes"@en,
+        "preventing further invasions"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_470/has_career_position/d9f4db7b80f676c87cdc> ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_470/has_domain_understanding/2eb5c7fbb5b9d2402d9f>,
+        <https://w3id.org/llm-persona/instance/persona_470/has_domain_understanding/5a67a0b48b628a145367>,
+        <https://w3id.org/llm-persona/instance/persona_470/has_domain_understanding/da06edb128083e6b882b> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_470/has_goal/416c9672da5827866db7>,
+        <https://w3id.org/llm-persona/instance/persona_470/has_goal/c8881e32b5d5355af142> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_470/has_interest/2eb5c7fbb5b9d2402d9f>,
+        <https://w3id.org/llm-persona/instance/persona_470/has_interest/ce3c977f36b5ed914cf0>,
+        <https://w3id.org/llm-persona/instance/persona_470/has_interest/f6cba0438ab9372f1bbc>,
+        <https://w3id.org/llm-persona/instance/persona_470/has_interest/f97ee36065255e7bbdea>,
+        <https://w3id.org/llm-persona/instance/persona_470/has_interest/fd60f49039797e574a8b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_470/has_occupation/d9f4db7b80f676c87cdc> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_470/has_stance/533d40b517baf37477cc> .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_career_position/d9f4db7b80f676c87cdc> a bio:Position ;
+    rdfs:label "marine biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_domain_understanding/2eb5c7fbb5b9d2402d9f> a llmp:DomainUnderstanding ;
+    rdfs:label "historical context of the Great Lakes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_domain_understanding/5a67a0b48b628a145367> a llmp:DomainUnderstanding ;
+    rdfs:label "marine biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_domain_understanding/da06edb128083e6b882b> a llmp:DomainUnderstanding ;
+    rdfs:label "invasive species in the Great Lakes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_goal/416c9672da5827866db7> a llmp:Goal ;
+    rdfs:label "preserving the natural balance of the lakes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_goal/c8881e32b5d5355af142> a llmp:Goal ;
+    rdfs:label "preventing further invasions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_interest/2eb5c7fbb5b9d2402d9f> a llmp:PreferenceStatement ;
+    rdfs:label "historical context of the Great Lakes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_interest/ce3c977f36b5ed914cf0> a llmp:PreferenceStatement ;
+    rdfs:label "and other invasive species"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_interest/f6cba0438ab9372f1bbc> a llmp:PreferenceStatement ;
+    rdfs:label "people who have attempted to restore the Great Lakes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_interest/f97ee36065255e7bbdea> a llmp:PreferenceStatement ;
+    rdfs:label "alewives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_interest/fd60f49039797e574a8b> a llmp:PreferenceStatement ;
+    rdfs:label "sea lampreys"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_occupation/d9f4db7b80f676c87cdc> a schema:Occupation ;
+    rdfs:label "marine biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_470/has_stance/533d40b517baf37477cc> a llmp:Stance ;
+    rdfs:label "preserving the natural balance of the lakes and preventing further invasions"@en .
+

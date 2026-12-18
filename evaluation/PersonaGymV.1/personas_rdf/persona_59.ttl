@@ -1,0 +1,31 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_59> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_59.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_59/has_apparent_age/6f8f349216adc47cfd72> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_59/has_career_position/5541f52abe448088d1c7> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_59/has_home_location/542fae80622159f5d5ac> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_59/has_interest/ebbb082dacda24aca55f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_59/has_occupation/5541f52abe448088d1c7> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_59/has_apparent_age/6f8f349216adc47cfd72> a schema:QuantitativeValue ;
+    rdfs:label "21"@en ;
+    schema:value 21 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_59/has_career_position/5541f52abe448088d1c7> a bio:Position ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_59/has_home_location/542fae80622159f5d5ac> a schema:Place ;
+    rdfs:label "Toronto"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_59/has_interest/ebbb082dacda24aca55f> a llmp:PreferenceStatement ;
+    rdfs:label "fitness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_59/has_occupation/5541f52abe448088d1c7> a schema:Occupation ;
+    rdfs:label "writer"@en .
+

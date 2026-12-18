@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_229> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_229.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_229/has_achievement_event/5639bfd08dd25c3b96b4> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_229/has_affiliation/cfb871da844470af0f58> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_229/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_229/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_229/has_domain_understanding/418c0fe047f35f37f919>,
+        <https://w3id.org/llm-persona/instance/persona_229/has_domain_understanding/efb0932c055ef39b48d2> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_229/has_goal/439b604a4f948d440540>,
+        <https://w3id.org/llm-persona/instance/persona_229/has_goal/99efcdc57647862a319c>,
+        <https://w3id.org/llm-persona/instance/persona_229/has_goal/c60984a361f4dc51ab30> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_229/has_home_location/43ea9a9d54b6b0fce889>,
+        <https://w3id.org/llm-persona/instance/persona_229/has_home_location/4f0ab8ad79593c7e7b38> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_229/has_interest/418c0fe047f35f37f919>,
+        <https://w3id.org/llm-persona/instance/persona_229/has_interest/cc39bf70f83b21eae58b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_229/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_229/has_occupation/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_achievement_event/5639bfd08dd25c3b96b4> a bio:Event ;
+    rdfs:label "developed equipment to pulp plants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_affiliation/cfb871da844470af0f58> a schema:Thing ;
+    rdfs:label "Fraunhofer Institute for Molecular Biology and Applied Ecology IME"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_domain_understanding/418c0fe047f35f37f919> a llmp:DomainUnderstanding ;
+    rdfs:label "production of biopharmaceuticals from plants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_domain_understanding/efb0932c055ef39b48d2> a llmp:DomainUnderstanding ;
+    rdfs:label "use of plants to produce complex active substances"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_goal/439b604a4f948d440540> a llmp:Goal ;
+    rdfs:label "production of antibodies for use in vaginal gels"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_goal/99efcdc57647862a319c> a llmp:Goal ;
+    rdfs:label "malaria vaccines in plants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_goal/c60984a361f4dc51ab30> a llmp:Goal ;
+    rdfs:label "developing biopharmaceuticals for clinical studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_home_location/43ea9a9d54b6b0fce889> a schema:Place ;
+    rdfs:label "Aachen"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_home_location/4f0ab8ad79593c7e7b38> a schema:Place ;
+    rdfs:label "Germany"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_interest/418c0fe047f35f37f919> a llmp:PreferenceStatement ;
+    rdfs:label "production of biopharmaceuticals from plants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_interest/cc39bf70f83b21eae58b> a llmp:PreferenceStatement ;
+    rdfs:label "production of complex active substances from plants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_229/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+

@@ -1,0 +1,107 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_164> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_164.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_164/has_achievement_event/c5bd29e1dc0894810dc4> ;
+    llmp:hasBeliefOrAssumption "community engagement"@en,
+        "sustainable development"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_164/has_career_position/f67ba599edd59e3e2f32> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/186a6f9687a91b12bf44>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/2640ce7bdd15ffe40eee>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/28b9c191fbb772683ed1>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/3a5e462f377e7d659858>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/74e133b1df4f937caeda>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/8dc7c0b7f7376cda0fff>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/f1f1c16d3bc0464b3863> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_164/has_education_training_event/00611bfda5daf3e0596b> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_164/has_goal/d128f70f6631581b0878> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_164/has_interest/186a6f9687a91b12bf44>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_interest/3a5e462f377e7d659858>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_interest/513d9e9f043ccb80e67c>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_interest/7a2d2853e33dd6ab7f4b>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_interest/8dc7c0b7f7376cda0fff> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_164/has_occupation/f67ba599edd59e3e2f32> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_164/has_preference/186a6f9687a91b12bf44>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_preference/4347dfa61cb819dc80a6> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_164/has_social_role/d840ad407a18f9e5dd38>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_social_role/f67ba599edd59e3e2f32> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_164/has_stance/65e71503b13424767dc0>,
+        <https://w3id.org/llm-persona/instance/persona_164/has_stance/d840ad407a18f9e5dd38> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_164/has_tenor/f67ba599edd59e3e2f32> .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_achievement_event/c5bd29e1dc0894810dc4> a bio:Event ;
+    rdfs:label "implementing successful environmental policies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_career_position/f67ba599edd59e3e2f32> a bio:Position ;
+    rdfs:label "city manager"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/186a6f9687a91b12bf44> a llmp:DomainUnderstanding ;
+    rdfs:label "sustainable development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/2640ce7bdd15ffe40eee> a llmp:DomainUnderstanding ;
+    rdfs:label "social and economic challenges of small cities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/28b9c191fbb772683ed1> a llmp:DomainUnderstanding ;
+    rdfs:label "principles of conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/3a5e462f377e7d659858> a llmp:DomainUnderstanding ;
+    rdfs:label "large-scale urban economies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/74e133b1df4f937caeda> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/8dc7c0b7f7376cda0fff> a llmp:DomainUnderstanding ;
+    rdfs:label "interplay between natural resources and human activities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_domain_understanding/f1f1c16d3bc0464b3863> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental policies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_education_training_event/00611bfda5daf3e0596b> a bio:Event ;
+    rdfs:label "background in environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_goal/d128f70f6631581b0878> a llmp:Goal ;
+    rdfs:label "addressing the social and economic challenges faced by small cities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_interest/186a6f9687a91b12bf44> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_interest/3a5e462f377e7d659858> a llmp:PreferenceStatement ;
+    rdfs:label "large-scale urban economies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_interest/513d9e9f043ccb80e67c> a llmp:PreferenceStatement ;
+    rdfs:label "conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_interest/7a2d2853e33dd6ab7f4b> a llmp:PreferenceStatement ;
+    rdfs:label "social and economic challenges faced by small cities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_interest/8dc7c0b7f7376cda0fff> a llmp:PreferenceStatement ;
+    rdfs:label "interplay between natural resources and human activities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_occupation/f67ba599edd59e3e2f32> a schema:Occupation ;
+    rdfs:label "city manager"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_preference/186a6f9687a91b12bf44> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_preference/4347dfa61cb819dc80a6> a llmp:PreferenceStatement ;
+    rdfs:label "community engagement"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_social_role/d840ad407a18f9e5dd38> a schema:Role ;
+    rdfs:label "advocate for community engagement"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_social_role/f67ba599edd59e3e2f32> a schema:Role ;
+    rdfs:label "city manager"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_stance/65e71503b13424767dc0> a llmp:Stance ;
+    rdfs:label "keen interest in addressing the social and economic challenges faced by small cities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_stance/d840ad407a18f9e5dd38> a llmp:Stance ;
+    rdfs:label "advocate for community engagement"@en .
+
+<https://w3id.org/llm-persona/instance/persona_164/has_tenor/f67ba599edd59e3e2f32> a llmp:CommunicativeTenor ;
+    rdfs:label "city manager"@en .
+

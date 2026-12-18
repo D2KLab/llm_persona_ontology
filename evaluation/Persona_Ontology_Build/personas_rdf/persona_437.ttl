@@ -1,0 +1,79 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_437> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_437.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_437/has_career_position/00f39e4d48eece7418c6>,
+        <https://w3id.org/llm-persona/instance/persona_437/has_career_position/3950baaf32e5182f3825> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_437/has_domain_understanding/1dd3362f9592c1beb77d>,
+        <https://w3id.org/llm-persona/instance/persona_437/has_domain_understanding/2578693a33ec5f77c88e>,
+        <https://w3id.org/llm-persona/instance/persona_437/has_domain_understanding/6b3c815566de701f3963> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_437/has_education_training_event/c10ebf28b1927d6542be>,
+        <https://w3id.org/llm-persona/instance/persona_437/has_education_training_event/d07cb7db756f485a40fa> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_437/has_goal/0769e22b9aad0a08e6e8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_437/has_interest/398cdf0fa8ee0a178092>,
+        <https://w3id.org/llm-persona/instance/persona_437/has_interest/75822726950707789161>,
+        <https://w3id.org/llm-persona/instance/persona_437/has_interest/97e3db218609cb9c13c6>,
+        <https://w3id.org/llm-persona/instance/persona_437/has_interest/9d6c1c5911a7a41bc87a> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_437/has_nationality/a0866ff0656c1b6c9c3b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_437/has_occupation/00f39e4d48eece7418c6>,
+        <https://w3id.org/llm-persona/instance/persona_437/has_occupation/3950baaf32e5182f3825> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_437/has_social_role/00f39e4d48eece7418c6>,
+        <https://w3id.org/llm-persona/instance/persona_437/has_social_role/3950baaf32e5182f3825> .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_career_position/00f39e4d48eece7418c6> a bio:Position ;
+    rdfs:label "farmer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_career_position/3950baaf32e5182f3825> a bio:Position ;
+    rdfs:label "agricultural expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_domain_understanding/1dd3362f9592c1beb77d> a llmp:DomainUnderstanding ;
+    rdfs:label "history of irrigation projects in Turkey"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_domain_understanding/2578693a33ec5f77c88e> a llmp:DomainUnderstanding ;
+    rdfs:label "recent participatory approach in irrigation management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_domain_understanding/6b3c815566de701f3963> a llmp:DomainUnderstanding ;
+    rdfs:label "changes in irrigation management policy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_education_training_event/c10ebf28b1927d6542be> a bio:Event ;
+    rdfs:label "background in agriculture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_education_training_event/d07cb7db756f485a40fa> a bio:Event ;
+    rdfs:label "background in engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_goal/0769e22b9aad0a08e6e8> a llmp:Goal ;
+    rdfs:label "improve knowledge and skills in managing irrigation water"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_interest/398cdf0fa8ee0a178092> a llmp:PreferenceStatement ;
+    rdfs:label "water management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_interest/75822726950707789161> a llmp:PreferenceStatement ;
+    rdfs:label "irrigation systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_interest/97e3db218609cb9c13c6> a llmp:PreferenceStatement ;
+    rdfs:label "progress made in developing irrigation systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_interest/9d6c1c5911a7a41bc87a> a llmp:PreferenceStatement ;
+    rdfs:label "potential irrigable area in Turkey"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_nationality/a0866ff0656c1b6c9c3b> a schema:Country ;
+    rdfs:label "Turkish"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_occupation/00f39e4d48eece7418c6> a schema:Occupation ;
+    rdfs:label "farmer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_occupation/3950baaf32e5182f3825> a schema:Occupation ;
+    rdfs:label "agricultural expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_social_role/00f39e4d48eece7418c6> a schema:Role ;
+    rdfs:label "farmer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_437/has_social_role/3950baaf32e5182f3825> a schema:Role ;
+    rdfs:label "agricultural expert"@en .
+

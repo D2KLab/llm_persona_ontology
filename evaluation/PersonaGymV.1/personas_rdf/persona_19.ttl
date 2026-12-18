@@ -1,0 +1,30 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_19> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_19.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_19/has_preference/1a5a9f5fa8d031bbc771>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_19/has_preference/4d44f38743023d89e4ae> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_19/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_19/has_stance/1a5a9f5fa8d031bbc771>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_19/has_stance/4d44f38743023d89e4ae> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_19/has_preference/1a5a9f5fa8d031bbc771> a llmp:PreferenceStatement ;
+    rdfs:label "hates playing any instruments"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_19/has_preference/4d44f38743023d89e4ae> a llmp:PreferenceStatement ;
+    rdfs:label "hates jazz music"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_19/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_19/has_stance/1a5a9f5fa8d031bbc771> a llmp:Stance ;
+    rdfs:label "hates playing any instruments"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_19/has_stance/4d44f38743023d89e4ae> a llmp:Stance ;
+    rdfs:label "hates jazz music"@en .
+

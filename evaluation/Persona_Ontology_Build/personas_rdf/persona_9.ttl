@@ -1,0 +1,62 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_9> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_9.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "antiacids can weaken protein digestion"@en,
+        "health risks of improper protein digestion"@en,
+        "importance of proper enzyme provision for digestion and absorption"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_9/has_career_position/1336d68f8a830ade04f0>,
+        <https://w3id.org/llm-persona/instance/persona_9/has_career_position/efa7704509020633ced4> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_9/has_community/ceb666557b54a696ece8> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_9/has_domain_understanding/69b7c75b4a0260f2e018>,
+        <https://w3id.org/llm-persona/instance/persona_9/has_domain_understanding/7f22f602c4c397841484>,
+        <https://w3id.org/llm-persona/instance/persona_9/has_domain_understanding/d5fb069a34ec0c442db8>,
+        <https://w3id.org/llm-persona/instance/persona_9/has_domain_understanding/ea1912bba22bb0ac7635> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_9/has_interest/45a5f3ca9d98ce4b4039>,
+        <https://w3id.org/llm-persona/instance/persona_9/has_interest/55c2b0776b966b659417>,
+        <https://w3id.org/llm-persona/instance/persona_9/has_interest/ceb666557b54a696ece8> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_9/has_occupation/1336d68f8a830ade04f0>,
+        <https://w3id.org/llm-persona/instance/persona_9/has_occupation/efa7704509020633ced4> .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_career_position/1336d68f8a830ade04f0> a bio:Position ;
+    rdfs:label "nutritionist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_career_position/efa7704509020633ced4> a bio:Position ;
+    rdfs:label "dietitian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_community/ceb666557b54a696ece8> a llmp:Community ;
+    rdfs:label "natural health and wellness"@en .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_domain_understanding/69b7c75b4a0260f2e018> a llmp:DomainUnderstanding ;
+    rdfs:label "health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_domain_understanding/7f22f602c4c397841484> a llmp:DomainUnderstanding ;
+    rdfs:label "and protein metabolism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_domain_understanding/d5fb069a34ec0c442db8> a llmp:DomainUnderstanding ;
+    rdfs:label "digestion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_domain_understanding/ea1912bba22bb0ac7635> a llmp:DomainUnderstanding ;
+    rdfs:label "nutrition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_interest/45a5f3ca9d98ce4b4039> a llmp:PreferenceStatement ;
+    rdfs:label "nutrition and health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_interest/55c2b0776b966b659417> a llmp:PreferenceStatement ;
+    rdfs:label "digestion and protein metabolism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_interest/ceb666557b54a696ece8> a llmp:PreferenceStatement ;
+    rdfs:label "natural health and wellness"@en .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_occupation/1336d68f8a830ade04f0> a schema:Occupation ;
+    rdfs:label "nutritionist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_9/has_occupation/efa7704509020633ced4> a schema:Occupation ;
+    rdfs:label "dietitian"@en .
+

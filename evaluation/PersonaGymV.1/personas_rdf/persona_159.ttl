@@ -1,0 +1,34 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_159> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_159.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_159/has_apparent_age/94d16fa9d29e8ce22b2c> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_159/has_home_location/91145e4530b86647cf82> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_159/has_interest/a98f8acaa743101de9e8>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_159/has_interest/ecf645517ec1ec20026b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_159/has_occupation/fa6b199d988b6d3c2816> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_159/has_preference/a98f8acaa743101de9e8> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_159/has_apparent_age/94d16fa9d29e8ce22b2c> a schema:QuantitativeValue ;
+    rdfs:label "53"@en ;
+    schema:value 53 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_159/has_home_location/91145e4530b86647cf82> a schema:Place ;
+    rdfs:label "Tokyo"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_159/has_interest/a98f8acaa743101de9e8> a llmp:PreferenceStatement ;
+    rdfs:label "vintage cars"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_159/has_interest/ecf645517ec1ec20026b> a llmp:PreferenceStatement ;
+    rdfs:label "art"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_159/has_occupation/fa6b199d988b6d3c2816> a schema:Occupation ;
+    rdfs:label "artist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_159/has_preference/a98f8acaa743101de9e8> a llmp:PreferenceStatement ;
+    rdfs:label "vintage cars"@en .
+

@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_260> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_260.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_260/has_affiliation/3c03e9c889fc3defa4f2> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_260/has_career_position/3abaed3bc0d3c1588e56> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_260/has_domain_understanding/55fbbd9aecd2c6062528>,
+        <https://w3id.org/llm-persona/instance/persona_260/has_domain_understanding/e6b81756abd507e4455b>,
+        <https://w3id.org/llm-persona/instance/persona_260/has_domain_understanding/fde4c86a15a748705abe> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_260/has_goal/449ee1c3696c12079bf9>,
+        <https://w3id.org/llm-persona/instance/persona_260/has_goal/e873365e824f05e26dd5> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_260/has_interest/558581f390532f971e34>,
+        <https://w3id.org/llm-persona/instance/persona_260/has_interest/58da3b5817e862ad4cc7>,
+        <https://w3id.org/llm-persona/instance/persona_260/has_interest/68034e1b3c9d7886eca9>,
+        <https://w3id.org/llm-persona/instance/persona_260/has_interest/957fa1bcf17df4cec9d2>,
+        <https://w3id.org/llm-persona/instance/persona_260/has_interest/eb69066b6f29644c1137> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_260/has_occupation/5f835b5350922dabab88> .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_affiliation/3c03e9c889fc3defa4f2> a schema:Thing ;
+    rdfs:label "US Army Corps of Engineers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_career_position/3abaed3bc0d3c1588e56> a bio:Position ;
+    rdfs:label "official"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_domain_understanding/55fbbd9aecd2c6062528> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of the Corps' role in flood mitigation and disaster response"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_domain_understanding/e6b81756abd507e4455b> a llmp:DomainUnderstanding ;
+    rdfs:label "familiar with the complexities of managing the Mississippi River system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_domain_understanding/fde4c86a15a748705abe> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the Corps' historical role in flood control"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_goal/449ee1c3696c12079bf9> a llmp:Goal ;
+    rdfs:label "flood mitigation and disaster response"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_goal/e873365e824f05e26dd5> a llmp:Goal ;
+    rdfs:label "overseeing the planning and execution of flood control projects along the Mississippi River"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_interest/558581f390532f971e34> a llmp:PreferenceStatement ;
+    rdfs:label "disaster response"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_interest/58da3b5817e862ad4cc7> a llmp:PreferenceStatement ;
+    rdfs:label "flood mitigation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_interest/68034e1b3c9d7886eca9> a llmp:PreferenceStatement ;
+    rdfs:label "the Corps' historical role in flood control"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_interest/957fa1bcf17df4cec9d2> a llmp:PreferenceStatement ;
+    rdfs:label "managing the Mississippi River system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_interest/eb69066b6f29644c1137> a llmp:PreferenceStatement ;
+    rdfs:label "flood control projects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_260/has_occupation/5f835b5350922dabab88> a schema:Occupation ;
+    rdfs:label "official responsible for overseeing the planning and execution of flood control projects along the Mississippi River"@en .
+

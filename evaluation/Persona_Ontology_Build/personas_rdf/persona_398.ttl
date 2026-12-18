@@ -1,0 +1,74 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_398> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_398.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_398/has_domain_understanding/16486b08977bafc11a72>,
+        <https://w3id.org/llm-persona/instance/persona_398/has_domain_understanding/258bda786e000da8f5f6>,
+        <https://w3id.org/llm-persona/instance/persona_398/has_domain_understanding/beb92903067384c8f2da>,
+        <https://w3id.org/llm-persona/instance/persona_398/has_domain_understanding/e0f96a05f2621a2ed6b4> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_398/has_goal/08ebe0962833a30645ca>,
+        <https://w3id.org/llm-persona/instance/persona_398/has_goal/4af0bd12d382b23f74c8>,
+        <https://w3id.org/llm-persona/instance/persona_398/has_goal/dc6442199ee4433d3715> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_398/has_interest/38fd4191597aae0104b9>,
+        <https://w3id.org/llm-persona/instance/persona_398/has_interest/a5427b6ddb37ecdd37c2>,
+        <https://w3id.org/llm-persona/instance/persona_398/has_interest/e0f96a05f2621a2ed6b4> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_398/has_occupation/3f3edee44b51203486b0>,
+        <https://w3id.org/llm-persona/instance/persona_398/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_398/has_preference/4af0bd12d382b23f74c8>,
+        <https://w3id.org/llm-persona/instance/persona_398/has_preference/6289f1b97918ac79844e> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_398/has_stance/e5227f0eee460c1c75b2> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_398/has_tenor/bbcc2ce1c5dbdc710c7a> .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_domain_understanding/16486b08977bafc11a72> a llmp:DomainUnderstanding ;
+    rdfs:label "strong background in physics and engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_domain_understanding/258bda786e000da8f5f6> a llmp:DomainUnderstanding ;
+    rdfs:label "and photonics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_domain_understanding/beb92903067384c8f2da> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of nanotechnology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_domain_understanding/e0f96a05f2621a2ed6b4> a llmp:DomainUnderstanding ;
+    rdfs:label "quantum computing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_goal/08ebe0962833a30645ca> a llmp:Goal ;
+    rdfs:label "improving existing technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_goal/4af0bd12d382b23f74c8> a llmp:Goal ;
+    rdfs:label "developing new technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_goal/dc6442199ee4433d3715> a llmp:Goal ;
+    rdfs:label "bringing ideas to fruition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_interest/38fd4191597aae0104b9> a llmp:PreferenceStatement ;
+    rdfs:label "nanotechnology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_interest/a5427b6ddb37ecdd37c2> a llmp:PreferenceStatement ;
+    rdfs:label "photonics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_interest/e0f96a05f2621a2ed6b4> a llmp:PreferenceStatement ;
+    rdfs:label "quantum computing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_occupation/3f3edee44b51203486b0> a schema:Occupation ;
+    rdfs:label "inventor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_preference/4af0bd12d382b23f74c8> a llmp:PreferenceStatement ;
+    rdfs:label "developing new technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_preference/6289f1b97918ac79844e> a llmp:PreferenceStatement ;
+    rdfs:label "improving existing ones"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_stance/e5227f0eee460c1c75b2> a llmp:Stance ;
+    rdfs:label "passionate about developing new technologies and improving existing ones"@en .
+
+<https://w3id.org/llm-persona/instance/persona_398/has_tenor/bbcc2ce1c5dbdc710c7a> a llmp:CommunicativeTenor ;
+    rdfs:label "researcher and inventor"@en .
+

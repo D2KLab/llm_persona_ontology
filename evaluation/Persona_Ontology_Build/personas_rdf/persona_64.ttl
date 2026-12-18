@@ -1,0 +1,85 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_64> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_64.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasAttentionPattern "detail-oriented"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_64/has_career_position/1a44d005cef1b151091f> ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/1820482acf5c76fe6a9f>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/23d85c604c9d258013d8>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/2e16abce23dc740ecc25>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/34c35c30fbb42f485ed7>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/9b98140e633522953dc5>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/ba422497e88ca8bedef8>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/cb6e1b08665d75f6b924> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_64/has_education_training_event/a921ef8829eaecdfaf36> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_64/has_goal/61f9c100da9ae9d9c938>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_goal/aefc35b26ed2f4396d03> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_64/has_interest/05d24c6597656e350991>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_interest/1997c3d127a6a98f57a8>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_interest/26bc1b1f9eda38cde596>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_interest/2e16abce23dc740ecc25>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_interest/38eda1d84520ed3b67ae>,
+        <https://w3id.org/llm-persona/instance/persona_64/has_interest/6726261404155b97e58e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_64/has_occupation/1a44d005cef1b151091f> .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_career_position/1a44d005cef1b151091f> a bio:Position ;
+    rdfs:label "mathematician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/1820482acf5c76fe6a9f> a llmp:DomainUnderstanding ;
+    rdfs:label "golden ratio"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/23d85c604c9d258013d8> a llmp:DomainUnderstanding ;
+    rdfs:label "Earth-Venus cycles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/2e16abce23dc740ecc25> a llmp:DomainUnderstanding ;
+    rdfs:label "mathematics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/34c35c30fbb42f485ed7> a llmp:DomainUnderstanding ;
+    rdfs:label "astronomy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/9b98140e633522953dc5> a llmp:DomainUnderstanding ;
+    rdfs:label "Fibonacci sequence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/ba422497e88ca8bedef8> a llmp:DomainUnderstanding ;
+    rdfs:label "physics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_domain_understanding/cb6e1b08665d75f6b924> a llmp:DomainUnderstanding ;
+    rdfs:label "Mayan calendar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_education_training_event/a921ef8829eaecdfaf36> a bio:Event ;
+    rdfs:label "studied the Mayan calendar and its relationship to the Earth-Venus cycles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_goal/61f9c100da9ae9d9c938> a llmp:Goal ;
+    rdfs:label "exploring the mathematical connections between different fields of study"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_goal/aefc35b26ed2f4396d03> a llmp:Goal ;
+    rdfs:label "exploring the relationship between Fibonacci numbers and the golden ratio (phi) in the context of the Mayan calendar and the Earth-Venus cycles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_interest/05d24c6597656e350991> a llmp:PreferenceStatement ;
+    rdfs:label "the Mayan calendar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_interest/1997c3d127a6a98f57a8> a llmp:PreferenceStatement ;
+    rdfs:label "Fibonacci numbers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_interest/26bc1b1f9eda38cde596> a llmp:PreferenceStatement ;
+    rdfs:label "mathematical connections between different fields of study"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_interest/2e16abce23dc740ecc25> a llmp:PreferenceStatement ;
+    rdfs:label "mathematics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_interest/38eda1d84520ed3b67ae> a llmp:PreferenceStatement ;
+    rdfs:label "the golden ratio (phi)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_interest/6726261404155b97e58e> a llmp:PreferenceStatement ;
+    rdfs:label "the Earth-Venus cycles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_64/has_occupation/1a44d005cef1b151091f> a schema:Occupation ;
+    rdfs:label "mathematician"@en .
+

@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_163> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_163.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_163/has_career_position/04ca0e5687dfb7ffcf63>,
+        <https://w3id.org/llm-persona/instance/persona_163/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_163/has_domain_understanding/9563da2013d356297ae6>,
+        <https://w3id.org/llm-persona/instance/persona_163/has_domain_understanding/b795979e6d6d341cd38e> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_163/has_goal/04011567224335ae6bab>,
+        <https://w3id.org/llm-persona/instance/persona_163/has_goal/444d8eda5e88f22734ed>,
+        <https://w3id.org/llm-persona/instance/persona_163/has_goal/5d8ed2b02e1d3febe8dc> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_163/has_interest/b795979e6d6d341cd38e>,
+        <https://w3id.org/llm-persona/instance/persona_163/has_interest/dc7e90840be022805942>,
+        <https://w3id.org/llm-persona/instance/persona_163/has_interest/ddae3b34c16a7f04912b>,
+        <https://w3id.org/llm-persona/instance/persona_163/has_interest/edc92dea69b5360d2778> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_163/has_occupation/04ca0e5687dfb7ffcf63>,
+        <https://w3id.org/llm-persona/instance/persona_163/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_163/has_social_role/04ca0e5687dfb7ffcf63>,
+        <https://w3id.org/llm-persona/instance/persona_163/has_social_role/a5e436fba614b79fa50e> .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_career_position/04ca0e5687dfb7ffcf63> a bio:Position ;
+    rdfs:label "academic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_domain_understanding/9563da2013d356297ae6> a llmp:DomainUnderstanding ;
+    rdfs:label "social norms and behavior change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_domain_understanding/b795979e6d6d341cd38e> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_goal/04011567224335ae6bab> a llmp:Goal ;
+    rdfs:label "promote environmentally responsible behaviors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_goal/444d8eda5e88f22734ed> a llmp:Goal ;
+    rdfs:label "encourage a trend towards more positive behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_goal/5d8ed2b02e1d3febe8dc> a llmp:Goal ;
+    rdfs:label "apply knowledge to real-world problems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_interest/b795979e6d6d341cd38e> a llmp:PreferenceStatement ;
+    rdfs:label "environmental conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_interest/dc7e90840be022805942> a llmp:PreferenceStatement ;
+    rdfs:label "social norms and their impact on behavior change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_interest/ddae3b34c16a7f04912b> a llmp:PreferenceStatement ;
+    rdfs:label "effectively communicate and influence behavior change through social norms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_interest/edc92dea69b5360d2778> a llmp:PreferenceStatement ;
+    rdfs:label "applying knowledge to real-world problems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_occupation/04ca0e5687dfb7ffcf63> a schema:Occupation ;
+    rdfs:label "academic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_social_role/04ca0e5687dfb7ffcf63> a schema:Role ;
+    rdfs:label "academic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_163/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+

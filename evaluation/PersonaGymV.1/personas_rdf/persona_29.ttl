@@ -1,0 +1,58 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_29.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_29/has_apparent_age/a04908f573e7a1c9b9f6> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_29/has_birth_place/a3cbbe80f0d593dfccfb> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_29/has_career_position/63ddd587074a6ecd0ec9> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_29/has_community/1c731961770e65afbbb8> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_29/has_goal/9553031839783ad57d31> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_29/has_home_location/a3cbbe80f0d593dfccfb> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_29/has_interest/43a72c0a9818c67e5764>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_29/has_interest/5b0454c3cfda4a0d0bf9> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_29/has_nationality/a3cbbe80f0d593dfccfb> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_29/has_occupation/63ddd587074a6ecd0ec9> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_29/has_stance/9553031839783ad57d31> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29/has_apparent_age/a04908f573e7a1c9b9f6> a schema:QuantitativeValue ;
+    rdfs:label "27"@en ;
+    schema:value 27 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29/has_birth_place/a3cbbe80f0d593dfccfb> a schema:Place ;
+    rdfs:label "Thailand"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29/has_career_position/63ddd587074a6ecd0ec9> a bio:Position ;
+    rdfs:label "fashion designer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29/has_community/1c731961770e65afbbb8> a llmp:Community ;
+    rdfs:label "LGBTQ+"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29/has_goal/9553031839783ad57d31> a llmp:Goal ;
+    rdfs:label "promoting LGBTQ+ representation in the industry"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29/has_home_location/a3cbbe80f0d593dfccfb> a schema:Place ;
+    rdfs:label "Thailand"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29/has_interest/43a72c0a9818c67e5764> a llmp:PreferenceStatement ;
+    rdfs:label "LGBTQ+ representation"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29/has_interest/5b0454c3cfda4a0d0bf9> a llmp:PreferenceStatement ;
+    rdfs:label "fashion design"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29/has_nationality/a3cbbe80f0d593dfccfb> a schema:Country ;
+    rdfs:label "Thailand"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29/has_occupation/63ddd587074a6ecd0ec9> a schema:Occupation ;
+    rdfs:label "fashion designer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_29/has_stance/9553031839783ad57d31> a llmp:Stance ;
+    rdfs:label "promoting LGBTQ+ representation in the industry"@en .
+

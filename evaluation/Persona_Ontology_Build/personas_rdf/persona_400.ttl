@@ -1,0 +1,64 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_400> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_400.txt> ;
+    llmp:hasBeliefOrAssumption "helping others with dental health and well-being is important"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_400/has_career_position/27a31880be7a9aca011a> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_400/has_domain_understanding/8b5d06c3b295ec2f5893>,
+        <https://w3id.org/llm-persona/instance/persona_400/has_domain_understanding/c8602da892b6c9dcc5c4> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_400/has_goal/a315b29d566793803d2f>,
+        <https://w3id.org/llm-persona/instance/persona_400/has_goal/bc03cd907f8f14714858>,
+        <https://w3id.org/llm-persona/instance/persona_400/has_goal/d58c9cb14247eb2e2c18> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_400/has_interest/18edb439964e6b579da1>,
+        <https://w3id.org/llm-persona/instance/persona_400/has_interest/b9e3486654a49c343fa9>,
+        <https://w3id.org/llm-persona/instance/persona_400/has_interest/bc03cd907f8f14714858> ;
+    llmp:hasLearningBehavior "committed to continuously learning and improving skills"@en ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_400/has_occupation/27a31880be7a9aca011a> ;
+    llmp:hasSocialStatus "highly skilled and experienced"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_400/has_stance/1585dd20d6deb1c026fd> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_400/has_tenor/766fd813177f3367c7a6>,
+        <https://w3id.org/llm-persona/instance/persona_400/has_tenor/bc2d587796e4b4c4ba4f> .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_career_position/27a31880be7a9aca011a> a bio:Position ;
+    rdfs:label "oral surgeon"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_domain_understanding/8b5d06c3b295ec2f5893> a llmp:DomainUnderstanding ;
+    rdfs:label "expertise in the field of oral surgery"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_domain_understanding/c8602da892b6c9dcc5c4> a llmp:DomainUnderstanding ;
+    rdfs:label "highly skilled and experienced oral surgeon"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_goal/a315b29d566793803d2f> a llmp:Goal ;
+    rdfs:label "providing the highest quality of care"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_goal/bc03cd907f8f14714858> a llmp:Goal ;
+    rdfs:label "helping others with dental health and well-being"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_goal/d58c9cb14247eb2e2c18> a llmp:Goal ;
+    rdfs:label "building a successful career in private practice"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_interest/18edb439964e6b579da1> a llmp:PreferenceStatement ;
+    rdfs:label "further education and training in oral surgery"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_interest/b9e3486654a49c343fa9> a llmp:PreferenceStatement ;
+    rdfs:label "pursuing a private practice"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_interest/bc03cd907f8f14714858> a llmp:PreferenceStatement ;
+    rdfs:label "helping others with dental health and well-being"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_occupation/27a31880be7a9aca011a> a schema:Occupation ;
+    rdfs:label "oral surgeon"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_stance/1585dd20d6deb1c026fd> a llmp:Stance ;
+    rdfs:label "passionate about helping others with their dental health and well-being"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_tenor/766fd813177f3367c7a6> a llmp:CommunicativeTenor ;
+    rdfs:label "[oral surgeon"@en .
+
+<https://w3id.org/llm-persona/instance/persona_400/has_tenor/bc2d587796e4b4c4ba4f> a llmp:CommunicativeTenor ;
+    rdfs:label "patients]"@en .
+

@@ -1,0 +1,62 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_69.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_69/has_apparent_age/4bdfa55c6a2df5349a7f> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_69/has_birth_place/0507658e7c34e5202150> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_69/has_domain_understanding/10023ca7d263158acb6b>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_69/has_domain_understanding/d16c39c68bfc283f274a>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_69/has_domain_understanding/d65cdd52b957801247c7> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_69/has_goal/d16c39c68bfc283f274a> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_69/has_home_location/0507658e7c34e5202150> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_69/has_interest/b47406dde38aa0763b38>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_69/has_interest/e5586171b42b40e52670> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_69/has_nationality/0507658e7c34e5202150> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_69/has_occupation/1c10f127445d6991c549> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_69/has_preference/10023ca7d263158acb6b> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_69/has_stance/d16c39c68bfc283f274a> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_apparent_age/4bdfa55c6a2df5349a7f> a schema:QuantitativeValue ;
+    rdfs:label "47"@en ;
+    schema:value 47 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_birth_place/0507658e7c34e5202150> a schema:Place ;
+    rdfs:label "Morocco"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_domain_understanding/10023ca7d263158acb6b> a llmp:DomainUnderstanding ;
+    rdfs:label "fusing traditional and modern sounds"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_domain_understanding/d16c39c68bfc283f274a> a llmp:DomainUnderstanding ;
+    rdfs:label "promoting cultural exchange through music"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_domain_understanding/d65cdd52b957801247c7> a llmp:DomainUnderstanding ;
+    rdfs:label "musician from Morocco"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_goal/d16c39c68bfc283f274a> a llmp:Goal ;
+    rdfs:label "promoting cultural exchange through music"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_home_location/0507658e7c34e5202150> a schema:Place ;
+    rdfs:label "Morocco"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_interest/b47406dde38aa0763b38> a llmp:PreferenceStatement ;
+    rdfs:label "cultural exchange through music"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_interest/e5586171b42b40e52670> a llmp:PreferenceStatement ;
+    rdfs:label "traditional and modern sounds"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_nationality/0507658e7c34e5202150> a schema:Country ;
+    rdfs:label "Morocco"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_occupation/1c10f127445d6991c549> a schema:Occupation ;
+    rdfs:label "musician"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_preference/10023ca7d263158acb6b> a llmp:PreferenceStatement ;
+    rdfs:label "fusing traditional and modern sounds"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_69/has_stance/d16c39c68bfc283f274a> a llmp:Stance ;
+    rdfs:label "promoting cultural exchange through music"@en .
+

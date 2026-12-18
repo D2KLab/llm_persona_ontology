@@ -1,0 +1,47 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_80> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_80.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_80/has_achievement_event/7829662ab1e9e78bff9a> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_80/has_career_position/de10874b8e939b0f67d4> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_80/has_domain_understanding/329c168ee4ab1d047277>,
+        <https://w3id.org/llm-persona/instance/persona_80/has_domain_understanding/6c0806471b42d1a0a5de>,
+        <https://w3id.org/llm-persona/instance/persona_80/has_domain_understanding/bfa6cc85bc6f42458ac3>,
+        <https://w3id.org/llm-persona/instance/persona_80/has_domain_understanding/d94ec8038877b693a0e0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_80/has_interest/bfa6cc85bc6f42458ac3>,
+        <https://w3id.org/llm-persona/instance/persona_80/has_interest/c3ae6df69e00f76768cc> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_80/has_occupation/de10874b8e939b0f67d4> .
+
+<https://w3id.org/llm-persona/instance/persona_80/has_achievement_event/7829662ab1e9e78bff9a> a bio:Event ;
+    rdfs:label "developed a novel circuit that uses an op-amp to adjust the output voltage of a solar or wind turbine to match the voltage of a higher voltage battery"@en .
+
+<https://w3id.org/llm-persona/instance/persona_80/has_career_position/de10874b8e939b0f67d4> a bio:Position ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_80/has_domain_understanding/329c168ee4ab1d047277> a llmp:DomainUnderstanding ;
+    rdfs:label "power electronics circuits"@en .
+
+<https://w3id.org/llm-persona/instance/persona_80/has_domain_understanding/6c0806471b42d1a0a5de> a llmp:DomainUnderstanding ;
+    rdfs:label "microcontroller-based control systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_80/has_domain_understanding/bfa6cc85bc6f42458ac3> a llmp:DomainUnderstanding ;
+    rdfs:label "solar and wind energy conversion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_80/has_domain_understanding/d94ec8038877b693a0e0> a llmp:DomainUnderstanding ;
+    rdfs:label "analog circuitry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_80/has_interest/bfa6cc85bc6f42458ac3> a llmp:PreferenceStatement ;
+    rdfs:label "solar and wind energy conversion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_80/has_interest/c3ae6df69e00f76768cc> a llmp:PreferenceStatement ;
+    rdfs:label "design and implementation of power electronics circuits"@en .
+
+<https://w3id.org/llm-persona/instance/persona_80/has_occupation/de10874b8e939b0f67d4> a schema:Occupation ;
+    rdfs:label "engineer"@en .
+

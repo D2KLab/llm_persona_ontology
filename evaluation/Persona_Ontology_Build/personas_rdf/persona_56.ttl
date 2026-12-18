@@ -1,0 +1,75 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_56> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_56.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_56/has_career_position/6a4d6fc84bcb6b78cf04>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_career_position/e900ffe59ebf9b23b2ca> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_56/has_domain_understanding/5b1e12f9a3f9c6c2eade> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_56/has_interest/11f3e3f87e2c09d09e5e>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_interest/2ce8fac342d2ed2a68f7>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_interest/3eeddf9a72dd3bea9f55>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_interest/3fbacfd96854d6fa07aa>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_interest/559455f72a7285a45dc7>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_interest/574e312cf8b013a0f3b9>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_interest/b3a8e53b70442f1d5336>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_interest/be04d55df796bacd6e32>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_interest/d59353626b923211d85a>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_interest/ee890d6101adc6b3216b>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_interest/ff5505a08cba4f5b969b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_56/has_occupation/6a4d6fc84bcb6b78cf04>,
+        <https://w3id.org/llm-persona/instance/persona_56/has_occupation/e900ffe59ebf9b23b2ca> .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_career_position/6a4d6fc84bcb6b78cf04> a bio:Position ;
+    rdfs:label "art historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_career_position/e900ffe59ebf9b23b2ca> a bio:Position ;
+    rdfs:label "critic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_domain_understanding/5b1e12f9a3f9c6c2eade> a llmp:DomainUnderstanding ;
+    rdfs:label "history of modernism and the intersection of art and spirituality"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_interest/11f3e3f87e2c09d09e5e> a llmp:PreferenceStatement ;
+    rdfs:label "Kandinsky"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_interest/2ce8fac342d2ed2a68f7> a llmp:PreferenceStatement ;
+    rdfs:label "the role of mysticism in shaping the art and culture of the early 20th century"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_interest/3eeddf9a72dd3bea9f55> a llmp:PreferenceStatement ;
+    rdfs:label "origins of esoteric ideas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_interest/3fbacfd96854d6fa07aa> a llmp:PreferenceStatement ;
+    rdfs:label "Malevich"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_interest/559455f72a7285a45dc7> a llmp:PreferenceStatement ;
+    rdfs:label "intersection of art and spirituality"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_interest/574e312cf8b013a0f3b9> a llmp:PreferenceStatement ;
+    rdfs:label "theosophy and other esoteric beliefs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_interest/b3a8e53b70442f1d5336> a llmp:PreferenceStatement ;
+    rdfs:label "history of modernism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_interest/be04d55df796bacd6e32> a llmp:PreferenceStatement ;
+    rdfs:label "T.S. Eliot"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_interest/d59353626b923211d85a> a llmp:PreferenceStatement ;
+    rdfs:label "and Mondrian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_interest/ee890d6101adc6b3216b> a llmp:PreferenceStatement ;
+    rdfs:label "influence of figures like Besant and Leadbeater on the development of abstract art and the history of modernism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_interest/ff5505a08cba4f5b969b> a llmp:PreferenceStatement ;
+    rdfs:label "works of figures like Yeats"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_occupation/6a4d6fc84bcb6b78cf04> a schema:Occupation ;
+    rdfs:label "art historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_56/has_occupation/e900ffe59ebf9b23b2ca> a schema:Occupation ;
+    rdfs:label "critic"@en .
+

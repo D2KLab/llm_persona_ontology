@@ -1,0 +1,64 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_382> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_382.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_382/has_achievement_event/04b3ce93eb34c16cb439>,
+        <https://w3id.org/llm-persona/instance/persona_382/has_achievement_event/62483536eb4a855b1548>,
+        <https://w3id.org/llm-persona/instance/persona_382/has_achievement_event/646d0cb216fd4503ad42> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_382/has_career_position/558b252c9dc30f6b9b7e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_382/has_domain_understanding/a5eb6496fcbb77d4dd6e>,
+        <https://w3id.org/llm-persona/instance/persona_382/has_domain_understanding/bf1c54645d83b4aef823> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_382/has_goal/2d7d69c108b27f6b0404> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_382/has_interest/a5eb6496fcbb77d4dd6e>,
+        <https://w3id.org/llm-persona/instance/persona_382/has_interest/bf1c54645d83b4aef823> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_382/has_life_event/1be489dc28fe5411a5c1>,
+        <https://w3id.org/llm-persona/instance/persona_382/has_life_event/71a9c36e73844c8b8b1e>,
+        <https://w3id.org/llm-persona/instance/persona_382/has_life_event/e480e91685e638835c86> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_382/has_occupation/558b252c9dc30f6b9b7e> .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_achievement_event/04b3ce93eb34c16cb439> a bio:Event ;
+    rdfs:label "and Poggio Civitate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_achievement_event/62483536eb4a855b1548> a bio:Event ;
+    rdfs:label "published material from Acquarossa"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_achievement_event/646d0cb216fd4503ad42> a bio:Event ;
+    rdfs:label "San Giovenale"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_career_position/558b252c9dc30f6b9b7e> a bio:Position ;
+    rdfs:label "archaeologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_domain_understanding/a5eb6496fcbb77d4dd6e> a llmp:DomainUnderstanding ;
+    rdfs:label "development of tile roofs in Etruria"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_domain_understanding/bf1c54645d83b4aef823> a llmp:DomainUnderstanding ;
+    rdfs:label "Etruscan architecture and technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_goal/2d7d69c108b27f6b0404> a llmp:Goal ;
+    rdfs:label "research the development of tile roofs in Etruria"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_interest/a5eb6496fcbb77d4dd6e> a llmp:PreferenceStatement ;
+    rdfs:label "development of tile roofs in Etruria"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_interest/bf1c54645d83b4aef823> a llmp:PreferenceStatement ;
+    rdfs:label "Etruscan architecture and technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_life_event/1be489dc28fe5411a5c1> a bio:Event ;
+    rdfs:label "1991)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_life_event/71a9c36e73844c8b8b1e> a bio:Event ;
+    rdfs:label "excavation campaigns at Acquarossa (1968-1975"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_life_event/e480e91685e638835c86> a bio:Event ;
+    rdfs:label "1978"@en .
+
+<https://w3id.org/llm-persona/instance/persona_382/has_occupation/558b252c9dc30f6b9b7e> a schema:Occupation ;
+    rdfs:label "archaeologist"@en .
+

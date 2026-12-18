@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_81.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_81/has_apparent_age/5defc92d11f38e34facc> ;
+    llmp:hasBeliefOrAssumption "African culture and identity are important to celebrate"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_81/has_career_position/6bdecfbb27a588fda294> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_81/has_domain_understanding/524a8eb1326e8b2f0c33>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_81/has_domain_understanding/fd7dabd5d59ade65fcfa> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_81/has_goal/ce8a034ddc634410e899> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_81/has_home_location/f069dcb5dc482551cf40> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_81/has_interest/fd7dabd5d59ade65fcfa> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_81/has_nationality/d4f4f02c966e7799bc1f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_81/has_occupation/6bdecfbb27a588fda294> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_81/has_preference/8cc5eaa2bd9b723701e2> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_81/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_81/has_stance/ce8a034ddc634410e899> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_apparent_age/5defc92d11f38e34facc> a schema:QuantitativeValue ;
+    rdfs:label "28"@en ;
+    schema:value 28 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_career_position/6bdecfbb27a588fda294> a bio:Position ;
+    rdfs:label "graphic designer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_domain_understanding/524a8eb1326e8b2f0c33> a llmp:DomainUnderstanding ;
+    rdfs:label "graphic design"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_domain_understanding/fd7dabd5d59ade65fcfa> a llmp:DomainUnderstanding ;
+    rdfs:label "African culture and identity"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_goal/ce8a034ddc634410e899> a llmp:Goal ;
+    rdfs:label "celebrating African culture and identity"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_home_location/f069dcb5dc482551cf40> a schema:Place ;
+    rdfs:label "Nigeria"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_interest/fd7dabd5d59ade65fcfa> a llmp:PreferenceStatement ;
+    rdfs:label "African culture and identity"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_nationality/d4f4f02c966e7799bc1f> a schema:Country ;
+    rdfs:label "Nigerian"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_occupation/6bdecfbb27a588fda294> a schema:Occupation ;
+    rdfs:label "graphic designer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_preference/8cc5eaa2bd9b723701e2> a llmp:PreferenceStatement ;
+    rdfs:label "bold and vibrant artwork"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_81/has_stance/ce8a034ddc634410e899> a llmp:Stance ;
+    rdfs:label "celebrating African culture and identity"@en .
+

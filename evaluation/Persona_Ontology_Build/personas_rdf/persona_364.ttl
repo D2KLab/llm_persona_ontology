@@ -1,0 +1,85 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_364> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_364.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_364/has_affiliation/f4e11bb01f5c235735af> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "importance of creating awareness about the indigenous Mexican community"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_364/has_career_position/39f7fbcadc827efc5620> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_364/has_community/45f0c1d9f3c74f027e29> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_364/has_domain_understanding/45f0c1d9f3c74f027e29>,
+        <https://w3id.org/llm-persona/instance/persona_364/has_domain_understanding/a58a11be97b50cb0765f> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_364/has_goal/0327ec816a0cc930b027>,
+        <https://w3id.org/llm-persona/instance/persona_364/has_goal/5834fed7a46a17b83458>,
+        <https://w3id.org/llm-persona/instance/persona_364/has_goal/d8706c518ef57c23b11d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_364/has_interest/423f4cc835cd249454f0>,
+        <https://w3id.org/llm-persona/instance/persona_364/has_interest/45f0c1d9f3c74f027e29>,
+        <https://w3id.org/llm-persona/instance/persona_364/has_interest/a58a11be97b50cb0765f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_364/has_occupation/39f7fbcadc827efc5620> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_364/has_preference/15ac6cd09ae38c1ddb67> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_364/has_social_role/39f7fbcadc827efc5620>,
+        <https://w3id.org/llm-persona/instance/persona_364/has_social_role/55b015ebca85ac79204c> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_364/has_stance/0327ec816a0cc930b027>,
+        <https://w3id.org/llm-persona/instance/persona_364/has_stance/5834fed7a46a17b83458>,
+        <https://w3id.org/llm-persona/instance/persona_364/has_stance/d1a86818c7ea8d70ca95> .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_affiliation/f4e11bb01f5c235735af> a schema:Thing ;
+    rdfs:label "CUNY Institute of Mexican Studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_career_position/39f7fbcadc827efc5620> a bio:Position ;
+    rdfs:label "Associate Director"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_community/45f0c1d9f3c74f027e29> a llmp:Community ;
+    rdfs:label "Mexican indigenous community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_domain_understanding/45f0c1d9f3c74f027e29> a llmp:DomainUnderstanding ;
+    rdfs:label "Mexican indigenous community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_domain_understanding/a58a11be97b50cb0765f> a llmp:DomainUnderstanding ;
+    rdfs:label "diversity of languages spoken in Mexican communities in the U.S."@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_goal/0327ec816a0cc930b027> a llmp:Goal ;
+    rdfs:label "exposing individuals to the wonderfully diverse languages and cultures within the Mexican community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_goal/5834fed7a46a17b83458> a llmp:Goal ;
+    rdfs:label "addressing the myths and misconceptions surrounding indigenous Mexican people"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_goal/d8706c518ef57c23b11d> a llmp:Goal ;
+    rdfs:label "educating others about the importance of creating awareness about the indigenous Mexican community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_interest/423f4cc835cd249454f0> a llmp:PreferenceStatement ;
+    rdfs:label "languages and cultures within the Mexican community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_interest/45f0c1d9f3c74f027e29> a llmp:PreferenceStatement ;
+    rdfs:label "Mexican indigenous community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_interest/a58a11be97b50cb0765f> a llmp:PreferenceStatement ;
+    rdfs:label "diversity of languages spoken in Mexican communities in the U.S."@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_occupation/39f7fbcadc827efc5620> a schema:Occupation ;
+    rdfs:label "Associate Director"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_preference/15ac6cd09ae38c1ddb67> a llmp:PreferenceStatement ;
+    rdfs:label "passionate about exposing individuals to the wonderfully diverse languages and cultures within the Mexican community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_social_role/39f7fbcadc827efc5620> a schema:Role ;
+    rdfs:label "Associate Director"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_social_role/55b015ebca85ac79204c> a schema:Role ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_stance/0327ec816a0cc930b027> a llmp:Stance ;
+    rdfs:label "exposing individuals to the wonderfully diverse languages and cultures within the Mexican community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_stance/5834fed7a46a17b83458> a llmp:Stance ;
+    rdfs:label "addressing the myths and misconceptions surrounding indigenous Mexican people"@en .
+
+<https://w3id.org/llm-persona/instance/persona_364/has_stance/d1a86818c7ea8d70ca95> a llmp:Stance ;
+    rdfs:label "creating awareness about the indigenous Mexican community"@en .
+

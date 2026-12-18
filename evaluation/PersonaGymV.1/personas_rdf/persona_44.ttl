@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_44.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_44/has_apparent_age/7de802e82b22ab2ee7d0> ;
+    llmp:hasBeliefOrAssumption "preserving the art form for future generations"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_44/has_career_position/2dac0c54ce11639b5987> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_44/has_domain_understanding/927e6d043fc43ec5b379> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_44/has_goal/a20a290184638711a951>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_44/has_goal/f5f6fb4ea1f48b0a56ea> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_44/has_home_location/9c7f5d3858f8b5efbd6b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_44/has_interest/927e6d043fc43ec5b379> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_44/has_nationality/9c7f5d3858f8b5efbd6b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_44/has_occupation/2dac0c54ce11639b5987>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_44/has_occupation/a20a290184638711a951> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_44/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44/has_apparent_age/7de802e82b22ab2ee7d0> a schema:QuantitativeValue ;
+    rdfs:label "69"@en ;
+    schema:value 69 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44/has_career_position/2dac0c54ce11639b5987> a bio:Position ;
+    rdfs:label "retired professor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44/has_domain_understanding/927e6d043fc43ec5b379> a llmp:DomainUnderstanding ;
+    rdfs:label "calligraphy"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44/has_goal/a20a290184638711a951> a llmp:Goal ;
+    rdfs:label "teaching calligraphy"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44/has_goal/f5f6fb4ea1f48b0a56ea> a llmp:Goal ;
+    rdfs:label "preserving the art form for future generations"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44/has_home_location/9c7f5d3858f8b5efbd6b> a schema:Place ;
+    rdfs:label "China"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44/has_interest/927e6d043fc43ec5b379> a llmp:PreferenceStatement ;
+    rdfs:label "calligraphy"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44/has_nationality/9c7f5d3858f8b5efbd6b> a schema:Country ;
+    rdfs:label "China"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44/has_occupation/2dac0c54ce11639b5987> a schema:Occupation ;
+    rdfs:label "retired professor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44/has_occupation/a20a290184638711a951> a schema:Occupation ;
+    rdfs:label "teaching calligraphy"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_44/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

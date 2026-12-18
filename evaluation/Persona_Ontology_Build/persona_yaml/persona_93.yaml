@@ -1,0 +1,21 @@
+hasAgentType: Natural person
+hasCareerPosition: database administrator
+hasDomainUnderstanding:
+- consistent gets
+- current gets
+- database performance and optimization
+- database systems
+- logical and physical IO
+- RAC (replicated across nodes)
+hasGoal:
+- being useful for other database administrators and users
+- managing and maintaining database systems
+hasInterest:
+- and consistent gets
+- current gets
+- database performance and optimization
+- database terms and concepts
+- differences between logical and physical IO
+- RAC
+hasOccupation: database administrator
+hasSocialRole: database administrator

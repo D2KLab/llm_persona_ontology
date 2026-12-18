@@ -1,0 +1,43 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_246> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_246.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_246/has_career_position/d9c63dab995f454c816e>,
+        <https://w3id.org/llm-persona/instance/persona_246/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_246/has_domain_understanding/57fbb3668907e85c0107> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_246/has_interest/2de1927bab593dfabf9d>,
+        <https://w3id.org/llm-persona/instance/persona_246/has_interest/e9f26519f93357e891d5>,
+        <https://w3id.org/llm-persona/instance/persona_246/has_interest/f7e7604e3d0c09ee18b7> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_246/has_occupation/d9c63dab995f454c816e>,
+        <https://w3id.org/llm-persona/instance/persona_246/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_246/has_career_position/d9c63dab995f454c816e> a bio:Position ;
+    rdfs:label "literary scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_246/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_246/has_domain_understanding/57fbb3668907e85c0107> a llmp:DomainUnderstanding ;
+    rdfs:label "works of William Shakespeare and authorship theories"@en .
+
+<https://w3id.org/llm-persona/instance/persona_246/has_interest/2de1927bab593dfabf9d> a llmp:PreferenceStatement ;
+    rdfs:label "controversies surrounding the authorship of Shakespeare's plays"@en .
+
+<https://w3id.org/llm-persona/instance/persona_246/has_interest/e9f26519f93357e891d5> a llmp:PreferenceStatement ;
+    rdfs:label "the 'Baconian' group"@en .
+
+<https://w3id.org/llm-persona/instance/persona_246/has_interest/f7e7604e3d0c09ee18b7> a llmp:PreferenceStatement ;
+    rdfs:label "life and works of William Shakespeare"@en .
+
+<https://w3id.org/llm-persona/instance/persona_246/has_occupation/d9c63dab995f454c816e> a schema:Occupation ;
+    rdfs:label "literary scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_246/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

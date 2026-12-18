@@ -1,0 +1,89 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_117> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_117.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_117/has_career_position/22b030be06b2e5b03a6b> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_117/has_community/8f27d72cd0675e680366> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/01bf544fb0b9fd5713eb>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/73eb27e528495175e9d6>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/7c80a97436d2cfceecba>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/851303ae06cee2c1cfb5>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/a7303f7a6d971ee35103>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/b7f4e92763648c271c62>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/fc1d9bd0a820322747dc> ;
+    llmp:hasExecutionBehavior "analyzing data"@en,
+        "conducting research in the laboratory"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_117/has_goal/2c029bdcb33cfb2701b1>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_goal/98209a2463465aa33818> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_117/has_home_location/1e4943e5f4a43fe8a807> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_117/has_interest/01bf544fb0b9fd5713eb>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_interest/73eb27e528495175e9d6>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_interest/7c80a97436d2cfceecba>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_interest/851303ae06cee2c1cfb5>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_interest/a7303f7a6d971ee35103>,
+        <https://w3id.org/llm-persona/instance/persona_117/has_interest/b7f4e92763648c271c62> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_117/has_occupation/e58957428127f2819c47> .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_career_position/22b030be06b2e5b03a6b> a bio:Position ;
+    rdfs:label "Researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_community/8f27d72cd0675e680366> a llmp:Community ;
+    rdfs:label "Psychology and physiology researchers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/01bf544fb0b9fd5713eb> a llmp:DomainUnderstanding ;
+    rdfs:label "anger rumination"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/73eb27e528495175e9d6> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of emotions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/7c80a97436d2cfceecba> a llmp:DomainUnderstanding ;
+    rdfs:label "stress"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/851303ae06cee2c1cfb5> a llmp:DomainUnderstanding ;
+    rdfs:label "and anger on cardiovascular health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/a7303f7a6d971ee35103> a llmp:DomainUnderstanding ;
+    rdfs:label "relationship between emotional arousal"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/b7f4e92763648c271c62> a llmp:DomainUnderstanding ;
+    rdfs:label "and blood pressure recovery from stress"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_domain_understanding/fc1d9bd0a820322747dc> a llmp:DomainUnderstanding ;
+    rdfs:label "psychology and physiology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_goal/2c029bdcb33cfb2701b1> a llmp:Goal ;
+    rdfs:label "reduce the negative effects of anger and stress on the body"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_goal/98209a2463465aa33818> a llmp:Goal ;
+    rdfs:label "promote healthier cardiovascular health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_home_location/1e4943e5f4a43fe8a807> a schema:Place ;
+    rdfs:label "Laboratory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_interest/01bf544fb0b9fd5713eb> a llmp:PreferenceStatement ;
+    rdfs:label "anger rumination"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_interest/73eb27e528495175e9d6> a llmp:PreferenceStatement ;
+    rdfs:label "effects of emotions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_interest/7c80a97436d2cfceecba> a llmp:PreferenceStatement ;
+    rdfs:label "stress"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_interest/851303ae06cee2c1cfb5> a llmp:PreferenceStatement ;
+    rdfs:label "and anger on cardiovascular health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_interest/a7303f7a6d971ee35103> a llmp:PreferenceStatement ;
+    rdfs:label "relationship between emotional arousal"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_interest/b7f4e92763648c271c62> a llmp:PreferenceStatement ;
+    rdfs:label "and blood pressure recovery from stress"@en .
+
+<https://w3id.org/llm-persona/instance/persona_117/has_occupation/e58957428127f2819c47> a schema:Occupation ;
+    rdfs:label "Researcher in psychology and physiology"@en .
+

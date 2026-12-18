@@ -1,0 +1,42 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_258> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_258.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_258/has_interest/09f9e118a3ead5292694>,
+        <https://w3id.org/llm-persona/instance/persona_258/has_interest/60b0a434ee0f3f6fe4ea>,
+        <https://w3id.org/llm-persona/instance/persona_258/has_interest/6afcd30a6f59f287f229>,
+        <https://w3id.org/llm-persona/instance/persona_258/has_interest/72a5aaeafeb769def89e>,
+        <https://w3id.org/llm-persona/instance/persona_258/has_interest/74378910ef29ca01397e>,
+        <https://w3id.org/llm-persona/instance/persona_258/has_interest/f9767de4bac037c43917> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_258/has_occupation/4d3ab1bb2f587ff12aa8> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_258/has_preference/97e67894a879801e7cf9> .
+
+<https://w3id.org/llm-persona/instance/persona_258/has_interest/09f9e118a3ead5292694> a llmp:PreferenceStatement ;
+    rdfs:label "development of the Harvard Famous Warren Anatomical Museum"@en .
+
+<https://w3id.org/llm-persona/instance/persona_258/has_interest/60b0a434ee0f3f6fe4ea> a llmp:PreferenceStatement ;
+    rdfs:label "history and collections of museums related to medicine and surgery"@en .
+
+<https://w3id.org/llm-persona/instance/persona_258/has_interest/6afcd30a6f59f287f229> a llmp:PreferenceStatement ;
+    rdfs:label "development of collections"@en .
+
+<https://w3id.org/llm-persona/instance/persona_258/has_interest/72a5aaeafeb769def89e> a llmp:PreferenceStatement ;
+    rdfs:label "Royal College of Surgeons of England and its collection of anatomical specimens"@en .
+
+<https://w3id.org/llm-persona/instance/persona_258/has_interest/74378910ef29ca01397e> a llmp:PreferenceStatement ;
+    rdfs:label "work of Edward Seymour"@en .
+
+<https://w3id.org/llm-persona/instance/persona_258/has_interest/f9767de4bac037c43917> a llmp:PreferenceStatement ;
+    rdfs:label "preservation of historical artifacts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_258/has_occupation/4d3ab1bb2f587ff12aa8> a schema:Occupation ;
+    rdfs:label "medicine or surgery"@en .
+
+<https://w3id.org/llm-persona/instance/persona_258/has_preference/97e67894a879801e7cf9> a llmp:PreferenceStatement ;
+    rdfs:label "affinity for the Royal College of Surgeons of England and its collection of anatomical specimens"@en .
+

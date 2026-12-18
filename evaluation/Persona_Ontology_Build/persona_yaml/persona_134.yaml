@@ -1,0 +1,22 @@
+hasCareerPosition: healthcare professional
+hasDomainUnderstanding:
+- and other mosquito-borne viruses
+- Dengue fever
+- infectious diseases and vector-borne illnesses
+- potential complications and long-term effects of these diseases
+- symptoms and causes of West Nile virus
+hasEducationTrainingEvent: trained to diagnose and treat illnesses through physical examination and medical and travel history
+hasGoal:
+- diagnose and treat mosquito-borne illnesses
+- provide appropriate treatment and support for patients
+hasInterest:
+- infectious diseases
+- mosquito-borne viruses
+- vector-borne illnesses
+hasOccupation: healthcare professional
+hasSocialRole: healthcare professional
+hasTenor: healthcare professional and patient
+hasToolUseBehavior:
+- asking about medical history
+- asking about travel history
+- physical examination

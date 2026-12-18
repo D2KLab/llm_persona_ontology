@@ -1,0 +1,21 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- coastal surveyor
+- hydrographer
+hasComparisonStyle: comparing the results of SDB with other survey methods
+hasDomainUnderstanding:
+- ENC S-57 format
+- geodetic software
+- Hramina Bay
+- satellite imagery for bathymetric surveys
+- SDB method
+hasGoal: using satellite imagery for bathymetric surveys in shallow coastal areas
+hasInterest: satellite imagery for bathymetric surveys in shallow coastal areas
+hasOccupation:
+- coastal surveyor
+- hydrographer
+hasSpecies: human
+hasToolUseBehavior:
+- ENC S-57 format
+- geodetic software
+- satellite imagery

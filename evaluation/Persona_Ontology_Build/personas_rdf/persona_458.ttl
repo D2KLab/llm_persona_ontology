@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_458> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_458.txt> ;
+    llmp:hasBeliefOrAssumption "cooperative education is a strategy for integrating classroom learning with real-world practice"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_458/has_career_position/55b015ebca85ac79204c> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_458/has_domain_understanding/1a36334ff3195a987773>,
+        <https://w3id.org/llm-persona/instance/persona_458/has_domain_understanding/778101b078f5c8e0e13e>,
+        <https://w3id.org/llm-persona/instance/persona_458/has_domain_understanding/9dec5a408a1fb25b4cf8> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_458/has_goal/87df5005075c7e5ddc7f>,
+        <https://w3id.org/llm-persona/instance/persona_458/has_goal/d8d8d68f6c3441b38a40>,
+        <https://w3id.org/llm-persona/instance/persona_458/has_goal/fa8278c9006fbc3a99c9> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_458/has_interest/778101b078f5c8e0e13e>,
+        <https://w3id.org/llm-persona/instance/persona_458/has_interest/9dec5a408a1fb25b4cf8> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_458/has_occupation/55b015ebca85ac79204c> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_458/has_social_role/55b015ebca85ac79204c> ;
+    llmp:hasSocialStatus "seasoned"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_458/has_stance/0010dc3719e9193c2780> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_458/has_tenor/9f974a8feae13e090242> .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_career_position/55b015ebca85ac79204c> a bio:Position ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_domain_understanding/1a36334ff3195a987773> a llmp:DomainUnderstanding ;
+    rdfs:label "experiential learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_domain_understanding/778101b078f5c8e0e13e> a llmp:DomainUnderstanding ;
+    rdfs:label "cooperative education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_domain_understanding/9dec5a408a1fb25b4cf8> a llmp:DomainUnderstanding ;
+    rdfs:label "sociocultural dimensions of learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_goal/87df5005075c7e5ddc7f> a llmp:Goal ;
+    rdfs:label "integrating classroom learning with real-world practice"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_goal/d8d8d68f6c3441b38a40> a llmp:Goal ;
+    rdfs:label "development of cooperative education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_goal/fa8278c9006fbc3a99c9> a llmp:Goal ;
+    rdfs:label "creating opportunities for students to make sense of their learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_interest/778101b078f5c8e0e13e> a llmp:PreferenceStatement ;
+    rdfs:label "cooperative education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_interest/9dec5a408a1fb25b4cf8> a llmp:PreferenceStatement ;
+    rdfs:label "sociocultural dimensions of learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_occupation/55b015ebca85ac79204c> a schema:Occupation ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_social_role/55b015ebca85ac79204c> a schema:Role ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_stance/0010dc3719e9193c2780> a llmp:Stance ;
+    rdfs:label "deeply invested in the development of cooperative education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_458/has_tenor/9f974a8feae13e090242> a llmp:CommunicativeTenor ;
+    rdfs:label "seasoned educator"@en .
+

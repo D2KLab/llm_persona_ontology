@@ -1,0 +1,43 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_143> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_143.txt> ;
+    llmp:hasBeliefOrAssumption "illegal poaching poses a threat to the survival of the trees"@en,
+        "importance of the burl to the trees"@en,
+        "protection and preservation of redwood trees"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_143/has_domain_understanding/7913fbf75c86d204c259> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_143/has_goal/7bd39e3a3f258891995a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_143/has_interest/7913fbf75c86d204c259>,
+        <https://w3id.org/llm-persona/instance/persona_143/has_interest/c7bc78a42ef9678fa4b4>,
+        <https://w3id.org/llm-persona/instance/persona_143/has_interest/d6f5b305a9097ba57c24> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_143/has_occupation/2241020f4fedfb2d65e2> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_143/has_preference/2b060c11869b41505dfd> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_143/has_stance/2b060c11869b41505dfd> .
+
+<https://w3id.org/llm-persona/instance/persona_143/has_domain_understanding/7913fbf75c86d204c259> a llmp:DomainUnderstanding ;
+    rdfs:label "biology and ecology of redwoods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_143/has_goal/7bd39e3a3f258891995a> a llmp:Goal ;
+    rdfs:label "protection and preservation of redwood trees and their burls"@en .
+
+<https://w3id.org/llm-persona/instance/persona_143/has_interest/7913fbf75c86d204c259> a llmp:PreferenceStatement ;
+    rdfs:label "biology and ecology of redwoods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_143/has_interest/c7bc78a42ef9678fa4b4> a llmp:PreferenceStatement ;
+    rdfs:label "redwood burls"@en .
+
+<https://w3id.org/llm-persona/instance/persona_143/has_interest/d6f5b305a9097ba57c24> a llmp:PreferenceStatement ;
+    rdfs:label "redwood trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_143/has_occupation/2241020f4fedfb2d65e2> a schema:Occupation ;
+    rdfs:label "conservationist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_143/has_preference/2b060c11869b41505dfd> a llmp:PreferenceStatement ;
+    rdfs:label "protection and preservation of redwood trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_143/has_stance/2b060c11869b41505dfd> a llmp:Stance ;
+    rdfs:label "protection and preservation of redwood trees"@en .
+

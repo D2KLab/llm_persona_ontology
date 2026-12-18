@@ -1,0 +1,72 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_350> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_350.txt> ;
+    llmp:hasBeliefOrAssumption "importance of proper care"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_350/has_career_position/df115b94f7b0c486afb4> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_350/has_domain_understanding/670f1653bfc0ae41861f>,
+        <https://w3id.org/llm-persona/instance/persona_350/has_domain_understanding/6ed4ac0ed048dbad5424>,
+        <https://w3id.org/llm-persona/instance/persona_350/has_domain_understanding/9d416c3160bce8ad8361> ;
+    llmp:hasExpectation "best care and maintenance practices"@en,
+        "specific tips and advice on how to keep their sago palm tree healthy and thriving"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_350/has_goal/6d516eb1226c32185310>,
+        <https://w3id.org/llm-persona/instance/persona_350/has_goal/bc02740beacd4328b46c> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_350/has_home_location/2bc3d6457b5bfeca876c> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_350/has_interest/3b91a7d79bc7d4e41f4b>,
+        <https://w3id.org/llm-persona/instance/persona_350/has_interest/4d58e9f2ff5fbb55d522>,
+        <https://w3id.org/llm-persona/instance/persona_350/has_interest/4fbcb677d54c1d3493c5>,
+        <https://w3id.org/llm-persona/instance/persona_350/has_interest/a15b4281ddbfdbf7a287> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_350/has_need/15bad0c4cd584bb49a5d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_350/has_occupation/df115b94f7b0c486afb4> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_350/has_social_role/df115b94f7b0c486afb4> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_350/has_stance/97b27e175efce46f03e7> .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_career_position/df115b94f7b0c486afb4> a bio:Position ;
+    rdfs:label "gardener"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_domain_understanding/670f1653bfc0ae41861f> a llmp:DomainUnderstanding ;
+    rdfs:label "and the importance of proper care"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_domain_understanding/6ed4ac0ed048dbad5424> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the tree's growth habits"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_domain_understanding/9d416c3160bce8ad8361> a llmp:DomainUnderstanding ;
+    rdfs:label "preferred growing conditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_goal/6d516eb1226c32185310> a llmp:Goal ;
+    rdfs:label "keeping sago palm trees healthy and thriving"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_goal/bc02740beacd4328b46c> a llmp:Goal ;
+    rdfs:label "best care and maintenance practices for sago palm trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_home_location/2bc3d6457b5bfeca876c> a schema:Place ;
+    rdfs:label "garden"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_interest/3b91a7d79bc7d4e41f4b> a llmp:PreferenceStatement ;
+    rdfs:label "tree's history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_interest/4d58e9f2ff5fbb55d522> a llmp:PreferenceStatement ;
+    rdfs:label "tree's native range"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_interest/4fbcb677d54c1d3493c5> a llmp:PreferenceStatement ;
+    rdfs:label "potential pests or diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_interest/a15b4281ddbfdbf7a287> a llmp:PreferenceStatement ;
+    rdfs:label "growing sago palm trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_need/15bad0c4cd584bb49a5d> a llmp:Need ;
+    rdfs:label "specific tips and advice on how to keep sago palm tree healthy and thriving"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_occupation/df115b94f7b0c486afb4> a schema:Occupation ;
+    rdfs:label "gardener"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_social_role/df115b94f7b0c486afb4> a schema:Role ;
+    rdfs:label "gardener"@en .
+
+<https://w3id.org/llm-persona/instance/persona_350/has_stance/97b27e175efce46f03e7> a llmp:Stance ;
+    rdfs:label "passionate about growing sago palm trees"@en .
+

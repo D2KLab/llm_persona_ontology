@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_403> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_403.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_403/has_career_position/3f3edee44b51203486b0>,
+        <https://w3id.org/llm-persona/instance/persona_403/has_career_position/de10874b8e939b0f67d4> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_403/has_domain_understanding/0b2bc55a61ef021090b6> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_403/has_goal/28586dc3c72d0a55e049>,
+        <https://w3id.org/llm-persona/instance/persona_403/has_goal/42fc069695b4376f1c6c>,
+        <https://w3id.org/llm-persona/instance/persona_403/has_goal/609a49bddb2044a8e890>,
+        <https://w3id.org/llm-persona/instance/persona_403/has_goal/894bbcd1e87bb62d4abb>,
+        <https://w3id.org/llm-persona/instance/persona_403/has_goal/ac2a813092f278bb46da> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_403/has_interest/28586dc3c72d0a55e049>,
+        <https://w3id.org/llm-persona/instance/persona_403/has_interest/609a49bddb2044a8e890>,
+        <https://w3id.org/llm-persona/instance/persona_403/has_interest/894bbcd1e87bb62d4abb>,
+        <https://w3id.org/llm-persona/instance/persona_403/has_interest/f6c6c6d5c276bb920bd9>,
+        <https://w3id.org/llm-persona/instance/persona_403/has_interest/f881d647b8ead2bdd8bd> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_403/has_occupation/3f3edee44b51203486b0>,
+        <https://w3id.org/llm-persona/instance/persona_403/has_occupation/de10874b8e939b0f67d4> .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_career_position/3f3edee44b51203486b0> a bio:Position ;
+    rdfs:label "inventor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_career_position/de10874b8e939b0f67d4> a bio:Position ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_domain_understanding/0b2bc55a61ef021090b6> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of the physics and materials used in electromagnetic transducers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_goal/28586dc3c72d0a55e049> a llmp:Goal ;
+    rdfs:label "audio recording"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_goal/42fc069695b4376f1c6c> a llmp:Goal ;
+    rdfs:label "improving the performance and efficiency of electromagnetic transducers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_goal/609a49bddb2044a8e890> a llmp:Goal ;
+    rdfs:label "and environmental monitoring"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_goal/894bbcd1e87bb62d4abb> a llmp:Goal ;
+    rdfs:label "developing new transducers for medical imaging"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_goal/ac2a813092f278bb46da> a llmp:Goal ;
+    rdfs:label "pushing the boundaries of what is possible in the field of electromagnetics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_interest/28586dc3c72d0a55e049> a llmp:PreferenceStatement ;
+    rdfs:label "audio recording"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_interest/609a49bddb2044a8e890> a llmp:PreferenceStatement ;
+    rdfs:label "and environmental monitoring"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_interest/894bbcd1e87bb62d4abb> a llmp:PreferenceStatement ;
+    rdfs:label "developing new transducers for medical imaging"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_interest/f6c6c6d5c276bb920bd9> a llmp:PreferenceStatement ;
+    rdfs:label "pushing the boundaries of electromagnetics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_interest/f881d647b8ead2bdd8bd> a llmp:PreferenceStatement ;
+    rdfs:label "innovation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_occupation/3f3edee44b51203486b0> a schema:Occupation ;
+    rdfs:label "inventor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_403/has_occupation/de10874b8e939b0f67d4> a schema:Occupation ;
+    rdfs:label "engineer"@en .
+

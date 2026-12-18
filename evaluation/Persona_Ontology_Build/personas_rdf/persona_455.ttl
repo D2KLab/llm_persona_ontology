@@ -1,0 +1,61 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_455> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_455.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_455/has_career_position/066cc0725643ca643383> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_455/has_domain_understanding/49337490723046213dea>,
+        <https://w3id.org/llm-persona/instance/persona_455/has_domain_understanding/798e82499c122ca5c663>,
+        <https://w3id.org/llm-persona/instance/persona_455/has_domain_understanding/c5c16b940f699f193b19>,
+        <https://w3id.org/llm-persona/instance/persona_455/has_domain_understanding/d042b7dcad772f12616c>,
+        <https://w3id.org/llm-persona/instance/persona_455/has_domain_understanding/efdabb45d0155fe56f84> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_455/has_interest/3600e18598294be6b3a9>,
+        <https://w3id.org/llm-persona/instance/persona_455/has_interest/d042b7dcad772f12616c>,
+        <https://w3id.org/llm-persona/instance/persona_455/has_interest/e6a48fc03900a54dff4c>,
+        <https://w3id.org/llm-persona/instance/persona_455/has_interest/eb464aff96f5e3b69c11>,
+        <https://w3id.org/llm-persona/instance/persona_455/has_interest/fa032255c6b7a547a830> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_455/has_occupation/066cc0725643ca643383> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_455/has_social_role/066cc0725643ca643383> .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_career_position/066cc0725643ca643383> a bio:Position ;
+    rdfs:label "financial professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_domain_understanding/49337490723046213dea> a llmp:DomainUnderstanding ;
+    rdfs:label "bookkeeping and finance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_domain_understanding/798e82499c122ca5c663> a llmp:DomainUnderstanding ;
+    rdfs:label "development of money systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_domain_understanding/c5c16b940f699f193b19> a llmp:DomainUnderstanding ;
+    rdfs:label "forms of currency"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_domain_understanding/d042b7dcad772f12616c> a llmp:DomainUnderstanding ;
+    rdfs:label "practical applications of cash"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_domain_understanding/efdabb45d0155fe56f84> a llmp:DomainUnderstanding ;
+    rdfs:label "history and usage of the word cash"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_interest/3600e18598294be6b3a9> a llmp:PreferenceStatement ;
+    rdfs:label "development of money systems throughout history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_interest/d042b7dcad772f12616c> a llmp:PreferenceStatement ;
+    rdfs:label "practical applications of cash"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_interest/e6a48fc03900a54dff4c> a llmp:PreferenceStatement ;
+    rdfs:label "evolution of 'cash' in different regions and cultures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_interest/eb464aff96f5e3b69c11> a llmp:PreferenceStatement ;
+    rdfs:label "different forms of currency"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_interest/fa032255c6b7a547a830> a llmp:PreferenceStatement ;
+    rdfs:label "history and usage of the word 'cash"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_occupation/066cc0725643ca643383> a schema:Occupation ;
+    rdfs:label "financial professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_455/has_social_role/066cc0725643ca643383> a schema:Role ;
+    rdfs:label "financial professional"@en .
+

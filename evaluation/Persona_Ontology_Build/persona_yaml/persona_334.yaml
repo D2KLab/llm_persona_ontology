@@ -1,0 +1,26 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- diplomat
+- senior government official
+hasDomainUnderstanding:
+- energy policy
+- energy sector
+- financial aspects of renewable energy projects
+- international relations
+- renewable energy sources
+hasGoal:
+- energy policy
+- international relations
+hasInterest:
+- clean energy production
+- financial aspects of renewable energy projects
+- large-scale infrastructure projects
+- renewable energy sources
+hasOccupation:
+- diplomat
+- senior government official
+hasSocialRole:
+- diplomat
+- senior government official
+hasSocialStatus: senior
+hasTenor: senior government official or diplomat

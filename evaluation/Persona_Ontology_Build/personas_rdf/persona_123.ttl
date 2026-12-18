@@ -1,0 +1,56 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_123> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_123.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasBeliefOrAssumption "risks associated with high calcium intake and its potential impact on the risk of kidney stones"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_123/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_123/has_career_position/b4bb0fcb68dec9dcc43d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_123/has_domain_understanding/64176dbacaf0a375ccf9> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_123/has_interest/5132a0e70a854737b076>,
+        <https://w3id.org/llm-persona/instance/persona_123/has_interest/64176dbacaf0a375ccf9>,
+        <https://w3id.org/llm-persona/instance/persona_123/has_interest/72579703a6122f2f5537>,
+        <https://w3id.org/llm-persona/instance/persona_123/has_interest/b66c6127f9ab9522338a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_123/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_123/has_occupation/b4bb0fcb68dec9dcc43d> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_123/has_social_role/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_123/has_social_role/b4bb0fcb68dec9dcc43d> .
+
+<https://w3id.org/llm-persona/instance/persona_123/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_123/has_career_position/b4bb0fcb68dec9dcc43d> a bio:Position ;
+    rdfs:label "medical professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_123/has_domain_understanding/64176dbacaf0a375ccf9> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of calcium intake on kidney stone formation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_123/has_interest/5132a0e70a854737b076> a llmp:PreferenceStatement ;
+    rdfs:label "potential benefits and risks of calcium supplementation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_123/has_interest/64176dbacaf0a375ccf9> a llmp:PreferenceStatement ;
+    rdfs:label "effects of calcium intake on kidney stone formation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_123/has_interest/72579703a6122f2f5537> a llmp:PreferenceStatement ;
+    rdfs:label "differences between the risks from food sources of calcium and from calcium supplements"@en .
+
+<https://w3id.org/llm-persona/instance/persona_123/has_interest/b66c6127f9ab9522338a> a llmp:PreferenceStatement ;
+    rdfs:label "potential effects of hypercalciuria in children and in young children"@en .
+
+<https://w3id.org/llm-persona/instance/persona_123/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_123/has_occupation/b4bb0fcb68dec9dcc43d> a schema:Occupation ;
+    rdfs:label "medical professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_123/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_123/has_social_role/b4bb0fcb68dec9dcc43d> a schema:Role ;
+    rdfs:label "medical professional"@en .
+

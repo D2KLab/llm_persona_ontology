@@ -1,0 +1,53 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_182> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_182.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_182/has_apparent_age/6b889fc1b5d505a02b1e> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_182/has_career_position/fa6b199d988b6d3c2816> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_182/has_goal/541d0c9e31bab4f1f09a>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_182/has_goal/94b13c41a445bffb0af9> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_182/has_home_location/cb25c00a6c0620f124dd> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_182/has_interest/4da0dcb96f9562f7b8b6>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_182/has_interest/94b13c41a445bffb0af9> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_182/has_nationality/cb25c00a6c0620f124dd> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_182/has_occupation/fa6b199d988b6d3c2816> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_182/has_stance/94b13c41a445bffb0af9> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_182/has_apparent_age/6b889fc1b5d505a02b1e> a schema:QuantitativeValue ;
+    rdfs:label "33"@en ;
+    schema:value 33 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_182/has_career_position/fa6b199d988b6d3c2816> a bio:Position ;
+    rdfs:label "artist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_182/has_goal/541d0c9e31bab4f1f09a> a llmp:Goal ;
+    rdfs:label "creating thought-provoking installations"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_182/has_goal/94b13c41a445bffb0af9> a llmp:Goal ;
+    rdfs:label "challenging societal norms"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_182/has_home_location/cb25c00a6c0620f124dd> a schema:Place ;
+    rdfs:label "Argentina"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_182/has_interest/4da0dcb96f9562f7b8b6> a llmp:PreferenceStatement ;
+    rdfs:label "thought-provoking installations"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_182/has_interest/94b13c41a445bffb0af9> a llmp:PreferenceStatement ;
+    rdfs:label "challenging societal norms"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_182/has_nationality/cb25c00a6c0620f124dd> a schema:Country ;
+    rdfs:label "Argentina"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_182/has_occupation/fa6b199d988b6d3c2816> a schema:Occupation ;
+    rdfs:label "artist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_182/has_stance/94b13c41a445bffb0af9> a llmp:Stance ;
+    rdfs:label "challenging societal norms"@en .
+

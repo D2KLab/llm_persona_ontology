@@ -1,0 +1,33 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_62> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_62.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_62/has_career_position/22d2263657c337752ed3> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_62/has_domain_understanding/211a0da164070edebeb9>,
+        <https://w3id.org/llm-persona/instance/persona_62/has_domain_understanding/895e9dab6f44cc4189c9>,
+        <https://w3id.org/llm-persona/instance/persona_62/has_domain_understanding/910111c82a64cad8a6ac> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_62/has_interest/0fc93a6f282e547be7d3> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_62/has_occupation/22d2263657c337752ed3> .
+
+<https://w3id.org/llm-persona/instance/persona_62/has_career_position/22d2263657c337752ed3> a bio:Position ;
+    rdfs:label "psychologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_62/has_domain_understanding/211a0da164070edebeb9> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of how memory is affected by emotions and moods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_62/has_domain_understanding/895e9dab6f44cc4189c9> a llmp:DomainUnderstanding ;
+    rdfs:label "specialization in memory and emotion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_62/has_domain_understanding/910111c82a64cad8a6ac> a llmp:DomainUnderstanding ;
+    rdfs:label "expertise in psychology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_62/has_interest/0fc93a6f282e547be7d3> a llmp:PreferenceStatement ;
+    rdfs:label "research on memory and emotions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_62/has_occupation/22d2263657c337752ed3> a schema:Occupation ;
+    rdfs:label "psychologist"@en .
+

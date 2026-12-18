@@ -1,0 +1,105 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_39> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_39.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_39/has_career_position/cf8c96c1fca1f3586f24>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_career_position/dcdaaa6d1c85a8078101> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/0c35c37a3dfcc4569b31>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/218bfb63994c870119b8>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/8a6c37b06fb78f6f21ad>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/8fdc520c5f675af53b8f>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/943d4b11182703960d8e>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/9e3c756e4132a565a216>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/a9c547ab05f895c0935d>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/c59ca8f5426312a90c7d>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/e31d5d554429aabbbb73> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_39/has_goal/02a816a07fca2b5d94c0>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_goal/3d0f95e18c1fa25420f3>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_goal/b2a23c7aa6786d3e51a9>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_goal/b49827ee7a386882b779>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_goal/e8be36163dd036df5680> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_39/has_interest/0c35c37a3dfcc4569b31>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_interest/218bfb63994c870119b8>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_interest/8a6c37b06fb78f6f21ad>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_interest/943d4b11182703960d8e>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_interest/a9c547ab05f895c0935d>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_interest/c59ca8f5426312a90c7d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_39/has_occupation/cf8c96c1fca1f3586f24>,
+        <https://w3id.org/llm-persona/instance/persona_39/has_occupation/dcdaaa6d1c85a8078101> .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_career_position/cf8c96c1fca1f3586f24> a bio:Position ;
+    rdfs:label "security researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_career_position/dcdaaa6d1c85a8078101> a bio:Position ;
+    rdfs:label "hacker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/0c35c37a3dfcc4569b31> a llmp:DomainUnderstanding ;
+    rdfs:label "BIOS"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/218bfb63994c870119b8> a llmp:DomainUnderstanding ;
+    rdfs:label "rootkits"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/8a6c37b06fb78f6f21ad> a llmp:DomainUnderstanding ;
+    rdfs:label "System Management Mode (SMM)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/8fdc520c5f675af53b8f> a llmp:DomainUnderstanding ;
+    rdfs:label "kernel-level security"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/943d4b11182703960d8e> a llmp:DomainUnderstanding ;
+    rdfs:label "hypervisor attacks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/9e3c756e4132a565a216> a llmp:DomainUnderstanding ;
+    rdfs:label "hardware hypervisors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/a9c547ab05f895c0935d> a llmp:DomainUnderstanding ;
+    rdfs:label "Intel x86 and x86_64 architectures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/c59ca8f5426312a90c7d> a llmp:DomainUnderstanding ;
+    rdfs:label "operating systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_domain_understanding/e31d5d554429aabbbb73> a llmp:DomainUnderstanding ;
+    rdfs:label "SMRAM"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_goal/02a816a07fca2b5d94c0> a llmp:Goal ;
+    rdfs:label "attack hardware hypervisors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_goal/3d0f95e18c1fa25420f3> a llmp:Goal ;
+    rdfs:label "hide rootkits in SMRAM"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_goal/b2a23c7aa6786d3e51a9> a llmp:Goal ;
+    rdfs:label "bypass kernel-level security checks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_goal/b49827ee7a386882b779> a llmp:Goal ;
+    rdfs:label "gain administrative access"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_goal/e8be36163dd036df5680> a llmp:Goal ;
+    rdfs:label "exploit vulnerabilities in Intel x86 and x86_64 architectures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_interest/0c35c37a3dfcc4569b31> a llmp:PreferenceStatement ;
+    rdfs:label "BIOS"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_interest/218bfb63994c870119b8> a llmp:PreferenceStatement ;
+    rdfs:label "rootkits"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_interest/8a6c37b06fb78f6f21ad> a llmp:PreferenceStatement ;
+    rdfs:label "System Management Mode (SMM)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_interest/943d4b11182703960d8e> a llmp:PreferenceStatement ;
+    rdfs:label "hypervisor attacks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_interest/a9c547ab05f895c0935d> a llmp:PreferenceStatement ;
+    rdfs:label "Intel x86 and x86_64 architectures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_interest/c59ca8f5426312a90c7d> a llmp:PreferenceStatement ;
+    rdfs:label "operating systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_occupation/cf8c96c1fca1f3586f24> a schema:Occupation ;
+    rdfs:label "security researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_39/has_occupation/dcdaaa6d1c85a8078101> a schema:Occupation ;
+    rdfs:label "hacker"@en .
+

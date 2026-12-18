@@ -1,0 +1,55 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_445> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_445.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_445/has_career_position/edd4c5370ec77cc40579> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_445/has_domain_understanding/483f631b142a79a29e2e> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_445/has_goal/38d383fb9c220997f00a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_445/has_interest/1e5fc851f54a14c419ef>,
+        <https://w3id.org/llm-persona/instance/persona_445/has_interest/307b77b7efc8ef6758be>,
+        <https://w3id.org/llm-persona/instance/persona_445/has_interest/57eb5a2af5625633ec8a>,
+        <https://w3id.org/llm-persona/instance/persona_445/has_interest/b312e5e6e49992135e76>,
+        <https://w3id.org/llm-persona/instance/persona_445/has_interest/dc9fe572daa9a185946e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_445/has_occupation/edd4c5370ec77cc40579> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_445/has_social_role/edd4c5370ec77cc40579> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_445/has_tenor/edd4c5370ec77cc40579> .
+
+<https://w3id.org/llm-persona/instance/persona_445/has_career_position/edd4c5370ec77cc40579> a bio:Position ;
+    rdfs:label "medical researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_445/has_domain_understanding/483f631b142a79a29e2e> a llmp:DomainUnderstanding ;
+    rdfs:label "infectious diseases and inflammation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_445/has_goal/38d383fb9c220997f00a> a llmp:Goal ;
+    rdfs:label "finding new ways to treat and prevent infections caused by Streptococcus bacteria"@en .
+
+<https://w3id.org/llm-persona/instance/persona_445/has_interest/1e5fc851f54a14c419ef> a llmp:PreferenceStatement ;
+    rdfs:label "infectious diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_445/has_interest/307b77b7efc8ef6758be> a llmp:PreferenceStatement ;
+    rdfs:label "necrotizing fasciitis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_445/has_interest/57eb5a2af5625633ec8a> a llmp:PreferenceStatement ;
+    rdfs:label "Asparaginase"@en .
+
+<https://w3id.org/llm-persona/instance/persona_445/has_interest/b312e5e6e49992135e76> a llmp:PreferenceStatement ;
+    rdfs:label "Streptococcus bacteria"@en .
+
+<https://w3id.org/llm-persona/instance/persona_445/has_interest/dc9fe572daa9a185946e> a llmp:PreferenceStatement ;
+    rdfs:label "inflammation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_445/has_occupation/edd4c5370ec77cc40579> a schema:Occupation ;
+    rdfs:label "medical researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_445/has_social_role/edd4c5370ec77cc40579> a schema:Role ;
+    rdfs:label "medical researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_445/has_tenor/edd4c5370ec77cc40579> a llmp:CommunicativeTenor ;
+    rdfs:label "medical researcher"@en .
+

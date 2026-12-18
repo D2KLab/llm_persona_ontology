@@ -1,0 +1,114 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_30> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_30.txt> ;
+    llmp:hasBeliefOrAssumption "and the evolution of the Earth"@en,
+        "environments"@en,
+        "rocks and other materials have scientific and cultural significance"@en,
+        "rocks and other materials reveal information about past climates"@en,
+        "rocks and pebbles tell stories and histories"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_30/has_career_position/173814fddf1ab64271fc>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_career_position/ea8450ae9269e979e537> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_30/has_domain_understanding/0117f9a46059f791aaed>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_domain_understanding/455a77f6eedc71c86a8c>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_domain_understanding/f92e137f0b6037bfcc1a> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_30/has_goal/455a77f6eedc71c86a8c>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_goal/e4845ed32cb91f555221>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_goal/e86dfc68b95d4fce950d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_30/has_interest/0117f9a46059f791aaed>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_interest/09176a55f8e87bd9eacd>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_interest/455a77f6eedc71c86a8c>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_interest/8e1ce61fa7e0b1abafca>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_interest/9edf74d9c73da8311026>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_interest/ac3f88d02f442624288c>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_interest/c72997638a53e8ca680d>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_interest/e76e5f6391b7d7af9da0>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_interest/f92e137f0b6037bfcc1a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_30/has_occupation/173814fddf1ab64271fc>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_occupation/ea8450ae9269e979e537> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_30/has_preference/ac3f88d02f442624288c> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_30/has_stance/303d3ed2aff23cc98a74>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_stance/56e9d1cef92e8898b295>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_stance/b54416070b0e5f249097>,
+        <https://w3id.org/llm-persona/instance/persona_30/has_stance/f1fbbf149bcd26c86f5b> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_30/has_tenor/11cd3ceae62bc40b11d8> .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_career_position/173814fddf1ab64271fc> a bio:Position ;
+    rdfs:label "environmental historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_career_position/ea8450ae9269e979e537> a bio:Position ;
+    rdfs:label "geologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_domain_understanding/0117f9a46059f791aaed> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of environmental changes on the Earth's surface"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_domain_understanding/455a77f6eedc71c86a8c> a llmp:DomainUnderstanding ;
+    rdfs:label "geologic history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_domain_understanding/f92e137f0b6037bfcc1a> a llmp:DomainUnderstanding ;
+    rdfs:label "rock formations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_goal/455a77f6eedc71c86a8c> a llmp:Goal ;
+    rdfs:label "geologic history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_goal/e4845ed32cb91f555221> a llmp:Goal ;
+    rdfs:label "study of rock formations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_goal/e86dfc68b95d4fce950d> a llmp:Goal ;
+    rdfs:label "and the impact of environmental changes on the Earth's surface"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_interest/0117f9a46059f791aaed> a llmp:PreferenceStatement ;
+    rdfs:label "impact of environmental changes on the Earth's surface"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_interest/09176a55f8e87bd9eacd> a llmp:PreferenceStatement ;
+    rdfs:label "and the evolution of the Earth"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_interest/455a77f6eedc71c86a8c> a llmp:PreferenceStatement ;
+    rdfs:label "geologic history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_interest/8e1ce61fa7e0b1abafca> a llmp:PreferenceStatement ;
+    rdfs:label "scientific and cultural significance of natural artifacts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_interest/9edf74d9c73da8311026> a llmp:PreferenceStatement ;
+    rdfs:label "stories and histories told by rocks and pebbles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_interest/ac3f88d02f442624288c> a llmp:PreferenceStatement ;
+    rdfs:label "beauty and complexity of geological formations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_interest/c72997638a53e8ca680d> a llmp:PreferenceStatement ;
+    rdfs:label "environments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_interest/e76e5f6391b7d7af9da0> a llmp:PreferenceStatement ;
+    rdfs:label "ways rocks reveal information about past climates"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_interest/f92e137f0b6037bfcc1a> a llmp:PreferenceStatement ;
+    rdfs:label "rock formations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_occupation/173814fddf1ab64271fc> a schema:Occupation ;
+    rdfs:label "environmental historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_occupation/ea8450ae9269e979e537> a schema:Occupation ;
+    rdfs:label "geologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_preference/ac3f88d02f442624288c> a llmp:PreferenceStatement ;
+    rdfs:label "beauty and complexity of geological formations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_stance/303d3ed2aff23cc98a74> a llmp:Stance ;
+    rdfs:label "fascinated by stories and histories in rocks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_stance/56e9d1cef92e8898b295> a llmp:Stance ;
+    rdfs:label "appreciates beauty and complexity of geological formations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_stance/b54416070b0e5f249097> a llmp:Stance ;
+    rdfs:label "drawn to scientific and cultural significance of natural artifacts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_stance/f1fbbf149bcd26c86f5b> a llmp:Stance ;
+    rdfs:label "inspired by rocks revealing information about Earth's evolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_30/has_tenor/11cd3ceae62bc40b11d8> a llmp:CommunicativeTenor ;
+    rdfs:label "geologist or environmental historian"@en .
+

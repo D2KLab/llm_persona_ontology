@@ -1,0 +1,28 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- neuroscientist
+- psychiatrist
+hasDomainUnderstanding:
+- brain-body interactions
+- environmental factors
+- functional magnetic resonance imaging (fMRI)
+- genetics
+- neuroimaging techniques
+- post-traumatic stress disorder
+hasGoal:
+- studying brain activity associated with PTSD
+- understanding the physical changes in the brain that contribute to PTSD symptoms
+- understanding the underlying mechanisms of post-traumatic stress disorder
+hasInterest:
+- complex interactions between the brain and the body
+- functional magnetic resonance imaging (fMRI)
+- influence of genetics and environmental factors on mental health
+- neuroimaging techniques
+- physical changes in the brain
+- post-traumatic stress disorder
+hasOccupation:
+- neuroscientist
+- psychiatrist
+hasSocialRole:
+- neuroscientist
+- psychiatrist

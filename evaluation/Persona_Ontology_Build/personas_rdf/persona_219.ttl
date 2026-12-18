@@ -1,0 +1,101 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_219> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_219.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_219/has_career_position/5fd16832ff43d54762c0>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_career_position/ad694fa22dfa046f225f> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/61c11e5f9edb0228c200>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/bd0bc42237c8a65391bb>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/d3346149f98e4c605359>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/efce091f59bd279ad3d3>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/f1b2fc26361104e60c39>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/fe288a237eaef0ee0845> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_219/has_goal/ecdcd2fa832754eaa95b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_219/has_interest/11073c0599a617b54c46>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_interest/2823af5eacc24a869782>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_interest/61c11e5f9edb0228c200>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_interest/78443263588ee4a277e4>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_interest/84981adc35db7d05ddec>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_interest/bd0bc42237c8a65391bb>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_interest/c6457b8a599cffed7742>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_interest/d3346149f98e4c605359>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_interest/d9b2d9b313a73f15f3ec>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_interest/efce091f59bd279ad3d3> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_219/has_occupation/5fd16832ff43d54762c0>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_occupation/ad694fa22dfa046f225f> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_219/has_tenor/5fd16832ff43d54762c0>,
+        <https://w3id.org/llm-persona/instance/persona_219/has_tenor/ad694fa22dfa046f225f> .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_career_position/5fd16832ff43d54762c0> a bio:Position ;
+    rdfs:label "musicologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_career_position/ad694fa22dfa046f225f> a bio:Position ;
+    rdfs:label "music teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/61c11e5f9edb0228c200> a llmp:DomainUnderstanding ;
+    rdfs:label "classical"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/bd0bc42237c8a65391bb> a llmp:DomainUnderstanding ;
+    rdfs:label "history and evolution of the tuba"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/d3346149f98e4c605359> a llmp:DomainUnderstanding ;
+    rdfs:label "tuba's use in jazz"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/efce091f59bd279ad3d3> a llmp:DomainUnderstanding ;
+    rdfs:label "and pop music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/f1b2fc26361104e60c39> a llmp:DomainUnderstanding ;
+    rdfs:label "tuba's role in orchestral music development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_domain_understanding/fe288a237eaef0ee0845> a llmp:DomainUnderstanding ;
+    rdfs:label "tuba construction and function"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_goal/ecdcd2fa832754eaa95b> a llmp:Goal ;
+    rdfs:label "studies and teaches about brass instruments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_interest/11073c0599a617b54c46> a llmp:PreferenceStatement ;
+    rdfs:label "variations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_interest/2823af5eacc24a869782> a llmp:PreferenceStatement ;
+    rdfs:label "instrument's construction and function"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_interest/61c11e5f9edb0228c200> a llmp:PreferenceStatement ;
+    rdfs:label "classical"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_interest/78443263588ee4a277e4> a llmp:PreferenceStatement ;
+    rdfs:label "tuba's influence on other musical instruments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_interest/84981adc35db7d05ddec> a llmp:PreferenceStatement ;
+    rdfs:label "the tuba's role in the development of orchestral music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_interest/bd0bc42237c8a65391bb> a llmp:PreferenceStatement ;
+    rdfs:label "history and evolution of the tuba"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_interest/c6457b8a599cffed7742> a llmp:PreferenceStatement ;
+    rdfs:label "and applications in various musical genres"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_interest/d3346149f98e4c605359> a llmp:PreferenceStatement ;
+    rdfs:label "tuba's use in jazz"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_interest/d9b2d9b313a73f15f3ec> a llmp:PreferenceStatement ;
+    rdfs:label "tuba's origins"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_interest/efce091f59bd279ad3d3> a llmp:PreferenceStatement ;
+    rdfs:label "and pop music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_occupation/5fd16832ff43d54762c0> a schema:Occupation ;
+    rdfs:label "musicologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_occupation/ad694fa22dfa046f225f> a schema:Occupation ;
+    rdfs:label "music teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_tenor/5fd16832ff43d54762c0> a llmp:CommunicativeTenor ;
+    rdfs:label "musicologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_219/has_tenor/ad694fa22dfa046f225f> a llmp:CommunicativeTenor ;
+    rdfs:label "music teacher"@en .
+

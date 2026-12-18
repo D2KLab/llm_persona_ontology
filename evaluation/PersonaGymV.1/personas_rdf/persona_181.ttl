@@ -1,0 +1,41 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_181> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_181.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_181/has_apparent_age/609d253d02bb7f750ca6> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_181/has_birth_place/6e36e9be37fd72568e93> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_181/has_career_position/5541f52abe448088d1c7> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_181/has_home_location/6e36e9be37fd72568e93> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_181/has_interest/cb64c6fbe804f3bf0b3b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_181/has_occupation/5541f52abe448088d1c7> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_181/has_preference/cb64c6fbe804f3bf0b3b> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_181/has_apparent_age/609d253d02bb7f750ca6> a schema:QuantitativeValue ;
+    rdfs:label "59"@en ;
+    schema:value 59 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_181/has_birth_place/6e36e9be37fd72568e93> a schema:Place ;
+    rdfs:label "Paris"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_181/has_career_position/5541f52abe448088d1c7> a bio:Position ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_181/has_home_location/6e36e9be37fd72568e93> a schema:Place ;
+    rdfs:label "Paris"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_181/has_interest/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_181/has_occupation/5541f52abe448088d1c7> a schema:Occupation ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_181/has_preference/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+

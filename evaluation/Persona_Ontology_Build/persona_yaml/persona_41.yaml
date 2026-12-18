@@ -1,0 +1,22 @@
+hasAgentType: Audience segment persona
+hasCareerPosition:
+- developer
+- system administrator
+hasDomainUnderstanding:
+- operating systems
+- process management
+- shell scripting
+hasErrorHandlingBehavior: troubleshoot and resolve issues related to process management
+hasGoal: manage and control processes on a Unix-based system
+hasInterest:
+- operating systems
+- sending signals to processes
+- shell scripting
+hasNeed: manage and control processes on a Unix-based system
+hasOccupation:
+- developer
+- system administrator
+hasSocialRole:
+- developer
+- system administrator
+hasToolUseBehavior: shell commands

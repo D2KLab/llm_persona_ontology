@@ -1,0 +1,79 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_138> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_138.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_138/has_career_position/84ad123c45222ce38d5d>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_career_position/fee272cd42c08e38a08d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_138/has_domain_understanding/b1a24aca2ac29dc45f67> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_138/has_interest/061f152d401fc458a55d>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_interest/1c4fec3d80f6aa190a54>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_interest/9ddddc2d625e8b167b63>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_interest/a2644b4778e72434fc9b>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_interest/c03e76dcd6697a092648>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_interest/ea7c4d9625819ddf2524>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_interest/f8bf6a1d92b44dd28a19>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_interest/fef3635b1383da2648e4>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_interest/ff6b7943f668871b0cf2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_138/has_occupation/84ad123c45222ce38d5d>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_occupation/fee272cd42c08e38a08d> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_138/has_preference/061f152d401fc458a55d>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_preference/52095ec79d068cfc2b1b>,
+        <https://w3id.org/llm-persona/instance/persona_138/has_preference/f8bf6a1d92b44dd28a19> .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_career_position/84ad123c45222ce38d5d> a bio:Position ;
+    rdfs:label "policy analyst"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_career_position/fee272cd42c08e38a08d> a bio:Position ;
+    rdfs:label "journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_domain_understanding/b1a24aca2ac29dc45f67> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the economic impacts of climate change and the responsibility of fossil fuel companies in contributing to global warming"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_interest/061f152d401fc458a55d> a llmp:PreferenceStatement ;
+    rdfs:label "environmental policy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_interest/1c4fec3d80f6aa190a54> a llmp:PreferenceStatement ;
+    rdfs:label "use of the court system to address climate-related damages"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_interest/9ddddc2d625e8b167b63> a llmp:PreferenceStatement ;
+    rdfs:label "potential for companies to be held accountable for their actions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_interest/a2644b4778e72434fc9b> a llmp:PreferenceStatement ;
+    rdfs:label "economic impacts of climate change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_interest/c03e76dcd6697a092648> a llmp:PreferenceStatement ;
+    rdfs:label "responsibility of fossil fuel companies in contributing to global warming"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_interest/ea7c4d9625819ddf2524> a llmp:PreferenceStatement ;
+    rdfs:label "intersection of climate change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_interest/f8bf6a1d92b44dd28a19> a llmp:PreferenceStatement ;
+    rdfs:label "and corporate responsibility"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_interest/fef3635b1383da2648e4> a llmp:PreferenceStatement ;
+    rdfs:label "latest research on climate attribution science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_interest/ff6b7943f668871b0cf2> a llmp:PreferenceStatement ;
+    rdfs:label "legal aspects of climate change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_occupation/84ad123c45222ce38d5d> a schema:Occupation ;
+    rdfs:label "policy analyst"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_occupation/fee272cd42c08e38a08d> a schema:Occupation ;
+    rdfs:label "journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_preference/061f152d401fc458a55d> a llmp:PreferenceStatement ;
+    rdfs:label "environmental policy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_preference/52095ec79d068cfc2b1b> a llmp:PreferenceStatement ;
+    rdfs:label "interest in the intersection of climate change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_138/has_preference/f8bf6a1d92b44dd28a19> a llmp:PreferenceStatement ;
+    rdfs:label "and corporate responsibility"@en .
+

@@ -1,0 +1,49 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_179> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_179.txt> ;
+    llmp:hasBeliefOrAssumption "environmental impact of Paracel and Spratly Islands"@en,
+        "geopolitics and geostrategic importance of Paracel and Spratly Islands"@en,
+        "historical significance of Paracel and Spratly Islands"@en,
+        "impact of international maritime traffic on sovereignty and strategic control"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_179/has_career_position/e6ed75a2d738df78524c> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_179/has_domain_understanding/73533b8333124682dafd> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_179/has_interest/1b6f51a5db9138d15b9f>,
+        <https://w3id.org/llm-persona/instance/persona_179/has_interest/37082b50b4a5608434cd>,
+        <https://w3id.org/llm-persona/instance/persona_179/has_interest/7d6e1cb4625399283168>,
+        <https://w3id.org/llm-persona/instance/persona_179/has_interest/821e5d302b4942340d92>,
+        <https://w3id.org/llm-persona/instance/persona_179/has_interest/8f591e509974ab713e62>,
+        <https://w3id.org/llm-persona/instance/persona_179/has_interest/c5daf4eca94b6422ef79> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_179/has_occupation/e6ed75a2d738df78524c> .
+
+<https://w3id.org/llm-persona/instance/persona_179/has_career_position/e6ed75a2d738df78524c> a bio:Position ;
+    rdfs:label "geographer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_179/has_domain_understanding/73533b8333124682dafd> a llmp:DomainUnderstanding ;
+    rdfs:label "legal and political frameworks surrounding maritime zones"@en .
+
+<https://w3id.org/llm-persona/instance/persona_179/has_interest/1b6f51a5db9138d15b9f> a llmp:PreferenceStatement ;
+    rdfs:label "environmental impact of Paracel and Spratly Islands"@en .
+
+<https://w3id.org/llm-persona/instance/persona_179/has_interest/37082b50b4a5608434cd> a llmp:PreferenceStatement ;
+    rdfs:label "historical significance of Paracel and Spratly Islands"@en .
+
+<https://w3id.org/llm-persona/instance/persona_179/has_interest/7d6e1cb4625399283168> a llmp:PreferenceStatement ;
+    rdfs:label "potential for future development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_179/has_interest/821e5d302b4942340d92> a llmp:PreferenceStatement ;
+    rdfs:label "impact of international maritime traffic on sovereignty and strategic control"@en .
+
+<https://w3id.org/llm-persona/instance/persona_179/has_interest/8f591e509974ab713e62> a llmp:PreferenceStatement ;
+    rdfs:label "impact on marine life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_179/has_interest/c5daf4eca94b6422ef79> a llmp:PreferenceStatement ;
+    rdfs:label "geopolitics and geostrategic importance of Paracel and Spratly Islands"@en .
+
+<https://w3id.org/llm-persona/instance/persona_179/has_occupation/e6ed75a2d738df78524c> a schema:Occupation ;
+    rdfs:label "geographer"@en .
+

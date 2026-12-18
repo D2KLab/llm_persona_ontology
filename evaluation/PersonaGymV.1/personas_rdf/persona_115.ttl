@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_115.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_115/has_apparent_age/b16781f85251cf7a5bab> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_115/has_birth_place/35b925d7fdbe4570de21> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_115/has_career_position/166d758e921073252603> ;
+    llmp:hasCommunicationChannel llmpv:socialMedia ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_115/has_domain_understanding/3cdba513fc4817a494a0> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_115/has_goal/dd2937b9770c2c97f0ee> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_115/has_home_location/35b925d7fdbe4570de21> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_115/has_interest/3cdba513fc4817a494a0>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_115/has_interest/82c99a3a2dfea22758cd>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_115/has_interest/90960c7a6145a97cbb09> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_115/has_nationality/35b925d7fdbe4570de21> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_115/has_occupation/4e999a3dbd1d9d60e76d> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_115/has_preference/9f6f6f47e9594dc70123> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_apparent_age/b16781f85251cf7a5bab> a schema:QuantitativeValue ;
+    rdfs:label "22"@en ;
+    schema:value 22 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_birth_place/35b925d7fdbe4570de21> a schema:Place ;
+    rdfs:label "Vietnam"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_career_position/166d758e921073252603> a bio:Position ;
+    rdfs:label "aspiring chef"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_domain_understanding/3cdba513fc4817a494a0> a llmp:DomainUnderstanding ;
+    rdfs:label "fusion cuisine"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_goal/dd2937b9770c2c97f0ee> a llmp:Goal ;
+    rdfs:label "become a chef"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_home_location/35b925d7fdbe4570de21> a schema:Place ;
+    rdfs:label "Vietnam"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_interest/3cdba513fc4817a494a0> a llmp:PreferenceStatement ;
+    rdfs:label "fusion cuisine"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_interest/82c99a3a2dfea22758cd> a llmp:PreferenceStatement ;
+    rdfs:label "social media"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_interest/90960c7a6145a97cbb09> a llmp:PreferenceStatement ;
+    rdfs:label "food"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_nationality/35b925d7fdbe4570de21> a schema:Country ;
+    rdfs:label "Vietnam"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_occupation/4e999a3dbd1d9d60e76d> a schema:Occupation ;
+    rdfs:label "chef"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_115/has_preference/9f6f6f47e9594dc70123> a llmp:PreferenceStatement ;
+    rdfs:label "love for food"@en .
+

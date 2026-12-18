@@ -1,0 +1,53 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_477> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_477.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_477/has_domain_understanding/08758e06c6f007ee826f>,
+        <https://w3id.org/llm-persona/instance/persona_477/has_domain_understanding/fb9629448f2add9ee8d6> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_477/has_interest/25db593a98a3eed671b3>,
+        <https://w3id.org/llm-persona/instance/persona_477/has_interest/29e85a8b0491f1c7627e>,
+        <https://w3id.org/llm-persona/instance/persona_477/has_interest/36535d49a2249cdaca02>,
+        <https://w3id.org/llm-persona/instance/persona_477/has_interest/8183e1864b866eecffa8>,
+        <https://w3id.org/llm-persona/instance/persona_477/has_interest/84628d1523f562c459fe>,
+        <https://w3id.org/llm-persona/instance/persona_477/has_interest/a27808f75168859e65d3>,
+        <https://w3id.org/llm-persona/instance/persona_477/has_interest/cc6b9e3506f37efb0710>,
+        <https://w3id.org/llm-persona/instance/persona_477/has_interest/cea0ae51e1dd06e40130> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_477/has_preference/912746359db93b98362d> .
+
+<https://w3id.org/llm-persona/instance/persona_477/has_domain_understanding/08758e06c6f007ee826f> a llmp:DomainUnderstanding ;
+    rdfs:label "mapping technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_477/has_domain_understanding/fb9629448f2add9ee8d6> a llmp:DomainUnderstanding ;
+    rdfs:label "tech-savvy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_477/has_interest/25db593a98a3eed671b3> a llmp:PreferenceStatement ;
+    rdfs:label "travel"@en .
+
+<https://w3id.org/llm-persona/instance/persona_477/has_interest/29e85a8b0491f1c7627e> a llmp:PreferenceStatement ;
+    rdfs:label "new technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_477/has_interest/36535d49a2249cdaca02> a llmp:PreferenceStatement ;
+    rdfs:label "exploring the internet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_477/has_interest/8183e1864b866eecffa8> a llmp:PreferenceStatement ;
+    rdfs:label "new websites and services"@en .
+
+<https://w3id.org/llm-persona/instance/persona_477/has_interest/84628d1523f562c459fe> a llmp:PreferenceStatement ;
+    rdfs:label "advancements in mapping technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_477/has_interest/a27808f75168859e65d3> a llmp:PreferenceStatement ;
+    rdfs:label "the potential of new technologies to improve the way we live our lives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_477/has_interest/cc6b9e3506f37efb0710> a llmp:PreferenceStatement ;
+    rdfs:label "exploring new places"@en .
+
+<https://w3id.org/llm-persona/instance/persona_477/has_interest/cea0ae51e1dd06e40130> a llmp:PreferenceStatement ;
+    rdfs:label "innovative solutions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_477/has_preference/912746359db93b98362d> a llmp:PreferenceStatement ;
+    rdfs:label "open to trying out new tools and technologies"@en .
+

@@ -1,0 +1,31 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_89> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_89.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_89/has_apparent_age/c393fd8dc1b914b0a6d7> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_89/has_career_position/d3fc2180c213367fcd18> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_89/has_home_location/264579c4cf7c569eab06> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_89/has_interest/ebbb082dacda24aca55f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_89/has_occupation/d3fc2180c213367fcd18> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_89/has_apparent_age/c393fd8dc1b914b0a6d7> a schema:QuantitativeValue ;
+    rdfs:label "43"@en ;
+    schema:value 43 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_89/has_career_position/d3fc2180c213367fcd18> a bio:Position ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_89/has_home_location/264579c4cf7c569eab06> a schema:Place ;
+    rdfs:label "Mumbai"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_89/has_interest/ebbb082dacda24aca55f> a llmp:PreferenceStatement ;
+    rdfs:label "fitness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_89/has_occupation/d3fc2180c213367fcd18> a schema:Occupation ;
+    rdfs:label "teacher"@en .
+

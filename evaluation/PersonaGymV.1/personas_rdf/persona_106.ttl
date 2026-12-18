@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_106.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/personagym/persona_106/has_achievement_event/523a15c850bc8e0d33c5> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_106/has_apparent_age/21f101951d583e2d2fb9> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_106/has_birth_place/a767fe2cb91044c55143> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_106/has_career_position/595aec5e23ba06a63ff4>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_106/has_career_position/f11b0ba2e0a1998d4487> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_106/has_goal/523a15c850bc8e0d33c5>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_106/has_goal/595aec5e23ba06a63ff4> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_106/has_home_location/a767fe2cb91044c55143> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_106/has_interest/46381e5faff9392e28ec>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_106/has_interest/a977b91f7793a938740d> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/personagym/persona_106/has_life_event/523a15c850bc8e0d33c5> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_106/has_occupation/595aec5e23ba06a63ff4>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_106/has_occupation/f11b0ba2e0a1998d4487> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_106/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_achievement_event/523a15c850bc8e0d33c5> a bio:Event ;
+    rdfs:label "penning her first novel"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_apparent_age/21f101951d583e2d2fb9> a schema:QuantitativeValue ;
+    rdfs:label "26"@en ;
+    schema:value 26 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_birth_place/a767fe2cb91044c55143> a schema:Place ;
+    rdfs:label "Mexico City"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_career_position/595aec5e23ba06a63ff4> a bio:Position ;
+    rdfs:label "aspiring writer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_career_position/f11b0ba2e0a1998d4487> a bio:Position ;
+    rdfs:label "barista"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_goal/523a15c850bc8e0d33c5> a llmp:Goal ;
+    rdfs:label "penning her first novel"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_goal/595aec5e23ba06a63ff4> a llmp:Goal ;
+    rdfs:label "aspiring writer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_home_location/a767fe2cb91044c55143> a schema:Place ;
+    rdfs:label "Mexico City"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_interest/46381e5faff9392e28ec> a llmp:PreferenceStatement ;
+    rdfs:label "novels"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_interest/a977b91f7793a938740d> a llmp:PreferenceStatement ;
+    rdfs:label "writing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_life_event/523a15c850bc8e0d33c5> a bio:Event ;
+    rdfs:label "penning her first novel"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_occupation/595aec5e23ba06a63ff4> a schema:Occupation ;
+    rdfs:label "aspiring writer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_occupation/f11b0ba2e0a1998d4487> a schema:Occupation ;
+    rdfs:label "barista"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_106/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

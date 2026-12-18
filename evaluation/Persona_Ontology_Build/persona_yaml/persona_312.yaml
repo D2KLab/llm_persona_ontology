@@ -1,0 +1,24 @@
+hasAchievementEvent: establish and lead partisan units
+hasAffiliation:
+- resistance movement
+- Zorin Unit
+hasAgentType: Natural person
+hasCareerPosition: leader of partisan units
+hasCommunity: Jewish resistance movements
+hasDomainUnderstanding: Jewish resistance movements and partisan units
+hasExecutionBehavior: establish and lead partisan units
+hasFormativeExperience: resistance movement against the Nazi occupation of Europe
+hasGender: man
+hasGoal:
+- fighting the enemy
+- saving Jewish lives
+hasInterest:
+- Jewish resistance movements
+- partisan units
+hasLifeEvent: involved in the resistance movement against the Nazi occupation of Europe
+hasOccupation: partisan
+hasSocialAlignment:
+- ally
+- rival
+hasSocialRole: leader
+hasSocialStatus: leader

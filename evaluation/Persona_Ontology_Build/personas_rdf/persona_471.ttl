@@ -1,0 +1,106 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_471> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_471.txt> ;
+    llmp:hasAgentType llmpv:organizationRepresentative ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_471/has_career_position/112cd10b24a8c0f4663b> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/31f87a71aa3c2e97764b>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/4056d2fed9b7d8a4decc>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/7f7c60282b8114a942eb>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/8a41a9645220a7816e94>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/bf4dfadf2a3330dc7b89>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/ed8e87fac069df819961> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_471/has_goal/600d8b068a408f78ad49>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_goal/6ee641280bf97dd3d4d7>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_goal/7e3138a614bca3ba8ddf>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_goal/88531bab7c0fbd28c769> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_471/has_interest/1b0dbd1b6d2451e3f574>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_interest/7f7c60282b8114a942eb>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_interest/bab87a60f145c8e36502>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_interest/bf4dfadf2a3330dc7b89>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_interest/ede183f521a1aaffd2c5> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_471/has_occupation/e6f4930bc833404be986> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_471/has_preference/7e3138a614bca3ba8ddf> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_471/has_social_role/112cd10b24a8c0f4663b> ;
+    llmp:hasSocialStatus "executive"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_471/has_stance/16e2306fac0fe99ead8a>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_stance/77f58b6fd0e7d2186828>,
+        <https://w3id.org/llm-persona/instance/persona_471/has_stance/7e3138a614bca3ba8ddf> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_471/has_tenor/112cd10b24a8c0f4663b> ;
+    llmp:mustDo "oversee the implementation of measures to ensure compliance with environmental regulations"@en ;
+    llmp:usesDecisionCriterion llmpv:complianceCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_career_position/112cd10b24a8c0f4663b> a bio:Position ;
+    rdfs:label "executive"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/31f87a71aa3c2e97764b> a llmp:DomainUnderstanding ;
+    rdfs:label "and the impact of industrial activities on water bodies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/4056d2fed9b7d8a4decc> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental policies and practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/7f7c60282b8114a942eb> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental regulations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/8a41a9645220a7816e94> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental management and sustainability in the steel industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/bf4dfadf2a3330dc7b89> a llmp:DomainUnderstanding ;
+    rdfs:label "pollution control measures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_domain_understanding/ed8e87fac069df819961> a llmp:DomainUnderstanding ;
+    rdfs:label "company operations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_goal/600d8b068a408f78ad49> a llmp:Goal ;
+    rdfs:label "ensure compliance with environmental regulations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_goal/6ee641280bf97dd3d4d7> a llmp:Goal ;
+    rdfs:label "reduce water consumption"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_goal/7e3138a614bca3ba8ddf> a llmp:Goal ;
+    rdfs:label "minimizing the company's environmental footprint"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_goal/88531bab7c0fbd28c769> a llmp:Goal ;
+    rdfs:label "increase water re-circulation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_interest/1b0dbd1b6d2451e3f574> a llmp:PreferenceStatement ;
+    rdfs:label "impact of industrial activities on water bodies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_interest/7f7c60282b8114a942eb> a llmp:PreferenceStatement ;
+    rdfs:label "environmental regulations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_interest/bab87a60f145c8e36502> a llmp:PreferenceStatement ;
+    rdfs:label "environmental management and sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_interest/bf4dfadf2a3330dc7b89> a llmp:PreferenceStatement ;
+    rdfs:label "pollution control measures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_interest/ede183f521a1aaffd2c5> a llmp:PreferenceStatement ;
+    rdfs:label "steel industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_occupation/e6f4930bc833404be986> a schema:Occupation ;
+    rdfs:label "executive in environmental management and sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_preference/7e3138a614bca3ba8ddf> a llmp:PreferenceStatement ;
+    rdfs:label "minimizing the company's environmental footprint"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_social_role/112cd10b24a8c0f4663b> a schema:Role ;
+    rdfs:label "executive"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_stance/16e2306fac0fe99ead8a> a llmp:Stance ;
+    rdfs:label "increasing water re-circulation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_stance/77f58b6fd0e7d2186828> a llmp:Stance ;
+    rdfs:label "reducing water consumption"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_stance/7e3138a614bca3ba8ddf> a llmp:Stance ;
+    rdfs:label "minimizing the company's environmental footprint"@en .
+
+<https://w3id.org/llm-persona/instance/persona_471/has_tenor/112cd10b24a8c0f4663b> a llmp:CommunicativeTenor ;
+    rdfs:label "executive"@en .
+

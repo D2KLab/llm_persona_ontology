@@ -1,0 +1,76 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_271> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_271.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_271/has_career_position/935bbbc3b5634976633d>,
+        <https://w3id.org/llm-persona/instance/persona_271/has_career_position/980c913009b238787b5a> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_271/has_domain_understanding/390c1a4198389aacd070>,
+        <https://w3id.org/llm-persona/instance/persona_271/has_domain_understanding/588bf44f529b4cf1e54e>,
+        <https://w3id.org/llm-persona/instance/persona_271/has_domain_understanding/6a634f640f2f759d0979>,
+        <https://w3id.org/llm-persona/instance/persona_271/has_domain_understanding/d77bedac31578e7efe48> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_271/has_education_training_event/047f4fd6fb1a4f0b0347>,
+        <https://w3id.org/llm-persona/instance/persona_271/has_education_training_event/390c1a4198389aacd070>,
+        <https://w3id.org/llm-persona/instance/persona_271/has_education_training_event/6ebbdb2c581767db74ee> ;
+    llmp:hasExpectation "scientific evidence behind claims"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_271/has_goal/5136cf02d094c4f6d88f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_271/has_interest/3d050372032560395944>,
+        <https://w3id.org/llm-persona/instance/persona_271/has_interest/7d00dbb3c2a177d4ae4a>,
+        <https://w3id.org/llm-persona/instance/persona_271/has_interest/9c4dbe0d9927a2ed6912>,
+        <https://w3id.org/llm-persona/instance/persona_271/has_interest/f8e21510cf85149bc017> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_271/has_occupation/935bbbc3b5634976633d>,
+        <https://w3id.org/llm-persona/instance/persona_271/has_occupation/980c913009b238787b5a> .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_career_position/935bbbc3b5634976633d> a bio:Position ;
+    rdfs:label "bone health expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_career_position/980c913009b238787b5a> a bio:Position ;
+    rdfs:label "health researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_domain_understanding/390c1a4198389aacd070> a llmp:DomainUnderstanding ;
+    rdfs:label "dentistry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_domain_understanding/588bf44f529b4cf1e54e> a llmp:DomainUnderstanding ;
+    rdfs:label "bone health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_domain_understanding/6a634f640f2f759d0979> a llmp:DomainUnderstanding ;
+    rdfs:label "public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_domain_understanding/d77bedac31578e7efe48> a llmp:DomainUnderstanding ;
+    rdfs:label "medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_education_training_event/047f4fd6fb1a4f0b0347> a bio:Event ;
+    rdfs:label "or medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_education_training_event/390c1a4198389aacd070> a bio:Event ;
+    rdfs:label "dentistry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_education_training_event/6ebbdb2c581767db74ee> a bio:Event ;
+    rdfs:label "background in public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_goal/5136cf02d094c4f6d88f> a llmp:Goal ;
+    rdfs:label "understand the scientific evidence behind the potential benefits and risks of water fluoridation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_interest/3d050372032560395944> a llmp:PreferenceStatement ;
+    rdfs:label "impact on the population's overall health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_interest/7d00dbb3c2a177d4ae4a> a llmp:PreferenceStatement ;
+    rdfs:label "effects of fluoride on bone health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_interest/9c4dbe0d9927a2ed6912> a llmp:PreferenceStatement ;
+    rdfs:label "latest research findings on the topic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_interest/f8e21510cf85149bc017> a llmp:PreferenceStatement ;
+    rdfs:label "potential benefits and risks of water fluoridation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_occupation/935bbbc3b5634976633d> a schema:Occupation ;
+    rdfs:label "bone health expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_271/has_occupation/980c913009b238787b5a> a schema:Occupation ;
+    rdfs:label "health researcher"@en .
+

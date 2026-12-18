@@ -1,0 +1,23 @@
+hasAchievementEvent:
+- created devices that can create ghostlike objects in the path of autonomous cars
+- published a paper on his findings
+hasAgentType: Natural person
+hasCareerPosition: security researcher
+hasCommunity: field of autonomous systems security
+hasDomainUnderstanding:
+- autonomous systems security
+- software engineering
+hasEducationTrainingEvent: software engineering
+hasGender: man
+hasGoal:
+- disable self-driving cars and other autonomous systems
+- find new ways to disable autonomous systems
+hasInterest:
+- development of new devices
+- hacking
+- new ways to disable autonomous systems
+hasOccupation: security researcher
+hasPreference: passion for hacking
+hasSocialRole: leader
+hasSocialStatus: leader in the field of autonomous systems security
+hasToolUseBehavior: uses low-cost components to create devices

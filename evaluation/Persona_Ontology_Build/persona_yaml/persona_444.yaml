@@ -1,0 +1,22 @@
+hasAgentType: Audience segment persona
+hasCareerPosition:
+- engineer
+- researcher
+hasCommunity: computer vision
+hasDomainUnderstanding:
+- 3D point reconstruction from 2D images
+- computer vision
+- epipolar geometry
+- mathematical principles of stereo vision
+- pinhole camera model
+- stereo vision
+hasGoal: understanding how epipolar geometry can be used in special cases
+hasInterest:
+- computer vision
+- epipolar geometry
+- epipolar geometry in special cases
+- pinhole camera model
+- stereo vision
+hasOccupation:
+- engineer
+- researcher

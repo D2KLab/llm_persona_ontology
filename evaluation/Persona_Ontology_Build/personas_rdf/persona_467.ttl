@@ -1,0 +1,87 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_467> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_467.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "decline of open ocean shark populations is due to overfishing and rising demand for shark products"@en,
+        "importance of sharks in maintaining ocean food webs and their ecological role"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_467/has_career_position/2241020f4fedfb2d65e2>,
+        <https://w3id.org/llm-persona/instance/persona_467/has_career_position/fa92ad48222b9a42d6e4> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_467/has_domain_understanding/3cc5b3a2f0a73708e1a0>,
+        <https://w3id.org/llm-persona/instance/persona_467/has_domain_understanding/a4c300a063886063361f>,
+        <https://w3id.org/llm-persona/instance/persona_467/has_domain_understanding/f76bb5c3b01ad144f50e> ;
+    llmp:hasEmotionalTone llmpv:enthusiasticTone,
+        llmpv:seriousTone ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_467/has_goal/48edb88143e383e23a0d>,
+        <https://w3id.org/llm-persona/instance/persona_467/has_goal/89ef2235d5271f0b084e>,
+        <https://w3id.org/llm-persona/instance/persona_467/has_goal/9f5ad91cbe656119c500> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_467/has_interest/3cc5b3a2f0a73708e1a0>,
+        <https://w3id.org/llm-persona/instance/persona_467/has_interest/54cbc806b1de2f983e63>,
+        <https://w3id.org/llm-persona/instance/persona_467/has_interest/a4c300a063886063361f>,
+        <https://w3id.org/llm-persona/instance/persona_467/has_interest/f76bb5c3b01ad144f50e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_467/has_occupation/2241020f4fedfb2d65e2>,
+        <https://w3id.org/llm-persona/instance/persona_467/has_occupation/fa92ad48222b9a42d6e4> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_467/has_social_role/80db02721748ffa4f19a> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_467/has_stance/4af3d88a3a93b679d7aa>,
+        <https://w3id.org/llm-persona/instance/persona_467/has_stance/8fbe3f28814af92cc3a6> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_467/has_tenor/0987815e241511938968> .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_career_position/2241020f4fedfb2d65e2> a bio:Position ;
+    rdfs:label "conservationist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_career_position/fa92ad48222b9a42d6e4> a bio:Position ;
+    rdfs:label "shark expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_domain_understanding/3cc5b3a2f0a73708e1a0> a llmp:DomainUnderstanding ;
+    rdfs:label "biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_domain_understanding/a4c300a063886063361f> a llmp:DomainUnderstanding ;
+    rdfs:label "threats"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_domain_understanding/f76bb5c3b01ad144f50e> a llmp:DomainUnderstanding ;
+    rdfs:label "and management outlook of open ocean sharks and rays"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_goal/48edb88143e383e23a0d> a llmp:Goal ;
+    rdfs:label "protecting species from extinction"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_goal/89ef2235d5271f0b084e> a llmp:Goal ;
+    rdfs:label "advocating for improved regulatory management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_goal/9f5ad91cbe656119c500> a llmp:Goal ;
+    rdfs:label "raising awareness about the ecological importance of sharks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_interest/3cc5b3a2f0a73708e1a0> a llmp:PreferenceStatement ;
+    rdfs:label "biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_interest/54cbc806b1de2f983e63> a llmp:PreferenceStatement ;
+    rdfs:label "ocean food webs and ecological roles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_interest/a4c300a063886063361f> a llmp:PreferenceStatement ;
+    rdfs:label "threats"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_interest/f76bb5c3b01ad144f50e> a llmp:PreferenceStatement ;
+    rdfs:label "and management outlook of open ocean sharks and rays"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_occupation/2241020f4fedfb2d65e2> a schema:Occupation ;
+    rdfs:label "conservationist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_occupation/fa92ad48222b9a42d6e4> a schema:Occupation ;
+    rdfs:label "shark expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_social_role/80db02721748ffa4f19a> a schema:Role ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_stance/4af3d88a3a93b679d7aa> a llmp:Stance ;
+    rdfs:label "concerned about the decline of open ocean shark populations due to overfishing and the rising demand for shark products"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_stance/8fbe3f28814af92cc3a6> a llmp:Stance ;
+    rdfs:label "committed to advocating for improved regulatory management and protecting these essential species from extinction"@en .
+
+<https://w3id.org/llm-persona/instance/persona_467/has_tenor/0987815e241511938968> a llmp:CommunicativeTenor ;
+    rdfs:label "shark expert and conservationist"@en .
+

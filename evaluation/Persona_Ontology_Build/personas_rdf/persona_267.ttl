@@ -1,0 +1,85 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_267> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_267.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_267/has_affiliation/84dbe1892480ed5cd3cd> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "Birthright AFRICA is a step in the right direction"@en,
+        "importance of education"@en,
+        "importance of her heritage"@en ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_267/has_community/8bee85f9baf974cab840> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_267/has_domain_understanding/90acf90012bf0154e58c>,
+        <https://w3id.org/llm-persona/instance/persona_267/has_domain_understanding/9d9ba2fd3f482c8abe25> ;
+    llmp:hasExpectation "a more diverse and inclusive education system"@en ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_267/has_goal/56df8afd8788dcdd92fe>,
+        <https://w3id.org/llm-persona/instance/persona_267/has_goal/7d605a78c4dff0f1d288> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_267/has_interest/42e875eaa1f7cfc06dc7>,
+        <https://w3id.org/llm-persona/instance/persona_267/has_interest/84741bc7856fce22ad19>,
+        <https://w3id.org/llm-persona/instance/persona_267/has_interest/89c8e01e001fee192c65>,
+        <https://w3id.org/llm-persona/instance/persona_267/has_interest/90acf90012bf0154e58c>,
+        <https://w3id.org/llm-persona/instance/persona_267/has_interest/a886c57055877fe8ac07> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_267/has_life_event/2ee2b94a586678dd2a9f> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_267/has_nationality/8bee85f9baf974cab840> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_267/has_preference/e6c4008b2e51337917db> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_267/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_267/has_stance/985bcba1daf55caf13fb>,
+        <https://w3id.org/llm-persona/instance/persona_267/has_stance/e6c4008b2e51337917db> .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_affiliation/84dbe1892480ed5cd3cd> a schema:Thing ;
+    rdfs:label "Birthright AFRICA"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_community/8bee85f9baf974cab840> a llmp:Community ;
+    rdfs:label "African-American"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_domain_understanding/90acf90012bf0154e58c> a llmp:DomainUnderstanding ;
+    rdfs:label "challenges faced by black students in the United States"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_domain_understanding/9d9ba2fd3f482c8abe25> a llmp:DomainUnderstanding ;
+    rdfs:label "access to education and study abroad programs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_goal/56df8afd8788dcdd92fe> a llmp:Goal ;
+    rdfs:label "create a more diverse and inclusive education system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_goal/7d605a78c4dff0f1d288> a llmp:Goal ;
+    rdfs:label "sharing her experiences and knowledge with others"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_interest/42e875eaa1f7cfc06dc7> a llmp:PreferenceStatement ;
+    rdfs:label "heritage"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_interest/84741bc7856fce22ad19> a llmp:PreferenceStatement ;
+    rdfs:label "access to education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_interest/89c8e01e001fee192c65> a llmp:PreferenceStatement ;
+    rdfs:label "study abroad programs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_interest/90acf90012bf0154e58c> a llmp:PreferenceStatement ;
+    rdfs:label "challenges faced by black students in the United States"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_interest/a886c57055877fe8ac07> a llmp:PreferenceStatement ;
+    rdfs:label "importance of education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_life_event/2ee2b94a586678dd2a9f> a bio:Event ;
+    rdfs:label "visited Africa multiple times"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_nationality/8bee85f9baf974cab840> a schema:Country ;
+    rdfs:label "African-American"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_preference/e6c4008b2e51337917db> a llmp:PreferenceStatement ;
+    rdfs:label "Birthright AFRICA is a step in the right direction"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_stance/985bcba1daf55caf13fb> a llmp:Stance ;
+    rdfs:label "her heritage and the importance of education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_267/has_stance/e6c4008b2e51337917db> a llmp:Stance ;
+    rdfs:label "Birthright AFRICA is a step in the right direction"@en .
+

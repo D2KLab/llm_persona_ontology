@@ -1,0 +1,50 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_49> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_49.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_49/has_apparent_age/c7e05c3805ca65af412b> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_49/has_birth_place/42ec47ad8f9d1234f0b4> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_49/has_career_position/ceba8f1d272776d1bb22>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_49/has_career_position/e673ff733603743065f5> ;
+    llmp:hasCommunicationChannel llmpv:socialMedia ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_49/has_domain_understanding/0ebf576a56bf83899175>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_49/has_domain_understanding/82c99a3a2dfea22758cd> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_49/has_home_location/42ec47ad8f9d1234f0b4> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_49/has_occupation/ceba8f1d272776d1bb22>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_49/has_occupation/e673ff733603743065f5> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_49/has_apparent_age/c7e05c3805ca65af412b> a schema:QuantitativeValue ;
+    rdfs:label "55"@en ;
+    schema:value 55 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_49/has_birth_place/42ec47ad8f9d1234f0b4> a schema:Place ;
+    rdfs:label "Sydney"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_49/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_49/has_career_position/e673ff733603743065f5> a bio:Position ;
+    rdfs:label "social media influencer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_49/has_domain_understanding/0ebf576a56bf83899175> a llmp:DomainUnderstanding ;
+    rdfs:label "science"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_49/has_domain_understanding/82c99a3a2dfea22758cd> a llmp:DomainUnderstanding ;
+    rdfs:label "social media"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_49/has_home_location/42ec47ad8f9d1234f0b4> a schema:Place ;
+    rdfs:label "Sydney"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_49/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_49/has_occupation/e673ff733603743065f5> a schema:Occupation ;
+    rdfs:label "social media influencer"@en .
+

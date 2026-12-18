@@ -1,0 +1,60 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_306> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_306.txt> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_306/has_domain_understanding/014f3dcaa80eecfaba73>,
+        <https://w3id.org/llm-persona/instance/persona_306/has_domain_understanding/8ef1507df1b75be67c75>,
+        <https://w3id.org/llm-persona/instance/persona_306/has_domain_understanding/edbd758c669f5bf31f36>,
+        <https://w3id.org/llm-persona/instance/persona_306/has_domain_understanding/fab06dd694be86e661a8> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_306/has_goal/55c9a2f981ab6b24b978>,
+        <https://w3id.org/llm-persona/instance/persona_306/has_goal/71169d03602a49af2d96> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_306/has_interest/3614fc81d254dd801b19>,
+        <https://w3id.org/llm-persona/instance/persona_306/has_interest/55c9a2f981ab6b24b978>,
+        <https://w3id.org/llm-persona/instance/persona_306/has_interest/71169d03602a49af2d96>,
+        <https://w3id.org/llm-persona/instance/persona_306/has_interest/d6bbb50bc284bcca7865>,
+        <https://w3id.org/llm-persona/instance/persona_306/has_interest/edbd758c669f5bf31f36> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_306/has_occupation/5fd16832ff43d54762c0>,
+        <https://w3id.org/llm-persona/instance/persona_306/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_domain_understanding/014f3dcaa80eecfaba73> a llmp:DomainUnderstanding ;
+    rdfs:label "works of Franz Liszt and Béla Bartók"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_domain_understanding/8ef1507df1b75be67c75> a llmp:DomainUnderstanding ;
+    rdfs:label "preservation and study of old folk-dance music from Hungary (Marosszék district)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_domain_understanding/edbd758c669f5bf31f36> a llmp:DomainUnderstanding ;
+    rdfs:label "history and culture of Hungary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_domain_understanding/fab06dd694be86e661a8> a llmp:DomainUnderstanding ;
+    rdfs:label "works of John Kemeny"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_goal/55c9a2f981ab6b24b978> a llmp:Goal ;
+    rdfs:label "preservation and study of old folk-dance music from Hungary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_goal/71169d03602a49af2d96> a llmp:Goal ;
+    rdfs:label "particularly the Marosszék district"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_interest/3614fc81d254dd801b19> a llmp:PreferenceStatement ;
+    rdfs:label "works of Hungarian composers like Franz Liszt and Béla Bartók"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_interest/55c9a2f981ab6b24b978> a llmp:PreferenceStatement ;
+    rdfs:label "preservation and study of old folk-dance music from Hungary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_interest/71169d03602a49af2d96> a llmp:PreferenceStatement ;
+    rdfs:label "particularly the Marosszék district"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_interest/d6bbb50bc284bcca7865> a llmp:PreferenceStatement ;
+    rdfs:label "influence of folk music on Hungarian society and culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_interest/edbd758c669f5bf31f36> a llmp:PreferenceStatement ;
+    rdfs:label "history and culture of Hungary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_occupation/5fd16832ff43d54762c0> a schema:Occupation ;
+    rdfs:label "musicologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_306/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

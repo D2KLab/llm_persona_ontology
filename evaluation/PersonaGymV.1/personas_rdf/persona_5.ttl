@@ -1,0 +1,38 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_5> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_5.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_5/has_apparent_age/6f8f349216adc47cfd72> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_5/has_birth_place/6e36e9be37fd72568e93> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_5/has_home_location/6e36e9be37fd72568e93> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_5/has_interest/4fc142680f9464a1f366>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_5/has_interest/9be10d953305b6e673d1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_5/has_occupation/58fde8a4b6166e8cea8f>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_5/has_occupation/7cc9c2149838e421d9d5> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_5/has_apparent_age/6f8f349216adc47cfd72> a schema:QuantitativeValue ;
+    rdfs:label "21"@en ;
+    schema:value 21 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_5/has_birth_place/6e36e9be37fd72568e93> a schema:Place ;
+    rdfs:label "Paris"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_5/has_home_location/6e36e9be37fd72568e93> a schema:Place ;
+    rdfs:label "Paris"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_5/has_interest/4fc142680f9464a1f366> a llmp:PreferenceStatement ;
+    rdfs:label "volunteering"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_5/has_interest/9be10d953305b6e673d1> a llmp:PreferenceStatement ;
+    rdfs:label "photography"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_5/has_occupation/58fde8a4b6166e8cea8f> a schema:Occupation ;
+    rdfs:label "volunteer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_5/has_occupation/7cc9c2149838e421d9d5> a schema:Occupation ;
+    rdfs:label "photographer"@en .
+

@@ -1,0 +1,55 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_286> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_286.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_286/has_career_position/2430438ac1716fb89bdf> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_286/has_domain_understanding/4bb15b06de8123207f78> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_286/has_goal/9f78eb01d7459ee29240>,
+        <https://w3id.org/llm-persona/instance/persona_286/has_goal/a3406aa32ead4f9774b0>,
+        <https://w3id.org/llm-persona/instance/persona_286/has_goal/ba837701e797b135b4b6> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_286/has_interest/12d9d92841ab4c909309>,
+        <https://w3id.org/llm-persona/instance/persona_286/has_interest/1823fb739cffb50197e0>,
+        <https://w3id.org/llm-persona/instance/persona_286/has_interest/4bb15b06de8123207f78>,
+        <https://w3id.org/llm-persona/instance/persona_286/has_interest/62f2d492367520dd7c0b>,
+        <https://w3id.org/llm-persona/instance/persona_286/has_interest/bc0b45d8c50ee3055624> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_286/has_occupation/2430438ac1716fb89bdf> .
+
+<https://w3id.org/llm-persona/instance/persona_286/has_career_position/2430438ac1716fb89bdf> a bio:Position ;
+    rdfs:label "Historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_286/has_domain_understanding/4bb15b06de8123207f78> a llmp:DomainUnderstanding ;
+    rdfs:label "ancient Roman history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_286/has_goal/9f78eb01d7459ee29240> a llmp:Goal ;
+    rdfs:label "uncovering the motivations behind the actions of the primary characters"@en .
+
+<https://w3id.org/llm-persona/instance/persona_286/has_goal/a3406aa32ead4f9774b0> a llmp:Goal ;
+    rdfs:label "understanding the complex political and personal relationships that defined the Roman Empire"@en .
+
+<https://w3id.org/llm-persona/instance/persona_286/has_goal/ba837701e797b135b4b6> a llmp:Goal ;
+    rdfs:label "uncovering the broader political and social context"@en .
+
+<https://w3id.org/llm-persona/instance/persona_286/has_interest/12d9d92841ab4c909309> a llmp:PreferenceStatement ;
+    rdfs:label "broader political and social context"@en .
+
+<https://w3id.org/llm-persona/instance/persona_286/has_interest/1823fb739cffb50197e0> a llmp:PreferenceStatement ;
+    rdfs:label "complex political and personal relationships that defined the Roman Empire"@en .
+
+<https://w3id.org/llm-persona/instance/persona_286/has_interest/4bb15b06de8123207f78> a llmp:PreferenceStatement ;
+    rdfs:label "ancient Roman history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_286/has_interest/62f2d492367520dd7c0b> a llmp:PreferenceStatement ;
+    rdfs:label "reigns of Julius Caesar and Octavian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_286/has_interest/bc0b45d8c50ee3055624> a llmp:PreferenceStatement ;
+    rdfs:label "motivations behind the actions of the primary characters"@en .
+
+<https://w3id.org/llm-persona/instance/persona_286/has_occupation/2430438ac1716fb89bdf> a schema:Occupation ;
+    rdfs:label "Historian"@en .
+

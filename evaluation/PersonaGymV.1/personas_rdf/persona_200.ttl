@@ -1,0 +1,35 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_200> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_200.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_200/has_apparent_age/c393fd8dc1b914b0a6d7> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_200/has_career_position/5541f52abe448088d1c7> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_200/has_home_location/da58e72c5b56aa7c204e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_200/has_interest/4fc142680f9464a1f366> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_200/has_occupation/5541f52abe448088d1c7>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_200/has_occupation/58fde8a4b6166e8cea8f> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_200/has_apparent_age/c393fd8dc1b914b0a6d7> a schema:QuantitativeValue ;
+    rdfs:label "43"@en ;
+    schema:value 43 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_200/has_career_position/5541f52abe448088d1c7> a bio:Position ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_200/has_home_location/da58e72c5b56aa7c204e> a schema:Place ;
+    rdfs:label "Beijing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_200/has_interest/4fc142680f9464a1f366> a llmp:PreferenceStatement ;
+    rdfs:label "volunteering"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_200/has_occupation/5541f52abe448088d1c7> a schema:Occupation ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_200/has_occupation/58fde8a4b6166e8cea8f> a schema:Occupation ;
+    rdfs:label "volunteer"@en .
+

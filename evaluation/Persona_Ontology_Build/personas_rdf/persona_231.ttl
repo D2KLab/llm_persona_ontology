@@ -1,0 +1,62 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_231> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_231.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_231/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_231/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasExpectation "latest advancements and innovations in flow cytometry and liquid biopsies"@en,
+        "latest technologies and instrumentation"@en,
+        "new and innovative ways to detect and monitor the progression of cancer cells"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_231/has_goal/88d3ef3d069e02bdeaf6> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_231/has_interest/10a831b69b5e149cb7b5>,
+        <https://w3id.org/llm-persona/instance/persona_231/has_interest/866e18a4e2544a485614>,
+        <https://w3id.org/llm-persona/instance/persona_231/has_interest/a978b8fcc6c9db068f82>,
+        <https://w3id.org/llm-persona/instance/persona_231/has_interest/e938870333f156d0135a> ;
+    llmp:hasLearningBehavior "eager to learn about the latest advancements and innovations"@en ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_231/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_231/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_231/has_preference/19de84acb27f0ee67245> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_231/has_social_role/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_231/has_social_role/ceba8f1d272776d1bb22> ;
+    llmp:hasToolUseBehavior "willing to invest in the latest technologies and instrumentation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_goal/88d3ef3d069e02bdeaf6> a llmp:Goal ;
+    rdfs:label "detect and monitor the progression of cancer cells"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_interest/10a831b69b5e149cb7b5> a llmp:PreferenceStatement ;
+    rdfs:label "application of flow cytometry to liquid biopsies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_interest/866e18a4e2544a485614> a llmp:PreferenceStatement ;
+    rdfs:label "latest advancements and innovations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_interest/a978b8fcc6c9db068f82> a llmp:PreferenceStatement ;
+    rdfs:label "molecular biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_interest/e938870333f156d0135a> a llmp:PreferenceStatement ;
+    rdfs:label "study of cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_preference/19de84acb27f0ee67245> a llmp:PreferenceStatement ;
+    rdfs:label "new and innovative ways to detect and monitor the progression of cancer cells"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_231/has_social_role/ceba8f1d272776d1bb22> a schema:Role ;
+    rdfs:label "scientist"@en .
+

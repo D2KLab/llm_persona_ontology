@@ -1,0 +1,72 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_273> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_273.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_273/has_achievement_event/8d2972c19d2d255b58aa>,
+        <https://w3id.org/llm-persona/instance/persona_273/has_achievement_event/8ff52c04bddb3b00ecec> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_273/has_career_position/2b001073d716c3bdb987>,
+        <https://w3id.org/llm-persona/instance/persona_273/has_career_position/62266a4084569f5631e0>,
+        <https://w3id.org/llm-persona/instance/persona_273/has_career_position/b4bb0fcb68dec9dcc43d>,
+        <https://w3id.org/llm-persona/instance/persona_273/has_career_position/ce01d789c6cb1237794c>,
+        <https://w3id.org/llm-persona/instance/persona_273/has_career_position/ddcb9084aad43cf944de>,
+        <https://w3id.org/llm-persona/instance/persona_273/has_career_position/f6a81887abb764957587> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_273/has_education_training_event/1e623bf22c82e29acdbe>,
+        <https://w3id.org/llm-persona/instance/persona_273/has_education_training_event/2889c1ce68a99f69cfc9>,
+        <https://w3id.org/llm-persona/instance/persona_273/has_education_training_event/52601112191a20cc74c3>,
+        <https://w3id.org/llm-persona/instance/persona_273/has_education_training_event/c51d18f305471d00d785>,
+        <https://w3id.org/llm-persona/instance/persona_273/has_education_training_event/cd2b63a2f1383a684836> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_273/has_goal/34e7bcd31e96de0c7976> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_273/has_occupation/b4bb0fcb68dec9dcc43d> ;
+    llmp:mustDo "have a license by passing the National Council Licensure Examination"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_achievement_event/8d2972c19d2d255b58aa> a bio:Event ;
+    rdfs:label "pass the U.S. Medical Licensing Examination"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_achievement_event/8ff52c04bddb3b00ecec> a bio:Event ;
+    rdfs:label "passing the National Council Licensure Examination"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_career_position/2b001073d716c3bdb987> a bio:Position ;
+    rdfs:label "obstetrics and gynecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_career_position/62266a4084569f5631e0> a bio:Position ;
+    rdfs:label "family medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_career_position/b4bb0fcb68dec9dcc43d> a bio:Position ;
+    rdfs:label "medical professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_career_position/ce01d789c6cb1237794c> a bio:Position ;
+    rdfs:label "pediatrics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_career_position/ddcb9084aad43cf944de> a bio:Position ;
+    rdfs:label "anesthesiology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_career_position/f6a81887abb764957587> a bio:Position ;
+    rdfs:label "dermatology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_education_training_event/1e623bf22c82e29acdbe> a bio:Event ;
+    rdfs:label "National Council Licensure Examination"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_education_training_event/2889c1ce68a99f69cfc9> a bio:Event ;
+    rdfs:label "U.S. Medical Licensing Examination"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_education_training_event/52601112191a20cc74c3> a bio:Event ;
+    rdfs:label "internship and residency training"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_education_training_event/c51d18f305471d00d785> a bio:Event ;
+    rdfs:label "medical school"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_education_training_event/cd2b63a2f1383a684836> a bio:Event ;
+    rdfs:label "bachelor's degree in science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_goal/34e7bcd31e96de0c7976> a llmp:Goal ;
+    rdfs:label "diagnosis and treatment of diseases and injuries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_273/has_occupation/b4bb0fcb68dec9dcc43d> a schema:Occupation ;
+    rdfs:label "medical professional"@en .
+

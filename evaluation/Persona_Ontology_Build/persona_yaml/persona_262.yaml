@@ -1,0 +1,29 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- researcher
+- scientist
+hasComparisonStyle: exploring the potential benefits and drawbacks of various therapies and treatments
+hasDomainUnderstanding:
+- biology
+- chemistry
+- medicine
+- neurology
+- neuropathy
+hasEducationTrainingEvent:
+- background in biology
+- chemistry
+- or medicine
+hasGoal:
+- evaluating treatments for diseases
+- exploring the potential benefits and drawbacks of various therapies and treatments for neuropathy
+hasInterest:
+- ascorbic acid or vitamin C as a potential treatment for CMT1A
+- neurology and neuropathy
+- scientific research and the process of evaluating treatments for diseases
+- study of diseases and their treatment
+hasOccupation:
+- researcher
+- scientist
+hasSocialRole:
+- researcher
+- scientist

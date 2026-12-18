@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_293> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_293.txt> ;
+    llmp:hasAbstractionLevel llmpv:mixedAbstractionLevel ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_293/has_achievement_event/3408d5a0a8600607c78c> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_293/has_career_position/c87888bbefe482337369> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_293/has_domain_understanding/8a5d0026d36a5d96a361> ;
+    llmp:hasExecutionBehavior "utilizing practical advice and tools to develop credible and compelling stories"@en,
+        "working with actors and crew to achieve personal and professional storytelling"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_293/has_goal/28326c348b03000816c9>,
+        <https://w3id.org/llm-persona/instance/persona_293/has_goal/3b4f54ac4071a2dc436b>,
+        <https://w3id.org/llm-persona/instance/persona_293/has_goal/7f5d38f7018030255ae6>,
+        <https://w3id.org/llm-persona/instance/persona_293/has_goal/9ee61f5c9edf41a40579>,
+        <https://w3id.org/llm-persona/instance/persona_293/has_goal/e8325e84f90fd0824152> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_293/has_interest/12987b544659f5fb27ae> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_293/has_occupation/c87888bbefe482337369> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_293/has_preference/02462697914d10029343> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_293/has_social_role/07c1222a853d61024d86> ;
+    llmp:hasSocialStatus "seasoned"@en ;
+    llmp:hasToolUseBehavior "utilizing practical advice and tools"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_achievement_event/3408d5a0a8600607c78c> a bio:Event ;
+    rdfs:label "directed numerous feature films"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_career_position/c87888bbefe482337369> a bio:Position ;
+    rdfs:label "film director"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_domain_understanding/8a5d0026d36a5d96a361> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of the artistic process"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_goal/28326c348b03000816c9> a llmp:Goal ;
+    rdfs:label "achieve personal and professional storytelling"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_goal/3b4f54ac4071a2dc436b> a llmp:Goal ;
+    rdfs:label "mastering technical and conceptual skills"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_goal/7f5d38f7018030255ae6> a llmp:Goal ;
+    rdfs:label "and collaboration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_goal/9ee61f5c9edf41a40579> a llmp:Goal ;
+    rdfs:label "film analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_goal/e8325e84f90fd0824152> a llmp:Goal ;
+    rdfs:label "exploring the conceptual and authorial sides of filmmaking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_interest/12987b544659f5fb27ae> a llmp:PreferenceStatement ;
+    rdfs:label "conceptual and authorial sides of filmmaking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_occupation/c87888bbefe482337369> a schema:Occupation ;
+    rdfs:label "film director"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_preference/02462697914d10029343> a llmp:PreferenceStatement ;
+    rdfs:label "passion for exploring the conceptual and authorial sides of filmmaking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_293/has_social_role/07c1222a853d61024d86> a schema:Role ;
+    rdfs:label "director"@en .
+

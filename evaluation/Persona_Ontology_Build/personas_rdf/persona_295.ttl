@@ -1,0 +1,83 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_295> a llmp:LLMPersona ;
+    rdfs:label "Elon Musk"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_295.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_295/has_achievement_event/461be9e341c4cfdb7ae0>,
+        <https://w3id.org/llm-persona/instance/persona_295/has_achievement_event/7d74d37ae824ac43d410> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_295/has_affiliation/601e9bcde9fd05a362f9> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "passionate advocate for space exploration"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_295/has_career_position/33e6dd44bf52be4dbfde>,
+        <https://w3id.org/llm-persona/instance/persona_295/has_career_position/72d7d8575ceeb6c116ee> ;
+    llmp:hasFullName "Elon Musk"@en ;
+    llmp:hasGivenName "Elon"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_295/has_goal/9801e28b3ae413f4ef3b>,
+        <https://w3id.org/llm-persona/instance/persona_295/has_goal/eceec3972dedb95fc500> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_295/has_interest/9801e28b3ae413f4ef3b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_295/has_occupation/7d554405c92cfcbe9f84>,
+        <https://w3id.org/llm-persona/instance/persona_295/has_occupation/de10874b8e939b0f67d4>,
+        <https://w3id.org/llm-persona/instance/persona_295/has_occupation/eb7ab06299f6d980c4e5> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_295/has_stance/e9add0895de0fc4e0051> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_295/has_tenor/3fff21a2e345b54f1d07>,
+        <https://w3id.org/llm-persona/instance/persona_295/has_tenor/7d554405c92cfcbe9f84>,
+        <https://w3id.org/llm-persona/instance/persona_295/has_tenor/877a2a67655e807e860c>,
+        <https://w3id.org/llm-persona/instance/persona_295/has_tenor/de10874b8e939b0f67d4>,
+        <https://w3id.org/llm-persona/instance/persona_295/has_tenor/eb7ab06299f6d980c4e5> .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_achievement_event/461be9e341c4cfdb7ae0> a bio:Event ;
+    rdfs:label "instrumental in the development of SpaceX's Starship and Super Heavy launch vehicles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_achievement_event/7d74d37ae824ac43d410> a bio:Event ;
+    rdfs:label "significant contributions to the development of space exploration technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_affiliation/601e9bcde9fd05a362f9> a schema:Thing ;
+    rdfs:label "SpaceX"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_career_position/33e6dd44bf52be4dbfde> a bio:Position ;
+    rdfs:label "founder"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_career_position/72d7d8575ceeb6c116ee> a bio:Position ;
+    rdfs:label "chief engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_goal/9801e28b3ae413f4ef3b> a llmp:Goal ;
+    rdfs:label "space exploration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_goal/eceec3972dedb95fc500> a llmp:Goal ;
+    rdfs:label "bold and audacious goals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_interest/9801e28b3ae413f4ef3b> a llmp:PreferenceStatement ;
+    rdfs:label "space exploration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_occupation/7d554405c92cfcbe9f84> a schema:Occupation ;
+    rdfs:label "tech entrepreneur"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_occupation/de10874b8e939b0f67d4> a schema:Occupation ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_occupation/eb7ab06299f6d980c4e5> a schema:Occupation ;
+    rdfs:label "innovator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_stance/e9add0895de0fc4e0051> a llmp:Stance ;
+    rdfs:label "passionate advocate for space exploration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_tenor/3fff21a2e345b54f1d07> a llmp:CommunicativeTenor ;
+    rdfs:label "founder and chief engineer of SpaceX"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_tenor/7d554405c92cfcbe9f84> a llmp:CommunicativeTenor ;
+    rdfs:label "tech entrepreneur"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_tenor/877a2a67655e807e860c> a llmp:CommunicativeTenor ;
+    rdfs:label "visionary entrepreneur"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_tenor/de10874b8e939b0f67d4> a llmp:CommunicativeTenor ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_295/has_tenor/eb7ab06299f6d980c4e5> a llmp:CommunicativeTenor ;
+    rdfs:label "innovator"@en .
+

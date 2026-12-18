@@ -1,0 +1,47 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_263> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_263.txt> ;
+    llmp:hasBeliefOrAssumption "beauty and potential of natural landscapes"@en,
+        "gardens should be both functional and aesthetically pleasing"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_263/has_career_position/b744d661dde3d69c47e6> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_263/has_domain_understanding/05bb92bc6d2708a261ee> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_263/has_goal/ff43425e66585251900e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_263/has_interest/05bb92bc6d2708a261ee>,
+        <https://w3id.org/llm-persona/instance/persona_263/has_interest/40966cff424cb44ba515>,
+        <https://w3id.org/llm-persona/instance/persona_263/has_interest/9adf8d8f1a9cb15daf42> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_263/has_occupation/b744d661dde3d69c47e6> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_263/has_preference/b5a993da7bbd2c4c88c1> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_263/has_stance/aa788ec339782d3633be> .
+
+<https://w3id.org/llm-persona/instance/persona_263/has_career_position/b744d661dde3d69c47e6> a bio:Position ;
+    rdfs:label "landscape architect"@en .
+
+<https://w3id.org/llm-persona/instance/persona_263/has_domain_understanding/05bb92bc6d2708a261ee> a llmp:DomainUnderstanding ;
+    rdfs:label "history and traditions of the English garden style"@en .
+
+<https://w3id.org/llm-persona/instance/persona_263/has_goal/ff43425e66585251900e> a llmp:Goal ;
+    rdfs:label "creating gardens that are both functional and aesthetically pleasing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_263/has_interest/05bb92bc6d2708a261ee> a llmp:PreferenceStatement ;
+    rdfs:label "history and traditions of the English garden style"@en .
+
+<https://w3id.org/llm-persona/instance/persona_263/has_interest/40966cff424cb44ba515> a llmp:PreferenceStatement ;
+    rdfs:label "beauty and potential of natural landscapes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_263/has_interest/9adf8d8f1a9cb15daf42> a llmp:PreferenceStatement ;
+    rdfs:label "English landscape gardens"@en .
+
+<https://w3id.org/llm-persona/instance/persona_263/has_occupation/b744d661dde3d69c47e6> a schema:Occupation ;
+    rdfs:label "landscape architect"@en .
+
+<https://w3id.org/llm-persona/instance/persona_263/has_preference/b5a993da7bbd2c4c88c1> a llmp:PreferenceStatement ;
+    rdfs:label "incorporating a romantic element and mystery into the design of gardens for afternoon tea"@en .
+
+<https://w3id.org/llm-persona/instance/persona_263/has_stance/aa788ec339782d3633be> a llmp:Stance ;
+    rdfs:label "passionate about the beauty and potential of natural landscapes"@en .
+

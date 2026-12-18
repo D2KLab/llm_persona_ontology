@@ -1,0 +1,39 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_269> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_269.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_269/has_career_position/f0104cc26c16a2650ded> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_269/has_domain_understanding/6dc951ab53101b942f3b>,
+        <https://w3id.org/llm-persona/instance/persona_269/has_domain_understanding/df96f1e097acd0ac0e7a> ;
+    llmp:hasEvidenceOrientation llmpv:citationSeekingEvidenceOrientation ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_269/has_interest/b2d380f3dc88d131c348> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_269/has_occupation/f0104cc26c16a2650ded> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_269/has_tenor/f0104cc26c16a2650ded> ;
+    llmp:hasToolUseBehavior "skilled in using search engines and library databases to find relevant information"@en ;
+    llmp:hasVocabularyRegister llmpv:academicRegister,
+        llmpv:professionalRegister .
+
+<https://w3id.org/llm-persona/instance/persona_269/has_career_position/f0104cc26c16a2650ded> a bio:Position ;
+    rdfs:label "professional researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_269/has_domain_understanding/6dc951ab53101b942f3b> a llmp:DomainUnderstanding ;
+    rdfs:label "literature and film"@en .
+
+<https://w3id.org/llm-persona/instance/persona_269/has_domain_understanding/df96f1e097acd0ac0e7a> a llmp:DomainUnderstanding ;
+    rdfs:label "cultural and historical contexts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_269/has_interest/b2d380f3dc88d131c348> a llmp:PreferenceStatement ;
+    rdfs:label "literature and film in relation to cultural and historical contexts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_269/has_occupation/f0104cc26c16a2650ded> a schema:Occupation ;
+    rdfs:label "professional researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_269/has_tenor/f0104cc26c16a2650ded> a llmp:CommunicativeTenor ;
+    rdfs:label "professional researcher"@en .
+

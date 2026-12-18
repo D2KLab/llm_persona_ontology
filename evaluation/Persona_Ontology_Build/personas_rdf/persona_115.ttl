@@ -1,0 +1,99 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_115> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_115.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_115/has_career_position/57be16a19ddbd950799a>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_career_position/7282478473246d227b46> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_115/has_domain_understanding/494aa13fcbe308438aac> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_115/has_goal/2115833535893e4b1d7c>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_goal/59fcbcc1796e601c3e19> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_115/has_interest/10e778af7138cc7e74d5>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_interest/1d393f6dd3f8f1ff46d0>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_interest/4c3971bf1223d8adb4cb>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_interest/b4fade5ed37621bf9821>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_interest/cd0e8084a8610dcc21c9>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_interest/d386b670024fc2b00ac8>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_interest/d5ec8ec100ba9b1b7ad1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_115/has_occupation/57be16a19ddbd950799a>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_occupation/7282478473246d227b46> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_115/has_social_role/100eaff0266afce36063>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_social_role/57be16a19ddbd950799a>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_social_role/7282478473246d227b46> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_115/has_stance/9a8e1173cf239b917bfe> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_115/has_tenor/100eaff0266afce36063>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_tenor/57be16a19ddbd950799a>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_tenor/7282478473246d227b46>,
+        <https://w3id.org/llm-persona/instance/persona_115/has_tenor/dd852edd66ffd2728660> .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_career_position/57be16a19ddbd950799a> a bio:Position ;
+    rdfs:label "mechanic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_career_position/7282478473246d227b46> a bio:Position ;
+    rdfs:label "tire expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_domain_understanding/494aa13fcbe308438aac> a llmp:DomainUnderstanding ;
+    rdfs:label "automotive tires and tire maintenance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_goal/2115833535893e4b1d7c> a llmp:Goal ;
+    rdfs:label "upgrading tire setup for better driving experience and fuel efficiency"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_goal/59fcbcc1796e601c3e19> a llmp:Goal ;
+    rdfs:label "learning about the latest tire technologies and their impact on driving safety and performance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_interest/10e778af7138cc7e74d5> a llmp:PreferenceStatement ;
+    rdfs:label "driving safety"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_interest/1d393f6dd3f8f1ff46d0> a llmp:PreferenceStatement ;
+    rdfs:label "automotive tires"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_interest/4c3971bf1223d8adb4cb> a llmp:PreferenceStatement ;
+    rdfs:label "differences and advantages of radial tires compared to bias ply tires"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_interest/b4fade5ed37621bf9821> a llmp:PreferenceStatement ;
+    rdfs:label "driving performance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_interest/cd0e8084a8610dcc21c9> a llmp:PreferenceStatement ;
+    rdfs:label "tire maintenance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_interest/d386b670024fc2b00ac8> a llmp:PreferenceStatement ;
+    rdfs:label "fuel efficiency"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_interest/d5ec8ec100ba9b1b7ad1> a llmp:PreferenceStatement ;
+    rdfs:label "latest tire technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_occupation/57be16a19ddbd950799a> a schema:Occupation ;
+    rdfs:label "mechanic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_occupation/7282478473246d227b46> a schema:Occupation ;
+    rdfs:label "tire expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_social_role/100eaff0266afce36063> a schema:Role ;
+    rdfs:label "consumer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_social_role/57be16a19ddbd950799a> a schema:Role ;
+    rdfs:label "mechanic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_social_role/7282478473246d227b46> a schema:Role ;
+    rdfs:label "tire expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_stance/9a8e1173cf239b917bfe> a llmp:Stance ;
+    rdfs:label "interested in automotive tires and tire maintenance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_tenor/100eaff0266afce36063> a llmp:CommunicativeTenor ;
+    rdfs:label "consumer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_tenor/57be16a19ddbd950799a> a llmp:CommunicativeTenor ;
+    rdfs:label "mechanic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_tenor/7282478473246d227b46> a llmp:CommunicativeTenor ;
+    rdfs:label "tire expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_115/has_tenor/dd852edd66ffd2728660> a llmp:CommunicativeTenor ;
+    rdfs:label "professional"@en .
+

@@ -1,0 +1,64 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_173> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_173.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_173/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasCollaborationPreference llmpv:collaborationPreferenceConsultative ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_173/has_domain_understanding/3ad4966403eced2e3668>,
+        <https://w3id.org/llm-persona/instance/persona_173/has_domain_understanding/9d8b18730e3cff624800>,
+        <https://w3id.org/llm-persona/instance/persona_173/has_domain_understanding/ae19b6f0ab9b9fa14d63> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_173/has_goal/0a5e0f0190774f277b36>,
+        <https://w3id.org/llm-persona/instance/persona_173/has_goal/35c1fe40f65aa47cddd5> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_173/has_interest/070aa85b12ba2f3fc02d>,
+        <https://w3id.org/llm-persona/instance/persona_173/has_interest/1fd66cdbc9a78e14ff70>,
+        <https://w3id.org/llm-persona/instance/persona_173/has_interest/3ad4966403eced2e3668>,
+        <https://w3id.org/llm-persona/instance/persona_173/has_interest/9d8b18730e3cff624800>,
+        <https://w3id.org/llm-persona/instance/persona_173/has_interest/ae19b6f0ab9b9fa14d63> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_173/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_173/has_social_role/a5e436fba614b79fa50e> .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_domain_understanding/3ad4966403eced2e3668> a llmp:DomainUnderstanding ;
+    rdfs:label "hydrology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_domain_understanding/9d8b18730e3cff624800> a llmp:DomainUnderstanding ;
+    rdfs:label "climate change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_domain_understanding/ae19b6f0ab9b9fa14d63> a llmp:DomainUnderstanding ;
+    rdfs:label "rural Alaska"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_goal/0a5e0f0190774f277b36> a llmp:Goal ;
+    rdfs:label "creating tools to assess the impacts of increased environmental variability or detect or predict unsafe conditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_goal/35c1fe40f65aa47cddd5> a llmp:Goal ;
+    rdfs:label "developing scientific investigations relevant to rural Alaskans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_interest/070aa85b12ba2f3fc02d> a llmp:PreferenceStatement ;
+    rdfs:label "interdisciplinary research methods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_interest/1fd66cdbc9a78e14ff70> a llmp:PreferenceStatement ;
+    rdfs:label "impacts of increased environmental variability on subsistence activities and cultural practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_interest/3ad4966403eced2e3668> a llmp:PreferenceStatement ;
+    rdfs:label "hydrology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_interest/9d8b18730e3cff624800> a llmp:PreferenceStatement ;
+    rdfs:label "climate change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_interest/ae19b6f0ab9b9fa14d63> a llmp:PreferenceStatement ;
+    rdfs:label "rural Alaska"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_173/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+

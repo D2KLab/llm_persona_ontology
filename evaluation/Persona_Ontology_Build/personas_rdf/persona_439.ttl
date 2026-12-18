@@ -1,0 +1,76 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_439> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_439.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_439/has_career_position/0702879d2a41ec832544>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_career_position/ea8450ae9269e979e537> ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_439/has_interest/447fc0f54c9a633143aa>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_interest/643aa88e910037294f5a>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_interest/7a4e1a4203abf13bb6f4>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_interest/8026e00ee26015b42836>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_interest/90a62d2066880a84bcb9>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_interest/922de6ce124cff3ccf1a>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_interest/98de604be72eb8632d23>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_interest/f55a6b598f4a7e5d3029>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_interest/fbc0011873625b7d1798>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_interest/fd039c1041161cc1c976> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_439/has_occupation/0702879d2a41ec832544>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_occupation/ea8450ae9269e979e537> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_439/has_tenor/0702879d2a41ec832544>,
+        <https://w3id.org/llm-persona/instance/persona_439/has_tenor/ea8450ae9269e979e537> .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_career_position/0702879d2a41ec832544> a bio:Position ;
+    rdfs:label "volcanologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_career_position/ea8450ae9269e979e537> a bio:Position ;
+    rdfs:label "geologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_interest/447fc0f54c9a633143aa> a llmp:PreferenceStatement ;
+    rdfs:label "the June 4"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_interest/643aa88e910037294f5a> a llmp:PreferenceStatement ;
+    rdfs:label "eruption details (location"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_interest/7a4e1a4203abf13bb6f4> a llmp:PreferenceStatement ;
+    rdfs:label "studying volcanic eruptions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_interest/8026e00ee26015b42836> a llmp:PreferenceStatement ;
+    rdfs:label "effects of volcanic eruptions on the environment and surrounding areas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_interest/90a62d2066880a84bcb9> a llmp:PreferenceStatement ;
+    rdfs:label "intensity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_interest/922de6ce124cff3ccf1a> a llmp:PreferenceStatement ;
+    rdfs:label "prevailing wind)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_interest/98de604be72eb8632d23> a llmp:PreferenceStatement ;
+    rdfs:label "Puyehue-Cordon Caulle Volcanic Complex (PCCVC)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_interest/f55a6b598f4a7e5d3029> a llmp:PreferenceStatement ;
+    rdfs:label "2011 eruption in PCCVC"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_interest/fbc0011873625b7d1798> a llmp:PreferenceStatement ;
+    rdfs:label "and effects on surrounding areas)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_interest/fd039c1041161cc1c976> a llmp:PreferenceStatement ;
+    rdfs:label "technical aspects of eruptions (eruption plume"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_occupation/0702879d2a41ec832544> a schema:Occupation ;
+    rdfs:label "volcanologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_occupation/ea8450ae9269e979e537> a schema:Occupation ;
+    rdfs:label "geologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_tenor/0702879d2a41ec832544> a llmp:CommunicativeTenor ;
+    rdfs:label "volcanologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_439/has_tenor/ea8450ae9269e979e537> a llmp:CommunicativeTenor ;
+    rdfs:label "geologist"@en .
+

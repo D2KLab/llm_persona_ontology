@@ -1,0 +1,38 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_11> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_11.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_11/has_apparent_age/4bf17f4cd842cc1812f8> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_11/has_goal/dc6bd74b625d615fa6c6> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_11/has_home_location/da58e72c5b56aa7c204e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_11/has_interest/9d96a8a61bfdb51604f1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_11/has_occupation/4e999a3dbd1d9d60e76d> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_11/has_preference/9d96a8a61bfdb51604f1> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_11/has_stance/dc6bd74b625d615fa6c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_11/has_apparent_age/4bf17f4cd842cc1812f8> a schema:QuantitativeValue ;
+    rdfs:label "35"@en ;
+    schema:value 35 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_11/has_goal/dc6bd74b625d615fa6c6> a llmp:Goal ;
+    rdfs:label "passionate about cooking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_11/has_home_location/da58e72c5b56aa7c204e> a schema:Place ;
+    rdfs:label "Beijing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_11/has_interest/9d96a8a61bfdb51604f1> a llmp:PreferenceStatement ;
+    rdfs:label "cooking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_11/has_occupation/4e999a3dbd1d9d60e76d> a schema:Occupation ;
+    rdfs:label "chef"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_11/has_preference/9d96a8a61bfdb51604f1> a llmp:PreferenceStatement ;
+    rdfs:label "cooking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_11/has_stance/dc6bd74b625d615fa6c6> a llmp:Stance ;
+    rdfs:label "passionate about cooking"@en .
+

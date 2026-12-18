@@ -1,0 +1,61 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_431> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_431.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_431/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_431/has_domain_understanding/bd57c878c906f831f8f0> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_431/has_goal/5585995b71c1f286f81c>,
+        <https://w3id.org/llm-persona/instance/persona_431/has_goal/986ec2f5821ce2d80ce4>,
+        <https://w3id.org/llm-persona/instance/persona_431/has_goal/f6ccbe6abd8e5515e928>,
+        <https://w3id.org/llm-persona/instance/persona_431/has_goal/fc60d2f39f7955003b64> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_431/has_interest/280236928611ddcc4ea7>,
+        <https://w3id.org/llm-persona/instance/persona_431/has_interest/2deb141fa44a31c24394>,
+        <https://w3id.org/llm-persona/instance/persona_431/has_interest/4924466f22c7ccfa38fa>,
+        <https://w3id.org/llm-persona/instance/persona_431/has_interest/77f2507a534930baccc3>,
+        <https://w3id.org/llm-persona/instance/persona_431/has_interest/9664fbe79e2f81688f13>,
+        <https://w3id.org/llm-persona/instance/persona_431/has_interest/b1de64f36c18a4bd635d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_431/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_domain_understanding/bd57c878c906f831f8f0> a llmp:DomainUnderstanding ;
+    rdfs:label "English surnames and their origins"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_goal/5585995b71c1f286f81c> a llmp:Goal ;
+    rdfs:label "understanding the history of the Thorn coat of arms and its development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_goal/986ec2f5821ce2d80ce4> a llmp:Goal ;
+    rdfs:label "tracing its usage in various ancient manuscripts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_goal/f6ccbe6abd8e5515e928> a llmp:Goal ;
+    rdfs:label "tracing the history of the Thorn surname and its variations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_goal/fc60d2f39f7955003b64> a llmp:Goal ;
+    rdfs:label "understanding the political and social factors that influenced the spelling and pronunciation of the name"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_interest/280236928611ddcc4ea7> a llmp:PreferenceStatement ;
+    rdfs:label "political and social factors that influenced the spelling and pronunciation of the name"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_interest/2deb141fa44a31c24394> a llmp:PreferenceStatement ;
+    rdfs:label "usage of the Thorn surname in various ancient manuscripts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_interest/4924466f22c7ccfa38fa> a llmp:PreferenceStatement ;
+    rdfs:label "the history of the Thorn coat of arms and its development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_interest/77f2507a534930baccc3> a llmp:PreferenceStatement ;
+    rdfs:label "English surnames and their variations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_interest/9664fbe79e2f81688f13> a llmp:PreferenceStatement ;
+    rdfs:label "study of surnames and their origins"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_interest/b1de64f36c18a4bd635d> a llmp:PreferenceStatement ;
+    rdfs:label "the history of the Thorn surname and its variations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_431/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

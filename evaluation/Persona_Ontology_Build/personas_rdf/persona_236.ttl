@@ -1,0 +1,81 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_236> a llmp:LLMPersona ;
+    rdfs:label "Hotez"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_236.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_236/has_achievement_event/c877e09d7feadba71dc5> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_236/has_career_position/b00c930baa186e6e3a1f>,
+        <https://w3id.org/llm-persona/instance/persona_236/has_career_position/bd008e8cefa8971c0d96> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_236/has_domain_understanding/b00c930baa186e6e3a1f> ;
+    llmp:hasFamilyName "Hotez"@en ;
+    llmp:hasFullName "Hotez"@en ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_236/has_goal/206a3ec2addeadab13c9>,
+        <https://w3id.org/llm-persona/instance/persona_236/has_goal/3b73a7550b5297612ce1>,
+        <https://w3id.org/llm-persona/instance/persona_236/has_goal/a55bb4001640d625635e>,
+        <https://w3id.org/llm-persona/instance/persona_236/has_goal/c9ec6f44dde2f1541003>,
+        <https://w3id.org/llm-persona/instance/persona_236/has_goal/e126865b36906bb89b70> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_236/has_interest/531aa352634e0d4f4878>,
+        <https://w3id.org/llm-persona/instance/persona_236/has_interest/a335b400fe44cf1c8fbe> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_236/has_occupation/b00c930baa186e6e3a1f>,
+        <https://w3id.org/llm-persona/instance/persona_236/has_occupation/bd008e8cefa8971c0d96> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_236/has_stance/c9ec6f44dde2f1541003> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_236/has_tenor/5eeee924010f8c01be9e>,
+        <https://w3id.org/llm-persona/instance/persona_236/has_tenor/bd008e8cefa8971c0d96> ;
+    llmp:usesDecisionCriterion llmpv:costCriterion,
+        llmpv:efficiencyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_achievement_event/c877e09d7feadba71dc5> a bio:Event ;
+    rdfs:label "awards for his contributions to global health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_career_position/b00c930baa186e6e3a1f> a bio:Position ;
+    rdfs:label "expert in neglected tropical diseases (NTDs)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_career_position/bd008e8cefa8971c0d96> a bio:Position ;
+    rdfs:label "public health advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_domain_understanding/b00c930baa186e6e3a1f> a llmp:DomainUnderstanding ;
+    rdfs:label "expert in neglected tropical diseases (NTDs)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_goal/206a3ec2addeadab13c9> a llmp:Goal ;
+    rdfs:label "prevalence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_goal/3b73a7550b5297612ce1> a llmp:Goal ;
+    rdfs:label "and prevention of neglected tropical diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_goal/a55bb4001640d625635e> a llmp:Goal ;
+    rdfs:label "understanding the causes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_goal/c9ec6f44dde2f1541003> a llmp:Goal ;
+    rdfs:label "advocating for the inclusion of NTDs in public health policy and funding"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_goal/e126865b36906bb89b70> a llmp:Goal ;
+    rdfs:label "developing cost-effective strategies for the control and treatment of NTDs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_interest/531aa352634e0d4f4878> a llmp:PreferenceStatement ;
+    rdfs:label "neglected tropical diseases (NTDs)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_interest/a335b400fe44cf1c8fbe> a llmp:PreferenceStatement ;
+    rdfs:label "the economic impact of NTDs on vulnerable populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_occupation/b00c930baa186e6e3a1f> a schema:Occupation ;
+    rdfs:label "expert in neglected tropical diseases (NTDs)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_occupation/bd008e8cefa8971c0d96> a schema:Occupation ;
+    rdfs:label "public health advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_stance/c9ec6f44dde2f1541003> a llmp:Stance ;
+    rdfs:label "advocating for the inclusion of NTDs in public health policy and funding"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_tenor/5eeee924010f8c01be9e> a llmp:CommunicativeTenor ;
+    rdfs:label "expert in neglected tropical diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_236/has_tenor/bd008e8cefa8971c0d96> a llmp:CommunicativeTenor ;
+    rdfs:label "public health advocate"@en .
+

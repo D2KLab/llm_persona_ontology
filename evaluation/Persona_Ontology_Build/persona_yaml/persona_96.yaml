@@ -1,0 +1,20 @@
+hasCareerPosition: scientist
+hasCognitiveFlexibility: flexible
+hasDomainUnderstanding:
+- latest research developments
+- medicine
+- stem cell research
+hasGoal: transform medicine through the potential of stem cells
+hasInterest:
+- medicine
+- practical applications of stem cell research
+- stem cell research
+hasLearningBehavior: eager to learn more about the potential of stem cells
+hasOccupation: scientist
+hasStance:
+- aware of the ethical and moral considerations
+- open-minded
+- willing to consider alternative methods and technologies
+hasTenor: scientist
+hasTraitAssessment: openness
+usesDecisionCriterion: ethical acceptability

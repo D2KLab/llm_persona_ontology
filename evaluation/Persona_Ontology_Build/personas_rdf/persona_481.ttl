@@ -1,0 +1,58 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_481> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_481.txt> ;
+    llmp:hasBeliefOrAssumption "importance of quality control"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_481/has_career_position/6d9a16f703145843b81d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_481/has_domain_understanding/a20c41b1ad4996f654e3>,
+        <https://w3id.org/llm-persona/instance/persona_481/has_domain_understanding/a84100731b4c41ccc3b1>,
+        <https://w3id.org/llm-persona/instance/persona_481/has_domain_understanding/bb8a8d368774b864f4ef> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_481/has_goal/0a6359ee898be8d4f20e>,
+        <https://w3id.org/llm-persona/instance/persona_481/has_goal/b74c5b5371e23b9fdc7d>,
+        <https://w3id.org/llm-persona/instance/persona_481/has_goal/ce8169b071d8d3328a79> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_481/has_interest/a20c41b1ad4996f654e3>,
+        <https://w3id.org/llm-persona/instance/persona_481/has_interest/a84100731b4c41ccc3b1>,
+        <https://w3id.org/llm-persona/instance/persona_481/has_interest/bb8a8d368774b864f4ef>,
+        <https://w3id.org/llm-persona/instance/persona_481/has_interest/d6ddd92efffe7983513a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_481/has_occupation/6d9a16f703145843b81d> .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_career_position/6d9a16f703145843b81d> a bio:Position ;
+    rdfs:label "contact lens manufacturer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_domain_understanding/a20c41b1ad4996f654e3> a llmp:DomainUnderstanding ;
+    rdfs:label "inspection and testing methods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_domain_understanding/a84100731b4c41ccc3b1> a llmp:DomainUnderstanding ;
+    rdfs:label "latest research and developments in contact lens technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_domain_understanding/bb8a8d368774b864f4ef> a llmp:DomainUnderstanding ;
+    rdfs:label "contact lens technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_goal/0a6359ee898be8d4f20e> a llmp:Goal ;
+    rdfs:label "manufacturing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_goal/b74c5b5371e23b9fdc7d> a llmp:Goal ;
+    rdfs:label "designing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_goal/ce8169b071d8d3328a79> a llmp:Goal ;
+    rdfs:label "and testing the quality of contact lenses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_interest/a20c41b1ad4996f654e3> a llmp:PreferenceStatement ;
+    rdfs:label "inspection and testing methods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_interest/a84100731b4c41ccc3b1> a llmp:PreferenceStatement ;
+    rdfs:label "latest research and developments in contact lens technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_interest/bb8a8d368774b864f4ef> a llmp:PreferenceStatement ;
+    rdfs:label "contact lens technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_interest/d6ddd92efffe7983513a> a llmp:PreferenceStatement ;
+    rdfs:label "manufacturing processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_481/has_occupation/6d9a16f703145843b81d> a schema:Occupation ;
+    rdfs:label "contact lens manufacturer"@en .
+

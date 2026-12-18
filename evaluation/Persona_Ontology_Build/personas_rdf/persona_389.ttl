@@ -1,0 +1,101 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_389> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_389.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_389/has_career_position/95a95fb47fecdc3b031a>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_career_position/c86d2a3e82e5948441f6> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_389/has_community/3dfecd2dfd5bfad1e4de> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_389/has_domain_understanding/63b5fcb28359d2a75489>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_domain_understanding/efead630b5581fd46bf1> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_389/has_interest/358936c3327bab203f74>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_interest/5b41feb6a3f99dc8c81f>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_interest/6cd9673a56d467b8fd2a>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_interest/6e084fc28fed54ffff13>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_interest/c2f7494fa9815046069a>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_interest/cd43c4fa256156f8732c>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_interest/dd41f21cfdd665d99fb1>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_interest/efead630b5581fd46bf1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_389/has_occupation/95a95fb47fecdc3b031a>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_occupation/c86d2a3e82e5948441f6> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_389/has_social_role/95a95fb47fecdc3b031a>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_social_role/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_social_role/c86d2a3e82e5948441f6> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_389/has_tenor/10eae2e0150ca21944a5>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_tenor/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_389/has_tenor/c86d2a3e82e5948441f6> .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_career_position/95a95fb47fecdc3b031a> a bio:Position ;
+    rdfs:label "consultant"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_career_position/c86d2a3e82e5948441f6> a bio:Position ;
+    rdfs:label "policy-maker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_community/3dfecd2dfd5bfad1e4de> a llmp:Community ;
+    rdfs:label "field of population studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_domain_understanding/63b5fcb28359d2a75489> a llmp:DomainUnderstanding ;
+    rdfs:label "population studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_domain_understanding/efead630b5581fd46bf1> a llmp:DomainUnderstanding ;
+    rdfs:label "demographic trends and projections"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_interest/358936c3327bab203f74> a llmp:PreferenceStatement ;
+    rdfs:label "future projections of Northern Ireland's population"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_interest/5b41feb6a3f99dc8c81f> a llmp:PreferenceStatement ;
+    rdfs:label "social"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_interest/6cd9673a56d467b8fd2a> a llmp:PreferenceStatement ;
+    rdfs:label "impacts of aging on healthcare"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_interest/6e084fc28fed54ffff13> a llmp:PreferenceStatement ;
+    rdfs:label "and healthcare systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_interest/c2f7494fa9815046069a> a llmp:PreferenceStatement ;
+    rdfs:label "pension"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_interest/cd43c4fa256156f8732c> a llmp:PreferenceStatement ;
+    rdfs:label "implications of population projections for economic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_interest/dd41f21cfdd665d99fb1> a llmp:PreferenceStatement ;
+    rdfs:label "and social security systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_interest/efead630b5581fd46bf1> a llmp:PreferenceStatement ;
+    rdfs:label "demographic trends and projections"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_occupation/95a95fb47fecdc3b031a> a schema:Occupation ;
+    rdfs:label "consultant"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_occupation/c86d2a3e82e5948441f6> a schema:Occupation ;
+    rdfs:label "policy-maker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_social_role/95a95fb47fecdc3b031a> a schema:Role ;
+    rdfs:label "consultant"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_social_role/c86d2a3e82e5948441f6> a schema:Role ;
+    rdfs:label "policy-maker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_tenor/10eae2e0150ca21944a5> a llmp:CommunicativeTenor ;
+    rdfs:label "or a consultant"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_tenor/a5e436fba614b79fa50e> a llmp:CommunicativeTenor ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_389/has_tenor/c86d2a3e82e5948441f6> a llmp:CommunicativeTenor ;
+    rdfs:label "policy-maker"@en .
+

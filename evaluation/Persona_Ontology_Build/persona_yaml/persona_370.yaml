@@ -1,0 +1,30 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- emergency room physician
+- pediatrician
+- public health expert
+hasDomainUnderstanding:
+- and treatment of choking
+- knowledgeable about the causes
+- symptoms
+hasGoal:
+- improving public health
+- promoting safe and effective choking prevention strategies
+- reducing the incidence of choking incidents in children
+hasInterest:
+- and treatment of choking
+- causes
+- educating the public on how to recognize and respond to choking incidents
+- symptoms
+hasOccupation:
+- emergency room physician
+- healthcare professional
+- pediatrician
+- public health expert
+hasSocialRole:
+- emergency room physician
+- healthcare professional
+- pediatrician
+- public health expert
+hasStance: dedicated to improving public health and reducing the incidence of choking incidents in children
+hasTenor: healthcare professional

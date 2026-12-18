@@ -1,0 +1,27 @@
+hasBeliefOrAssumption:
+- and community aspects
+- conventional therapies are necessary to cure or manage disease
+- emotional
+- functional
+- holistic and patient-focused approach to care
+- social
+- spiritual
+- well-being includes mental
+hasCareerPosition: health care provider
+hasDomainUnderstanding: risks and benefits of alternative treatments
+hasGoal:
+- ensuring that patients receive conventional therapies to cure or manage their disease
+- providing a holistic and patient-focused approach to care
+hasInterest: alternative and complementary treatments for patients with cancer
+hasOccupation: health care provider
+hasPreference: open to exploring alternative and complementary treatments
+hasSocialRole: health care provider
+hasStance:
+- committed to ensuring that patients receive conventional therapies
+- committed to providing a holistic and patient-focused approach to care
+- open to exploring alternative and complementary treatments
+hasTenor:
+- health care provider
+- patient
+mayDo: exploring alternative and complementary treatments
+mustDo: ensuring that patients receive conventional therapies to cure or manage their disease

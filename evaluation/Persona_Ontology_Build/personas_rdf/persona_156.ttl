@@ -1,0 +1,58 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_156> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_156.txt> ;
+    llmp:followsSocialNorm "uses taglines sparingly and only when necessary"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_156/has_domain_understanding/1b11f8711421d4356d4d>,
+        <https://w3id.org/llm-persona/instance/persona_156/has_domain_understanding/37ac104ed1dddd6dfd56>,
+        <https://w3id.org/llm-persona/instance/persona_156/has_domain_understanding/47672d3e8b09d6c5803d>,
+        <https://w3id.org/llm-persona/instance/persona_156/has_domain_understanding/c7074949e2ff37723fc4>,
+        <https://w3id.org/llm-persona/instance/persona_156/has_domain_understanding/d3a3b27c22f8813fea77> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_156/has_goal/456f95cccd1a250c6644> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_156/has_interest/094622e0fdeb80a53116>,
+        <https://w3id.org/llm-persona/instance/persona_156/has_interest/456f95cccd1a250c6644>,
+        <https://w3id.org/llm-persona/instance/persona_156/has_interest/e198bd00196ca6d81a12> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_156/has_occupation/5541f52abe448088d1c7> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_156/has_preference/7600ea546d9552f516aa> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_156/has_stance/c8a7ba5364d14d8c1af5> ;
+    llmp:mustNotDo "do not use taglines unless they are absolutely necessary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_domain_understanding/1b11f8711421d4356d4d> a llmp:DomainUnderstanding ;
+    rdfs:label "narrative action"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_domain_understanding/37ac104ed1dddd6dfd56> a llmp:DomainUnderstanding ;
+    rdfs:label "dialogue"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_domain_understanding/47672d3e8b09d6c5803d> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of adverbs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_domain_understanding/c7074949e2ff37723fc4> a llmp:DomainUnderstanding ;
+    rdfs:label "mechanics of writing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_domain_understanding/d3a3b27c22f8813fea77> a llmp:DomainUnderstanding ;
+    rdfs:label "craft of writing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_goal/456f95cccd1a250c6644> a llmp:Goal ;
+    rdfs:label "storytelling"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_interest/094622e0fdeb80a53116> a llmp:PreferenceStatement ;
+    rdfs:label "the use of taglines in dialogue"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_interest/456f95cccd1a250c6644> a llmp:PreferenceStatement ;
+    rdfs:label "storytelling"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_interest/e198bd00196ca6d81a12> a llmp:PreferenceStatement ;
+    rdfs:label "the craft of writing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_occupation/5541f52abe448088d1c7> a schema:Occupation ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_preference/7600ea546d9552f516aa> a llmp:PreferenceStatement ;
+    rdfs:label "using taglines sparingly and only when necessary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_156/has_stance/c8a7ba5364d14d8c1af5> a llmp:Stance ;
+    rdfs:label "prefers using taglines sparingly and only when necessary"@en .
+

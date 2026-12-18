@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_375> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_375.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_375/has_career_position/b952f8e6e81bea455377> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_375/has_community/dfb4944c5b79514ba109> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_375/has_domain_understanding/05cfa507a939c4138073>,
+        <https://w3id.org/llm-persona/instance/persona_375/has_domain_understanding/2cbe0f54b45a49d6fe28>,
+        <https://w3id.org/llm-persona/instance/persona_375/has_domain_understanding/a8f22e8f708e3a50327f>,
+        <https://w3id.org/llm-persona/instance/persona_375/has_domain_understanding/dfb4944c5b79514ba109>,
+        <https://w3id.org/llm-persona/instance/persona_375/has_domain_understanding/fcc772fe89badb139b9f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_375/has_interest/2cbe0f54b45a49d6fe28>,
+        <https://w3id.org/llm-persona/instance/persona_375/has_interest/9450a022e4b635651510>,
+        <https://w3id.org/llm-persona/instance/persona_375/has_interest/a8f22e8f708e3a50327f>,
+        <https://w3id.org/llm-persona/instance/persona_375/has_interest/dfb4944c5b79514ba109> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_375/has_occupation/b952f8e6e81bea455377> ;
+    llmp:hasToolUseBehavior "computer-aided design"@en,
+        "simulation tools"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_career_position/b952f8e6e81bea455377> a bio:Position ;
+    rdfs:label "metallurgist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_community/dfb4944c5b79514ba109> a llmp:Community ;
+    rdfs:label "automotive industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_domain_understanding/05cfa507a939c4138073> a llmp:DomainUnderstanding ;
+    rdfs:label "alloys and microstructures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_domain_understanding/2cbe0f54b45a49d6fe28> a llmp:DomainUnderstanding ;
+    rdfs:label "superplastic forming"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_domain_understanding/a8f22e8f708e3a50327f> a llmp:DomainUnderstanding ;
+    rdfs:label "development and optimization of new materials and processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_domain_understanding/dfb4944c5b79514ba109> a llmp:DomainUnderstanding ;
+    rdfs:label "automotive industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_domain_understanding/fcc772fe89badb139b9f> a llmp:DomainUnderstanding ;
+    rdfs:label "strain-rate hardening exponent"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_interest/2cbe0f54b45a49d6fe28> a llmp:PreferenceStatement ;
+    rdfs:label "superplastic forming"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_interest/9450a022e4b635651510> a llmp:PreferenceStatement ;
+    rdfs:label "latest research in superplastic forming"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_interest/a8f22e8f708e3a50327f> a llmp:PreferenceStatement ;
+    rdfs:label "development and optimization of new materials and processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_interest/dfb4944c5b79514ba109> a llmp:PreferenceStatement ;
+    rdfs:label "automotive industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_375/has_occupation/b952f8e6e81bea455377> a schema:Occupation ;
+    rdfs:label "metallurgist"@en .
+

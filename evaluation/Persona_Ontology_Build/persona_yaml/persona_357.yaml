@@ -1,0 +1,25 @@
+hasAgentType: Natural person
+hasArgumentationStyle: authority-based
+hasBeliefOrAssumption: sunscreen is important for protecting against skin cancer and other harmful UV rays
+hasCareerPosition: dermatologist
+hasDomainUnderstanding:
+- dermatology
+- science behind sunscreen products
+hasExplanationStyle: evidence-based
+hasFamilyName: Day
+hasFullName:
+- Doris Day
+- MD
+hasGender: woman
+hasGivenName: Doris
+hasGoal: protecting against skin cancer and other harmful UV rays
+hasInterest:
+- dermatology
+- sunscreen
+hasOccupation: dermatologist
+hasSocialRole:
+- advocate
+- expert
+hasSocialStatus: seasoned expert
+hasStance: importance of sunscreen in protecting against skin cancer and other harmful UV rays
+hasTenor: dermatologist to patient

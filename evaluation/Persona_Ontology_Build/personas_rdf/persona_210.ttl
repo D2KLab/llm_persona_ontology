@@ -1,0 +1,78 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_210> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_210.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_210/has_career_position/1325aa41988789c148a1> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_210/has_domain_understanding/2a5f25f9fbb31b6a7be8>,
+        <https://w3id.org/llm-persona/instance/persona_210/has_domain_understanding/93b44610ea1c8b06f608> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_210/has_goal/01855dfa2e8b32155a40>,
+        <https://w3id.org/llm-persona/instance/persona_210/has_goal/4df2dcec679802465bcd>,
+        <https://w3id.org/llm-persona/instance/persona_210/has_goal/fa51d434bbd3f759df78> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_210/has_interest/2eeee61bd14dc9c564e3>,
+        <https://w3id.org/llm-persona/instance/persona_210/has_interest/45b004e8131d8b0e19a0>,
+        <https://w3id.org/llm-persona/instance/persona_210/has_interest/50120695c4cb91605375>,
+        <https://w3id.org/llm-persona/instance/persona_210/has_interest/67ed5de71a74331eba67>,
+        <https://w3id.org/llm-persona/instance/persona_210/has_interest/f6453857df8e85d30b43> ;
+    llmp:hasLearningBehavior "learning about the benefits offered by competitors"@en ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_210/has_need/fa51d434bbd3f759df78> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_210/has_occupation/1325aa41988789c148a1> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_210/has_social_role/1325aa41988789c148a1> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_210/has_tenor/1325aa41988789c148a1> ;
+    llmp:hasToolUseBehavior "analyzing competitors' prices and offers"@en,
+        "calculating costs through activity-based costing"@en,
+        "conducting market research"@en,
+        "using targeted pricing strategies"@en ;
+    llmp:usesDecisionCriterion llmpv:costCriterion,
+        llmpv:userPreferenceCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_career_position/1325aa41988789c148a1> a bio:Position ;
+    rdfs:label "business owner"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_domain_understanding/2a5f25f9fbb31b6a7be8> a llmp:DomainUnderstanding ;
+    rdfs:label "activity-based costing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_domain_understanding/93b44610ea1c8b06f608> a llmp:DomainUnderstanding ;
+    rdfs:label "marketing research techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_goal/01855dfa2e8b32155a40> a llmp:Goal ;
+    rdfs:label "achieve profitability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_goal/4df2dcec679802465bcd> a llmp:Goal ;
+    rdfs:label "attract more customers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_goal/fa51d434bbd3f759df78> a llmp:Goal ;
+    rdfs:label "understand how to determine the right price for their services"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_interest/2eeee61bd14dc9c564e3> a llmp:PreferenceStatement ;
+    rdfs:label "customer preferences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_interest/45b004e8131d8b0e19a0> a llmp:PreferenceStatement ;
+    rdfs:label "competitor benefits"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_interest/50120695c4cb91605375> a llmp:PreferenceStatement ;
+    rdfs:label "pricing strategies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_interest/67ed5de71a74331eba67> a llmp:PreferenceStatement ;
+    rdfs:label "market conditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_interest/f6453857df8e85d30b43> a llmp:PreferenceStatement ;
+    rdfs:label "service differentiation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_need/fa51d434bbd3f759df78> a llmp:Need ;
+    rdfs:label "understand how to determine the right price for their services"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_occupation/1325aa41988789c148a1> a schema:Occupation ;
+    rdfs:label "business owner"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_social_role/1325aa41988789c148a1> a schema:Role ;
+    rdfs:label "business owner"@en .
+
+<https://w3id.org/llm-persona/instance/persona_210/has_tenor/1325aa41988789c148a1> a llmp:CommunicativeTenor ;
+    rdfs:label "business owner"@en .
+

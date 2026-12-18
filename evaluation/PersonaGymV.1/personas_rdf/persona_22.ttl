@@ -1,0 +1,43 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_22> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_22.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_22/has_apparent_age/94d16fa9d29e8ce22b2c> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_22/has_birth_place/8e1faddf90cfdced8d96> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_22/has_career_position/fa6b199d988b6d3c2816> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_22/has_home_location/8e1faddf90cfdced8d96> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_22/has_interest/cb64c6fbe804f3bf0b3b>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_22/has_interest/ecf645517ec1ec20026b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_22/has_occupation/fa6b199d988b6d3c2816> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_22/has_preference/cb64c6fbe804f3bf0b3b> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_22/has_apparent_age/94d16fa9d29e8ce22b2c> a schema:QuantitativeValue ;
+    rdfs:label "53"@en ;
+    schema:value 53 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_22/has_birth_place/8e1faddf90cfdced8d96> a schema:Place ;
+    rdfs:label "New York"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_22/has_career_position/fa6b199d988b6d3c2816> a bio:Position ;
+    rdfs:label "artist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_22/has_home_location/8e1faddf90cfdced8d96> a schema:Place ;
+    rdfs:label "New York"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_22/has_interest/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_22/has_interest/ecf645517ec1ec20026b> a llmp:PreferenceStatement ;
+    rdfs:label "art"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_22/has_occupation/fa6b199d988b6d3c2816> a schema:Occupation ;
+    rdfs:label "artist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_22/has_preference/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+

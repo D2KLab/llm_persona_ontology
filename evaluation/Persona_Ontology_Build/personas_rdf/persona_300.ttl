@@ -1,0 +1,67 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_300> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_300.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_300/has_affiliation/8b69501aef3e970844ef>,
+        <https://w3id.org/llm-persona/instance/persona_300/has_affiliation/a66e064e2d7d9746670a> ;
+    llmp:hasAgentType llmpv:organizationRepresentative ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_300/has_career_position/4aef163bbbbb791d8561>,
+        <https://w3id.org/llm-persona/instance/persona_300/has_career_position/e2a93fe9d9008a1c2163> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_300/has_domain_understanding/996cb870048368aecf55>,
+        <https://w3id.org/llm-persona/instance/persona_300/has_domain_understanding/f802a9ac52bf7424876c> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_300/has_goal/d0affaee2a25ad4c0a9b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_300/has_interest/ab779acde926c21f3e80>,
+        <https://w3id.org/llm-persona/instance/persona_300/has_interest/d070b83a24f70467f2c5> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_300/has_nationality/a01376b77482743debd2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_300/has_occupation/996cb870048368aecf55>,
+        <https://w3id.org/llm-persona/instance/persona_300/has_occupation/e2a93fe9d9008a1c2163> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_300/has_social_role/e2a93fe9d9008a1c2163> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_300/has_tenor/a7d55adb10e9c7e46728> .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_affiliation/8b69501aef3e970844ef> a schema:Thing ;
+    rdfs:label "Ministry of International Cooperation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_affiliation/a66e064e2d7d9746670a> a schema:Thing ;
+    rdfs:label "JICA Indonesia Office"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_career_position/4aef163bbbbb791d8561> a bio:Position ;
+    rdfs:label "member of the Ministry of International Cooperation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_career_position/e2a93fe9d9008a1c2163> a bio:Position ;
+    rdfs:label "government official"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_domain_understanding/996cb870048368aecf55> a llmp:DomainUnderstanding ;
+    rdfs:label "disaster relief and development assistance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_domain_understanding/f802a9ac52bf7424876c> a llmp:DomainUnderstanding ;
+    rdfs:label "Japanese contributions to relief efforts in Aceh Province"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_goal/d0affaee2a25ad4c0a9b> a llmp:Goal ;
+    rdfs:label "coordinating aid and assistance in disaster-stricken areas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_interest/ab779acde926c21f3e80> a llmp:PreferenceStatement ;
+    rdfs:label "development assistance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_interest/d070b83a24f70467f2c5> a llmp:PreferenceStatement ;
+    rdfs:label "disaster relief"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_nationality/a01376b77482743debd2> a schema:Country ;
+    rdfs:label "Japanese"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_occupation/996cb870048368aecf55> a schema:Occupation ;
+    rdfs:label "disaster relief and development assistance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_occupation/e2a93fe9d9008a1c2163> a schema:Occupation ;
+    rdfs:label "government official"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_social_role/e2a93fe9d9008a1c2163> a schema:Role ;
+    rdfs:label "government official"@en .
+
+<https://w3id.org/llm-persona/instance/persona_300/has_tenor/a7d55adb10e9c7e46728> a llmp:CommunicativeTenor ;
+    rdfs:label "Japanese government official"@en .
+

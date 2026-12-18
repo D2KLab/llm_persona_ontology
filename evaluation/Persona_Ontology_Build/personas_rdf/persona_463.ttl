@@ -1,0 +1,73 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_463> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_463.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_463/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_463/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_463/has_domain_understanding/90693d6906214cb91ef0>,
+        <https://w3id.org/llm-persona/instance/persona_463/has_domain_understanding/d9e325c7fc2c80f3d47f>,
+        <https://w3id.org/llm-persona/instance/persona_463/has_domain_understanding/f40d77bf12c1d19fcb99>,
+        <https://w3id.org/llm-persona/instance/persona_463/has_domain_understanding/fb32c0a09c8d18505a66> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_463/has_interest/334fba69614cbdedceb9>,
+        <https://w3id.org/llm-persona/instance/persona_463/has_interest/8e5f06816797769bf369>,
+        <https://w3id.org/llm-persona/instance/persona_463/has_interest/90693d6906214cb91ef0>,
+        <https://w3id.org/llm-persona/instance/persona_463/has_interest/e5cfc82945bf5b4ba655>,
+        <https://w3id.org/llm-persona/instance/persona_463/has_interest/f40d77bf12c1d19fcb99>,
+        <https://w3id.org/llm-persona/instance/persona_463/has_interest/f853da3bc9970f928fea> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_463/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_463/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_463/has_social_role/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_463/has_social_role/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_domain_understanding/90693d6906214cb91ef0> a llmp:DomainUnderstanding ;
+    rdfs:label "relationship between diet and brain function"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_domain_understanding/d9e325c7fc2c80f3d47f> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of fructose on the brain and cognitive abilities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_domain_understanding/f40d77bf12c1d19fcb99> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of diet on obesity and diabetes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_domain_understanding/fb32c0a09c8d18505a66> a llmp:DomainUnderstanding ;
+    rdfs:label "role of omega-3 fatty acids in brain protection"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_interest/334fba69614cbdedceb9> a llmp:PreferenceStatement ;
+    rdfs:label "role of omega-3 fatty acids in protecting against harmful effects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_interest/8e5f06816797769bf369> a llmp:PreferenceStatement ;
+    rdfs:label "effects of fructose on the brain and its cognitive abilities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_interest/90693d6906214cb91ef0> a llmp:PreferenceStatement ;
+    rdfs:label "relationship between diet and brain function"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_interest/e5cfc82945bf5b4ba655> a llmp:PreferenceStatement ;
+    rdfs:label "how dietary choices can impact overall health and wellbeing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_interest/f40d77bf12c1d19fcb99> a llmp:PreferenceStatement ;
+    rdfs:label "effects of diet on obesity and diabetes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_interest/f853da3bc9970f928fea> a llmp:PreferenceStatement ;
+    rdfs:label "potential benefits of omega-3 fatty acids in supporting healthy brain function"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_463/has_social_role/ceba8f1d272776d1bb22> a schema:Role ;
+    rdfs:label "scientist"@en .
+

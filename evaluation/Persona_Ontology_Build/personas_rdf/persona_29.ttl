@@ -1,0 +1,75 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_29> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_29.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_29/has_affiliation/aab12340716e5fc6c007> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_29/has_career_position/012145ffe6a37fe8be9b> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/48665eed38547d7d44d5>,
+        <https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/5824c4d431b3ecccc91e>,
+        <https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/92af4c91ca46fb0f27d7>,
+        <https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/a4cac2bc90a1fbec6ad2>,
+        <https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/b660d6d2b96f7dc0c3a7>,
+        <https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/c4531fef28342e3855f2> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_29/has_goal/45bab8a3cc571a705888>,
+        <https://w3id.org/llm-persona/instance/persona_29/has_goal/57a5d426e7fa2e328ecf>,
+        <https://w3id.org/llm-persona/instance/persona_29/has_goal/b660d6d2b96f7dc0c3a7> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_29/has_interest/5824c4d431b3ecccc91e>,
+        <https://w3id.org/llm-persona/instance/persona_29/has_interest/a4cac2bc90a1fbec6ad2>,
+        <https://w3id.org/llm-persona/instance/persona_29/has_interest/b660d6d2b96f7dc0c3a7>,
+        <https://w3id.org/llm-persona/instance/persona_29/has_interest/c4531fef28342e3855f2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_29/has_occupation/012145ffe6a37fe8be9b> .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_affiliation/aab12340716e5fc6c007> a schema:Thing ;
+    rdfs:label "Colorado State University Extension"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_career_position/012145ffe6a37fe8be9b> a bio:Position ;
+    rdfs:label "Extension Specialist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/48665eed38547d7d44d5> a llmp:DomainUnderstanding ;
+    rdfs:label "pest life cycles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/5824c4d431b3ecccc91e> a llmp:DomainUnderstanding ;
+    rdfs:label "Banks Grass Mite"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/92af4c91ca46fb0f27d7> a llmp:DomainUnderstanding ;
+    rdfs:label "insecticides for control"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/a4cac2bc90a1fbec6ad2> a llmp:DomainUnderstanding ;
+    rdfs:label "Spider Mites"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/b660d6d2b96f7dc0c3a7> a llmp:DomainUnderstanding ;
+    rdfs:label "managing pests and diseases in field corn"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_domain_understanding/c4531fef28342e3855f2> a llmp:DomainUnderstanding ;
+    rdfs:label "Western Bean Cutworm"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_goal/45bab8a3cc571a705888> a llmp:Goal ;
+    rdfs:label "managing pest infestations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_goal/57a5d426e7fa2e328ecf> a llmp:Goal ;
+    rdfs:label "monitoring moth populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_goal/b660d6d2b96f7dc0c3a7> a llmp:Goal ;
+    rdfs:label "managing pests and diseases in field corn"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_interest/5824c4d431b3ecccc91e> a llmp:PreferenceStatement ;
+    rdfs:label "Banks Grass Mite"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_interest/a4cac2bc90a1fbec6ad2> a llmp:PreferenceStatement ;
+    rdfs:label "Spider Mites"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_interest/b660d6d2b96f7dc0c3a7> a llmp:PreferenceStatement ;
+    rdfs:label "managing pests and diseases in field corn"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_interest/c4531fef28342e3855f2> a llmp:PreferenceStatement ;
+    rdfs:label "Western Bean Cutworm"@en .
+
+<https://w3id.org/llm-persona/instance/persona_29/has_occupation/012145ffe6a37fe8be9b> a schema:Occupation ;
+    rdfs:label "Extension Specialist"@en .
+

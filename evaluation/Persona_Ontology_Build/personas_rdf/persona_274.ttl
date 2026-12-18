@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_274> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_274.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_274/has_career_position/1a44d005cef1b151091f> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_274/has_domain_understanding/0c87a8db5ec535c952bf>,
+        <https://w3id.org/llm-persona/instance/persona_274/has_domain_understanding/a1f019aaafaa00987732>,
+        <https://w3id.org/llm-persona/instance/persona_274/has_domain_understanding/f2bbac2d383fabfc6e5f> ;
+    llmp:hasEmotionalTone llmpv:enthusiasticTone ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_274/has_goal/bd56ce829d452126dc9d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_274/has_interest/0b1c13f939ebb9f0143e>,
+        <https://w3id.org/llm-persona/instance/persona_274/has_interest/3d7b3b05cf0f6487eb03>,
+        <https://w3id.org/llm-persona/instance/persona_274/has_interest/a1f019aaafaa00987732>,
+        <https://w3id.org/llm-persona/instance/persona_274/has_interest/f2bbac2d383fabfc6e5f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_274/has_occupation/1a44d005cef1b151091f> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_274/has_preference/99f93d4ed56dce614436> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_274/has_stance/fad07364ba702e574f55> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_274/has_tenor/1a44d005cef1b151091f> .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_career_position/1a44d005cef1b151091f> a bio:Position ;
+    rdfs:label "mathematician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_domain_understanding/0c87a8db5ec535c952bf> a llmp:DomainUnderstanding ;
+    rdfs:label "trigonometry and its applications in calculus"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_domain_understanding/a1f019aaafaa00987732> a llmp:DomainUnderstanding ;
+    rdfs:label "power-reduction formulas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_domain_understanding/f2bbac2d383fabfc6e5f> a llmp:DomainUnderstanding ;
+    rdfs:label "relationships between trigonometric functions and their derivatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_goal/bd56ce829d452126dc9d> a llmp:Goal ;
+    rdfs:label "solve problems in calculus using power-reduction formulas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_interest/0b1c13f939ebb9f0143e> a llmp:PreferenceStatement ;
+    rdfs:label "calculus"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_interest/3d7b3b05cf0f6487eb03> a llmp:PreferenceStatement ;
+    rdfs:label "trigonometry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_interest/a1f019aaafaa00987732> a llmp:PreferenceStatement ;
+    rdfs:label "power-reduction formulas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_interest/f2bbac2d383fabfc6e5f> a llmp:PreferenceStatement ;
+    rdfs:label "relationships between trigonometric functions and their derivatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_occupation/1a44d005cef1b151091f> a schema:Occupation ;
+    rdfs:label "mathematician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_preference/99f93d4ed56dce614436> a llmp:PreferenceStatement ;
+    rdfs:label "eager to share insights with others"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_stance/fad07364ba702e574f55> a llmp:Stance ;
+    rdfs:label "exploring the relationships between trigonometric functions and their derivatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_274/has_tenor/1a44d005cef1b151091f> a llmp:CommunicativeTenor ;
+    rdfs:label "mathematician"@en .
+

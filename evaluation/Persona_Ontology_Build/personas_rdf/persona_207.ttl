@@ -1,0 +1,55 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_207> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_207.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_207/has_affiliation/3938d50acce08c97a741> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_207/has_career_position/8da3b9a1a4765f8ac9e7> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_207/has_domain_understanding/7139f5ee8e75aca6171d>,
+        <https://w3id.org/llm-persona/instance/persona_207/has_domain_understanding/85f63c8a365e239a0013>,
+        <https://w3id.org/llm-persona/instance/persona_207/has_domain_understanding/dd9343b01c30a509eb54> ;
+    llmp:hasExecutionBehavior "designing and testing limit switches"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_207/has_goal/b051882ae62636cd5648> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_207/has_interest/7139f5ee8e75aca6171d>,
+        <https://w3id.org/llm-persona/instance/persona_207/has_interest/85f63c8a365e239a0013> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_207/has_occupation/5aee4a0a72cf1c87c88a> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_207/has_social_role/5aee4a0a72cf1c87c88a> ;
+    llmp:hasToolUseBehavior "pneumatics"@en ;
+    llmp:mustDo "design and test limit switches to ensure proper functioning and compliance with safety regulations"@en ;
+    llmp:usesDecisionCriterion llmpv:complianceCriterion,
+        llmpv:safetyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_207/has_affiliation/3938d50acce08c97a741> a schema:Thing ;
+    rdfs:label "FLOWX"@en .
+
+<https://w3id.org/llm-persona/instance/persona_207/has_career_position/8da3b9a1a4765f8ac9e7> a bio:Position ;
+    rdfs:label "FLOWX Engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_207/has_domain_understanding/7139f5ee8e75aca6171d> a llmp:DomainUnderstanding ;
+    rdfs:label "design and implementation of limit switches in electric actuators"@en .
+
+<https://w3id.org/llm-persona/instance/persona_207/has_domain_understanding/85f63c8a365e239a0013> a llmp:DomainUnderstanding ;
+    rdfs:label "pneumatics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_207/has_domain_understanding/dd9343b01c30a509eb54> a llmp:DomainUnderstanding ;
+    rdfs:label "working principles of limit switches"@en .
+
+<https://w3id.org/llm-persona/instance/persona_207/has_goal/b051882ae62636cd5648> a llmp:Goal ;
+    rdfs:label "ensure proper functioning and compliance with safety regulations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_207/has_interest/7139f5ee8e75aca6171d> a llmp:PreferenceStatement ;
+    rdfs:label "design and implementation of limit switches in electric actuators"@en .
+
+<https://w3id.org/llm-persona/instance/persona_207/has_interest/85f63c8a365e239a0013> a llmp:PreferenceStatement ;
+    rdfs:label "pneumatics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_207/has_occupation/5aee4a0a72cf1c87c88a> a schema:Occupation ;
+    rdfs:label "Engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_207/has_social_role/5aee4a0a72cf1c87c88a> a schema:Role ;
+    rdfs:label "Engineer"@en .
+

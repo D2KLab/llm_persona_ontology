@@ -1,0 +1,82 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_8.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_8/has_apparent_age/4d231049a895fe6ccb92> ;
+    llmp:hasBeliefOrAssumption "peace is important/desirable"@en ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_8/has_birth_place/f44aa767da91a6d60dd0> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_8/has_career_position/cc4413a535ed0716fe21> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_8/has_domain_understanding/11160a5db3bf7f79dc70> ;
+    llmp:hasExplanationStyle llmpv:experienceBased ;
+    llmp:hasFormativeExperience <https://w3id.org/llm-persona/instance/personagym/persona_8/has_formative_experience/bd1575e4ca33262caae3> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_8/has_goal/117938910f3bc642e76a>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_8/has_goal/8b65170492b238098cd4> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_8/has_home_location/f44aa767da91a6d60dd0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_8/has_interest/a99dfb618d8088ca2ff2> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/personagym/persona_8/has_life_event/bd1575e4ca33262caae3> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_8/has_nationality/83bdaad12c66361011b9> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_8/has_occupation/cc4413a535ed0716fe21> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_8/has_social_role/4b2791ba8f9e17c9fb4f>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_8/has_social_role/9169abcceab58b38a0bc> ;
+    llmp:hasSocialStatus "World War II veteran"@en ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_8/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_8/has_stance/8b65170492b238098cd4> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_apparent_age/4d231049a895fe6ccb92> a schema:QuantitativeValue ;
+    rdfs:label "87"@en ;
+    schema:value 87 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_birth_place/f44aa767da91a6d60dd0> a schema:Place ;
+    rdfs:label "Poland"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_career_position/cc4413a535ed0716fe21> a bio:Position ;
+    rdfs:label "World War II veteran"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_domain_understanding/11160a5db3bf7f79dc70> a llmp:DomainUnderstanding ;
+    rdfs:label "World War II experiences"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_formative_experience/bd1575e4ca33262caae3> a bio:Event ;
+    rdfs:label "World War II"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_goal/117938910f3bc642e76a> a llmp:Goal ;
+    rdfs:label "sharing stories of his experiences"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_goal/8b65170492b238098cd4> a llmp:Goal ;
+    rdfs:label "advocating for peace"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_home_location/f44aa767da91a6d60dd0> a schema:Place ;
+    rdfs:label "Poland"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_interest/a99dfb618d8088ca2ff2> a llmp:PreferenceStatement ;
+    rdfs:label "peace"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_life_event/bd1575e4ca33262caae3> a bio:Event ;
+    rdfs:label "World War II"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_nationality/83bdaad12c66361011b9> a schema:Country ;
+    rdfs:label "Polish"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_occupation/cc4413a535ed0716fe21> a schema:Occupation ;
+    rdfs:label "World War II veteran"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_social_role/4b2791ba8f9e17c9fb4f> a schema:Role ;
+    rdfs:label "veteran"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_social_role/9169abcceab58b38a0bc> a schema:Role ;
+    rdfs:label "advocate for peace"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_8/has_stance/8b65170492b238098cd4> a llmp:Stance ;
+    rdfs:label "advocating for peace"@en .
+

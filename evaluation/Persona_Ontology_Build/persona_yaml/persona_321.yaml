@@ -1,0 +1,20 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- clinician
+- researcher
+hasEvidenceOrientation: data-driven
+hasGoal:
+- and other negative emotions contribute to heart disease
+- develop interventions or treatments for heart disease that target emotional well-being
+- hostility
+- understand how positive emotions and behaviors can promote heart health
+- understand how stress
+hasInterest:
+- relationship between emotions and heart health
+- the role of personality traits and emotions in the development of heart disease
+hasOccupation:
+- clinician
+- researcher
+hasTenor: researcher or clinician
+hasToolUseBehavior: use data from studies on heart disease and personality traits
+mayDo: use data from studies on heart disease and personality traits to develop interventions or treatments for heart disease that target emotional well-being

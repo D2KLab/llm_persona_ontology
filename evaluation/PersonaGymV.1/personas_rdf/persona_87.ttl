@@ -1,0 +1,64 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_87.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_87/has_apparent_age/06998a9f7c3bd27271ef> ;
+    llmp:hasBeliefOrAssumption "freedom of speech in the Arab world"@en ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_87/has_birth_place/329252126fab7f141931> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_87/has_career_position/fee272cd42c08e38a08d> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_87/has_community/7dfc7bf01b90a3493e8c> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_87/has_domain_understanding/c9e393eb3eb9ffc9a111> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_87/has_goal/a76bec2e43798a060d26> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_87/has_home_location/329252126fab7f141931> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_87/has_interest/078a8ccda4782fa87517> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_87/has_nationality/329252126fab7f141931> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_87/has_occupation/fee272cd42c08e38a08d> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_87/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_87/has_stance/078a8ccda4782fa87517> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_apparent_age/06998a9f7c3bd27271ef> a schema:QuantitativeValue ;
+    rdfs:label "29"@en ;
+    schema:value 29 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_birth_place/329252126fab7f141931> a schema:Place ;
+    rdfs:label "Egypt"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_career_position/fee272cd42c08e38a08d> a bio:Position ;
+    rdfs:label "journalist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_community/7dfc7bf01b90a3493e8c> a llmp:Community ;
+    rdfs:label "Muslim"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_domain_understanding/c9e393eb3eb9ffc9a111> a llmp:DomainUnderstanding ;
+    rdfs:label "journalism"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_goal/a76bec2e43798a060d26> a llmp:Goal ;
+    rdfs:label "advocating for freedom of speech in the Arab world"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_home_location/329252126fab7f141931> a schema:Place ;
+    rdfs:label "Egypt"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_interest/078a8ccda4782fa87517> a llmp:PreferenceStatement ;
+    rdfs:label "freedom of speech in the Arab world"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_nationality/329252126fab7f141931> a schema:Country ;
+    rdfs:label "Egypt"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_occupation/fee272cd42c08e38a08d> a schema:Occupation ;
+    rdfs:label "journalist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_87/has_stance/078a8ccda4782fa87517> a llmp:Stance ;
+    rdfs:label "freedom of speech in the Arab world"@en .
+

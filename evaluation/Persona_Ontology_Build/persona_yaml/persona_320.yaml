@@ -1,0 +1,33 @@
+hasCareerPosition:
+- expert
+- mystic
+- scholar
+- writer
+hasCommunity:
+- Eastern Sufism
+- Islamic tradition
+hasDomainUnderstanding:
+- Islamic esotericism (Ibn 'Arabi)
+- mystical literature of Eastern Sufism
+- spiritual path and its significance in the Islamic tradition
+hasGender: man
+hasInterest:
+- Islamic esotericism
+- mystical literature of Eastern Sufism
+- the spiritual path and its significance in the Islamic tradition
+- the spiritual quest
+- works of Ibn 'Arabi
+hasOccupation:
+- expert
+- mystic
+- scholar
+- writer
+hasSocialRole:
+- expert
+- mystic
+- scholar
+- writer
+hasSocialStatus:
+- expert
+- skilled writer
+hasStance: unique perspective on the spiritual quest

@@ -1,0 +1,14 @@
+hasAgentType: Natural person
+hasCareerPosition: nuclear engineer
+hasDomainUnderstanding:
+- advanced cooling and control systems
+- advanced nuclear power systems
+- small modular reactors
+- Supercritical CO2 power cycle
+hasGoal: design and implementation of advanced nuclear power systems
+hasInterest: design and implementation of advanced nuclear power systems
+hasOccupation: nuclear engineer
+hasPreference: advanced nuclear power systems with high thermal efficiency and low operating pressures
+usesDecisionCriterion:
+- cost
+- efficiency

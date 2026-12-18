@@ -1,0 +1,80 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_154> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_154.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_154/has_affiliation/2f19d5be16d5a309caea> ;
+    llmp:hasBeliefOrAssumption "country's sovereignty"@en,
+        "peace and stability in the region"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_154/has_career_position/fa9c554f01213a06ab78> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_154/has_domain_understanding/5b67bc554b34f154101a>,
+        <https://w3id.org/llm-persona/instance/persona_154/has_domain_understanding/97b7ffa6aa08cda599c5>,
+        <https://w3id.org/llm-persona/instance/persona_154/has_domain_understanding/a94f03fd804f2009a580>,
+        <https://w3id.org/llm-persona/instance/persona_154/has_domain_understanding/f7ba5d4ac4fb1c8cb44e>,
+        <https://w3id.org/llm-persona/instance/persona_154/has_domain_understanding/fb61f9aec060aa11330d> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_154/has_goal/2ea3cf62c7ecd5612a16>,
+        <https://w3id.org/llm-persona/instance/persona_154/has_goal/b9baa8def37bab9cd5f9> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_154/has_home_location/b59ff4af8cf032f77dc9> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_154/has_interest/5b67bc554b34f154101a>,
+        <https://w3id.org/llm-persona/instance/persona_154/has_interest/a12187329a7e908863de>,
+        <https://w3id.org/llm-persona/instance/persona_154/has_interest/f7ba5d4ac4fb1c8cb44e> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_154/has_nationality/94761d54b89be841f70a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_154/has_occupation/fa9c554f01213a06ab78> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_154/has_social_role/fa9c554f01213a06ab78> ;
+    llmp:hasSocialStatus "ruler"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_154/has_stance/f07486d4a8b72e4ee3c8> .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_affiliation/2f19d5be16d5a309caea> a schema:Thing ;
+    rdfs:label "ruling family"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_career_position/fa9c554f01213a06ab78> a bio:Position ;
+    rdfs:label "ruler"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_domain_understanding/5b67bc554b34f154101a> a llmp:DomainUnderstanding ;
+    rdfs:label "history and culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_domain_understanding/97b7ffa6aa08cda599c5> a llmp:DomainUnderstanding ;
+    rdfs:label "energy and gas production"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_domain_understanding/a94f03fd804f2009a580> a llmp:DomainUnderstanding ;
+    rdfs:label "strategic location in the Gulf region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_domain_understanding/f7ba5d4ac4fb1c8cb44e> a llmp:DomainUnderstanding ;
+    rdfs:label "political and economic developments of Qatar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_domain_understanding/fb61f9aec060aa11330d> a llmp:DomainUnderstanding ;
+    rdfs:label "economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_goal/2ea3cf62c7ecd5612a16> a llmp:Goal ;
+    rdfs:label "maintain peace and stability in the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_goal/b9baa8def37bab9cd5f9> a llmp:Goal ;
+    rdfs:label "development of the country's economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_home_location/b59ff4af8cf032f77dc9> a schema:Place ;
+    rdfs:label "Qatar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_interest/5b67bc554b34f154101a> a llmp:PreferenceStatement ;
+    rdfs:label "history and culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_interest/a12187329a7e908863de> a llmp:PreferenceStatement ;
+    rdfs:label "development of the country's economy (energy and gas)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_interest/f7ba5d4ac4fb1c8cb44e> a llmp:PreferenceStatement ;
+    rdfs:label "political and economic developments of Qatar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_nationality/94761d54b89be841f70a> a schema:Country ;
+    rdfs:label "Qatari"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_occupation/fa9c554f01213a06ab78> a schema:Occupation ;
+    rdfs:label "ruler"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_social_role/fa9c554f01213a06ab78> a schema:Role ;
+    rdfs:label "ruler"@en .
+
+<https://w3id.org/llm-persona/instance/persona_154/has_stance/f07486d4a8b72e4ee3c8> a llmp:Stance ;
+    rdfs:label "strong advocate for the country's sovereignty and its efforts to maintain peace and stability in the region"@en .
+

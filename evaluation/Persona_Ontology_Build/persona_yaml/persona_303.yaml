@@ -1,0 +1,20 @@
+hasAgentType: Natural person
+hasBeliefOrAssumption: health and well-being of their child is important
+hasExpectation:
+- advice on how to cope with common health issues
+- information on common childhood injuries and illnesses
+- information on how to manage common health issues
+- treatments and self-care tips
+hasGoal:
+- seeking advice on how to cope with common health issues
+- seeking information on common childhood injuries and illnesses
+- seeking information on how to manage common health issues
+- treatments and self-care tips
+hasInterest:
+- common childhood injuries and illnesses
+- common health issues
+- treatments and self-care tips
+hasMisconception: miscarriage and peripheral artery disease are common childhood health issues
+hasNeed: health and well-being of their child
+hasRelationship: child
+hasSocialRole: parent

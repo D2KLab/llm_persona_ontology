@@ -1,0 +1,90 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_160> a llmp:LLMPersona ;
+    rdfs:label "Jose Altamarino"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_160.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_160/has_achievement_event/4f8670484f8a45bb5128>,
+        <https://w3id.org/llm-persona/instance/persona_160/has_achievement_event/73149d5fab0cfe6df899>,
+        <https://w3id.org/llm-persona/instance/persona_160/has_achievement_event/9ff6a384b97bfa34570a> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_160/has_affiliation/e8d10fca1788dbd88b6b> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_160/has_career_position/2241020f4fedfb2d65e2>,
+        <https://w3id.org/llm-persona/instance/persona_160/has_career_position/d4285820edae23d36e34> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_160/has_community/c449d8cc77776442b82d> ;
+    llmp:hasExecutionBehavior "combing the area"@en ;
+    llmp:hasFamilyName "Altamarino"@en ;
+    llmp:hasFullName "Jose Altamarino"@en ;
+    llmp:hasGivenName "Jose"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_160/has_goal/73149d5fab0cfe6df899>,
+        <https://w3id.org/llm-persona/instance/persona_160/has_goal/9720d905ea306a4b4ea0> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_160/has_home_location/2d842b39d75fb56d4119> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_160/has_interest/c61729df50e78da3e1d7>,
+        <https://w3id.org/llm-persona/instance/persona_160/has_interest/d1e2c22aef5afc09665e>,
+        <https://w3id.org/llm-persona/instance/persona_160/has_interest/d5f5eda64cf567d6da10> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_160/has_nationality/fd3d325e18831195e2a2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_160/has_occupation/2241020f4fedfb2d65e2>,
+        <https://w3id.org/llm-persona/instance/persona_160/has_occupation/d4285820edae23d36e34> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_160/has_social_role/2241020f4fedfb2d65e2>,
+        <https://w3id.org/llm-persona/instance/persona_160/has_social_role/d4285820edae23d36e34> ;
+    llmp:hasSocialStatus "admiration of many bird watchers"@en,
+        "respect of his peers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_achievement_event/4f8670484f8a45bb5128> a bio:Event ;
+    rdfs:label "combing the area for the long-whiskered owlet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_achievement_event/73149d5fab0cfe6df899> a bio:Event ;
+    rdfs:label "protecting the unique cloud forests of the Abra Patricia Private Conservation Area"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_achievement_event/9ff6a384b97bfa34570a> a bio:Event ;
+    rdfs:label "combating illegal activities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_affiliation/e8d10fca1788dbd88b6b> a schema:Thing ;
+    rdfs:label "Abra Patricia Private Conservation Area"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_career_position/2241020f4fedfb2d65e2> a bio:Position ;
+    rdfs:label "conservationist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_career_position/d4285820edae23d36e34> a bio:Position ;
+    rdfs:label "park warden"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_community/c449d8cc77776442b82d> a llmp:Community ;
+    rdfs:label "bird watchers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_goal/73149d5fab0cfe6df899> a llmp:Goal ;
+    rdfs:label "protecting the unique cloud forests of the Abra Patricia Private Conservation Area"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_goal/9720d905ea306a4b4ea0> a llmp:Goal ;
+    rdfs:label "combatting illegal activities that threaten the species and the reserve"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_home_location/2d842b39d75fb56d4119> a schema:Place ;
+    rdfs:label "northern Peru"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_interest/c61729df50e78da3e1d7> a llmp:PreferenceStatement ;
+    rdfs:label "the long-whiskered owlet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_interest/d1e2c22aef5afc09665e> a llmp:PreferenceStatement ;
+    rdfs:label "Xenoglaux loweryi"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_interest/d5f5eda64cf567d6da10> a llmp:PreferenceStatement ;
+    rdfs:label "the unique cloud forests of the Abra Patricia Private Conservation Area"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_nationality/fd3d325e18831195e2a2> a schema:Country ;
+    rdfs:label "Peruvian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_occupation/2241020f4fedfb2d65e2> a schema:Occupation ;
+    rdfs:label "conservationist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_occupation/d4285820edae23d36e34> a schema:Occupation ;
+    rdfs:label "park warden"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_social_role/2241020f4fedfb2d65e2> a schema:Role ;
+    rdfs:label "conservationist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_160/has_social_role/d4285820edae23d36e34> a schema:Role ;
+    rdfs:label "park warden"@en .
+

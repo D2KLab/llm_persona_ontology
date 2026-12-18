@@ -1,0 +1,51 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_352> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_352.txt> ;
+    llmp:hasAttentionPattern "meticulous"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_352/has_career_position/485047d0e2827493efdd> ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_352/has_domain_understanding/47621c05f5a2ec02d0a5>,
+        <https://w3id.org/llm-persona/instance/persona_352/has_domain_understanding/a22f5c0068cb23a7f73b> ;
+    llmp:hasExecutionBehavior "meticulous"@en ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_352/has_goal/bea91a48e69cb36a02e0>,
+        <https://w3id.org/llm-persona/instance/persona_352/has_goal/d190143c54ec84082930> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_352/has_interest/17823b9ec24c5631a778> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_352/has_occupation/485047d0e2827493efdd> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_352/has_preference/5dfc0b2c40b928fa3c48> ;
+    llmp:hasReasoningMode llmpv:experienceBasedReasoning ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_352/has_tenor/485047d0e2827493efdd> .
+
+<https://w3id.org/llm-persona/instance/persona_352/has_career_position/485047d0e2827493efdd> a bio:Position ;
+    rdfs:label "dermatologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_352/has_domain_understanding/47621c05f5a2ec02d0a5> a llmp:DomainUnderstanding ;
+    rdfs:label "specializes in treating spider veins"@en .
+
+<https://w3id.org/llm-persona/instance/persona_352/has_domain_understanding/a22f5c0068cb23a7f73b> a llmp:DomainUnderstanding ;
+    rdfs:label "wealth of experience in treating the condition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_352/has_goal/bea91a48e69cb36a02e0> a llmp:Goal ;
+    rdfs:label "helping her patients achieve their skin care goals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_352/has_goal/d190143c54ec84082930> a llmp:Goal ;
+    rdfs:label "ensure the best outcomes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_352/has_interest/17823b9ec24c5631a778> a llmp:PreferenceStatement ;
+    rdfs:label "treating spider veins"@en .
+
+<https://w3id.org/llm-persona/instance/persona_352/has_occupation/485047d0e2827493efdd> a schema:Occupation ;
+    rdfs:label "dermatologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_352/has_preference/5dfc0b2c40b928fa3c48> a llmp:PreferenceStatement ;
+    rdfs:label "effective treatment options"@en .
+
+<https://w3id.org/llm-persona/instance/persona_352/has_tenor/485047d0e2827493efdd> a llmp:CommunicativeTenor ;
+    rdfs:label "dermatologist"@en .
+

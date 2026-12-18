@@ -1,0 +1,61 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_421> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_421.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_421/has_career_position/48c01628c993ffeef1e6> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_421/has_domain_understanding/789c336d166a1ac600ce>,
+        <https://w3id.org/llm-persona/instance/persona_421/has_domain_understanding/c81cf5f15049e6e73126>,
+        <https://w3id.org/llm-persona/instance/persona_421/has_domain_understanding/fb6602df93ac57cc9897> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_421/has_goal/c50e728a31748f292a0b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_421/has_interest/1f5429eb53fca38bc53c>,
+        <https://w3id.org/llm-persona/instance/persona_421/has_interest/4e9983c08f7784c59462>,
+        <https://w3id.org/llm-persona/instance/persona_421/has_interest/9510e2a87e83102ddd6c>,
+        <https://w3id.org/llm-persona/instance/persona_421/has_interest/97c0d268e9dd9bc21ebc>,
+        <https://w3id.org/llm-persona/instance/persona_421/has_interest/abfdab532615d018741b>,
+        <https://w3id.org/llm-persona/instance/persona_421/has_interest/c50e728a31748f292a0b>,
+        <https://w3id.org/llm-persona/instance/persona_421/has_interest/e9132003e996cf5570e1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_421/has_occupation/48c01628c993ffeef1e6> .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_career_position/48c01628c993ffeef1e6> a bio:Position ;
+    rdfs:label "paleontologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_domain_understanding/789c336d166a1ac600ce> a llmp:DomainUnderstanding ;
+    rdfs:label "the scientific method"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_domain_understanding/c81cf5f15049e6e73126> a llmp:DomainUnderstanding ;
+    rdfs:label "history of paleontology in the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_domain_understanding/fb6602df93ac57cc9897> a llmp:DomainUnderstanding ;
+    rdfs:label "contributions of paleontologists"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_goal/c50e728a31748f292a0b> a llmp:Goal ;
+    rdfs:label "discovery of new species"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_interest/1f5429eb53fca38bc53c> a llmp:PreferenceStatement ;
+    rdfs:label "human side of science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_interest/4e9983c08f7784c59462> a llmp:PreferenceStatement ;
+    rdfs:label "faunal component fossilized in the Smoky Hill Chalk geologic deposit"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_interest/9510e2a87e83102ddd6c> a llmp:PreferenceStatement ;
+    rdfs:label "history and discovery of the Western Interior Sea"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_interest/97c0d268e9dd9bc21ebc> a llmp:PreferenceStatement ;
+    rdfs:label "rivalry between paleontologists"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_interest/abfdab532615d018741b> a llmp:PreferenceStatement ;
+    rdfs:label "early days of paleontology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_interest/c50e728a31748f292a0b> a llmp:PreferenceStatement ;
+    rdfs:label "discovery of new species"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_interest/e9132003e996cf5570e1> a llmp:PreferenceStatement ;
+    rdfs:label "scientific process"@en .
+
+<https://w3id.org/llm-persona/instance/persona_421/has_occupation/48c01628c993ffeef1e6> a schema:Occupation ;
+    rdfs:label "paleontologist"@en .
+

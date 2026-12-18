@@ -1,0 +1,69 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_76> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_76.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_76/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_76/has_domain_understanding/50162a319cce41842a40>,
+        <https://w3id.org/llm-persona/instance/persona_76/has_domain_understanding/5192bca652839d51bae0>,
+        <https://w3id.org/llm-persona/instance/persona_76/has_domain_understanding/6b343f9e9b582b961917> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_76/has_goal/be3178228d45a5fe7cc7> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_76/has_interest/06c206537a4328f38586>,
+        <https://w3id.org/llm-persona/instance/persona_76/has_interest/0e6003ee625a5c818fad>,
+        <https://w3id.org/llm-persona/instance/persona_76/has_interest/2304169cf22bda3c173e>,
+        <https://w3id.org/llm-persona/instance/persona_76/has_interest/483774690cd13ac1d904>,
+        <https://w3id.org/llm-persona/instance/persona_76/has_interest/76d67b948ca09aff5024>,
+        <https://w3id.org/llm-persona/instance/persona_76/has_interest/80f97190867b409eca95>,
+        <https://w3id.org/llm-persona/instance/persona_76/has_interest/8dba5adb0287e4826585> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_76/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_76/has_stance/d2a409a39062cd2beb3f> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_76/has_tenor/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_domain_understanding/50162a319cce41842a40> a llmp:DomainUnderstanding ;
+    rdfs:label "power engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_domain_understanding/5192bca652839d51bae0> a llmp:DomainUnderstanding ;
+    rdfs:label "thermoelectric generation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_domain_understanding/6b343f9e9b582b961917> a llmp:DomainUnderstanding ;
+    rdfs:label "solar energy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_goal/be3178228d45a5fe7cc7> a llmp:Goal ;
+    rdfs:label "improve the design and performance of small-scale solar parabolic dish thermoelectric generators"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_interest/06c206537a4328f38586> a llmp:PreferenceStatement ;
+    rdfs:label "efficiency"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_interest/0e6003ee625a5c818fad> a llmp:PreferenceStatement ;
+    rdfs:label "environmental impact of these systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_interest/2304169cf22bda3c173e> a llmp:PreferenceStatement ;
+    rdfs:label "power output"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_interest/483774690cd13ac1d904> a llmp:PreferenceStatement ;
+    rdfs:label "operation and design of solar thermal power generation systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_interest/76d67b948ca09aff5024> a llmp:PreferenceStatement ;
+    rdfs:label "small-scale solar parabolic dish thermoelectric generators"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_interest/80f97190867b409eca95> a llmp:PreferenceStatement ;
+    rdfs:label "integration of these systems into the market economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_interest/8dba5adb0287e4826585> a llmp:PreferenceStatement ;
+    rdfs:label "and operational parameters of these systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_stance/d2a409a39062cd2beb3f> a llmp:Stance ;
+    rdfs:label "interested in solar thermal power generation systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_76/has_tenor/ceba8f1d272776d1bb22> a llmp:CommunicativeTenor ;
+    rdfs:label "scientist"@en .
+

@@ -1,0 +1,27 @@
+hasAgentType: Natural person
+hasDomainUnderstanding:
+- geology
+- or physics
+- seismology
+hasExpectation:
+- a way to visualize and understand the forces involved in subduction zones and the principles of faulting
+- and energy storage
+- friction
+- learning how to predict and prepare for earthquakes
+hasGoal:
+- and energy storage
+- friction
+- learn how to predict the occurrence of earthquakes
+- learn how to prepare for earthquakes
+- understand the principles of faulting
+- visualize and understand the forces involved in subduction zones
+hasInterest:
+- dynamics of tectonic plate movement
+- learning how to predict the occurrence of earthquakes
+- learning how to prepare for them
+- mechanics of earthquakes
+- principles involved in subduction zones
+- understanding the forces behind earthquakes
+hasOccupation:
+- geologist
+- seismologist

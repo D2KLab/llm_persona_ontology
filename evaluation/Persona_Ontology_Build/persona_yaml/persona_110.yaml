@@ -1,0 +1,28 @@
+hasAffiliation: water authority
+hasAgentType: Natural person
+hasCommunity: municipality
+hasGoal:
+- ensuring the supply of clean water
+- maintaining public order and safety
+- managing and overseeing natural water systems
+- protecting residents from flooding
+hasHomeLocation: municipality
+hasOccupation:
+- ensuring the supply of clean water
+- managing and overseeing the natural water systems
+- protecting residents from flooding
+- responsible for public order and safety
+hasSocialRole:
+- maintaining public order and safety
+- managing and overseeing the natural water systems
+- protecting residents from flooding
+hasSocialStatus:
+- administered by an executive board
+- appointed by a directly elected general council
+hasSpecies: human
+mustDo:
+- ensuring the supply of clean water
+- keeping dykes safe
+- maintaining public order and safety
+- managing and overseeing natural water systems
+- protecting residents from flooding

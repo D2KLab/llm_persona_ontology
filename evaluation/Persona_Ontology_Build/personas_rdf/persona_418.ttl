@@ -1,0 +1,47 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_418> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_418.txt> ;
+    llmp:hasBeliefOrAssumption "the 19 men share a genetic lineage with the Iceman"@en,
+        "the Iceman has likely relatives"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_418/has_career_position/2d88cba89ab3e3438568>,
+        <https://w3id.org/llm-persona/instance/persona_418/has_career_position/8358ead6d781bf910551> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_418/has_goal/8ad8cd8a3ba25458ed15> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_418/has_interest/36ad1a9968d057662362>,
+        <https://w3id.org/llm-persona/instance/persona_418/has_interest/6d6caf9fc0a40ffb096e>,
+        <https://w3id.org/llm-persona/instance/persona_418/has_interest/a68312f78ccb61980a56>,
+        <https://w3id.org/llm-persona/instance/persona_418/has_interest/ca3d530092dd48205a26> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_418/has_occupation/2d88cba89ab3e3438568>,
+        <https://w3id.org/llm-persona/instance/persona_418/has_occupation/8358ead6d781bf910551> .
+
+<https://w3id.org/llm-persona/instance/persona_418/has_career_position/2d88cba89ab3e3438568> a bio:Position ;
+    rdfs:label "anthropologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_418/has_career_position/8358ead6d781bf910551> a bio:Position ;
+    rdfs:label "geneticist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_418/has_goal/8ad8cd8a3ba25458ed15> a llmp:Goal ;
+    rdfs:label "expand research to neighboring countries to confirm the lineage of the 19 men who share a genetic lineage with the Iceman"@en .
+
+<https://w3id.org/llm-persona/instance/persona_418/has_interest/36ad1a9968d057662362> a llmp:PreferenceStatement ;
+    rdfs:label "migration patterns"@en .
+
+<https://w3id.org/llm-persona/instance/persona_418/has_interest/6d6caf9fc0a40ffb096e> a llmp:PreferenceStatement ;
+    rdfs:label "topography of the Alps and how it affected the movement of peoples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_418/has_interest/a68312f78ccb61980a56> a llmp:PreferenceStatement ;
+    rdfs:label "distribution of genetic haplogroups"@en .
+
+<https://w3id.org/llm-persona/instance/persona_418/has_interest/ca3d530092dd48205a26> a llmp:PreferenceStatement ;
+    rdfs:label "history of the Iceman and his likely relatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_418/has_occupation/2d88cba89ab3e3438568> a schema:Occupation ;
+    rdfs:label "anthropologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_418/has_occupation/8358ead6d781bf910551> a schema:Occupation ;
+    rdfs:label "geneticist"@en .
+

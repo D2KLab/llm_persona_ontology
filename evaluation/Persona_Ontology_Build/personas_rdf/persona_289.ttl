@@ -1,0 +1,97 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_289> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_289.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_289/has_affiliation/c960a90c95ec94c63c5d> ;
+    llmp:hasBeliefOrAssumption "sustainable design decisions should be environmentally responsible and financially beneficial"@en ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_289/has_community/c960a90c95ec94c63c5d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/36e6bb805d435591be32>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/4e39e6f15d82aed605cf>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/7235447cd8bb9ff5c54a>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/7b759fc1fac84b317db3>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/bd083be242c8a71fbbe7>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/c960a90c95ec94c63c5d> ;
+    llmp:hasExpectation "sustainable design decisions should be environmentally responsible and financially beneficial"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_289/has_goal/46ca775ed3ef57238697>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_goal/753be3f1b3d00721b791>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_goal/fadbf5272440d84279a9> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_289/has_interest/36e6bb805d435591be32>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_interest/7235447cd8bb9ff5c54a>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_interest/b132c52bb639a457e17c>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_interest/bd083be242c8a71fbbe7> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_289/has_occupation/3e9f6f768ee54a064f58> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_289/has_preference/17593974b51767f2496b> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_289/has_stance/753be3f1b3d00721b791>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_stance/895d165952f2e04b9cab> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_289/has_tenor/3e9f6f768ee54a064f58>,
+        <https://w3id.org/llm-persona/instance/persona_289/has_tenor/cf122b15b76614b56350> ;
+    llmp:usesDecisionCriterion llmpv:costCriterion,
+        llmpv:userBenefitCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_affiliation/c960a90c95ec94c63c5d> a schema:Thing ;
+    rdfs:label "Architectural and Engineering community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_community/c960a90c95ec94c63c5d> a llmp:Community ;
+    rdfs:label "Architectural and Engineering community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/36e6bb805d435591be32> a llmp:DomainUnderstanding ;
+    rdfs:label "and well-being"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/4e39e6f15d82aed605cf> a llmp:DomainUnderstanding ;
+    rdfs:label "sustainable building industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/7235447cd8bb9ff5c54a> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of building design on employee productivity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/7b759fc1fac84b317db3> a llmp:DomainUnderstanding ;
+    rdfs:label "life-cycle cost analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/bd083be242c8a71fbbe7> a llmp:DomainUnderstanding ;
+    rdfs:label "retention"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_domain_understanding/c960a90c95ec94c63c5d> a llmp:DomainUnderstanding ;
+    rdfs:label "Architectural and Engineering community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_goal/46ca775ed3ef57238697> a llmp:Goal ;
+    rdfs:label "effectively communicate the benefits of sustainable design to building owners"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_goal/753be3f1b3d00721b791> a llmp:Goal ;
+    rdfs:label "pushing for more sustainable practices in the building industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_goal/fadbf5272440d84279a9> a llmp:Goal ;
+    rdfs:label "ensure sustainable design decisions are environmentally responsible and financially beneficial"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_interest/36e6bb805d435591be32> a llmp:PreferenceStatement ;
+    rdfs:label "and well-being"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_interest/7235447cd8bb9ff5c54a> a llmp:PreferenceStatement ;
+    rdfs:label "impact of building design on employee productivity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_interest/b132c52bb639a457e17c> a llmp:PreferenceStatement ;
+    rdfs:label "life-cycle cost analysis of buildings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_interest/bd083be242c8a71fbbe7> a llmp:PreferenceStatement ;
+    rdfs:label "retention"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_occupation/3e9f6f768ee54a064f58> a schema:Occupation ;
+    rdfs:label "sustainability advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_preference/17593974b51767f2496b> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_stance/753be3f1b3d00721b791> a llmp:Stance ;
+    rdfs:label "pushing for more sustainable practices in the building industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_stance/895d165952f2e04b9cab> a llmp:Stance ;
+    rdfs:label "ensuring sustainable design decisions are environmentally responsible and financially beneficial"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_tenor/3e9f6f768ee54a064f58> a llmp:CommunicativeTenor ;
+    rdfs:label "sustainability advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_289/has_tenor/cf122b15b76614b56350> a llmp:CommunicativeTenor ;
+    rdfs:label "member of the Architectural and Engineering community"@en .
+

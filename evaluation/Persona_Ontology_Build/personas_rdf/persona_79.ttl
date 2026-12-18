@@ -1,0 +1,61 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_79> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_79.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_79/has_career_position/7c83d30b8fc696251c34> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_79/has_domain_understanding/686fedd73abb894eb74b>,
+        <https://w3id.org/llm-persona/instance/persona_79/has_domain_understanding/b9a88b0f653aa37a8723>,
+        <https://w3id.org/llm-persona/instance/persona_79/has_domain_understanding/c04384cbdf4bd4a70bb3>,
+        <https://w3id.org/llm-persona/instance/persona_79/has_domain_understanding/ed93d5db3c6d6a54b923> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_79/has_interest/3f0dadbd42e6e7b779ab>,
+        <https://w3id.org/llm-persona/instance/persona_79/has_interest/da2dbebcfbfe62636c6c>,
+        <https://w3id.org/llm-persona/instance/persona_79/has_interest/e077f8f9fa5ec89a4cc2>,
+        <https://w3id.org/llm-persona/instance/persona_79/has_interest/ed93d5db3c6d6a54b923>,
+        <https://w3id.org/llm-persona/instance/persona_79/has_interest/fea0698d1ce025ef7696> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_79/has_occupation/7c83d30b8fc696251c34> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_79/has_social_role/7c83d30b8fc696251c34> ;
+    llmp:mayDo "conduct research on the chemical composition and bioactivity of lemongrass"@en,
+        "conduct research on the potential applications of lemongrass in food and health industries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_career_position/7c83d30b8fc696251c34> a bio:Position ;
+    rdfs:label "food scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_domain_understanding/686fedd73abb894eb74b> a llmp:DomainUnderstanding ;
+    rdfs:label "natural flavors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_domain_understanding/b9a88b0f653aa37a8723> a llmp:DomainUnderstanding ;
+    rdfs:label "chemical composition and bioactivity of lemongrass"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_domain_understanding/c04384cbdf4bd4a70bb3> a llmp:DomainUnderstanding ;
+    rdfs:label "food science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_domain_understanding/ed93d5db3c6d6a54b923> a llmp:DomainUnderstanding ;
+    rdfs:label "medicinal properties of lemongrass"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_interest/3f0dadbd42e6e7b779ab> a llmp:PreferenceStatement ;
+    rdfs:label "health benefits of lemongrass"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_interest/da2dbebcfbfe62636c6c> a llmp:PreferenceStatement ;
+    rdfs:label "antimicrobial and analgesic effects of lemongrass"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_interest/e077f8f9fa5ec89a4cc2> a llmp:PreferenceStatement ;
+    rdfs:label "potential use of lemongrass in herbal teas and supplements"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_interest/ed93d5db3c6d6a54b923> a llmp:PreferenceStatement ;
+    rdfs:label "medicinal properties of lemongrass"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_interest/fea0698d1ce025ef7696> a llmp:PreferenceStatement ;
+    rdfs:label "effects of lemongrass on menstrual flow and uterine health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_occupation/7c83d30b8fc696251c34> a schema:Occupation ;
+    rdfs:label "food scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_79/has_social_role/7c83d30b8fc696251c34> a schema:Role ;
+    rdfs:label "food scientist"@en .
+

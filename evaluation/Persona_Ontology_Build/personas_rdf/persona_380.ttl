@@ -1,0 +1,34 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_380> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_380.txt> ;
+    llmp:hasBeliefOrAssumption "potential risks of bromine"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_380/has_career_position/dd852edd66ffd2728660> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_380/has_domain_understanding/57889d08a998bf1ed48b>,
+        <https://w3id.org/llm-persona/instance/persona_380/has_domain_understanding/6f9e9cef18adeefa362a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_380/has_interest/b32489f5afcad402f53c> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_380/has_occupation/d73dad4a1238070ca514> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_380/has_stance/d71147fb680cc477f454> .
+
+<https://w3id.org/llm-persona/instance/persona_380/has_career_position/dd852edd66ffd2728660> a bio:Position ;
+    rdfs:label "professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_380/has_domain_understanding/57889d08a998bf1ed48b> a llmp:DomainUnderstanding ;
+    rdfs:label "bromide removal methods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_380/has_domain_understanding/6f9e9cef18adeefa362a> a llmp:DomainUnderstanding ;
+    rdfs:label "properties and uses of bromine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_380/has_interest/b32489f5afcad402f53c> a llmp:PreferenceStatement ;
+    rdfs:label "exploring alternative disinfectants and treatment methods for drinking water"@en .
+
+<https://w3id.org/llm-persona/instance/persona_380/has_occupation/d73dad4a1238070ca514> a schema:Occupation ;
+    rdfs:label "water treatment professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_380/has_stance/d71147fb680cc477f454> a llmp:Stance ;
+    rdfs:label "uses alternatives in drinking water treatment due to potential risks"@en .
+

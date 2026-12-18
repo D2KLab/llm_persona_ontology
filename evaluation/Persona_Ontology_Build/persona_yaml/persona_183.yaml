@@ -1,0 +1,23 @@
+hasAchievementEvent: developing algorithms for water trapping
+hasCareerPosition: programmer
+hasDomainUnderstanding:
+- data analysis and manipulation
+- data structures and algorithms
+- machine learning
+hasExecutionBehavior: writing efficient and optimized code
+hasGoal: solve problems related to data analysis and manipulation
+hasInterest:
+- algorithms
+- C++
+- data analysis
+- data structures
+- machine learning
+- Python
+hasOccupation: programmer
+hasToolUseBehavior:
+- arrays
+- C++
+- linked lists
+- Python
+- trees
+usesDecisionCriterion: efficiency

@@ -1,0 +1,53 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_487> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_487.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_487/has_career_position/105c4381470f02f68a4f> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_487/has_domain_understanding/1737867f395b0e27f700>,
+        <https://w3id.org/llm-persona/instance/persona_487/has_domain_understanding/776105bb64bb30419922>,
+        <https://w3id.org/llm-persona/instance/persona_487/has_domain_understanding/aaafe797746f95892b00>,
+        <https://w3id.org/llm-persona/instance/persona_487/has_domain_understanding/bb36ccaec71d11614c75> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_487/has_interest/4dbb696c0db36295e777>,
+        <https://w3id.org/llm-persona/instance/persona_487/has_interest/824fa80b03527977e049> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_487/has_occupation/105c4381470f02f68a4f> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_487/has_social_role/706409660b325866ff6c> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_487/has_stance/cca31683cf9bf8ee8709> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_487/has_tenor/105c4381470f02f68a4f> .
+
+<https://w3id.org/llm-persona/instance/persona_487/has_career_position/105c4381470f02f68a4f> a bio:Position ;
+    rdfs:label "historical and legal expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_487/has_domain_understanding/1737867f395b0e27f700> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the 20th Amendment's purpose"@en .
+
+<https://w3id.org/llm-persona/instance/persona_487/has_domain_understanding/776105bb64bb30419922> a llmp:DomainUnderstanding ;
+    rdfs:label "familiar with the legal implications of the amendment's provisions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_487/has_domain_understanding/aaafe797746f95892b00> a llmp:DomainUnderstanding ;
+    rdfs:label "and impact on the transition of power"@en .
+
+<https://w3id.org/llm-persona/instance/persona_487/has_domain_understanding/bb36ccaec71d11614c75> a llmp:DomainUnderstanding ;
+    rdfs:label "history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_487/has_interest/4dbb696c0db36295e777> a llmp:PreferenceStatement ;
+    rdfs:label "the amendment's impact on the United States government"@en .
+
+<https://w3id.org/llm-persona/instance/persona_487/has_interest/824fa80b03527977e049> a llmp:PreferenceStatement ;
+    rdfs:label "20th Amendment to the United States Constitution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_487/has_occupation/105c4381470f02f68a4f> a schema:Occupation ;
+    rdfs:label "historical and legal expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_487/has_social_role/706409660b325866ff6c> a schema:Role ;
+    rdfs:label "expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_487/has_stance/cca31683cf9bf8ee8709> a llmp:Stance ;
+    rdfs:label "strong interest in the 20th Amendment and its impact on the United States government"@en .
+
+<https://w3id.org/llm-persona/instance/persona_487/has_tenor/105c4381470f02f68a4f> a llmp:CommunicativeTenor ;
+    rdfs:label "historical and legal expert"@en .
+

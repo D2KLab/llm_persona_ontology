@@ -1,0 +1,77 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_67> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_67.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_67/has_career_position/75496544fd61efd18fd0>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/131281c28fca08dec223>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/ae1ee7da89c1fe7b5997>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/b76b31be472c6e9c3a5f>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/d3986cfa6155173baaeb>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/ead75d47ff2245cca53a>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/fe24366d827b273d8a3d> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_67/has_goal/d4bc357e8b17b245b660> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_67/has_interest/259935572cdb34d81570>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_interest/8700b0dffc992aa236d6>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_interest/b819386420520226ec2e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_67/has_occupation/456d5c71c6593e1034cf>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_occupation/494f02af42c1b0ecc1d1>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_occupation/75496544fd61efd18fd0>,
+        <https://w3id.org/llm-persona/instance/persona_67/has_occupation/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_career_position/75496544fd61efd18fd0> a bio:Position ;
+    rdfs:label "pharmacist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/131281c28fca08dec223> a llmp:DomainUnderstanding ;
+    rdfs:label "and anti-inflammatory)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/ae1ee7da89c1fe7b5997> a llmp:DomainUnderstanding ;
+    rdfs:label "antibacterial"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/b76b31be472c6e9c3a5f> a llmp:DomainUnderstanding ;
+    rdfs:label "development and evaluation of new drugs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/d3986cfa6155173baaeb> a llmp:DomainUnderstanding ;
+    rdfs:label "pharmacology and pharmacy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/ead75d47ff2245cca53a> a llmp:DomainUnderstanding ;
+    rdfs:label "natural compounds and their therapeutic applications"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_domain_understanding/fe24366d827b273d8a3d> a llmp:DomainUnderstanding ;
+    rdfs:label "synthesis and evaluation of natural products (antifungal"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_goal/d4bc357e8b17b245b660> a llmp:Goal ;
+    rdfs:label "study of natural compounds and their potential therapeutic applications"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_interest/259935572cdb34d81570> a llmp:PreferenceStatement ;
+    rdfs:label "natural compounds"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_interest/8700b0dffc992aa236d6> a llmp:PreferenceStatement ;
+    rdfs:label "development of new drugs and the evaluation of their pharmacological properties"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_interest/b819386420520226ec2e> a llmp:PreferenceStatement ;
+    rdfs:label "synthesis and evaluation of natural products"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_occupation/456d5c71c6593e1034cf> a schema:Occupation ;
+    rdfs:label "researcher in pharmaceutical sciences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_occupation/494f02af42c1b0ecc1d1> a schema:Occupation ;
+    rdfs:label "researcher in pharmacology and pharmacy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_occupation/75496544fd61efd18fd0> a schema:Occupation ;
+    rdfs:label "pharmacist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_67/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+

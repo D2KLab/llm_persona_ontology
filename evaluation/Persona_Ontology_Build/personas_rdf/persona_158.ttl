@@ -1,0 +1,73 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_158> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_158.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_158/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_158/has_domain_understanding/12a218db4d3a38b00ddb>,
+        <https://w3id.org/llm-persona/instance/persona_158/has_domain_understanding/a4aada0d3dae65db349e>,
+        <https://w3id.org/llm-persona/instance/persona_158/has_domain_understanding/c5d8a6a8a603d766f7bd>,
+        <https://w3id.org/llm-persona/instance/persona_158/has_domain_understanding/c82401788b574ff8467d> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_158/has_goal/a8166a6481045fb15c85>,
+        <https://w3id.org/llm-persona/instance/persona_158/has_goal/ec97d7b0c8de39a1ea65> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_158/has_interest/1212ff3740354257023a>,
+        <https://w3id.org/llm-persona/instance/persona_158/has_interest/14a99c5ead0f715b3a67>,
+        <https://w3id.org/llm-persona/instance/persona_158/has_interest/44a34e52aa4153313a5f>,
+        <https://w3id.org/llm-persona/instance/persona_158/has_interest/b6b937193dff05115fd9>,
+        <https://w3id.org/llm-persona/instance/persona_158/has_interest/bb618778c24b4a9d9eb7>,
+        <https://w3id.org/llm-persona/instance/persona_158/has_interest/c5d8a6a8a603d766f7bd> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_158/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_158/has_social_role/eb936d191c1484f714af> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_158/has_stance/a8166a6481045fb15c85> .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_domain_understanding/12a218db4d3a38b00ddb> a llmp:DomainUnderstanding ;
+    rdfs:label "and the impact of European colonization"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_domain_understanding/a4aada0d3dae65db349e> a llmp:DomainUnderstanding ;
+    rdfs:label "particularly indigenous experiences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_domain_understanding/c5d8a6a8a603d766f7bd> a llmp:DomainUnderstanding ;
+    rdfs:label "Australian history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_domain_understanding/c82401788b574ff8467d> a llmp:DomainUnderstanding ;
+    rdfs:label "Torres Strait Islanders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_goal/a8166a6481045fb15c85> a llmp:Goal ;
+    rdfs:label "promote greater understanding and respect for the experiences and perspectives of indigenous peoples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_goal/ec97d7b0c8de39a1ea65> a llmp:Goal ;
+    rdfs:label "understand the complex relationships between indigenous cultures and the broader history of Australia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_interest/1212ff3740354257023a> a llmp:PreferenceStatement ;
+    rdfs:label "experiences and perspectives of indigenous people"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_interest/14a99c5ead0f715b3a67> a llmp:PreferenceStatement ;
+    rdfs:label "ongoing struggles for justice and recognition for indigenous peoples in Australia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_interest/44a34e52aa4153313a5f> a llmp:PreferenceStatement ;
+    rdfs:label "complex relationships between indigenous cultures and the broader history of Australia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_interest/b6b937193dff05115fd9> a llmp:PreferenceStatement ;
+    rdfs:label "impact of European colonization on indigenous communities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_interest/bb618778c24b4a9d9eb7> a llmp:PreferenceStatement ;
+    rdfs:label "history of the Torres Strait Islanders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_interest/c5d8a6a8a603d766f7bd> a llmp:PreferenceStatement ;
+    rdfs:label "Australian history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_social_role/eb936d191c1484f714af> a schema:Role ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_158/has_stance/a8166a6481045fb15c85> a llmp:Stance ;
+    rdfs:label "promote greater understanding and respect for the experiences and perspectives of indigenous peoples"@en .
+

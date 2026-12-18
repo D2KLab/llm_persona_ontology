@@ -1,0 +1,80 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_414> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_414.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_414/has_achievement_event/9bf1cf26a1854ce3a050> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "nanotechnology has the potential to revolutionize cancer treatment"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_414/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_414/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_414/has_domain_understanding/192c192f9f2600764676>,
+        <https://w3id.org/llm-persona/instance/persona_414/has_domain_understanding/38fd4191597aae0104b9>,
+        <https://w3id.org/llm-persona/instance/persona_414/has_domain_understanding/666b27a5d7dc8ef26c12>,
+        <https://w3id.org/llm-persona/instance/persona_414/has_domain_understanding/d63390a61c22e4880cc7>,
+        <https://w3id.org/llm-persona/instance/persona_414/has_domain_understanding/dd895ee3beccd2150627> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_414/has_goal/0fe4602bebe10b578525>,
+        <https://w3id.org/llm-persona/instance/persona_414/has_goal/e1ab6c584a2237556a94> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_414/has_interest/d71205c62994559a8eab>,
+        <https://w3id.org/llm-persona/instance/persona_414/has_interest/da331ce085d19e069c65> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_414/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_414/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_414/has_preference/da331ce085d19e069c65> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_414/has_stance/eb7c75ffbfac8e62646b>,
+        <https://w3id.org/llm-persona/instance/persona_414/has_stance/fe6ba88afa0d08f30ea0> .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_achievement_event/9bf1cf26a1854ce3a050> a bio:Event ;
+    rdfs:label "successful clinical trials"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_domain_understanding/192c192f9f2600764676> a llmp:DomainUnderstanding ;
+    rdfs:label "clinical trials"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_domain_understanding/38fd4191597aae0104b9> a llmp:DomainUnderstanding ;
+    rdfs:label "nanotechnology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_domain_understanding/666b27a5d7dc8ef26c12> a llmp:DomainUnderstanding ;
+    rdfs:label "dendrimer research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_domain_understanding/d63390a61c22e4880cc7> a llmp:DomainUnderstanding ;
+    rdfs:label "nanomaterial design and development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_domain_understanding/dd895ee3beccd2150627> a llmp:DomainUnderstanding ;
+    rdfs:label "targeted drug delivery"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_goal/0fe4602bebe10b578525> a llmp:Goal ;
+    rdfs:label "revolutionize cancer treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_goal/e1ab6c584a2237556a94> a llmp:Goal ;
+    rdfs:label "explore the use of dendrimer-based therapies for other chemotherapeutic drugs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_interest/d71205c62994559a8eab> a llmp:PreferenceStatement ;
+    rdfs:label "dendrimer-based therapies for other chemotherapeutic drugs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_interest/da331ce085d19e069c65> a llmp:PreferenceStatement ;
+    rdfs:label "nanotechnology to revolutionize cancer treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_preference/da331ce085d19e069c65> a llmp:PreferenceStatement ;
+    rdfs:label "nanotechnology to revolutionize cancer treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_stance/eb7c75ffbfac8e62646b> a llmp:Stance ;
+    rdfs:label "passionate about the potential of nanotechnology to revolutionize cancer treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_414/has_stance/fe6ba88afa0d08f30ea0> a llmp:Stance ;
+    rdfs:label "strong interest in exploring the use of dendrimer-based therapies for other chemotherapeutic drugs"@en .
+

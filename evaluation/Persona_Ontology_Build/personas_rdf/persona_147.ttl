@@ -1,0 +1,67 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_147> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_147.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "impact of oil and gas drilling on public health"@en,
+        "potential long-term health effects of drilling on nearby communities"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_147/has_career_position/fee272cd42c08e38a08d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_147/has_domain_understanding/7da181032ba42a2eb179>,
+        <https://w3id.org/llm-persona/instance/persona_147/has_domain_understanding/931472f3ee0607e122ae>,
+        <https://w3id.org/llm-persona/instance/persona_147/has_domain_understanding/a304a12ce5d35945b9a9>,
+        <https://w3id.org/llm-persona/instance/persona_147/has_domain_understanding/d8d0e95795af2dd6e317> ;
+    llmp:hasEmotionalTone llmpv:criticalTone ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_147/has_goal/7da181032ba42a2eb179>,
+        <https://w3id.org/llm-persona/instance/persona_147/has_goal/931472f3ee0607e122ae> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_147/has_interest/293a70c35387aa39464a>,
+        <https://w3id.org/llm-persona/instance/persona_147/has_interest/7da181032ba42a2eb179>,
+        <https://w3id.org/llm-persona/instance/persona_147/has_interest/931472f3ee0607e122ae> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_147/has_occupation/fee272cd42c08e38a08d> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_147/has_social_role/fee272cd42c08e38a08d> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_147/has_stance/b705dcdf38c12734a8ab> .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_career_position/fee272cd42c08e38a08d> a bio:Position ;
+    rdfs:label "journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_domain_understanding/7da181032ba42a2eb179> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of oil and gas drilling on public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_domain_understanding/931472f3ee0607e122ae> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_domain_understanding/a304a12ce5d35945b9a9> a llmp:DomainUnderstanding ;
+    rdfs:label "controversy surrounding hydraulic fracturing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_domain_understanding/d8d0e95795af2dd6e317> a llmp:DomainUnderstanding ;
+    rdfs:label "scientific research related to air pollution from hydraulic fracturing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_goal/7da181032ba42a2eb179> a llmp:Goal ;
+    rdfs:label "impact of oil and gas drilling on public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_goal/931472f3ee0607e122ae> a llmp:Goal ;
+    rdfs:label "environmental issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_interest/293a70c35387aa39464a> a llmp:PreferenceStatement ;
+    rdfs:label "potential long-term health effects of drilling on the communities living near the wells"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_interest/7da181032ba42a2eb179> a llmp:PreferenceStatement ;
+    rdfs:label "impact of oil and gas drilling on public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_interest/931472f3ee0607e122ae> a llmp:PreferenceStatement ;
+    rdfs:label "environmental issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_occupation/fee272cd42c08e38a08d> a schema:Occupation ;
+    rdfs:label "journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_social_role/fee272cd42c08e38a08d> a schema:Role ;
+    rdfs:label "journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_147/has_stance/b705dcdf38c12734a8ab> a llmp:Stance ;
+    rdfs:label "critical of the energy industry's claims about the safety of drilling and the lack of specific drinking water standards"@en .
+

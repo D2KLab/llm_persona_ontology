@@ -1,0 +1,61 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_307> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_307.txt> ;
+    llmp:hasAttentionPattern "detail-oriented"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_307/has_career_position/3db96c517508521396ec>,
+        <https://w3id.org/llm-persona/instance/persona_307/has_career_position/7cc9c2149838e421d9d5> ;
+    llmp:hasCommunicationChannel llmpv:multimodalInteraction ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_307/has_domain_understanding/34e128a4c4922fdcf2a6> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_307/has_goal/34e128a4c4922fdcf2a6>,
+        <https://w3id.org/llm-persona/instance/persona_307/has_goal/e633a31a03b74001d229> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_307/has_interest/862b10902e1aa17b231d>,
+        <https://w3id.org/llm-persona/instance/persona_307/has_interest/dd379bcb51c61ac9506d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_307/has_occupation/3db96c517508521396ec>,
+        <https://w3id.org/llm-persona/instance/persona_307/has_occupation/7cc9c2149838e421d9d5> ;
+    llmp:hasRiskAttitude llmpv:riskSeeking ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_307/has_social_role/3db96c517508521396ec>,
+        <https://w3id.org/llm-persona/instance/persona_307/has_social_role/7cc9c2149838e421d9d5> ;
+    llmp:hasToolUseBehavior "or video to tell stories"@en,
+        "text"@en,
+        "using images"@en .
+
+<https://w3id.org/llm-persona/instance/persona_307/has_career_position/3db96c517508521396ec> a bio:Position ;
+    rdfs:label "news reporter"@en .
+
+<https://w3id.org/llm-persona/instance/persona_307/has_career_position/7cc9c2149838e421d9d5> a bio:Position ;
+    rdfs:label "photographer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_307/has_domain_understanding/34e128a4c4922fdcf2a6> a llmp:DomainUnderstanding ;
+    rdfs:label "capturing unique and visually striking images"@en .
+
+<https://w3id.org/llm-persona/instance/persona_307/has_goal/34e128a4c4922fdcf2a6> a llmp:Goal ;
+    rdfs:label "capturing unique and visually striking images"@en .
+
+<https://w3id.org/llm-persona/instance/persona_307/has_goal/e633a31a03b74001d229> a llmp:Goal ;
+    rdfs:label "reporting on new and interesting stories"@en .
+
+<https://w3id.org/llm-persona/instance/persona_307/has_interest/862b10902e1aa17b231d> a llmp:PreferenceStatement ;
+    rdfs:label "exploring the world"@en .
+
+<https://w3id.org/llm-persona/instance/persona_307/has_interest/dd379bcb51c61ac9506d> a llmp:PreferenceStatement ;
+    rdfs:label "new and interesting stories"@en .
+
+<https://w3id.org/llm-persona/instance/persona_307/has_occupation/3db96c517508521396ec> a schema:Occupation ;
+    rdfs:label "news reporter"@en .
+
+<https://w3id.org/llm-persona/instance/persona_307/has_occupation/7cc9c2149838e421d9d5> a schema:Occupation ;
+    rdfs:label "photographer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_307/has_social_role/3db96c517508521396ec> a schema:Role ;
+    rdfs:label "news reporter"@en .
+
+<https://w3id.org/llm-persona/instance/persona_307/has_social_role/7cc9c2149838e421d9d5> a schema:Role ;
+    rdfs:label "photographer"@en .
+

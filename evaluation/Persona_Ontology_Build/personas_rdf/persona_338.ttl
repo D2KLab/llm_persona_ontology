@@ -1,0 +1,71 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_338> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_338.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_338/has_domain_understanding/960ebd7788684a034c1c> ;
+    llmp:hasEvidenceOrientation llmpv:exampleBasedEvidenceOrientation ;
+    llmp:hasExpectation "chapter summaries"@en,
+        "comprehensive guide"@en,
+        "formulary"@en,
+        "further reading list"@en,
+        "related software"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_338/has_goal/1b9a07d872a49f7032d8>,
+        <https://w3id.org/llm-persona/instance/persona_338/has_goal/984c4da9bdfaf6862643>,
+        <https://w3id.org/llm-persona/instance/persona_338/has_goal/b62a41945d6445ed5f38>,
+        <https://w3id.org/llm-persona/instance/persona_338/has_goal/e5470ea6a7739d7cbede> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_338/has_interest/58f8f55420f5823e9268>,
+        <https://w3id.org/llm-persona/instance/persona_338/has_interest/6cc0e2b8a8208fd194ae>,
+        <https://w3id.org/llm-persona/instance/persona_338/has_interest/8d23b7a19b77151dbd7f>,
+        <https://w3id.org/llm-persona/instance/persona_338/has_interest/f478d9f400e1c0fd4765> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_338/has_preference/0bcb71ec5277a3c3bc4d>,
+        <https://w3id.org/llm-persona/instance/persona_338/has_preference/809d5f1011439789a6a6>,
+        <https://w3id.org/llm-persona/instance/persona_338/has_preference/83befff52430733556e9>,
+        <https://w3id.org/llm-persona/instance/persona_338/has_preference/bc655bb807430190e3f6>,
+        <https://w3id.org/llm-persona/instance/persona_338/has_preference/e3eeceaac9a42147aba1> .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_domain_understanding/960ebd7788684a034c1c> a llmp:DomainUnderstanding ;
+    rdfs:label "optical lens design and the principles of optical imaging"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_goal/1b9a07d872a49f7032d8> a llmp:Goal ;
+    rdfs:label "learning basics of optical system design"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_goal/984c4da9bdfaf6862643> a llmp:Goal ;
+    rdfs:label "and exercises"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_goal/b62a41945d6445ed5f38> a llmp:Goal ;
+    rdfs:label "practical training through worked examples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_goal/e5470ea6a7739d7cbede> a llmp:Goal ;
+    rdfs:label "case studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_interest/58f8f55420f5823e9268> a llmp:PreferenceStatement ;
+    rdfs:label "optical lens design"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_interest/6cc0e2b8a8208fd194ae> a llmp:PreferenceStatement ;
+    rdfs:label "purposes for various types of lenses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_interest/8d23b7a19b77151dbd7f> a llmp:PreferenceStatement ;
+    rdfs:label "principles of optical imaging"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_interest/f478d9f400e1c0fd4765> a llmp:PreferenceStatement ;
+    rdfs:label "how to design an optical system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_preference/0bcb71ec5277a3c3bc4d> a llmp:PreferenceStatement ;
+    rdfs:label "related software"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_preference/809d5f1011439789a6a6> a llmp:PreferenceStatement ;
+    rdfs:label "book with chapter summaries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_preference/83befff52430733556e9> a llmp:PreferenceStatement ;
+    rdfs:label "book that presents interrelationships and dependencies in optical systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_preference/bc655bb807430190e3f6> a llmp:PreferenceStatement ;
+    rdfs:label "book with a further reading list"@en .
+
+<https://w3id.org/llm-persona/instance/persona_338/has_preference/e3eeceaac9a42147aba1> a llmp:PreferenceStatement ;
+    rdfs:label "book with a formulary"@en .
+

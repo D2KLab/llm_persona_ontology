@@ -1,0 +1,21 @@
+hasAgentType: Natural person
+hasCareerPosition: healthcare professional
+hasDomainUnderstanding:
+- and treatment of acid reflux disease
+- causes and risk factors for acid reflux
+- diagnosis
+- digestive system
+- gastroenterology
+- symptoms
+hasGoal: diagnose and manage acid reflux disease effectively
+hasInterest:
+- acid reflux disease
+- gastroenterology
+hasOccupation:
+- healthcare professional
+- specialist in gastroenterology
+hasSocialRole: healthcare professional
+mayDo:
+- performing endoscopic procedures if necessary
+- prescribing medication
+- providing dietary and lifestyle recommendations

@@ -1,0 +1,78 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_110> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_110.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_110/has_affiliation/080c6c962b29c63cf9f9> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_110/has_community/cad1273872371a389a05> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_110/has_goal/29c1a0b9b1ca6c467051>,
+        <https://w3id.org/llm-persona/instance/persona_110/has_goal/606e4cac65dcf97f5866>,
+        <https://w3id.org/llm-persona/instance/persona_110/has_goal/b447065feb9a7e1c419a>,
+        <https://w3id.org/llm-persona/instance/persona_110/has_goal/c6e3444484be449c379c> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_110/has_home_location/cad1273872371a389a05> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_110/has_occupation/07c1901bc8a10f46dbea>,
+        <https://w3id.org/llm-persona/instance/persona_110/has_occupation/ac97527c2c1aa5d4904b>,
+        <https://w3id.org/llm-persona/instance/persona_110/has_occupation/b447065feb9a7e1c419a>,
+        <https://w3id.org/llm-persona/instance/persona_110/has_occupation/c6e3444484be449c379c> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_110/has_social_role/606e4cac65dcf97f5866>,
+        <https://w3id.org/llm-persona/instance/persona_110/has_social_role/ac97527c2c1aa5d4904b>,
+        <https://w3id.org/llm-persona/instance/persona_110/has_social_role/c6e3444484be449c379c> ;
+    llmp:hasSocialStatus "administered by an executive board"@en,
+        "appointed by a directly elected general council"@en ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_110/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:mustDo "ensuring the supply of clean water"@en,
+        "keeping dykes safe"@en,
+        "maintaining public order and safety"@en,
+        "managing and overseeing natural water systems"@en,
+        "protecting residents from flooding"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_affiliation/080c6c962b29c63cf9f9> a schema:Thing ;
+    rdfs:label "water authority"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_community/cad1273872371a389a05> a llmp:Community ;
+    rdfs:label "municipality"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_goal/29c1a0b9b1ca6c467051> a llmp:Goal ;
+    rdfs:label "managing and overseeing natural water systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_goal/606e4cac65dcf97f5866> a llmp:Goal ;
+    rdfs:label "maintaining public order and safety"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_goal/b447065feb9a7e1c419a> a llmp:Goal ;
+    rdfs:label "ensuring the supply of clean water"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_goal/c6e3444484be449c379c> a llmp:Goal ;
+    rdfs:label "protecting residents from flooding"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_home_location/cad1273872371a389a05> a schema:Place ;
+    rdfs:label "municipality"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_occupation/07c1901bc8a10f46dbea> a schema:Occupation ;
+    rdfs:label "responsible for public order and safety"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_occupation/ac97527c2c1aa5d4904b> a schema:Occupation ;
+    rdfs:label "managing and overseeing the natural water systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_occupation/b447065feb9a7e1c419a> a schema:Occupation ;
+    rdfs:label "ensuring the supply of clean water"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_occupation/c6e3444484be449c379c> a schema:Occupation ;
+    rdfs:label "protecting residents from flooding"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_social_role/606e4cac65dcf97f5866> a schema:Role ;
+    rdfs:label "maintaining public order and safety"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_social_role/ac97527c2c1aa5d4904b> a schema:Role ;
+    rdfs:label "managing and overseeing the natural water systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_social_role/c6e3444484be449c379c> a schema:Role ;
+    rdfs:label "protecting residents from flooding"@en .
+
+<https://w3id.org/llm-persona/instance/persona_110/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

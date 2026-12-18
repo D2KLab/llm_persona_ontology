@@ -1,0 +1,33 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_422> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_422.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_422/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasCognitiveFlexibility llmpv:adaptiveCognitiveFlexibility ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_422/has_domain_understanding/24d37362230d02e84bd7>,
+        <https://w3id.org/llm-persona/instance/persona_422/has_domain_understanding/ac7fc897bee3d0103488> ;
+    llmp:hasExecutionBehavior "adapt to changing environments and situations"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_422/has_goal/f9ed33ddb5bd0e889816> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_422/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasSocialStatus "highly qualified"@en .
+
+<https://w3id.org/llm-persona/instance/persona_422/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_422/has_domain_understanding/24d37362230d02e84bd7> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of complex principles and processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_422/has_domain_understanding/ac7fc897bee3d0103488> a llmp:DomainUnderstanding ;
+    rdfs:label "broad range of knowledge and skills"@en .
+
+<https://w3id.org/llm-persona/instance/persona_422/has_goal/f9ed33ddb5bd0e889816> a llmp:Goal ;
+    rdfs:label "commitment to excellence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_422/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+

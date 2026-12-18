@@ -1,0 +1,21 @@
+hasAgentType: Audience segment persona
+hasDomainUnderstanding:
+- aware of the latest security threats
+- interested in cybersecurity technologies and trends
+- tech-savvy
+hasExpectation:
+- identity verification
+- online safety
+hasGoal:
+- ensure their identity is verified
+- ensure their online safety
+hasInterest:
+- latest security technologies
+- trends in the field of cybersecurity
+hasNeed: security of their online activities
+hasPreference: multiple authentication methods
+hasToolUseBehavior:
+- biometric
+- mobile push notifications
+- password
+usesDecisionCriterion: safety

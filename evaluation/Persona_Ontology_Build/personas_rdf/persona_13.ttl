@@ -1,0 +1,57 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_13> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_13.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_13/has_career_position/ceba8f1d272776d1bb22>,
+        <https://w3id.org/llm-persona/instance/persona_13/has_career_position/de10874b8e939b0f67d4> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_13/has_domain_understanding/4126226021411de3ed6d> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_13/has_goal/198d737385aee6a57d10>,
+        <https://w3id.org/llm-persona/instance/persona_13/has_goal/24b9069d4f19fcbc976a>,
+        <https://w3id.org/llm-persona/instance/persona_13/has_goal/c8ff6f5d9d46858ad50e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_13/has_interest/6dfe7671f314c1bc5f89>,
+        <https://w3id.org/llm-persona/instance/persona_13/has_interest/6fccde853db8e10edf7a>,
+        <https://w3id.org/llm-persona/instance/persona_13/has_interest/96575d0d3b26b995d782>,
+        <https://w3id.org/llm-persona/instance/persona_13/has_interest/fd0de87e732520830e18> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_13/has_occupation/ceba8f1d272776d1bb22>,
+        <https://w3id.org/llm-persona/instance/persona_13/has_occupation/de10874b8e939b0f67d4> .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_career_position/de10874b8e939b0f67d4> a bio:Position ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_domain_understanding/4126226021411de3ed6d> a llmp:DomainUnderstanding ;
+    rdfs:label "fluid dynamics (water droplets and behavior on textured surfaces)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_goal/198d737385aee6a57d10> a llmp:Goal ;
+    rdfs:label "developing new technologies or products"@en .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_goal/24b9069d4f19fcbc976a> a llmp:Goal ;
+    rdfs:label "developing methods to control and immobilize water droplets on textured surfaces"@en .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_goal/c8ff6f5d9d46858ad50e> a llmp:Goal ;
+    rdfs:label "improving ability to manipulate droplets"@en .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_interest/6dfe7671f314c1bc5f89> a llmp:PreferenceStatement ;
+    rdfs:label "new materials and techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_interest/6fccde853db8e10edf7a> a llmp:PreferenceStatement ;
+    rdfs:label "water-based paints or coatings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_interest/96575d0d3b26b995d782> a llmp:PreferenceStatement ;
+    rdfs:label "water droplets and their behavior on textured surfaces"@en .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_interest/fd0de87e732520830e18> a llmp:PreferenceStatement ;
+    rdfs:label "fluid dynamics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_13/has_occupation/de10874b8e939b0f67d4> a schema:Occupation ;
+    rdfs:label "engineer"@en .
+

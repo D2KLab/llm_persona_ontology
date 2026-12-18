@@ -1,0 +1,21 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- researcher
+- scientist
+hasDomainUnderstanding:
+- specialist in arthropods
+- specifically Podisus maculiventris spined soldier bug
+hasExpectation: comprehensive data and explanations on the optimal temperature and thermal requirement for the pest
+hasGoal:
+- optimize environmental condition in mass rearing
+- predicting phenology of the bug in the field
+hasInterest:
+- development and survival of the bug at different temperatures
+- optimal temperature and thermal requirement for the pest
+hasNeed: comprehensive data and explanations on the optimal temperature and thermal requirement for the pest
+hasOccupation:
+- researcher
+- scientist
+hasSocialRole:
+- researcher
+- scientist

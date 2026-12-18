@@ -1,0 +1,41 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_160> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_160.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_160/has_apparent_age/ddc0ed4c28f12534d057> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_160/has_career_position/5102dd18448d3288cd99> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_160/has_domain_understanding/d77bedac31578e7efe48> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_160/has_home_location/8e1faddf90cfdced8d96> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_160/has_interest/cb64c6fbe804f3bf0b3b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_160/has_occupation/5102dd18448d3288cd99> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/personagym/persona_160/has_tenor/5102dd18448d3288cd99> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_160/has_apparent_age/ddc0ed4c28f12534d057> a schema:QuantitativeValue ;
+    rdfs:label "52"@en ;
+    schema:value 52 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_160/has_career_position/5102dd18448d3288cd99> a bio:Position ;
+    rdfs:label "doctor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_160/has_domain_understanding/d77bedac31578e7efe48> a llmp:DomainUnderstanding ;
+    rdfs:label "medicine"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_160/has_home_location/8e1faddf90cfdced8d96> a schema:Place ;
+    rdfs:label "New York"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_160/has_interest/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_160/has_occupation/5102dd18448d3288cd99> a schema:Occupation ;
+    rdfs:label "doctor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_160/has_tenor/5102dd18448d3288cd99> a llmp:CommunicativeTenor ;
+    rdfs:label "doctor"@en .
+

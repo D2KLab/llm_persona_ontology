@@ -1,0 +1,41 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_336> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_336.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_336/has_career_position/8358ead6d781bf910551>,
+        <https://w3id.org/llm-persona/instance/persona_336/has_career_position/ec7375bf9ecd808bb0b8> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_336/has_domain_understanding/908c459389761b7b4792> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_336/has_goal/5c974556a20abf501828> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_336/has_interest/8657b42f327807f469cc> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_336/has_occupation/8358ead6d781bf910551>,
+        <https://w3id.org/llm-persona/instance/persona_336/has_occupation/ec7375bf9ecd808bb0b8> ;
+    llmp:hasToolUseBehavior "and statistical analysis"@en,
+        "pattern recognition"@en,
+        "uses computational tools and algorithms to identify and characterize tandem repeats and complex repeating patterns"@en,
+        "uses sequence alignment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_336/has_career_position/8358ead6d781bf910551> a bio:Position ;
+    rdfs:label "geneticist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_336/has_career_position/ec7375bf9ecd808bb0b8> a bio:Position ;
+    rdfs:label "bioinformatician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_336/has_domain_understanding/908c459389761b7b4792> a llmp:DomainUnderstanding ;
+    rdfs:label "repetitive DNA sequences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_336/has_goal/5c974556a20abf501828> a llmp:Goal ;
+    rdfs:label "apply knowledge of repetitive DNA sequences to various research projects and applications"@en .
+
+<https://w3id.org/llm-persona/instance/persona_336/has_interest/8657b42f327807f469cc> a llmp:PreferenceStatement ;
+    rdfs:label "analysis and interpretation of repetitive DNA sequences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_336/has_occupation/8358ead6d781bf910551> a schema:Occupation ;
+    rdfs:label "geneticist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_336/has_occupation/ec7375bf9ecd808bb0b8> a schema:Occupation ;
+    rdfs:label "bioinformatician"@en .
+

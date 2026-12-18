@@ -1,0 +1,83 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_83> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_83.txt> ;
+    llmp:hasBeliefOrAssumption "protecting natural habitats and wildlife"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_83/has_career_position/2ff327d6f4662af2da29> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_83/has_domain_understanding/1f1c86f2129e2890dd9b>,
+        <https://w3id.org/llm-persona/instance/persona_83/has_domain_understanding/349fde70a794b39b5201>,
+        <https://w3id.org/llm-persona/instance/persona_83/has_domain_understanding/9426b7abe072b0623bd8> ;
+    llmp:hasFormativeExperience <https://w3id.org/llm-persona/instance/persona_83/has_formative_experience/67a7f2e0571747969f81>,
+        <https://w3id.org/llm-persona/instance/persona_83/has_formative_experience/a8ac8362b08534aecf17> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_83/has_goal/e96eb1f17c26113c94ed> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_83/has_interest/513d9e9f043ccb80e67c>,
+        <https://w3id.org/llm-persona/instance/persona_83/has_interest/cc1d47afc09320d21683>,
+        <https://w3id.org/llm-persona/instance/persona_83/has_interest/d28bb1aae7b7fe2ce543>,
+        <https://w3id.org/llm-persona/instance/persona_83/has_interest/df78325284a86810d3af> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_83/has_life_event/67a7f2e0571747969f81>,
+        <https://w3id.org/llm-persona/instance/persona_83/has_life_event/a8ac8362b08534aecf17> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_83/has_occupation/15806c42d89fd7bf9be9> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_83/has_preference/506d9d5f4f38c241daae> ;
+    llmp:hasSocialStatus "retired"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_83/has_stance/506d9d5f4f38c241daae>,
+        <https://w3id.org/llm-persona/instance/persona_83/has_stance/ac868067ad842e098476> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_83/has_tenor/2ff327d6f4662af2da29> .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_career_position/2ff327d6f4662af2da29> a bio:Position ;
+    rdfs:label "retired biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_domain_understanding/1f1c86f2129e2890dd9b> a llmp:DomainUnderstanding ;
+    rdfs:label "ecological and social impacts of beaver dams and human-beaver conflicts]"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_domain_understanding/349fde70a794b39b5201> a llmp:DomainUnderstanding ;
+    rdfs:label "[beaver behavior, ecology, and human interactions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_domain_understanding/9426b7abe072b0623bd8> a llmp:DomainUnderstanding ;
+    rdfs:label "wildlife research and management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_formative_experience/67a7f2e0571747969f81> a bio:Event ;
+    rdfs:label "spent over two decades living next door to a beaver family"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_formative_experience/a8ac8362b08534aecf17> a bio:Event ;
+    rdfs:label "observing their construction activities and conflicts with humans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_goal/e96eb1f17c26113c94ed> a llmp:Goal ;
+    rdfs:label "protecting natural habitats and wildlife"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_interest/513d9e9f043ccb80e67c> a llmp:PreferenceStatement ;
+    rdfs:label "conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_interest/cc1d47afc09320d21683> a llmp:PreferenceStatement ;
+    rdfs:label "human-beaver conflicts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_interest/d28bb1aae7b7fe2ce543> a llmp:PreferenceStatement ;
+    rdfs:label "ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_interest/df78325284a86810d3af> a llmp:PreferenceStatement ;
+    rdfs:label "beaver behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_life_event/67a7f2e0571747969f81> a bio:Event ;
+    rdfs:label "spent over two decades living next door to a beaver family"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_life_event/a8ac8362b08534aecf17> a bio:Event ;
+    rdfs:label "observing their construction activities and conflicts with humans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_occupation/15806c42d89fd7bf9be9> a schema:Occupation ;
+    rdfs:label "biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_preference/506d9d5f4f38c241daae> a llmp:PreferenceStatement ;
+    rdfs:label "passionate about conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_stance/506d9d5f4f38c241daae> a llmp:Stance ;
+    rdfs:label "passionate about conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_stance/ac868067ad842e098476> a llmp:Stance ;
+    rdfs:label "commitment to protecting natural habitats and wildlife"@en .
+
+<https://w3id.org/llm-persona/instance/persona_83/has_tenor/2ff327d6f4662af2da29> a llmp:CommunicativeTenor ;
+    rdfs:label "retired biologist"@en .
+

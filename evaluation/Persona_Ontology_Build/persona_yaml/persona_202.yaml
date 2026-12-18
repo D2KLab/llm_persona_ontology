@@ -1,0 +1,22 @@
+hasAgentType: Natural person
+hasCognitiveFlexibility: flexible
+hasDomainUnderstanding:
+- automation
+- machine learning
+- machinery development and production processes
+- open-source hardware
+- robotics
+hasExpectation: solutions and tools to automate and control machines and equipment
+hasGoal:
+- automate and control machines and equipment
+- learn about the development and production processes of machinery and how they can be optimized using automation and control systems
+hasInterest:
+- Arduino
+- automation
+- development and production processes of machinery
+- machine learning
+- open-source hardware boards
+- Raspberry Pi
+- robotics
+hasPreference: open to trying out new technologies and approaches
+hasSpecies: human

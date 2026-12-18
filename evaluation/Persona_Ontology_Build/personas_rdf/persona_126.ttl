@@ -1,0 +1,53 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_126> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_126.txt> ;
+    llmp:hasBeliefOrAssumption "importance of monitoring and assessing the health of ecosystems"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_126/has_domain_understanding/010070b5a6c9921dacb9>,
+        <https://w3id.org/llm-persona/instance/persona_126/has_domain_understanding/050628820330c87e5178>,
+        <https://w3id.org/llm-persona/instance/persona_126/has_domain_understanding/65651fc39d86fee05cb9>,
+        <https://w3id.org/llm-persona/instance/persona_126/has_domain_understanding/d75fa23403eb44bff09d> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_126/has_goal/98086d7a02252b1eb401> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_126/has_interest/120023def4c9f4998707>,
+        <https://w3id.org/llm-persona/instance/persona_126/has_interest/74eab98af80363949d1c> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_126/has_occupation/18940f73f9ea42b14606>,
+        <https://w3id.org/llm-persona/instance/persona_126/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_126/has_tenor/18940f73f9ea42b14606>,
+        <https://w3id.org/llm-persona/instance/persona_126/has_tenor/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_126/has_domain_understanding/010070b5a6c9921dacb9> a llmp:DomainUnderstanding ;
+    rdfs:label "ecosystem health monitoring and assessment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_126/has_domain_understanding/050628820330c87e5178> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of oil spills on the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_126/has_domain_understanding/65651fc39d86fee05cb9> a llmp:DomainUnderstanding ;
+    rdfs:label "Kalamazoo River oil spill"@en .
+
+<https://w3id.org/llm-persona/instance/persona_126/has_domain_understanding/d75fa23403eb44bff09d> a llmp:DomainUnderstanding ;
+    rdfs:label "surfactants in oil spills"@en .
+
+<https://w3id.org/llm-persona/instance/persona_126/has_goal/98086d7a02252b1eb401> a llmp:Goal ;
+    rdfs:label "investigating the Kalamazoo River oil spill and its aftermath"@en .
+
+<https://w3id.org/llm-persona/instance/persona_126/has_interest/120023def4c9f4998707> a llmp:PreferenceStatement ;
+    rdfs:label "potential risks it poses to the surrounding ecosystem"@en .
+
+<https://w3id.org/llm-persona/instance/persona_126/has_interest/74eab98af80363949d1c> a llmp:PreferenceStatement ;
+    rdfs:label "scientific methods used to investigate the spill"@en .
+
+<https://w3id.org/llm-persona/instance/persona_126/has_occupation/18940f73f9ea42b14606> a schema:Occupation ;
+    rdfs:label "environmental expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_126/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_126/has_tenor/18940f73f9ea42b14606> a llmp:CommunicativeTenor ;
+    rdfs:label "environmental expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_126/has_tenor/ceba8f1d272776d1bb22> a llmp:CommunicativeTenor ;
+    rdfs:label "scientist"@en .
+

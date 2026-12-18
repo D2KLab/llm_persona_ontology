@@ -1,0 +1,95 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_175> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_175.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_175/has_career_position/4b46dd1a668bc22f6ded>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_career_position/5ddf531b3cbf6318b409> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/4f7c2963ebec6fd6b2e2>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/5dbdd08ecbcb0770201b>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/5fb36518bcd88dd03c37>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/813543d472008dd1d676>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/8581f86e28114ba87ffa>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/e6f887e8676657344053> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_175/has_goal/3e660ff4759cc4c656b7>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_goal/4ed3624afbb7d642da64>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_goal/e5e27a90bb5e2a41c4fc> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_175/has_interest/3b2c9e8c8cb3d5723724>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_interest/4f7c2963ebec6fd6b2e2>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_interest/6f07959949cf1746e3f7>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_interest/813543d472008dd1d676>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_interest/b6e099ed277d2f924774>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_interest/e6f887e8676657344053> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_175/has_occupation/4b46dd1a668bc22f6ded>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_occupation/5ddf531b3cbf6318b409> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_175/has_social_role/4b46dd1a668bc22f6ded>,
+        <https://w3id.org/llm-persona/instance/persona_175/has_social_role/5ddf531b3cbf6318b409> .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_career_position/4b46dd1a668bc22f6ded> a bio:Position ;
+    rdfs:label "psychiatrist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_career_position/5ddf531b3cbf6318b409> a bio:Position ;
+    rdfs:label "neuroscientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/4f7c2963ebec6fd6b2e2> a llmp:DomainUnderstanding ;
+    rdfs:label "neuroimaging techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/5dbdd08ecbcb0770201b> a llmp:DomainUnderstanding ;
+    rdfs:label "brain-body interactions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/5fb36518bcd88dd03c37> a llmp:DomainUnderstanding ;
+    rdfs:label "genetics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/813543d472008dd1d676> a llmp:DomainUnderstanding ;
+    rdfs:label "post-traumatic stress disorder"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/8581f86e28114ba87ffa> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental factors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_domain_understanding/e6f887e8676657344053> a llmp:DomainUnderstanding ;
+    rdfs:label "functional magnetic resonance imaging (fMRI)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_goal/3e660ff4759cc4c656b7> a llmp:Goal ;
+    rdfs:label "understanding the physical changes in the brain that contribute to PTSD symptoms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_goal/4ed3624afbb7d642da64> a llmp:Goal ;
+    rdfs:label "studying brain activity associated with PTSD"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_goal/e5e27a90bb5e2a41c4fc> a llmp:Goal ;
+    rdfs:label "understanding the underlying mechanisms of post-traumatic stress disorder"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_interest/3b2c9e8c8cb3d5723724> a llmp:PreferenceStatement ;
+    rdfs:label "influence of genetics and environmental factors on mental health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_interest/4f7c2963ebec6fd6b2e2> a llmp:PreferenceStatement ;
+    rdfs:label "neuroimaging techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_interest/6f07959949cf1746e3f7> a llmp:PreferenceStatement ;
+    rdfs:label "physical changes in the brain"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_interest/813543d472008dd1d676> a llmp:PreferenceStatement ;
+    rdfs:label "post-traumatic stress disorder"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_interest/b6e099ed277d2f924774> a llmp:PreferenceStatement ;
+    rdfs:label "complex interactions between the brain and the body"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_interest/e6f887e8676657344053> a llmp:PreferenceStatement ;
+    rdfs:label "functional magnetic resonance imaging (fMRI)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_occupation/4b46dd1a668bc22f6ded> a schema:Occupation ;
+    rdfs:label "psychiatrist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_occupation/5ddf531b3cbf6318b409> a schema:Occupation ;
+    rdfs:label "neuroscientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_social_role/4b46dd1a668bc22f6ded> a schema:Role ;
+    rdfs:label "psychiatrist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_175/has_social_role/5ddf531b3cbf6318b409> a schema:Role ;
+    rdfs:label "neuroscientist"@en .
+

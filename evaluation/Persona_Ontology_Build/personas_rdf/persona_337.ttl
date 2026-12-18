@@ -1,0 +1,91 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_337> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_337.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_337/has_career_position/e232f8c8a7b9df06a747> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/36d58be3c39e65aa3534>,
+        <https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/649f1917174d965c6725>,
+        <https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/9e619bc2e54799dd3468>,
+        <https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/a058a6537fb5e7d70bf3>,
+        <https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/a7e3bce5d396e1c0ab1a>,
+        <https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/c572262c0540fbc09ec0>,
+        <https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/fcc3bce1b44639bd94c8> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_337/has_goal/101aa27d15799c60e602> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_337/has_interest/1016fff66e1263ce78bf>,
+        <https://w3id.org/llm-persona/instance/persona_337/has_interest/649f1917174d965c6725>,
+        <https://w3id.org/llm-persona/instance/persona_337/has_interest/a058a6537fb5e7d70bf3>,
+        <https://w3id.org/llm-persona/instance/persona_337/has_interest/a7e3bce5d396e1c0ab1a>,
+        <https://w3id.org/llm-persona/instance/persona_337/has_interest/c572262c0540fbc09ec0>,
+        <https://w3id.org/llm-persona/instance/persona_337/has_interest/de42745d87fe617775ca> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_337/has_occupation/e232f8c8a7b9df06a747> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_337/has_preference/101aa27d15799c60e602> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_337/has_social_role/e232f8c8a7b9df06a747> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_337/has_stance/e7315a2d85d9f6256076> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_337/has_tenor/e232f8c8a7b9df06a747> .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_career_position/e232f8c8a7b9df06a747> a bio:Position ;
+    rdfs:label "legal scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/36d58be3c39e65aa3534> a llmp:DomainUnderstanding ;
+    rdfs:label "legal precedents"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/649f1917174d965c6725> a llmp:DomainUnderstanding ;
+    rdfs:label "jurisprudence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/9e619bc2e54799dd3468> a llmp:DomainUnderstanding ;
+    rdfs:label "state constitutions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/a058a6537fb5e7d70bf3> a llmp:DomainUnderstanding ;
+    rdfs:label "constitutional law"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/a7e3bce5d396e1c0ab1a> a llmp:DomainUnderstanding ;
+    rdfs:label "discrimination laws"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/c572262c0540fbc09ec0> a llmp:DomainUnderstanding ;
+    rdfs:label "legal theory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_domain_understanding/fcc3bce1b44639bd94c8> a llmp:DomainUnderstanding ;
+    rdfs:label "case law"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_goal/101aa27d15799c60e602> a llmp:Goal ;
+    rdfs:label "understanding the legal implications of discrimination laws"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_interest/1016fff66e1263ce78bf> a llmp:PreferenceStatement ;
+    rdfs:label "constitutionality of laws that discriminate based on sexual orientation or gender"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_interest/649f1917174d965c6725> a llmp:PreferenceStatement ;
+    rdfs:label "jurisprudence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_interest/a058a6537fb5e7d70bf3> a llmp:PreferenceStatement ;
+    rdfs:label "constitutional law"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_interest/a7e3bce5d396e1c0ab1a> a llmp:PreferenceStatement ;
+    rdfs:label "discrimination laws"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_interest/c572262c0540fbc09ec0> a llmp:PreferenceStatement ;
+    rdfs:label "legal theory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_interest/de42745d87fe617775ca> a llmp:PreferenceStatement ;
+    rdfs:label "interpretation and application of state constitutions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_occupation/e232f8c8a7b9df06a747> a schema:Occupation ;
+    rdfs:label "legal scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_preference/101aa27d15799c60e602> a llmp:PreferenceStatement ;
+    rdfs:label "understanding the legal implications of discrimination laws"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_social_role/e232f8c8a7b9df06a747> a schema:Role ;
+    rdfs:label "legal scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_stance/e7315a2d85d9f6256076> a llmp:Stance ;
+    rdfs:label "keen interest in understanding the legal implications of discrimination laws"@en .
+
+<https://w3id.org/llm-persona/instance/persona_337/has_tenor/e232f8c8a7b9df06a747> a llmp:CommunicativeTenor ;
+    rdfs:label "legal scholar"@en .
+

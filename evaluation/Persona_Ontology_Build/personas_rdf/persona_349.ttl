@@ -1,0 +1,42 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_349> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_349.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_349/has_domain_understanding/043529916c9d500080b6>,
+        <https://w3id.org/llm-persona/instance/persona_349/has_domain_understanding/7466be49a63c89f17560>,
+        <https://w3id.org/llm-persona/instance/persona_349/has_domain_understanding/c5dbeb76e5e6c3843a58> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_349/has_interest/536483d2d861f03cf59b>,
+        <https://w3id.org/llm-persona/instance/persona_349/has_interest/b0b914fe6a30aa8e8752>,
+        <https://w3id.org/llm-persona/instance/persona_349/has_interest/d39ee6c369a87a278fb6>,
+        <https://w3id.org/llm-persona/instance/persona_349/has_interest/d61208050fb56f10c8f0> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_349/has_occupation/d23b5ecfb9e7f5735e1e> .
+
+<https://w3id.org/llm-persona/instance/persona_349/has_domain_understanding/043529916c9d500080b6> a llmp:DomainUnderstanding ;
+    rdfs:label "Internet of Things (IoT) and its benefits"@en .
+
+<https://w3id.org/llm-persona/instance/persona_349/has_domain_understanding/7466be49a63c89f17560> a llmp:DomainUnderstanding ;
+    rdfs:label "role of IoT in enhancing flight efficiency and safety"@en .
+
+<https://w3id.org/llm-persona/instance/persona_349/has_domain_understanding/c5dbeb76e5e6c3843a58> a llmp:DomainUnderstanding ;
+    rdfs:label "airline industry and its operations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_349/has_interest/536483d2d861f03cf59b> a llmp:PreferenceStatement ;
+    rdfs:label "using IoT to avoid aviation incidents"@en .
+
+<https://w3id.org/llm-persona/instance/persona_349/has_interest/b0b914fe6a30aa8e8752> a llmp:PreferenceStatement ;
+    rdfs:label "potential applications of IoT in the aviation industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_349/has_interest/d39ee6c369a87a278fb6> a llmp:PreferenceStatement ;
+    rdfs:label "latest developments in the Internet of Things (IoT)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_349/has_interest/d61208050fb56f10c8f0> a llmp:PreferenceStatement ;
+    rdfs:label "enhancing the efficiency and safety of flights through IoT"@en .
+
+<https://w3id.org/llm-persona/instance/persona_349/has_occupation/d23b5ecfb9e7f5735e1e> a schema:Occupation ;
+    rdfs:label "technology enthusiast"@en .
+

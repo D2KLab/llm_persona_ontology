@@ -1,0 +1,25 @@
+hasCareerPosition:
+- historian
+- researcher
+hasDomainUnderstanding:
+- Burning Springs Collieries Company explosion
+- establishment of Wayne County
+- history of mining accidents in West Virginia
+- history of West Virginia
+hasExecutionBehavior: analyzing the available evidence
+hasExplanationStyle: evidence-based
+hasGoal:
+- contributing to the understanding of the historical context and the role of the company in the community
+- investigating the cause of the explosion
+hasInterest:
+- '1951'
+- Burning Springs Collieries Company explosion of January 18
+- establishment of Wayne County
+- history of mining accidents in West Virginia
+hasOccupation:
+- historian
+- researcher
+hasSocialRole:
+- historian
+- researcher
+usesDecisionCriterion: evidence

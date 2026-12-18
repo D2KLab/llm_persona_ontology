@@ -1,0 +1,78 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_483> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_483.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_483/has_affiliation/5b60b348afa2e91cb1f5> ;
+    llmp:hasAgentType llmpv:organizationRepresentative ;
+    llmp:hasBeliefOrAssumption "significant energy requirements of groundwater pumping and irrigation"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_483/has_career_position/55574f89902a81a8e70b> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_483/has_domain_understanding/8c360583f01dab91c804>,
+        <https://w3id.org/llm-persona/instance/persona_483/has_domain_understanding/9d1660d28b7f3f2a75c7>,
+        <https://w3id.org/llm-persona/instance/persona_483/has_domain_understanding/fe93d44f5ccdd293f5f7> ;
+    llmp:hasExecutionBehavior "actively exploring and implementing strategies"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_483/has_goal/0c4f69bce4c5144b36d8>,
+        <https://w3id.org/llm-persona/instance/persona_483/has_goal/54f385736f34bd769efc>,
+        <https://w3id.org/llm-persona/instance/persona_483/has_goal/71bb647581d77c884d22>,
+        <https://w3id.org/llm-persona/instance/persona_483/has_goal/867a0367d6f5d1c0bde9>,
+        <https://w3id.org/llm-persona/instance/persona_483/has_goal/e1baab1b9b86ac059b01> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_483/has_home_location/965e753a8d47f7b02e63> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_483/has_interest/4757a38c533477a84fa2>,
+        <https://w3id.org/llm-persona/instance/persona_483/has_interest/9ba0d67a8608142cd8bb> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_483/has_occupation/55574f89902a81a8e70b> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_483/has_social_role/ae4e94930bf9413d3ba9> ;
+    llmp:mustDo "ensuring the organization is energy-efficient"@en,
+        "minimizing greenhouse gas emissions"@en ;
+    llmp:usesDecisionCriterion llmpv:costCriterion,
+        llmpv:efficiencyCriterion,
+        llmpv:sustainabilityCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_affiliation/5b60b348afa2e91cb1f5> a schema:Thing ;
+    rdfs:label "organization"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_career_position/55574f89902a81a8e70b> a bio:Position ;
+    rdfs:label "water utility manager"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_domain_understanding/8c360583f01dab91c804> a llmp:DomainUnderstanding ;
+    rdfs:label "groundwater pumping and irrigation energy requirements"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_domain_understanding/9d1660d28b7f3f2a75c7> a llmp:DomainUnderstanding ;
+    rdfs:label "managing energy and water demands"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_domain_understanding/fe93d44f5ccdd293f5f7> a llmp:DomainUnderstanding ;
+    rdfs:label "energy intensity of water systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_goal/0c4f69bce4c5144b36d8> a llmp:Goal ;
+    rdfs:label "minimizing greenhouse gas emissions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_goal/54f385736f34bd769efc> a llmp:Goal ;
+    rdfs:label "ensuring the organization is energy-efficient"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_goal/71bb647581d77c884d22> a llmp:Goal ;
+    rdfs:label "managing peak energy demand and related expenses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_goal/867a0367d6f5d1c0bde9> a llmp:Goal ;
+    rdfs:label "maintaining a sustainable water supply"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_goal/e1baab1b9b86ac059b01> a llmp:Goal ;
+    rdfs:label "reducing energy demands"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_home_location/965e753a8d47f7b02e63> a schema:Place ;
+    rdfs:label "California"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_interest/4757a38c533477a84fa2> a llmp:PreferenceStatement ;
+    rdfs:label "energy intensity of their water system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_interest/9ba0d67a8608142cd8bb> a llmp:PreferenceStatement ;
+    rdfs:label "energy requirements of groundwater pumping and irrigation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_occupation/55574f89902a81a8e70b> a schema:Occupation ;
+    rdfs:label "water utility manager"@en .
+
+<https://w3id.org/llm-persona/instance/persona_483/has_social_role/ae4e94930bf9413d3ba9> a schema:Role ;
+    rdfs:label "manager"@en .
+

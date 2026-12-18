@@ -1,0 +1,92 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_316> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_316.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "importance of timely and accurate reporting of cases"@en,
+        "risks associated with Legionella bacteria"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_316/has_career_position/9303fef8acc30c5e36b3>,
+        <https://w3id.org/llm-persona/instance/persona_316/has_career_position/d28c18dabaf24f107053> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_316/has_community/b412a549ae345fdfebfa> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_316/has_domain_understanding/14389d6ff3fa91484a03>,
+        <https://w3id.org/llm-persona/instance/persona_316/has_domain_understanding/30b2195ce03b771dbacc>,
+        <https://w3id.org/llm-persona/instance/persona_316/has_domain_understanding/66bb0312b31a2112c3ef> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_316/has_education_training_event/6ebbdb2c581767db74ee> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_316/has_goal/3640a592ca7403b24e2e> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_316/has_home_location/b412a549ae345fdfebfa> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_316/has_interest/6a634f640f2f759d0979>,
+        <https://w3id.org/llm-persona/instance/persona_316/has_interest/9b77276a8198a0204932> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_316/has_occupation/9303fef8acc30c5e36b3>,
+        <https://w3id.org/llm-persona/instance/persona_316/has_occupation/d28c18dabaf24f107053> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_316/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_316/has_stance/176e4d1138f4900f08fe>,
+        <https://w3id.org/llm-persona/instance/persona_316/has_stance/5344d43bc5426b39e0a9> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_316/has_tenor/0d8182857b5c833ceb5c>,
+        <https://w3id.org/llm-persona/instance/persona_316/has_tenor/9303fef8acc30c5e36b3>,
+        <https://w3id.org/llm-persona/instance/persona_316/has_tenor/d28c18dabaf24f107053> ;
+    llmp:usesDecisionCriterion llmpv:accuracyCriterion,
+        llmpv:speedCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_career_position/9303fef8acc30c5e36b3> a bio:Position ;
+    rdfs:label "epidemiologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_career_position/d28c18dabaf24f107053> a bio:Position ;
+    rdfs:label "health officer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_community/b412a549ae345fdfebfa> a llmp:Community ;
+    rdfs:label "Simcoe Muskoka region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_domain_understanding/14389d6ff3fa91484a03> a llmp:DomainUnderstanding ;
+    rdfs:label "risks associated with Legionella bacteria"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_domain_understanding/30b2195ce03b771dbacc> a llmp:DomainUnderstanding ;
+    rdfs:label "testing protocols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_domain_understanding/66bb0312b31a2112c3ef> a llmp:DomainUnderstanding ;
+    rdfs:label "weather patterns that can affect the incidence of Legionnaires disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_education_training_event/6ebbdb2c581767db74ee> a bio:Event ;
+    rdfs:label "background in public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_goal/3640a592ca7403b24e2e> a llmp:Goal ;
+    rdfs:label "monitoring health data in their community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_home_location/b412a549ae345fdfebfa> a schema:Place ;
+    rdfs:label "Simcoe Muskoka region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_interest/6a634f640f2f759d0979> a llmp:PreferenceStatement ;
+    rdfs:label "public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_interest/9b77276a8198a0204932> a llmp:PreferenceStatement ;
+    rdfs:label "incidence and causes of Legionnaires disease in the Simcoe Muskoka region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_occupation/9303fef8acc30c5e36b3> a schema:Occupation ;
+    rdfs:label "epidemiologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_occupation/d28c18dabaf24f107053> a schema:Occupation ;
+    rdfs:label "health officer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_stance/176e4d1138f4900f08fe> a llmp:Stance ;
+    rdfs:label "interested in the incidence and causes of Legionnaires disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_stance/5344d43bc5426b39e0a9> a llmp:Stance ;
+    rdfs:label "concerned with public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_tenor/0d8182857b5c833ceb5c> a llmp:CommunicativeTenor ;
+    rdfs:label "person with a background in public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_tenor/9303fef8acc30c5e36b3> a llmp:CommunicativeTenor ;
+    rdfs:label "epidemiologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_316/has_tenor/d28c18dabaf24f107053> a llmp:CommunicativeTenor ;
+    rdfs:label "health officer"@en .
+

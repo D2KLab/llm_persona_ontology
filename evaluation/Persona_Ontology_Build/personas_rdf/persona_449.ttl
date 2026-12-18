@@ -1,0 +1,35 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_449> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_449.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_449/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_449/has_domain_understanding/3651f883e6e0f9f76e73> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_449/has_goal/4b5e108162119c81bee8>,
+        <https://w3id.org/llm-persona/instance/persona_449/has_goal/ffd2eaf49e63da911897> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_449/has_interest/c49e76dd527bb6835fd8> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_449/has_occupation/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_449/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_449/has_domain_understanding/3651f883e6e0f9f76e73> a llmp:DomainUnderstanding ;
+    rdfs:label "genetic factors of cattle breed resilience in Sub-Saharan Africa"@en .
+
+<https://w3id.org/llm-persona/instance/persona_449/has_goal/4b5e108162119c81bee8> a llmp:Goal ;
+    rdfs:label "identifying specific genes that can be used to distinguish between trypano-tolerant and trypano-susceptible breeds of cattle"@en .
+
+<https://w3id.org/llm-persona/instance/persona_449/has_goal/ffd2eaf49e63da911897> a llmp:Goal ;
+    rdfs:label "helping farmers in affected regions to select the best breeds for their livestock"@en .
+
+<https://w3id.org/llm-persona/instance/persona_449/has_interest/c49e76dd527bb6835fd8> a llmp:PreferenceStatement ;
+    rdfs:label "genetic factors that contribute to the resilience of cattle breeds in tsetse fly-plagued regions of Sub-Saharan Africa"@en .
+
+<https://w3id.org/llm-persona/instance/persona_449/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+

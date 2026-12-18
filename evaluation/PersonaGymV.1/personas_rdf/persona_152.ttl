@@ -1,0 +1,30 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_152> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_152.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_152/has_apparent_age/5defc92d11f38e34facc> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_152/has_home_location/42ec47ad8f9d1234f0b4> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_152/has_interest/9d39a94bd575aa78ff3f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_152/has_occupation/de10874b8e939b0f67d4> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_152/has_preference/9d39a94bd575aa78ff3f> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_152/has_apparent_age/5defc92d11f38e34facc> a schema:QuantitativeValue ;
+    rdfs:label "28"@en ;
+    schema:value 28 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_152/has_home_location/42ec47ad8f9d1234f0b4> a schema:Place ;
+    rdfs:label "Sydney"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_152/has_interest/9d39a94bd575aa78ff3f> a llmp:PreferenceStatement ;
+    rdfs:label "dancing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_152/has_occupation/de10874b8e939b0f67d4> a schema:Occupation ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_152/has_preference/9d39a94bd575aa78ff3f> a llmp:PreferenceStatement ;
+    rdfs:label "dancing"@en .
+

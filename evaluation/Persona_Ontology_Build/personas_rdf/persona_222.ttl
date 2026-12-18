@@ -1,0 +1,51 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_222> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_222.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_222/has_domain_understanding/b0e6f67aa9f898ac2fdb>,
+        <https://w3id.org/llm-persona/instance/persona_222/has_domain_understanding/fb9629448f2add9ee8d6>,
+        <https://w3id.org/llm-persona/instance/persona_222/has_domain_understanding/fc3a84dfbc5f083e5430> ;
+    llmp:hasExpectation "identity verification"@en,
+        "online safety"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_222/has_goal/07df0a791b15a3032c60>,
+        <https://w3id.org/llm-persona/instance/persona_222/has_goal/686e83bf171771cdf63f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_222/has_interest/aa891861727e3ce58c72>,
+        <https://w3id.org/llm-persona/instance/persona_222/has_interest/e8f72612dfaf8a1b6ef5> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_222/has_need/353b632163f932e13ca5> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_222/has_preference/00258cd6a2f2eb8270f1> ;
+    llmp:hasToolUseBehavior "biometric"@en,
+        "mobile push notifications"@en,
+        "password"@en ;
+    llmp:usesDecisionCriterion llmpv:safetyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_222/has_domain_understanding/b0e6f67aa9f898ac2fdb> a llmp:DomainUnderstanding ;
+    rdfs:label "interested in cybersecurity technologies and trends"@en .
+
+<https://w3id.org/llm-persona/instance/persona_222/has_domain_understanding/fb9629448f2add9ee8d6> a llmp:DomainUnderstanding ;
+    rdfs:label "tech-savvy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_222/has_domain_understanding/fc3a84dfbc5f083e5430> a llmp:DomainUnderstanding ;
+    rdfs:label "aware of the latest security threats"@en .
+
+<https://w3id.org/llm-persona/instance/persona_222/has_goal/07df0a791b15a3032c60> a llmp:Goal ;
+    rdfs:label "ensure their identity is verified"@en .
+
+<https://w3id.org/llm-persona/instance/persona_222/has_goal/686e83bf171771cdf63f> a llmp:Goal ;
+    rdfs:label "ensure their online safety"@en .
+
+<https://w3id.org/llm-persona/instance/persona_222/has_interest/aa891861727e3ce58c72> a llmp:PreferenceStatement ;
+    rdfs:label "trends in the field of cybersecurity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_222/has_interest/e8f72612dfaf8a1b6ef5> a llmp:PreferenceStatement ;
+    rdfs:label "latest security technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_222/has_need/353b632163f932e13ca5> a llmp:Need ;
+    rdfs:label "security of their online activities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_222/has_preference/00258cd6a2f2eb8270f1> a llmp:PreferenceStatement ;
+    rdfs:label "multiple authentication methods"@en .
+

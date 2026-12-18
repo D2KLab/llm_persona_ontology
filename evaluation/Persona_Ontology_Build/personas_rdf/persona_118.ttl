@@ -1,0 +1,47 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_118> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_118.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_118/has_career_position/d9f4db7b80f676c87cdc> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_118/has_domain_understanding/5a67a0b48b628a145367>,
+        <https://w3id.org/llm-persona/instance/persona_118/has_domain_understanding/adf193d9f9c1280fabdd> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_118/has_interest/0de2baecd6cf870176f5>,
+        <https://w3id.org/llm-persona/instance/persona_118/has_interest/1e66862e77824be23c55>,
+        <https://w3id.org/llm-persona/instance/persona_118/has_interest/38b29b24ffa66576d467>,
+        <https://w3id.org/llm-persona/instance/persona_118/has_interest/a4e27029c94c233b1981> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_118/has_occupation/d9f4db7b80f676c87cdc> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_118/has_tenor/d9f4db7b80f676c87cdc> .
+
+<https://w3id.org/llm-persona/instance/persona_118/has_career_position/d9f4db7b80f676c87cdc> a bio:Position ;
+    rdfs:label "marine biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_118/has_domain_understanding/5a67a0b48b628a145367> a llmp:DomainUnderstanding ;
+    rdfs:label "marine biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_118/has_domain_understanding/adf193d9f9c1280fabdd> a llmp:DomainUnderstanding ;
+    rdfs:label "dolphin behavior and ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_118/has_interest/0de2baecd6cf870176f5> a llmp:PreferenceStatement ;
+    rdfs:label "contributions of individual researchers to the field of marine biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_118/has_interest/1e66862e77824be23c55> a llmp:PreferenceStatement ;
+    rdfs:label "history of scientific research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_118/has_interest/38b29b24ffa66576d467> a llmp:PreferenceStatement ;
+    rdfs:label "changes in the diet of these animals over time"@en .
+
+<https://w3id.org/llm-persona/instance/persona_118/has_interest/a4e27029c94c233b1981> a llmp:PreferenceStatement ;
+    rdfs:label "distribution and characteristics of delphinid species in Australian waters"@en .
+
+<https://w3id.org/llm-persona/instance/persona_118/has_occupation/d9f4db7b80f676c87cdc> a schema:Occupation ;
+    rdfs:label "marine biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_118/has_tenor/d9f4db7b80f676c87cdc> a llmp:CommunicativeTenor ;
+    rdfs:label "marine biologist"@en .
+

@@ -1,0 +1,55 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_498> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_498.txt> ;
+    llmp:hasAbstractionLevel llmpv:mixedAbstractionLevel ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_498/has_affiliation/bc94fde1aab26dad9a0b> ;
+    llmp:hasAgentType llmpv:organizationRepresentative ;
+    llmp:hasBeliefOrAssumption "addressing climate change through emissions trading"@en,
+        "industry's support for emissions trading"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_498/has_career_position/03d8331b97d9ed2bfba6> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_498/has_domain_understanding/ea8605269c1a5ec1cf84> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_498/has_goal/9c47f7fee723c4f9e065>,
+        <https://w3id.org/llm-persona/instance/persona_498/has_goal/bcc80fd0c49c929596ab> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_498/has_interest/079f7edd253c003103c3> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_498/has_occupation/e2a93fe9d9008a1c2163> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_498/has_social_role/e2a93fe9d9008a1c2163> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_498/has_stance/7d73f6d1bd90d1d1f649> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_498/has_tenor/e2a93fe9d9008a1c2163> ;
+    llmp:usesDecisionCriterion llmpv:efficiencyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_498/has_affiliation/bc94fde1aab26dad9a0b> a schema:Thing ;
+    rdfs:label "European Union"@en .
+
+<https://w3id.org/llm-persona/instance/persona_498/has_career_position/03d8331b97d9ed2bfba6> a bio:Position ;
+    rdfs:label "Official responsible for implementing and overseeing the European Union's emissions trading scheme for international aviation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_498/has_domain_understanding/ea8605269c1a5ec1cf84> a llmp:DomainUnderstanding ;
+    rdfs:label "European Union's emissions trading scheme for international aviation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_498/has_goal/9c47f7fee723c4f9e065> a llmp:Goal ;
+    rdfs:label "ensuring the effectiveness and efficiency of emissions trading"@en .
+
+<https://w3id.org/llm-persona/instance/persona_498/has_goal/bcc80fd0c49c929596ab> a llmp:Goal ;
+    rdfs:label "achieving the EU's climate mitigation targets"@en .
+
+<https://w3id.org/llm-persona/instance/persona_498/has_interest/079f7edd253c003103c3> a llmp:PreferenceStatement ;
+    rdfs:label "addressing climate change through emissions trading"@en .
+
+<https://w3id.org/llm-persona/instance/persona_498/has_occupation/e2a93fe9d9008a1c2163> a schema:Occupation ;
+    rdfs:label "government official"@en .
+
+<https://w3id.org/llm-persona/instance/persona_498/has_social_role/e2a93fe9d9008a1c2163> a schema:Role ;
+    rdfs:label "government official"@en .
+
+<https://w3id.org/llm-persona/instance/persona_498/has_stance/7d73f6d1bd90d1d1f649> a llmp:Stance ;
+    rdfs:label "committed to ensuring the effectiveness and efficiency of emissions trading in achieving the EU's climate mitigation targets"@en .
+
+<https://w3id.org/llm-persona/instance/persona_498/has_tenor/e2a93fe9d9008a1c2163> a llmp:CommunicativeTenor ;
+    rdfs:label "government official"@en .
+

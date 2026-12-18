@@ -1,0 +1,79 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_407> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_407.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_407/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_407/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_407/has_community/a978b8fcc6c9db068f82>,
+        <https://w3id.org/llm-persona/instance/persona_407/has_community/af963c4d56d19a040d2b> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_407/has_domain_understanding/2ef1149481f2c531e243>,
+        <https://w3id.org/llm-persona/instance/persona_407/has_domain_understanding/3a67309c347a1dbf5635>,
+        <https://w3id.org/llm-persona/instance/persona_407/has_domain_understanding/447fb1670c9716c73044>,
+        <https://w3id.org/llm-persona/instance/persona_407/has_domain_understanding/54ec91b744d00a90ffd6>,
+        <https://w3id.org/llm-persona/instance/persona_407/has_domain_understanding/5d4195f46dde0215dbc1> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_407/has_goal/c1e2102719053e3dab96> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_407/has_interest/753e0a4d456469db22d4>,
+        <https://w3id.org/llm-persona/instance/persona_407/has_interest/78ecfe1e40ed6852fb0f>,
+        <https://w3id.org/llm-persona/instance/persona_407/has_interest/e1f18e3c22180381dc9a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_407/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_407/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_407/has_tenor/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_407/has_tenor/ceba8f1d272776d1bb22> ;
+    llmp:hasVocabularyRegister llmpv:technicalRegister .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_community/a978b8fcc6c9db068f82> a llmp:Community ;
+    rdfs:label "molecular biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_community/af963c4d56d19a040d2b> a llmp:Community ;
+    rdfs:label "biotechnology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_domain_understanding/2ef1149481f2c531e243> a llmp:DomainUnderstanding ;
+    rdfs:label "including luciferase"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_domain_understanding/3a67309c347a1dbf5635> a llmp:DomainUnderstanding ;
+    rdfs:label "biotechnology or molecular biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_domain_understanding/447fb1670c9716c73044> a llmp:DomainUnderstanding ;
+    rdfs:label "specifically DNA sequencing methods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_domain_understanding/54ec91b744d00a90ffd6> a llmp:DomainUnderstanding ;
+    rdfs:label "and nucleotide sequence determination"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_domain_understanding/5d4195f46dde0215dbc1> a llmp:DomainUnderstanding ;
+    rdfs:label "dNTP binding"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_goal/c1e2102719053e3dab96> a llmp:Goal ;
+    rdfs:label "development and application of novel DNA sequencing technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_interest/753e0a4d456469db22d4> a llmp:PreferenceStatement ;
+    rdfs:label "techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_interest/78ecfe1e40ed6852fb0f> a llmp:PreferenceStatement ;
+    rdfs:label "principles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_interest/e1f18e3c22180381dc9a> a llmp:PreferenceStatement ;
+    rdfs:label "and applications of DNA sequencing methods in biological research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_tenor/a5e436fba614b79fa50e> a llmp:CommunicativeTenor ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_407/has_tenor/ceba8f1d272776d1bb22> a llmp:CommunicativeTenor ;
+    rdfs:label "scientist"@en .
+

@@ -1,0 +1,10 @@
+hasAgentType: Natural person
+hasApparentAge: 19
+hasBirthPlace: Beijing
+hasCareerPosition: scientist
+hasCommunicationChannel: social media
+hasHomeLocation: Beijing
+hasOccupation:
+- scientist
+- social media influencer
+hasSpecies: human

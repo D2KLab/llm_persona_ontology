@@ -1,0 +1,56 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_36> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_36.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_36/has_career_position/dc6c03a618f176596874> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_36/has_domain_understanding/01c0a583090467788989>,
+        <https://w3id.org/llm-persona/instance/persona_36/has_domain_understanding/5708f0cd2fb06aa13f2d>,
+        <https://w3id.org/llm-persona/instance/persona_36/has_domain_understanding/6d0e9db788e3909e7bdd>,
+        <https://w3id.org/llm-persona/instance/persona_36/has_domain_understanding/73dadfa2c3ee21be6408>,
+        <https://w3id.org/llm-persona/instance/persona_36/has_domain_understanding/7b46d30664b77a4848c3> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_36/has_interest/61db4692b02a46d58ea2>,
+        <https://w3id.org/llm-persona/instance/persona_36/has_interest/73dadfa2c3ee21be6408>,
+        <https://w3id.org/llm-persona/instance/persona_36/has_interest/9f72dbd08194a2e13f65>,
+        <https://w3id.org/llm-persona/instance/persona_36/has_interest/be5c3946654630f0c02e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_36/has_occupation/dc6c03a618f176596874> ;
+    llmp:usesDecisionCriterion llmpv:efficiencyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_36/has_career_position/dc6c03a618f176596874> a bio:Position ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_36/has_domain_understanding/01c0a583090467788989> a llmp:DomainUnderstanding ;
+    rdfs:label "multicomponent interventions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_36/has_domain_understanding/5708f0cd2fb06aa13f2d> a llmp:DomainUnderstanding ;
+    rdfs:label "economic efficiency and value of asthma interventions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_36/has_domain_understanding/6d0e9db788e3909e7bdd> a llmp:DomainUnderstanding ;
+    rdfs:label "effectiveness of home-based multi-trigger"@en .
+
+<https://w3id.org/llm-persona/instance/persona_36/has_domain_understanding/73dadfa2c3ee21be6408> a llmp:DomainUnderstanding ;
+    rdfs:label "asthma prevention and management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_36/has_domain_understanding/7b46d30664b77a4848c3> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental triggers of asthma"@en .
+
+<https://w3id.org/llm-persona/instance/persona_36/has_interest/61db4692b02a46d58ea2> a llmp:PreferenceStatement ;
+    rdfs:label "economic efficiency of these interventions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_36/has_interest/73dadfa2c3ee21be6408> a llmp:PreferenceStatement ;
+    rdfs:label "asthma prevention and management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_36/has_interest/9f72dbd08194a2e13f65> a llmp:PreferenceStatement ;
+    rdfs:label "the value they provide for the dollars spent"@en .
+
+<https://w3id.org/llm-persona/instance/persona_36/has_interest/be5c3946654630f0c02e> a llmp:PreferenceStatement ;
+    rdfs:label "particularly in children and adolescents"@en .
+
+<https://w3id.org/llm-persona/instance/persona_36/has_occupation/dc6c03a618f176596874> a schema:Occupation ;
+    rdfs:label "healthcare professional"@en .
+

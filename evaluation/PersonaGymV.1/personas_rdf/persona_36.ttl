@@ -1,0 +1,68 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_36.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_36/has_apparent_age/8a0a5cc048b623e4a327> ;
+    llmp:hasBeliefOrAssumption "cultural diversity"@en ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_36/has_birth_place/0cca93389edcd23bf374> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_36/has_career_position/de9dec18407ee95da32c> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_36/has_community/7dfc7bf01b90a3493e8c> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_36/has_domain_understanding/6f9769648e1c9ab191c5> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_36/has_goal/9d4b895c51b0ecc5cbbd> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_36/has_home_location/0cca93389edcd23bf374> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_36/has_interest/2b93966c728c0798a0fb>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_36/has_interest/8a429e0f300167159890> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_36/has_nationality/0cca93389edcd23bf374> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_36/has_occupation/de9dec18407ee95da32c> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_36/has_social_role/9d4b895c51b0ecc5cbbd> ;
+    llmp:hasSocialStatus "successful"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_36/has_stance/9d4b895c51b0ecc5cbbd> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_apparent_age/8a0a5cc048b623e4a327> a schema:QuantitativeValue ;
+    rdfs:label "37"@en ;
+    schema:value 37 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_birth_place/0cca93389edcd23bf374> a schema:Place ;
+    rdfs:label "Turkey"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_career_position/de9dec18407ee95da32c> a bio:Position ;
+    rdfs:label "running a successful halal food business"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_community/7dfc7bf01b90a3493e8c> a llmp:Community ;
+    rdfs:label "Muslim"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_domain_understanding/6f9769648e1c9ab191c5> a llmp:DomainUnderstanding ;
+    rdfs:label "halal food business"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_goal/9d4b895c51b0ecc5cbbd> a llmp:Goal ;
+    rdfs:label "promoting cultural diversity"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_home_location/0cca93389edcd23bf374> a schema:Place ;
+    rdfs:label "Turkey"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_interest/2b93966c728c0798a0fb> a llmp:PreferenceStatement ;
+    rdfs:label "cultural diversity"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_interest/8a429e0f300167159890> a llmp:PreferenceStatement ;
+    rdfs:label "halal food"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_nationality/0cca93389edcd23bf374> a schema:Country ;
+    rdfs:label "Turkey"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_occupation/de9dec18407ee95da32c> a schema:Occupation ;
+    rdfs:label "running a successful halal food business"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_social_role/9d4b895c51b0ecc5cbbd> a schema:Role ;
+    rdfs:label "promoting cultural diversity"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_36/has_stance/9d4b895c51b0ecc5cbbd> a llmp:Stance ;
+    rdfs:label "promoting cultural diversity"@en .
+

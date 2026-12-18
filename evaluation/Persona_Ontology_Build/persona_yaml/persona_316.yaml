@@ -1,0 +1,32 @@
+hasAgentType: Natural person
+hasBeliefOrAssumption:
+- importance of timely and accurate reporting of cases
+- risks associated with Legionella bacteria
+hasCareerPosition:
+- epidemiologist
+- health officer
+hasCommunity: Simcoe Muskoka region
+hasDomainUnderstanding:
+- risks associated with Legionella bacteria
+- testing protocols
+- weather patterns that can affect the incidence of Legionnaires disease
+hasEducationTrainingEvent: background in public health
+hasGoal: monitoring health data in their community
+hasHomeLocation: Simcoe Muskoka region
+hasInterest:
+- incidence and causes of Legionnaires disease in the Simcoe Muskoka region
+- public health
+hasOccupation:
+- epidemiologist
+- health officer
+hasSpecies: human
+hasStance:
+- concerned with public health
+- interested in the incidence and causes of Legionnaires disease
+hasTenor:
+- epidemiologist
+- health officer
+- person with a background in public health
+usesDecisionCriterion:
+- accuracy
+- speed

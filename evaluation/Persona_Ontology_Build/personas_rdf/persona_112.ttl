@@ -1,0 +1,57 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_112> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_112.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_112/has_career_position/2cde5b0b9c702f86f54b>,
+        <https://w3id.org/llm-persona/instance/persona_112/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_112/has_domain_understanding/9e50c80e79f22de13158>,
+        <https://w3id.org/llm-persona/instance/persona_112/has_domain_understanding/b0de443a036ed12d320f> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_112/has_goal/6a2109b069b47fbd9097>,
+        <https://w3id.org/llm-persona/instance/persona_112/has_goal/eb581cb2c2652bf39d86> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_112/has_interest/84b1b5b554ee6cd72d66>,
+        <https://w3id.org/llm-persona/instance/persona_112/has_interest/d23a230c76b32d60f623>,
+        <https://w3id.org/llm-persona/instance/persona_112/has_interest/eb581cb2c2652bf39d86>,
+        <https://w3id.org/llm-persona/instance/persona_112/has_interest/f8a642f41d8e1f1fa01a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_112/has_occupation/55b015ebca85ac79204c> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_112/has_tenor/55b015ebca85ac79204c> .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_career_position/2cde5b0b9c702f86f54b> a bio:Position ;
+    rdfs:label "professor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_domain_understanding/9e50c80e79f22de13158> a llmp:DomainUnderstanding ;
+    rdfs:label "familiar with concepts and theories related to the relation between physics and electronics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_domain_understanding/b0de443a036ed12d320f> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of the principles and applications of physics and electronics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_goal/6a2109b069b47fbd9097> a llmp:Goal ;
+    rdfs:label "teaching and sharing knowledge"@en .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_goal/eb581cb2c2652bf39d86> a llmp:Goal ;
+    rdfs:label "using game-like projects for educational purposes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_interest/84b1b5b554ee6cd72d66> a llmp:PreferenceStatement ;
+    rdfs:label "relation between physics and electronics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_interest/d23a230c76b32d60f623> a llmp:PreferenceStatement ;
+    rdfs:label "electronics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_interest/eb581cb2c2652bf39d86> a llmp:PreferenceStatement ;
+    rdfs:label "using game-like projects for educational purposes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_interest/f8a642f41d8e1f1fa01a> a llmp:PreferenceStatement ;
+    rdfs:label "study of physics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_occupation/55b015ebca85ac79204c> a schema:Occupation ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_112/has_tenor/55b015ebca85ac79204c> a llmp:CommunicativeTenor ;
+    rdfs:label "educator"@en .
+

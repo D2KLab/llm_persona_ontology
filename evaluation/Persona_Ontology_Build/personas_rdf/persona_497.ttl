@@ -1,0 +1,61 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_497> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_497.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_497/has_career_position/ceba8f1d272776d1bb22>,
+        <https://w3id.org/llm-persona/instance/persona_497/has_career_position/de10874b8e939b0f67d4> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_497/has_domain_understanding/0c0ef403e7987eda2060>,
+        <https://w3id.org/llm-persona/instance/persona_497/has_domain_understanding/2d342bd75bc7e1df9e39>,
+        <https://w3id.org/llm-persona/instance/persona_497/has_domain_understanding/b6618306c56d61c1411b>,
+        <https://w3id.org/llm-persona/instance/persona_497/has_domain_understanding/de605ce7ddc29822abc8>,
+        <https://w3id.org/llm-persona/instance/persona_497/has_domain_understanding/f55f11b44be7b167a040> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_497/has_interest/2367c80a3f9333432a80>,
+        <https://w3id.org/llm-persona/instance/persona_497/has_interest/e55d442837371c8c61b1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_497/has_occupation/ceba8f1d272776d1bb22>,
+        <https://w3id.org/llm-persona/instance/persona_497/has_occupation/de10874b8e939b0f67d4> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_497/has_tenor/f9d176e39c8d00d74bef> ;
+    llmp:hasToolUseBehavior "including resistively heated sources"@en,
+        "selecting and using various types of sources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_career_position/de10874b8e939b0f67d4> a bio:Position ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_domain_understanding/0c0ef403e7987eda2060> a llmp:DomainUnderstanding ;
+    rdfs:label "thin film deposition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_domain_understanding/2d342bd75bc7e1df9e39> a llmp:DomainUnderstanding ;
+    rdfs:label "physics and chemistry of thin film deposition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_domain_understanding/b6618306c56d61c1411b> a llmp:DomainUnderstanding ;
+    rdfs:label "electronic devices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_domain_understanding/de605ce7ddc29822abc8> a llmp:DomainUnderstanding ;
+    rdfs:label "semiconductor materials"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_domain_understanding/f55f11b44be7b167a040> a llmp:DomainUnderstanding ;
+    rdfs:label "vacuum technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_interest/2367c80a3f9333432a80> a llmp:PreferenceStatement ;
+    rdfs:label "the development and application of advanced sources for the production of thin films"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_interest/e55d442837371c8c61b1> a llmp:PreferenceStatement ;
+    rdfs:label "particularly those used in the fabrication of electronic devices and semiconductor materials"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_occupation/de10874b8e939b0f67d4> a schema:Occupation ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_497/has_tenor/f9d176e39c8d00d74bef> a llmp:CommunicativeTenor ;
+    rdfs:label "scientist or engineer"@en .
+

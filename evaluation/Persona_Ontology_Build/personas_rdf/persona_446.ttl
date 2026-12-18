@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_446> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_446.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_446/has_career_position/46eb05217c3e9294f364>,
+        <https://w3id.org/llm-persona/instance/persona_446/has_career_position/c8a5ea54387e2863993c> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_446/has_domain_understanding/a5543df44e7eb74af233> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_446/has_goal/aff8b115ce20713c1542>,
+        <https://w3id.org/llm-persona/instance/persona_446/has_goal/f530631b459b9ce7dac5> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_446/has_interest/26c68d9df9df89316bdb>,
+        <https://w3id.org/llm-persona/instance/persona_446/has_interest/42cf448a14811eebdada>,
+        <https://w3id.org/llm-persona/instance/persona_446/has_interest/b69d08c9ccd86951c59e>,
+        <https://w3id.org/llm-persona/instance/persona_446/has_interest/da580db75f72bf6226f1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_446/has_occupation/32e0a1caf2330fe5474e>,
+        <https://w3id.org/llm-persona/instance/persona_446/has_occupation/46eb05217c3e9294f364>,
+        <https://w3id.org/llm-persona/instance/persona_446/has_occupation/c8a5ea54387e2863993c> .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_career_position/46eb05217c3e9294f364> a bio:Position ;
+    rdfs:label "ornithologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_career_position/c8a5ea54387e2863993c> a bio:Position ;
+    rdfs:label "naturalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_domain_understanding/a5543df44e7eb74af233> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the physical characteristics and behavior of the purple finch and other finches"@en .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_goal/aff8b115ce20713c1542> a llmp:Goal ;
+    rdfs:label "sharing knowledge with others through writing or other forms of communication"@en .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_goal/f530631b459b9ce7dac5> a llmp:Goal ;
+    rdfs:label "collecting images and information about the purple finch"@en .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_interest/26c68d9df9df89316bdb> a llmp:PreferenceStatement ;
+    rdfs:label "purple finch"@en .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_interest/42cf448a14811eebdada> a llmp:PreferenceStatement ;
+    rdfs:label "learning about and observing birds"@en .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_interest/b69d08c9ccd86951c59e> a llmp:PreferenceStatement ;
+    rdfs:label "study of finches"@en .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_interest/da580db75f72bf6226f1> a llmp:PreferenceStatement ;
+    rdfs:label "ornithology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_occupation/32e0a1caf2330fe5474e> a schema:Occupation ;
+    rdfs:label "bird enthusiast"@en .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_occupation/46eb05217c3e9294f364> a schema:Occupation ;
+    rdfs:label "ornithologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_446/has_occupation/c8a5ea54387e2863993c> a schema:Occupation ;
+    rdfs:label "naturalist"@en .
+

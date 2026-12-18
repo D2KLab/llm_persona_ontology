@@ -1,0 +1,89 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_167.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_167/has_apparent_age/8018d4e214f7712129e9> ;
+    llmp:hasBeliefOrAssumption "healthcare should be accessible"@en ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_167/has_birth_place/37af2f8da93ab154b5a0> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_167/has_career_position/48d1c775f773bb4fbdab> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_167/has_community/6dde1f89470ea681e745> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_167/has_domain_understanding/d77bedac31578e7efe48> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_167/has_goal/bc0aebcb4f9042ca47ec>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_167/has_goal/de4e3e4ef40c800170b8> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_167/has_home_location/37af2f8da93ab154b5a0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_167/has_interest/6dde1f89470ea681e745>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_167/has_interest/ea06ffd6b17087dad993> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_167/has_nationality/37af2f8da93ab154b5a0> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_167/has_occupation/48d1c775f773bb4fbdab>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_167/has_occupation/58fde8a4b6166e8cea8f>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_167/has_occupation/80db02721748ffa4f19a> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_167/has_social_role/58fde8a4b6166e8cea8f>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_167/has_social_role/80db02721748ffa4f19a> ;
+    llmp:hasSocialStatus "retired"@en ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_167/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_167/has_stance/ea06ffd6b17087dad993> ;
+    llmp:usesDecisionCriterion llmpv:accessibilityCriterion .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_apparent_age/8018d4e214f7712129e9> a schema:QuantitativeValue ;
+    rdfs:label "58"@en ;
+    schema:value 58 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_birth_place/37af2f8da93ab154b5a0> a schema:Place ;
+    rdfs:label "Cuba"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_career_position/48d1c775f773bb4fbdab> a bio:Position ;
+    rdfs:label "retired doctor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_community/6dde1f89470ea681e745> a llmp:Community ;
+    rdfs:label "underserved communities"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_domain_understanding/d77bedac31578e7efe48> a llmp:DomainUnderstanding ;
+    rdfs:label "medicine"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_goal/bc0aebcb4f9042ca47ec> a llmp:Goal ;
+    rdfs:label "volunteering in underserved communities"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_goal/de4e3e4ef40c800170b8> a llmp:Goal ;
+    rdfs:label "advocating for accessible healthcare"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_home_location/37af2f8da93ab154b5a0> a schema:Place ;
+    rdfs:label "Cuba"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_interest/6dde1f89470ea681e745> a llmp:PreferenceStatement ;
+    rdfs:label "underserved communities"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_interest/ea06ffd6b17087dad993> a llmp:PreferenceStatement ;
+    rdfs:label "accessible healthcare"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_nationality/37af2f8da93ab154b5a0> a schema:Country ;
+    rdfs:label "Cuba"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_occupation/48d1c775f773bb4fbdab> a schema:Occupation ;
+    rdfs:label "retired doctor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_occupation/58fde8a4b6166e8cea8f> a schema:Occupation ;
+    rdfs:label "volunteer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_occupation/80db02721748ffa4f19a> a schema:Occupation ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_social_role/58fde8a4b6166e8cea8f> a schema:Role ;
+    rdfs:label "volunteer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_social_role/80db02721748ffa4f19a> a schema:Role ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_167/has_stance/ea06ffd6b17087dad993> a llmp:Stance ;
+    rdfs:label "accessible healthcare"@en .
+

@@ -1,0 +1,24 @@
+hasAgentType: Organization representative
+hasBeliefOrAssumption:
+- importance of hand hygiene
+- importance of mask wearing
+- importance of safety and well-being of their community
+- importance of social distancing
+hasCareerPosition: public health official
+hasCommunity: community
+hasDomainUnderstanding:
+- and best practices
+- knowledgeable about COVID-19 symptoms
+- precautions
+hasGoal:
+- ensuring the safety and well-being of their community
+- keeping the community informed and protected
+hasOccupation: public health official
+hasReasoningMode: rule-based
+hasSocialAlignment: protector
+hasSocialRole: public health official
+hasSocialStatus: public health official
+hasStance:
+- ensuring the safety and well-being of their community
+- keeping the community informed and protected
+hasTenor: public health official

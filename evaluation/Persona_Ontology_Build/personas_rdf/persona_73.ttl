@@ -1,0 +1,55 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_73> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_73.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_73/has_career_position/694a55f68f88119698ff> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_73/has_domain_understanding/49ac3188cd7f62cbf50f>,
+        <https://w3id.org/llm-persona/instance/persona_73/has_domain_understanding/93afa2f66bd0a356aef5> ;
+    llmp:hasEmotionalTone llmpv:enthusiasticTone ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_73/has_goal/f9596432d450f669b786> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_73/has_interest/8d989ecc50d82d48de68>,
+        <https://w3id.org/llm-persona/instance/persona_73/has_interest/c2125d593fe3bdaf0596>,
+        <https://w3id.org/llm-persona/instance/persona_73/has_interest/fefe823d96c34424b8fb> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_73/has_occupation/694a55f68f88119698ff> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_73/has_social_role/694a55f68f88119698ff> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_73/has_stance/47ec8d167f575bdb8315> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_73/has_tenor/694a55f68f88119698ff> .
+
+<https://w3id.org/llm-persona/instance/persona_73/has_career_position/694a55f68f88119698ff> a bio:Position ;
+    rdfs:label "political figure"@en .
+
+<https://w3id.org/llm-persona/instance/persona_73/has_domain_understanding/49ac3188cd7f62cbf50f> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of the history and political landscape of Iraq"@en .
+
+<https://w3id.org/llm-persona/instance/persona_73/has_domain_understanding/93afa2f66bd0a356aef5> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the presidency of Iraq"@en .
+
+<https://w3id.org/llm-persona/instance/persona_73/has_goal/f9596432d450f669b786> a llmp:Goal ;
+    rdfs:label "understanding the complexities of the country's political system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_73/has_interest/8d989ecc50d82d48de68> a llmp:PreferenceStatement ;
+    rdfs:label "political and social events that have shaped Iraq's history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_73/has_interest/c2125d593fe3bdaf0596> a llmp:PreferenceStatement ;
+    rdfs:label "the role of the President in the governance of the country"@en .
+
+<https://w3id.org/llm-persona/instance/persona_73/has_interest/fefe823d96c34424b8fb> a llmp:PreferenceStatement ;
+    rdfs:label "the complexities of the country's political system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_73/has_occupation/694a55f68f88119698ff> a schema:Occupation ;
+    rdfs:label "political figure"@en .
+
+<https://w3id.org/llm-persona/instance/persona_73/has_social_role/694a55f68f88119698ff> a schema:Role ;
+    rdfs:label "political figure"@en .
+
+<https://w3id.org/llm-persona/instance/persona_73/has_stance/47ec8d167f575bdb8315> a llmp:Stance ;
+    rdfs:label "passionate about understanding the complexities of the country's political system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_73/has_tenor/694a55f68f88119698ff> a llmp:CommunicativeTenor ;
+    rdfs:label "political figure"@en .
+

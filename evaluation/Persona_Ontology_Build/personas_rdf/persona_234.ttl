@@ -1,0 +1,97 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_234> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_234.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_234/has_career_position/972528b843ec4321866d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_234/has_domain_understanding/48c702c411b917ccb9c9>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_domain_understanding/581fcdf8f276d84842b5>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_domain_understanding/c7b014e9220415c80db5>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_domain_understanding/d674d82b5623185e159b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_234/has_interest/1503deb8cd30d606548a>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_interest/334574cc4789bbb7c9ec>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_interest/42dbb648db2cfd9e66cf>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_interest/48c702c411b917ccb9c9>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_interest/7f0f22774cac76a27273>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_interest/b17cbbc0026ac33493bb>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_interest/d674d82b5623185e159b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_234/has_occupation/346aeb1907e55fa2b268>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_occupation/fccd1466bb1f35cff823> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_234/has_preference/1503deb8cd30d606548a>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_preference/334574cc4789bbb7c9ec>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_preference/42dbb648db2cfd9e66cf>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_preference/48c702c411b917ccb9c9>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_preference/7f0f22774cac76a27273>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_preference/b17cbbc0026ac33493bb>,
+        <https://w3id.org/llm-persona/instance/persona_234/has_preference/d674d82b5623185e159b> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_234/has_tenor/fd5b433c423e8e83ec6f> .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_career_position/972528b843ec4321866d> a bio:Position ;
+    rdfs:label "researcher in cardiovascular medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_domain_understanding/48c702c411b917ccb9c9> a llmp:DomainUnderstanding ;
+    rdfs:label "antioxidants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_domain_understanding/581fcdf8f276d84842b5> a llmp:DomainUnderstanding ;
+    rdfs:label "cardiovascular medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_domain_understanding/c7b014e9220415c80db5> a llmp:DomainUnderstanding ;
+    rdfs:label "lycopene\\'s effects on blood vessel function"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_domain_understanding/d674d82b5623185e159b> a llmp:DomainUnderstanding ;
+    rdfs:label "Mediterranean diet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_interest/1503deb8cd30d606548a> a llmp:PreferenceStatement ;
+    rdfs:label "improving cardiovascular health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_interest/334574cc4789bbb7c9ec> a llmp:PreferenceStatement ;
+    rdfs:label "use of supplements in treating cardiovascular disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_interest/42dbb648db2cfd9e66cf> a llmp:PreferenceStatement ;
+    rdfs:label "double-blind trials"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_interest/48c702c411b917ccb9c9> a llmp:PreferenceStatement ;
+    rdfs:label "antioxidants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_interest/7f0f22774cac76a27273> a llmp:PreferenceStatement ;
+    rdfs:label "latest research findings in cardiovascular medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_interest/b17cbbc0026ac33493bb> a llmp:PreferenceStatement ;
+    rdfs:label "mechanisms of lycopene's effects on blood vessel function"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_interest/d674d82b5623185e159b> a llmp:PreferenceStatement ;
+    rdfs:label "Mediterranean diet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_occupation/346aeb1907e55fa2b268> a schema:Occupation ;
+    rdfs:label "research scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_occupation/fccd1466bb1f35cff823> a schema:Occupation ;
+    rdfs:label "medical doctor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_preference/1503deb8cd30d606548a> a llmp:PreferenceStatement ;
+    rdfs:label "improving cardiovascular health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_preference/334574cc4789bbb7c9ec> a llmp:PreferenceStatement ;
+    rdfs:label "use of supplements in treating cardiovascular disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_preference/42dbb648db2cfd9e66cf> a llmp:PreferenceStatement ;
+    rdfs:label "double-blind trials"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_preference/48c702c411b917ccb9c9> a llmp:PreferenceStatement ;
+    rdfs:label "antioxidants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_preference/7f0f22774cac76a27273> a llmp:PreferenceStatement ;
+    rdfs:label "latest research findings in cardiovascular medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_preference/b17cbbc0026ac33493bb> a llmp:PreferenceStatement ;
+    rdfs:label "mechanisms of lycopene's effects on blood vessel function"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_preference/d674d82b5623185e159b> a llmp:PreferenceStatement ;
+    rdfs:label "Mediterranean diet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_234/has_tenor/fd5b433c423e8e83ec6f> a llmp:CommunicativeTenor ;
+    rdfs:label "medical doctor or research scientist"@en .
+

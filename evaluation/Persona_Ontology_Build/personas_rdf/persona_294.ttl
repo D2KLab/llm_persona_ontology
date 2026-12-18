@@ -1,0 +1,35 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_294> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_294.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_294/has_domain_understanding/2c4daa8ad69e8c06c05f>,
+        <https://w3id.org/llm-persona/instance/persona_294/has_domain_understanding/b43a4ecd1f48cd8f2dea> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_294/has_interest/44f9b346dfe7055156df> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_294/has_occupation/800db8b81b14fe57c775>,
+        <https://w3id.org/llm-persona/instance/persona_294/has_occupation/cbe6325bea2c4a238ed9> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_294/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/persona_294/has_domain_understanding/2c4daa8ad69e8c06c05f> a llmp:DomainUnderstanding ;
+    rdfs:label "particularly in the context of security and fencing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_294/has_domain_understanding/b43a4ecd1f48cd8f2dea> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about barbed wire and its uses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_294/has_interest/44f9b346dfe7055156df> a llmp:PreferenceStatement ;
+    rdfs:label "barbed wire and its uses in security and fencing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_294/has_occupation/800db8b81b14fe57c775> a schema:Occupation ;
+    rdfs:label "Security systems designer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_294/has_occupation/cbe6325bea2c4a238ed9> a schema:Occupation ;
+    rdfs:label "Security and fencing specialist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_294/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

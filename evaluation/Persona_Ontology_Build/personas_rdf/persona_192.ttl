@@ -1,0 +1,51 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_192> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_192.txt> ;
+    llmp:hasAttentionPattern "closely follows"@en,
+        "constantly monitoring"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_192/has_career_position/a6c3eef07bb6f57ed70d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_192/has_domain_understanding/72b6aa6d51deaf10eba6>,
+        <https://w3id.org/llm-persona/instance/persona_192/has_domain_understanding/af8901f00771944c6f6e>,
+        <https://w3id.org/llm-persona/instance/persona_192/has_domain_understanding/ece81d687f49130119cb> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_192/has_goal/7f823a8eb58cbea4c389> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_192/has_home_location/a68f454b67dfd8429e41> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_192/has_interest/4ba4026d7a576309444e>,
+        <https://w3id.org/llm-persona/instance/persona_192/has_interest/4de146baa502cb80958d>,
+        <https://w3id.org/llm-persona/instance/persona_192/has_interest/b1a0bbf4df4ba27f8c4f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_192/has_occupation/a6c3eef07bb6f57ed70d> .
+
+<https://w3id.org/llm-persona/instance/persona_192/has_career_position/a6c3eef07bb6f57ed70d> a bio:Position ;
+    rdfs:label "climate and weather expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_192/has_domain_understanding/72b6aa6d51deaf10eba6> a llmp:DomainUnderstanding ;
+    rdfs:label "rainfall distribution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_192/has_domain_understanding/af8901f00771944c6f6e> a llmp:DomainUnderstanding ;
+    rdfs:label "and its effects on the climate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_192/has_domain_understanding/ece81d687f49130119cb> a llmp:DomainUnderstanding ;
+    rdfs:label "weather patterns"@en .
+
+<https://w3id.org/llm-persona/instance/persona_192/has_goal/7f823a8eb58cbea4c389> a llmp:Goal ;
+    rdfs:label "monitoring the Indian monsoon season and its impact on agriculture and economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_192/has_home_location/a68f454b67dfd8429e41> a schema:Place ;
+    rdfs:label "India"@en .
+
+<https://w3id.org/llm-persona/instance/persona_192/has_interest/4ba4026d7a576309444e> a llmp:PreferenceStatement ;
+    rdfs:label "political and economic implications of monsoon failure"@en .
+
+<https://w3id.org/llm-persona/instance/persona_192/has_interest/4de146baa502cb80958d> a llmp:PreferenceStatement ;
+    rdfs:label "Indian monsoon season"@en .
+
+<https://w3id.org/llm-persona/instance/persona_192/has_interest/b1a0bbf4df4ba27f8c4f> a llmp:PreferenceStatement ;
+    rdfs:label "impact on agriculture and economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_192/has_occupation/a6c3eef07bb6f57ed70d> a schema:Occupation ;
+    rdfs:label "climate and weather expert"@en .
+

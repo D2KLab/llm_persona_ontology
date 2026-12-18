@@ -1,0 +1,109 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_213> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_213.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_213/has_career_position/e6ed75a2d738df78524c> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/27f3c21a1e1fed3f5d65>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/37ec154cdda815fafe10>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/74363e8bc9d6cc2b0cc5>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/90a66318af4759e52ee5>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/a15ede013f5769bba28e>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/a718b4ac6d6ced39700b>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/b5273bec1694a3322acd>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/e73594d37f0d6cb913a6>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/ebab67bf84599f2604fa>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/fbf062967bae82a10ccd>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/ffdec0aca4de43bc63df> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_213/has_interest/10ad8b067375c38cdd9d>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_interest/1885465edb92bc6b31dc>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_interest/25650858227f931731d3>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_interest/27f3c21a1e1fed3f5d65>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_interest/32f2c0a19ce20ab9de1c>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_interest/a15ede013f5769bba28e>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_interest/a718b4ac6d6ced39700b>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_interest/e0ea983e57f328cf3ec2>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_interest/e2aad7f54d1bc4df79f0>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_interest/ebab67bf84599f2604fa>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_interest/ed6002d809310d78a70a>,
+        <https://w3id.org/llm-persona/instance/persona_213/has_interest/fbf062967bae82a10ccd> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_213/has_occupation/e6ed75a2d738df78524c> .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_career_position/e6ed75a2d738df78524c> a bio:Position ;
+    rdfs:label "geographer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/27f3c21a1e1fed3f5d65> a llmp:DomainUnderstanding ;
+    rdfs:label "Randha Falls"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/37ec154cdda815fafe10> a llmp:DomainUnderstanding ;
+    rdfs:label "Northern and Southern plains"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/74363e8bc9d6cc2b0cc5> a llmp:DomainUnderstanding ;
+    rdfs:label "Western Hilly Region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/90a66318af4759e52ee5> a llmp:DomainUnderstanding ;
+    rdfs:label "hydrological features"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/a15ede013f5769bba28e> a llmp:DomainUnderstanding ;
+    rdfs:label "Central Plateau Region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/a718b4ac6d6ced39700b> a llmp:DomainUnderstanding ;
+    rdfs:label "physical and environmental geography of India"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/b5273bec1694a3322acd> a llmp:DomainUnderstanding ;
+    rdfs:label "local economy and culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/e73594d37f0d6cb913a6> a llmp:DomainUnderstanding ;
+    rdfs:label "and natural resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/ebab67bf84599f2604fa> a llmp:DomainUnderstanding ;
+    rdfs:label "topography"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/fbf062967bae82a10ccd> a llmp:DomainUnderstanding ;
+    rdfs:label "climate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_domain_understanding/ffdec0aca4de43bc63df> a llmp:DomainUnderstanding ;
+    rdfs:label "Godavari and Pravara rivers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/10ad8b067375c38cdd9d> a llmp:PreferenceStatement ;
+    rdfs:label "and natural resources of the Western Hilly Region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/1885465edb92bc6b31dc> a llmp:PreferenceStatement ;
+    rdfs:label "lakes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/25650858227f931731d3> a llmp:PreferenceStatement ;
+    rdfs:label "impact of geography on the local economy and culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/27f3c21a1e1fed3f5d65> a llmp:PreferenceStatement ;
+    rdfs:label "Randha Falls"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/32f2c0a19ce20ab9de1c> a llmp:PreferenceStatement ;
+    rdfs:label "and the region of Northern and Southern plains"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/a15ede013f5769bba28e> a llmp:PreferenceStatement ;
+    rdfs:label "Central Plateau Region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/a718b4ac6d6ced39700b> a llmp:PreferenceStatement ;
+    rdfs:label "physical and environmental geography of India"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/e0ea983e57f328cf3ec2> a llmp:PreferenceStatement ;
+    rdfs:label "Godavari and Pravara rivers and their tributaries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/e2aad7f54d1bc4df79f0> a llmp:PreferenceStatement ;
+    rdfs:label "and water bodies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/ebab67bf84599f2604fa> a llmp:PreferenceStatement ;
+    rdfs:label "topography"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/ed6002d809310d78a70a> a llmp:PreferenceStatement ;
+    rdfs:label "hydrological features such as rivers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_interest/fbf062967bae82a10ccd> a llmp:PreferenceStatement ;
+    rdfs:label "climate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_213/has_occupation/e6ed75a2d738df78524c> a schema:Occupation ;
+    rdfs:label "geographer"@en .
+

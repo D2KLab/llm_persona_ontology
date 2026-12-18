@@ -1,0 +1,12 @@
+hasAgentType: Natural person
+hasApparentAge: 26
+hasBirthPlace: Paris
+hasCareerPosition: musician
+hasGoal: volunteering
+hasHomeLocation: Paris
+hasInterest:
+- music
+- volunteering
+hasOccupation:
+- musician
+- volunteer

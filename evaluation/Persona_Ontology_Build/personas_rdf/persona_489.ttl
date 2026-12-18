@@ -1,0 +1,66 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_489> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_489.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_489/has_community/4247262227dfca07eef1> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_489/has_domain_understanding/0a4ee86a446c605ccc97>,
+        <https://w3id.org/llm-persona/instance/persona_489/has_domain_understanding/17c4c2b0583cb5385ca4>,
+        <https://w3id.org/llm-persona/instance/persona_489/has_domain_understanding/4247262227dfca07eef1>,
+        <https://w3id.org/llm-persona/instance/persona_489/has_domain_understanding/c67acba8dc0f16132fbf> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_489/has_goal/1997c59390028e1785ba>,
+        <https://w3id.org/llm-persona/instance/persona_489/has_goal/73249ad1698c21f9546e>,
+        <https://w3id.org/llm-persona/instance/persona_489/has_goal/86c95006a9d8806abffb> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_489/has_interest/39d1cadcce39ebc61e4f>,
+        <https://w3id.org/llm-persona/instance/persona_489/has_interest/843abec9e8fbb8debe34>,
+        <https://w3id.org/llm-persona/instance/persona_489/has_interest/cc49d2552dc0e88cf1cc>,
+        <https://w3id.org/llm-persona/instance/persona_489/has_interest/f9f71791410284577fe2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_489/has_occupation/c089f929e7d9accce308>,
+        <https://w3id.org/llm-persona/instance/persona_489/has_occupation/e6d1a79d18dff48d964d> .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_community/4247262227dfca07eef1> a llmp:Community ;
+    rdfs:label "ophthalmology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_domain_understanding/0a4ee86a446c605ccc97> a llmp:DomainUnderstanding ;
+    rdfs:label "pathology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_domain_understanding/17c4c2b0583cb5385ca4> a llmp:DomainUnderstanding ;
+    rdfs:label "anatomy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_domain_understanding/4247262227dfca07eef1> a llmp:DomainUnderstanding ;
+    rdfs:label "ophthalmology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_domain_understanding/c67acba8dc0f16132fbf> a llmp:DomainUnderstanding ;
+    rdfs:label "physiology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_goal/1997c59390028e1785ba> a llmp:Goal ;
+    rdfs:label "learning about the role of the posterior pigmented epithelium in maintaining the health and function of the eye"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_goal/73249ad1698c21f9546e> a llmp:Goal ;
+    rdfs:label "understanding the anatomy and physiology of the eye"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_goal/86c95006a9d8806abffb> a llmp:Goal ;
+    rdfs:label "learning about the different layers of the eye and their roles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_interest/39d1cadcce39ebc61e4f> a llmp:PreferenceStatement ;
+    rdfs:label "anatomy and physiology of the eye"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_interest/843abec9e8fbb8debe34> a llmp:PreferenceStatement ;
+    rdfs:label "development and function of the eye"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_interest/cc49d2552dc0e88cf1cc> a llmp:PreferenceStatement ;
+    rdfs:label "different layers of the eye"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_interest/f9f71791410284577fe2> a llmp:PreferenceStatement ;
+    rdfs:label "posterior pigmented epithelium of the iris"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_occupation/c089f929e7d9accce308> a schema:Occupation ;
+    rdfs:label "professional in ophthalmology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_489/has_occupation/e6d1a79d18dff48d964d> a schema:Occupation ;
+    rdfs:label "student"@en .
+

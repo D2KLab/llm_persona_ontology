@@ -1,0 +1,80 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_237> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_237.txt> ;
+    llmp:hasBeliefOrAssumption "and financial health"@en,
+        "and tax liability"@en,
+        "cash flow"@en,
+        "importance of inventory management"@en,
+        "inventory management impacts profitability"@en,
+        "inventory management involves potential risks and benefits to sales"@en,
+        "stock prices"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_237/has_career_position/1325aa41988789c148a1>,
+        <https://w3id.org/llm-persona/instance/persona_237/has_career_position/ae4e94930bf9413d3ba9> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_237/has_domain_understanding/e4da2aa5720333e12008> ;
+    llmp:hasEvidenceOrientation llmpv:dataDrivenEvidenceOrientation ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_237/has_goal/9a1c6c812a23ffaa2faa> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_237/has_interest/12c072fa34d9aa46c215>,
+        <https://w3id.org/llm-persona/instance/persona_237/has_interest/1c239a8ac4a447efcf1d>,
+        <https://w3id.org/llm-persona/instance/persona_237/has_interest/269dfdd45f7e4021bae6>,
+        <https://w3id.org/llm-persona/instance/persona_237/has_interest/3c688240c5f7720b3e14>,
+        <https://w3id.org/llm-persona/instance/persona_237/has_interest/71bdcf66161102695975>,
+        <https://w3id.org/llm-persona/instance/persona_237/has_interest/a713464257d76ec1260b>,
+        <https://w3id.org/llm-persona/instance/persona_237/has_interest/bf18a0a776c6f6b53cfa> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_237/has_occupation/1325aa41988789c148a1>,
+        <https://w3id.org/llm-persona/instance/persona_237/has_occupation/ae4e94930bf9413d3ba9> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_237/has_social_role/1325aa41988789c148a1>,
+        <https://w3id.org/llm-persona/instance/persona_237/has_social_role/ae4e94930bf9413d3ba9> ;
+    llmp:mustDo "ensuring that the company is meeting its financial and operational goals"@en,
+        "managing inventory levels"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_career_position/1325aa41988789c148a1> a bio:Position ;
+    rdfs:label "business owner"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_career_position/ae4e94930bf9413d3ba9> a bio:Position ;
+    rdfs:label "manager"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_domain_understanding/e4da2aa5720333e12008> a llmp:DomainUnderstanding ;
+    rdfs:label "inventory accounting methods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_goal/9a1c6c812a23ffaa2faa> a llmp:Goal ;
+    rdfs:label "meeting financial and operational goals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_interest/12c072fa34d9aa46c215> a llmp:PreferenceStatement ;
+    rdfs:label "profitability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_interest/1c239a8ac4a447efcf1d> a llmp:PreferenceStatement ;
+    rdfs:label "sales"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_interest/269dfdd45f7e4021bae6> a llmp:PreferenceStatement ;
+    rdfs:label "cash flow"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_interest/3c688240c5f7720b3e14> a llmp:PreferenceStatement ;
+    rdfs:label "stock prices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_interest/71bdcf66161102695975> a llmp:PreferenceStatement ;
+    rdfs:label "company's financial health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_interest/a713464257d76ec1260b> a llmp:PreferenceStatement ;
+    rdfs:label "inventory management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_interest/bf18a0a776c6f6b53cfa> a llmp:PreferenceStatement ;
+    rdfs:label "tax liability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_occupation/1325aa41988789c148a1> a schema:Occupation ;
+    rdfs:label "business owner"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_occupation/ae4e94930bf9413d3ba9> a schema:Occupation ;
+    rdfs:label "manager"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_social_role/1325aa41988789c148a1> a schema:Role ;
+    rdfs:label "business owner"@en .
+
+<https://w3id.org/llm-persona/instance/persona_237/has_social_role/ae4e94930bf9413d3ba9> a schema:Role ;
+    rdfs:label "manager"@en .
+

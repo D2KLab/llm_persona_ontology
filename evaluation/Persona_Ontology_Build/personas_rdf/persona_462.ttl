@@ -1,0 +1,66 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_462> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_462.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_462/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasComparisonStyle "similarities between Rhea and Cybele"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/12034116bc01d7b44149>,
+        <https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/18f5cf51d76eba056589>,
+        <https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/203fde93efee474243e5>,
+        <https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/6db08096b16810638a8f>,
+        <https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/c624b07d8a2fde47306a>,
+        <https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/e754e929df7599949f8a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_462/has_interest/12034116bc01d7b44149>,
+        <https://w3id.org/llm-persona/instance/persona_462/has_interest/18f5cf51d76eba056589>,
+        <https://w3id.org/llm-persona/instance/persona_462/has_interest/3eb537a9db30f2cf824e>,
+        <https://w3id.org/llm-persona/instance/persona_462/has_interest/6db08096b16810638a8f>,
+        <https://w3id.org/llm-persona/instance/persona_462/has_interest/c624b07d8a2fde47306a>,
+        <https://w3id.org/llm-persona/instance/persona_462/has_interest/e754e929df7599949f8a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_462/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/12034116bc01d7b44149> a llmp:DomainUnderstanding ;
+    rdfs:label "historical context in which Rhea's cults were practiced"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/18f5cf51d76eba056589> a llmp:DomainUnderstanding ;
+    rdfs:label "similarities between Rhea and Cybele"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/203fde93efee474243e5> a llmp:DomainUnderstanding ;
+    rdfs:label "Greek mythology and religion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/6db08096b16810638a8f> a llmp:DomainUnderstanding ;
+    rdfs:label "cults and rituals associated with the goddess Rhea"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/c624b07d8a2fde47306a> a llmp:DomainUnderstanding ;
+    rdfs:label "iconography and symbolism associated with Rhea in Greek art"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_domain_understanding/e754e929df7599949f8a> a llmp:DomainUnderstanding ;
+    rdfs:label "influence of Rhea's cults on the development of Roman religion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_interest/12034116bc01d7b44149> a llmp:PreferenceStatement ;
+    rdfs:label "historical context in which Rhea's cults were practiced"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_interest/18f5cf51d76eba056589> a llmp:PreferenceStatement ;
+    rdfs:label "similarities between Rhea and Cybele"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_interest/3eb537a9db30f2cf824e> a llmp:PreferenceStatement ;
+    rdfs:label "study of Greek mythology and religion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_interest/6db08096b16810638a8f> a llmp:PreferenceStatement ;
+    rdfs:label "cults and rituals associated with the goddess Rhea"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_interest/c624b07d8a2fde47306a> a llmp:PreferenceStatement ;
+    rdfs:label "iconography and symbolism associated with Rhea in Greek art"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_interest/e754e929df7599949f8a> a llmp:PreferenceStatement ;
+    rdfs:label "influence of Rhea's cults on the development of Roman religion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_462/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

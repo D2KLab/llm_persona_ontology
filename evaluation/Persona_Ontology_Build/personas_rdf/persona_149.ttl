@@ -1,0 +1,67 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_149> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_149.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_149/has_career_position/d3fc2180c213367fcd18> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_149/has_domain_understanding/be93bc4f7803d75d665a> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_149/has_goal/89f657345d6882bd33c9>,
+        <https://w3id.org/llm-persona/instance/persona_149/has_goal/aa9370aaecd7e7e36709> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_149/has_interest/35eb33f2fd0b793abc6d>,
+        <https://w3id.org/llm-persona/instance/persona_149/has_interest/8f7e9f5d755fcbfbab4c>,
+        <https://w3id.org/llm-persona/instance/persona_149/has_interest/a015f198d67963534f01>,
+        <https://w3id.org/llm-persona/instance/persona_149/has_interest/cd63e6e2ac1af10a367a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_149/has_occupation/d3fc2180c213367fcd18> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_149/has_preference/c2acf4f855a832939190>,
+        <https://w3id.org/llm-persona/instance/persona_149/has_preference/d4002fcf63e70d04efc6> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_149/has_social_role/d3fc2180c213367fcd18> ;
+    llmp:hasToolUseBehavior "and learning software"@en,
+        "including tutoring apps"@en,
+        "test prep tools"@en,
+        "uses educational technology tools"@en ;
+    llmp:hasTraitAssessment <https://w3id.org/llm-persona/instance/persona_149/has_trait_assessment/143f769e0850e6074f4f> .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_career_position/d3fc2180c213367fcd18> a bio:Position ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_domain_understanding/be93bc4f7803d75d665a> a llmp:DomainUnderstanding ;
+    rdfs:label "educational technology tools and resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_goal/89f657345d6882bd33c9> a llmp:Goal ;
+    rdfs:label "prepare students for standardized exams and classroom-level assessments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_goal/aa9370aaecd7e7e36709> a llmp:Goal ;
+    rdfs:label "enhance teaching and learning experiences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_interest/35eb33f2fd0b793abc6d> a llmp:PreferenceStatement ;
+    rdfs:label "test prep tools"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_interest/8f7e9f5d755fcbfbab4c> a llmp:PreferenceStatement ;
+    rdfs:label "tutoring apps"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_interest/a015f198d67963534f01> a llmp:PreferenceStatement ;
+    rdfs:label "educational technology tools"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_interest/cd63e6e2ac1af10a367a> a llmp:PreferenceStatement ;
+    rdfs:label "learning software"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_occupation/d3fc2180c213367fcd18> a schema:Occupation ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_preference/c2acf4f855a832939190> a llmp:PreferenceStatement ;
+    rdfs:label "using educational technology tools to enhance teaching and learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_preference/d4002fcf63e70d04efc6> a llmp:PreferenceStatement ;
+    rdfs:label "using educational technology tools to prepare students for assessments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_social_role/d3fc2180c213367fcd18> a schema:Role ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_149/has_trait_assessment/143f769e0850e6074f4f> a llmp:TraitAssessment ;
+    rdfs:label "openness"@en .
+

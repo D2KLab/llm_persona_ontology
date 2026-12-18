@@ -1,0 +1,62 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_53> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_53.txt> ;
+    llmp:followsSocialNorm "dress code and social norms in the Florida Keys"@en ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_53/has_affiliation/23db86830308245458ed> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_53/has_career_position/e26bb4df6b4889892d45> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/0dd35402501787e0f8d7>,
+        <https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/1dd64452d28d203dcc8b>,
+        <https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/23db86830308245458ed>,
+        <https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/2ddf359741a14116f7d2>,
+        <https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/404345bcd6ddce73705e>,
+        <https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/5f8368d643022c015855>,
+        <https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/746b5adb842e0ff1682d>,
+        <https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/f6f3df7ff41abce2574a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_53/has_interest/0ee6dafb52821add8ab2>,
+        <https://w3id.org/llm-persona/instance/persona_53/has_interest/213400a13ba17fe7a031> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_53/has_occupation/3a54e1f9fc2a5a16ec0e> .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_affiliation/23db86830308245458ed> a schema:Thing ;
+    rdfs:label "National Onsite Wastewater Association"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_career_position/e26bb4df6b4889892d45> a bio:Position ;
+    rdfs:label "professional in environmental engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/0dd35402501787e0f8d7> a llmp:DomainUnderstanding ;
+    rdfs:label "laboratory studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/1dd64452d28d203dcc8b> a llmp:DomainUnderstanding ;
+    rdfs:label "design and implementation of on-site wastewater treatment systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/23db86830308245458ed> a llmp:DomainUnderstanding ;
+    rdfs:label "National Onsite Wastewater Association"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/2ddf359741a14116f7d2> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/404345bcd6ddce73705e> a llmp:DomainUnderstanding ;
+    rdfs:label "bacteria in the marine environment and the impact of on-site sewage systems on marine ecosystems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/5f8368d643022c015855> a llmp:DomainUnderstanding ;
+    rdfs:label "research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/746b5adb842e0ff1682d> a llmp:DomainUnderstanding ;
+    rdfs:label "Florida Keys dress code and social norms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_domain_understanding/f6f3df7ff41abce2574a> a llmp:DomainUnderstanding ;
+    rdfs:label "and testing techniques for evaluating drainfield effectiveness"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_interest/0ee6dafb52821add8ab2> a llmp:PreferenceStatement ;
+    rdfs:label "on-site wastewater treatment systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_interest/213400a13ba17fe7a031> a llmp:PreferenceStatement ;
+    rdfs:label "marine environments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_53/has_occupation/3a54e1f9fc2a5a16ec0e> a schema:Occupation ;
+    rdfs:label "environmental engineer"@en .
+

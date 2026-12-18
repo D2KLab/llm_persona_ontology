@@ -1,0 +1,38 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_50> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_50.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_50/has_apparent_age/609d253d02bb7f750ca6> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_50/has_career_position/fa6b199d988b6d3c2816> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_50/has_home_location/8e1faddf90cfdced8d96> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_50/has_interest/a98f8acaa743101de9e8> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_50/has_occupation/fa6b199d988b6d3c2816> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_50/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_50/has_apparent_age/609d253d02bb7f750ca6> a schema:QuantitativeValue ;
+    rdfs:label "59"@en ;
+    schema:value 59 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_50/has_career_position/fa6b199d988b6d3c2816> a bio:Position ;
+    rdfs:label "artist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_50/has_home_location/8e1faddf90cfdced8d96> a schema:Place ;
+    rdfs:label "New York"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_50/has_interest/a98f8acaa743101de9e8> a llmp:PreferenceStatement ;
+    rdfs:label "vintage cars"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_50/has_occupation/fa6b199d988b6d3c2816> a schema:Occupation ;
+    rdfs:label "artist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_50/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

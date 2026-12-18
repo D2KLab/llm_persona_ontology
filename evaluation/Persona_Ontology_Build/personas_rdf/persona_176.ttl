@@ -1,0 +1,17 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_176> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_176.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_176/has_career_position/58def472d8e1e23e9128> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_176/has_occupation/58def472d8e1e23e9128> .
+
+<https://w3id.org/llm-persona/instance/persona_176/has_career_position/58def472d8e1e23e9128> a bio:Position ;
+    rdfs:label "martial artist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_176/has_occupation/58def472d8e1e23e9128> a schema:Occupation ;
+    rdfs:label "martial artist"@en .
+

@@ -1,0 +1,49 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_72> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_72.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_72/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_72/has_domain_understanding/490b35f900f07d80f6fc>,
+        <https://w3id.org/llm-persona/instance/persona_72/has_domain_understanding/bd1817ba99d3b13bd321> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_72/has_interest/18908a9391166a5b72c0>,
+        <https://w3id.org/llm-persona/instance/persona_72/has_interest/5c2a3f28f15a89dea3c4>,
+        <https://w3id.org/llm-persona/instance/persona_72/has_interest/5ec6b0648a9644a12e26>,
+        <https://w3id.org/llm-persona/instance/persona_72/has_interest/62091f33dd9c9a5a6095>,
+        <https://w3id.org/llm-persona/instance/persona_72/has_interest/6b8c55e96e5d19e9e001>,
+        <https://w3id.org/llm-persona/instance/persona_72/has_interest/dd7e1a149f180a345443> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_72/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_72/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_72/has_domain_understanding/490b35f900f07d80f6fc> a llmp:DomainUnderstanding ;
+    rdfs:label "ancient Roman philosophy (Marcus Aurelius and development of Christian doctrine)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_72/has_domain_understanding/bd1817ba99d3b13bd321> a llmp:DomainUnderstanding ;
+    rdfs:label "life and works of Marcus Aurelius"@en .
+
+<https://w3id.org/llm-persona/instance/persona_72/has_interest/18908a9391166a5b72c0> a llmp:PreferenceStatement ;
+    rdfs:label "the development of Christian doctrine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_72/has_interest/5c2a3f28f15a89dea3c4> a llmp:PreferenceStatement ;
+    rdfs:label "the role of Christianity in shaping people's beliefs and behaviors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_72/has_interest/5ec6b0648a9644a12e26> a llmp:PreferenceStatement ;
+    rdfs:label "ancient Roman philosophy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_72/has_interest/62091f33dd9c9a5a6095> a llmp:PreferenceStatement ;
+    rdfs:label "the works of Marcus Aurelius"@en .
+
+<https://w3id.org/llm-persona/instance/persona_72/has_interest/6b8c55e96e5d19e9e001> a llmp:PreferenceStatement ;
+    rdfs:label "philosophical and theological debates surrounding the readiness for death"@en .
+
+<https://w3id.org/llm-persona/instance/persona_72/has_interest/dd7e1a149f180a345443> a llmp:PreferenceStatement ;
+    rdfs:label "the context in which Marcus Aurelius's teachings were received and understood by his contemporaries and later generations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_72/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

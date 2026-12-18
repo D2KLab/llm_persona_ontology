@@ -1,0 +1,50 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- land use planning
+- resource management
+- risk assessment
+- watershed management
+hasCommunity: environmental management and conservation
+hasDomainUnderstanding:
+- agriculture
+- climate change management
+- environmental management and conservation
+- geology
+- groundwater management
+- hydrology
+- land use planning
+- remnant vegetation management
+- resource management
+- risk assessment
+- soil science
+- watershed management
+hasEducationTrainingEvent:
+- agriculture
+- geology
+- hydrology
+- soil science
+hasGoal:
+- assess the current state of the catchment
+- identify areas for improvement
+hasHomeLocation: Moore River catchment, Western Australia
+hasInterest:
+- agriculture
+- climate change
+- conservation
+- environmental management
+- geology
+- groundwater management
+- hydrology
+- land use planning
+- Moore River catchment
+- Rapid Catchment Appraisal process
+- remnant vegetation management
+- resource management
+- risk assessment
+- soil science
+- watershed management
+hasOccupation:
+- conservation
+- environmental management
+hasSpecies: human
+hasToolUseBehavior: using the Rapid Catchment Appraisal process

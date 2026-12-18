@@ -1,0 +1,83 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_405> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_405.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_405/has_career_position/f251190ae6c31eb36d4a> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/168b5b7c198498902d6c>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/278d38166ce3c5d5e0ce>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/2a177fbc3ff8097cd188>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/62121f3fa41d908f64fc>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/74e133b1df4f937caeda>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/b6df2e74a95b3c661634>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/bead79a55ee5253cf447>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/cd6001b0ecbb9729fc23>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/d427b04fe35ff155d4ee> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_405/has_goal/376e1f6e5363a4f2e277>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_goal/60fba2abaa64db18c934>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_goal/f767b9381a0e2d100f90> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_405/has_interest/5508f07e106e88c561d6>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_interest/c86832fa323420d6c373>,
+        <https://w3id.org/llm-persona/instance/persona_405/has_interest/f767b9381a0e2d100f90> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_405/has_occupation/f251190ae6c31eb36d4a> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_405/has_social_role/a5e436fba614b79fa50e> .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_career_position/f251190ae6c31eb36d4a> a bio:Position ;
+    rdfs:label "researcher in environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/168b5b7c198498902d6c> a llmp:DomainUnderstanding ;
+    rdfs:label "and the climate system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/278d38166ce3c5d5e0ce> a llmp:DomainUnderstanding ;
+    rdfs:label "surface-parallel fluxes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/2a177fbc3ff8097cd188> a llmp:DomainUnderstanding ;
+    rdfs:label "aspect"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/62121f3fa41d908f64fc> a llmp:DomainUnderstanding ;
+    rdfs:label "solar radiation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/74e133b1df4f937caeda> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/b6df2e74a95b3c661634> a llmp:DomainUnderstanding ;
+    rdfs:label "interaction between the atmosphere"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/bead79a55ee5253cf447> a llmp:DomainUnderstanding ;
+    rdfs:label "slope"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/cd6001b0ecbb9729fc23> a llmp:DomainUnderstanding ;
+    rdfs:label "the land surface"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_domain_understanding/d427b04fe35ff155d4ee> a llmp:DomainUnderstanding ;
+    rdfs:label "net radiation balance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_goal/376e1f6e5363a4f2e277> a llmp:Goal ;
+    rdfs:label "understanding the differences in this balance between the two slopes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_goal/60fba2abaa64db18c934> a llmp:Goal ;
+    rdfs:label "understanding the implications of these differences for the vegetation and microclimate of the forest stands"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_goal/f767b9381a0e2d100f90> a llmp:Goal ;
+    rdfs:label "understanding the net radiation balance of forested sites on opposite sides of a valley in south-western Germany"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_interest/5508f07e106e88c561d6> a llmp:PreferenceStatement ;
+    rdfs:label "implications of these differences for the vegetation and microclimate of the forest stands"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_interest/c86832fa323420d6c373> a llmp:PreferenceStatement ;
+    rdfs:label "differences in this balance between the two slopes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_interest/f767b9381a0e2d100f90> a llmp:PreferenceStatement ;
+    rdfs:label "understanding the net radiation balance of forested sites on opposite sides of a valley in south-western Germany"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_occupation/f251190ae6c31eb36d4a> a schema:Occupation ;
+    rdfs:label "researcher in environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_405/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+

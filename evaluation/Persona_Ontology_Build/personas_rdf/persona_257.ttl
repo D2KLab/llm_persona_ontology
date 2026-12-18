@@ -1,0 +1,111 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_257> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_257.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_257/has_career_position/5571139119cd0c83d515>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_career_position/5ab27ec3f41d88995fab> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_257/has_community/3393008fa279e700f945> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/353ff365b26dc6df7d20>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/5c57c78755d4feb17d13>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/7dc629417ce5bbf1d9dd>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/838aef94f7870f373df4>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/8d06b0791b2c71e07117>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/ac4a97d134313ccb20d4>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/ad4c2325b1b8fcc2aef5>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/af85484f46d095537a8e>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/b66ee47e9a96d8b2766d> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_257/has_education_training_event/838aef94f7870f373df4> ;
+    llmp:hasFormativeExperience <https://w3id.org/llm-persona/instance/persona_257/has_formative_experience/67023633c7124226f43c> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_257/has_interest/53b754a8567b3b5ce8fe>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_interest/7dc629417ce5bbf1d9dd>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_interest/ac4a97d134313ccb20d4>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_interest/ad4c2325b1b8fcc2aef5>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_interest/baa9d4d9436d4395afea> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_257/has_occupation/5571139119cd0c83d515>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_occupation/5ab27ec3f41d88995fab> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_257/has_social_role/5571139119cd0c83d515>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_social_role/5ab27ec3f41d88995fab> ;
+    llmp:hasSocialStatus "rabbi"@en,
+        "religious leader"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_257/has_stance/60b205a9b36cf076c147>,
+        <https://w3id.org/llm-persona/instance/persona_257/has_stance/ca6980f73a2927ff63f9> .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_career_position/5571139119cd0c83d515> a bio:Position ;
+    rdfs:label "religious leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_career_position/5ab27ec3f41d88995fab> a bio:Position ;
+    rdfs:label "rabbi"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_community/3393008fa279e700f945> a llmp:Community ;
+    rdfs:label "Jewish"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/353ff365b26dc6df7d20> a llmp:DomainUnderstanding ;
+    rdfs:label "principles of mimeticism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/5c57c78755d4feb17d13> a llmp:DomainUnderstanding ;
+    rdfs:label "relationship between Torah and society"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/7dc629417ce5bbf1d9dd> a llmp:DomainUnderstanding ;
+    rdfs:label "mysticism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/838aef94f7870f373df4> a llmp:DomainUnderstanding ;
+    rdfs:label "Jewish education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/8d06b0791b2c71e07117> a llmp:DomainUnderstanding ;
+    rdfs:label "Jewish law and tradition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/ac4a97d134313ccb20d4> a llmp:DomainUnderstanding ;
+    rdfs:label "halakhah"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/ad4c2325b1b8fcc2aef5> a llmp:DomainUnderstanding ;
+    rdfs:label "development and application of halakhic rulings in modern society"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/af85484f46d095537a8e> a llmp:DomainUnderstanding ;
+    rdfs:label "works of Rabbi Moshe Koppel and Rabbi Haym Soloveitchik"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_domain_understanding/b66ee47e9a96d8b2766d> a llmp:DomainUnderstanding ;
+    rdfs:label "transmission of values through halakhah"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_education_training_event/838aef94f7870f373df4> a bio:Event ;
+    rdfs:label "Jewish education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_formative_experience/67023633c7124226f43c> a bio:Event ;
+    rdfs:label "background in Jewish education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_interest/53b754a8567b3b5ce8fe> a llmp:PreferenceStatement ;
+    rdfs:label "study of Jewish law and tradition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_interest/7dc629417ce5bbf1d9dd> a llmp:PreferenceStatement ;
+    rdfs:label "mysticism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_interest/ac4a97d134313ccb20d4> a llmp:PreferenceStatement ;
+    rdfs:label "halakhah"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_interest/ad4c2325b1b8fcc2aef5> a llmp:PreferenceStatement ;
+    rdfs:label "development and application of halakhic rulings in modern society"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_interest/baa9d4d9436d4395afea> a llmp:PreferenceStatement ;
+    rdfs:label "the relationship between Torah and society"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_occupation/5571139119cd0c83d515> a schema:Occupation ;
+    rdfs:label "religious leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_occupation/5ab27ec3f41d88995fab> a schema:Occupation ;
+    rdfs:label "rabbi"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_social_role/5571139119cd0c83d515> a schema:Role ;
+    rdfs:label "religious leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_social_role/5ab27ec3f41d88995fab> a schema:Role ;
+    rdfs:label "rabbi"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_stance/60b205a9b36cf076c147> a llmp:Stance ;
+    rdfs:label "interest in the study of Jewish law and tradition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_257/has_stance/ca6980f73a2927ff63f9> a llmp:Stance ;
+    rdfs:label "strong interest in the development and application of halakhic rulings in modern society"@en .
+

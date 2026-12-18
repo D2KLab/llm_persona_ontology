@@ -1,0 +1,39 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_146> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_146.txt> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_146/has_interest/2b12a6e61f06b486c551>,
+        <https://w3id.org/llm-persona/instance/persona_146/has_interest/3680f419a179dd23159d>,
+        <https://w3id.org/llm-persona/instance/persona_146/has_interest/41c74a2ab5c503726173>,
+        <https://w3id.org/llm-persona/instance/persona_146/has_interest/485a734bbc4d40ceed7b>,
+        <https://w3id.org/llm-persona/instance/persona_146/has_interest/4b95d1b7ae2a5cf778b2>,
+        <https://w3id.org/llm-persona/instance/persona_146/has_interest/5548d160ad21f6aeb72c>,
+        <https://w3id.org/llm-persona/instance/persona_146/has_interest/9825f38957c480f4a97c>,
+        <https://w3id.org/llm-persona/instance/persona_146/has_interest/e1d3d84f26ff569e75b4> .
+
+<https://w3id.org/llm-persona/instance/persona_146/has_interest/2b12a6e61f06b486c551> a llmp:PreferenceStatement ;
+    rdfs:label "trade-offs between virtual memory and physical memory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_146/has_interest/3680f419a179dd23159d> a llmp:PreferenceStatement ;
+    rdfs:label "operating system architecture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_146/has_interest/41c74a2ab5c503726173> a llmp:PreferenceStatement ;
+    rdfs:label "virtual memory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_146/has_interest/485a734bbc4d40ceed7b> a llmp:PreferenceStatement ;
+    rdfs:label "workings of the operating system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_146/has_interest/4b95d1b7ae2a5cf778b2> a llmp:PreferenceStatement ;
+    rdfs:label "interaction between the operating system and hardware components"@en .
+
+<https://w3id.org/llm-persona/instance/persona_146/has_interest/5548d160ad21f6aeb72c> a llmp:PreferenceStatement ;
+    rdfs:label "limitations in handling memory constraints"@en .
+
+<https://w3id.org/llm-persona/instance/persona_146/has_interest/9825f38957c480f4a97c> a llmp:PreferenceStatement ;
+    rdfs:label "impact of memory on computer system performance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_146/has_interest/e1d3d84f26ff569e75b4> a llmp:PreferenceStatement ;
+    rdfs:label "memory management"@en .
+

@@ -1,0 +1,102 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_81> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_81.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "mindfulness and acceptance-based philosophy and practice of DBT are helpful"@en ;
+    llmp:hasCognitiveFlexibility llmpv:flexibleCognitiveFlexibility ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_81/has_education_training_event/6a85909449fd50947e90> ;
+    llmp:hasFormativeExperience <https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/2a54415598c98a525927>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/3af514b2213ce8a3f287>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/83411f4180b466352142>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/cfb847bf305b3c003f32>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/f8885fa856aa5ffa9ab7>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/fea991c6e0fd0e9c0611> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_81/has_goal/4ca4f162cb3c9f3eea5a>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_goal/4ccad8c63dfee4a86f1b>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_goal/a125f4de0f0213bc6d77>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_goal/c8b41334e906b4a1ed5f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_81/has_interest/a343eaf842c154c0e90d>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_interest/dc2642a5b56077e9c988> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_81/has_life_event/dad1baacfbc4ac5b47d2> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_81/has_need/063c33f87d8d1e5e23d5>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_need/4ca4f162cb3c9f3eea5a>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_need/4ccad8c63dfee4a86f1b>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_need/c8b41334e906b4a1ed5f> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_81/has_preference/3b3a617728cc427f7fd0> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_81/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_81/has_stance/8805b105fcea01398cbe>,
+        <https://w3id.org/llm-persona/instance/persona_81/has_stance/bd3912dae36b620e433f> ;
+    llmp:hasToolUseBehavior "Dialectical Behavior Therapy (DBT)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_education_training_event/6a85909449fd50947e90> a bio:Event ;
+    rdfs:label "Dialectical Behavior Therapy (DBT)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/2a54415598c98a525927> a bio:Event ;
+    rdfs:label "and suicide."@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/3af514b2213ce8a3f287> a bio:Event ;
+    rdfs:label "Struggled with mental health issues such as depression"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/83411f4180b466352142> a bio:Event ;
+    rdfs:label "anxiety"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/cfb847bf305b3c003f32> a bio:Event ;
+    rdfs:label "eating disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/f8885fa856aa5ffa9ab7> a bio:Event ;
+    rdfs:label "substance abuse"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_formative_experience/fea991c6e0fd0e9c0611> a bio:Event ;
+    rdfs:label "self-harm"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_goal/4ca4f162cb3c9f3eea5a> a llmp:Goal ;
+    rdfs:label "manage conflict effectively"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_goal/4ccad8c63dfee4a86f1b> a llmp:Goal ;
+    rdfs:label "cope with dysfunctional emotions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_goal/a125f4de0f0213bc6d77> a llmp:Goal ;
+    rdfs:label "overcome their challenges"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_goal/c8b41334e906b4a1ed5f> a llmp:Goal ;
+    rdfs:label "improve relationships"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_interest/a343eaf842c154c0e90d> a llmp:PreferenceStatement ;
+    rdfs:label "mindfulness"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_interest/dc2642a5b56077e9c988> a llmp:PreferenceStatement ;
+    rdfs:label "acceptance-based philosophy and practice of DBT"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_life_event/dad1baacfbc4ac5b47d2> a bio:Event ;
+    rdfs:label "undergone Dialectical Behavior Therapy (DBT)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_need/063c33f87d8d1e5e23d5> a llmp:Need ;
+    rdfs:label "emotional stability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_need/4ca4f162cb3c9f3eea5a> a llmp:Need ;
+    rdfs:label "manage conflict effectively"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_need/4ccad8c63dfee4a86f1b> a llmp:Need ;
+    rdfs:label "cope with dysfunctional emotions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_need/c8b41334e906b4a1ed5f> a llmp:Need ;
+    rdfs:label "improve relationships"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_preference/3b3a617728cc427f7fd0> a llmp:PreferenceStatement ;
+    rdfs:label "mindfulness and acceptance-based philosophy and practice of DBT"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_stance/8805b105fcea01398cbe> a llmp:Stance ;
+    rdfs:label "appreciates mindfulness and acceptance-based philosophy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_81/has_stance/bd3912dae36b620e433f> a llmp:Stance ;
+    rdfs:label "open to new ways of thinking"@en .
+

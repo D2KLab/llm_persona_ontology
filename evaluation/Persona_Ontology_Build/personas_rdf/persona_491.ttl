@@ -1,0 +1,73 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_491> a llmp:LLMPersona ;
+    rdfs:label "Bob Atkins"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_491.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_491/has_affiliation/7ddf2e77dfe2f50ada15> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "impact of manatee deaths"@en,
+        "protection of manatees and their habitat"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_491/has_career_position/829344fdb1964a634cca> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_491/has_domain_understanding/146cca8f9fe17c932261> ;
+    llmp:hasFamilyName "Atkins"@en ;
+    llmp:hasFullName "Bob Atkins"@en ;
+    llmp:hasGivenName "Bob"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_491/has_goal/18b0ab2d5e2afb5df7f8>,
+        <https://w3id.org/llm-persona/instance/persona_491/has_goal/35318f8535a4b5050d43>,
+        <https://w3id.org/llm-persona/instance/persona_491/has_goal/60c8d8f0c1997a1a18af> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_491/has_home_location/97c79ab5560aca6084c5>,
+        <https://w3id.org/llm-persona/instance/persona_491/has_home_location/d848134fe21cb9db0ece> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_491/has_interest/7e22646dc11a4ff28308> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_491/has_occupation/72d989801a86f6b81930>,
+        <https://w3id.org/llm-persona/instance/persona_491/has_occupation/80db02721748ffa4f19a> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_491/has_social_role/80db02721748ffa4f19a>,
+        <https://w3id.org/llm-persona/instance/persona_491/has_social_role/829344fdb1964a634cca> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_491/has_stance/d66ef7cdee6861518685> .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_affiliation/7ddf2e77dfe2f50ada15> a schema:Thing ;
+    rdfs:label "Citizens for Florida's Waterways"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_career_position/829344fdb1964a634cca> a bio:Position ;
+    rdfs:label "president"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_domain_understanding/146cca8f9fe17c932261> a llmp:DomainUnderstanding ;
+    rdfs:label "manatee habitat and watercraft mortality"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_goal/18b0ab2d5e2afb5df7f8> a llmp:Goal ;
+    rdfs:label "protection of manatees and their habitat"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_goal/35318f8535a4b5050d43> a llmp:Goal ;
+    rdfs:label "finding solutions to save more manatees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_goal/60c8d8f0c1997a1a18af> a llmp:Goal ;
+    rdfs:label "reduce watercraft mortality"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_home_location/97c79ab5560aca6084c5> a schema:Place ;
+    rdfs:label "Brevard"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_home_location/d848134fe21cb9db0ece> a schema:Place ;
+    rdfs:label "Florida"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_interest/7e22646dc11a4ff28308> a llmp:PreferenceStatement ;
+    rdfs:label "manatees and their habitat"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_occupation/72d989801a86f6b81930> a schema:Occupation ;
+    rdfs:label "environmentalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_occupation/80db02721748ffa4f19a> a schema:Occupation ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_social_role/80db02721748ffa4f19a> a schema:Role ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_social_role/829344fdb1964a634cca> a schema:Role ;
+    rdfs:label "president"@en .
+
+<https://w3id.org/llm-persona/instance/persona_491/has_stance/d66ef7cdee6861518685> a llmp:Stance ;
+    rdfs:label "protection of manatees and their habitat in Florida"@en .
+

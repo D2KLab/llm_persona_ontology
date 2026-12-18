@@ -1,0 +1,76 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_202> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_202.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCognitiveFlexibility llmpv:flexibleCognitiveFlexibility ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_202/has_domain_understanding/1077d0fc96bfdd3c91d9>,
+        <https://w3id.org/llm-persona/instance/persona_202/has_domain_understanding/5677baefbaebf3502fad>,
+        <https://w3id.org/llm-persona/instance/persona_202/has_domain_understanding/9618672269014aaee7be>,
+        <https://w3id.org/llm-persona/instance/persona_202/has_domain_understanding/ba4df058a4323ef74e97>,
+        <https://w3id.org/llm-persona/instance/persona_202/has_domain_understanding/fbebb4a2ca76e6c04357> ;
+    llmp:hasExpectation "solutions and tools to automate and control machines and equipment"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_202/has_goal/62a12dedb49720b65700>,
+        <https://w3id.org/llm-persona/instance/persona_202/has_goal/ba470c69f801181795da> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_202/has_interest/1077d0fc96bfdd3c91d9>,
+        <https://w3id.org/llm-persona/instance/persona_202/has_interest/8028f0e4343ffe2f6aef>,
+        <https://w3id.org/llm-persona/instance/persona_202/has_interest/b97abc65e0117735d868>,
+        <https://w3id.org/llm-persona/instance/persona_202/has_interest/ba4df058a4323ef74e97>,
+        <https://w3id.org/llm-persona/instance/persona_202/has_interest/bf56d5b6df6ef2fa402b>,
+        <https://w3id.org/llm-persona/instance/persona_202/has_interest/ec945bd9258dbac43f45>,
+        <https://w3id.org/llm-persona/instance/persona_202/has_interest/fbebb4a2ca76e6c04357> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_202/has_preference/a59581e9350224dc3138> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_202/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_domain_understanding/1077d0fc96bfdd3c91d9> a llmp:DomainUnderstanding ;
+    rdfs:label "automation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_domain_understanding/5677baefbaebf3502fad> a llmp:DomainUnderstanding ;
+    rdfs:label "open-source hardware"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_domain_understanding/9618672269014aaee7be> a llmp:DomainUnderstanding ;
+    rdfs:label "machinery development and production processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_domain_understanding/ba4df058a4323ef74e97> a llmp:DomainUnderstanding ;
+    rdfs:label "machine learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_domain_understanding/fbebb4a2ca76e6c04357> a llmp:DomainUnderstanding ;
+    rdfs:label "robotics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_goal/62a12dedb49720b65700> a llmp:Goal ;
+    rdfs:label "automate and control machines and equipment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_goal/ba470c69f801181795da> a llmp:Goal ;
+    rdfs:label "learn about the development and production processes of machinery and how they can be optimized using automation and control systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_interest/1077d0fc96bfdd3c91d9> a llmp:PreferenceStatement ;
+    rdfs:label "automation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_interest/8028f0e4343ffe2f6aef> a llmp:PreferenceStatement ;
+    rdfs:label "Raspberry Pi"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_interest/b97abc65e0117735d868> a llmp:PreferenceStatement ;
+    rdfs:label "open-source hardware boards"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_interest/ba4df058a4323ef74e97> a llmp:PreferenceStatement ;
+    rdfs:label "machine learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_interest/bf56d5b6df6ef2fa402b> a llmp:PreferenceStatement ;
+    rdfs:label "Arduino"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_interest/ec945bd9258dbac43f45> a llmp:PreferenceStatement ;
+    rdfs:label "development and production processes of machinery"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_interest/fbebb4a2ca76e6c04357> a llmp:PreferenceStatement ;
+    rdfs:label "robotics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_preference/a59581e9350224dc3138> a llmp:PreferenceStatement ;
+    rdfs:label "open to trying out new technologies and approaches"@en .
+
+<https://w3id.org/llm-persona/instance/persona_202/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

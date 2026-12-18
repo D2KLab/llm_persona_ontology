@@ -1,0 +1,18 @@
+hasAgentType: Audience segment persona
+hasEmotionalTone: enthusiastic
+hasExpectation:
+- explains the basics of CSS transformations
+- informative and hands-on guide
+- provides examples of how to use them in different contexts
+hasGoal: learn more about CSS transformations
+hasInterest: CSS transformations
+hasLearningBehavior: learn and experiment with CSS transformations
+hasNeed:
+- guide that explains the basics of CSS transformations and provides examples
+- informative and hands-on guide
+hasPreference:
+- not interested in a general introduction to CSS
+- not interested in a tutorial on web development
+hasPreferredInteractionMode:
+- examples
+- hands-on

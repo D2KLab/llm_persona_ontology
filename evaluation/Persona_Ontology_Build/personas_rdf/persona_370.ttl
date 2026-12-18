@@ -1,0 +1,103 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_370> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_370.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_370/has_career_position/516ef07baebd5e4fbf1c>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_career_position/8a8ba35d43f9e7fe8d41>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_career_position/91f85cb764b4f5517d96> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_370/has_domain_understanding/6c19b43387ff98896f73>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_domain_understanding/d145adaa38840f0e9e7a>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_domain_understanding/f48e8cbe464af58d2f8d> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_370/has_goal/1f943bc05f40ff3d4900>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_goal/56440ebcb65e20663aa5>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_goal/feab61fd7b5ebca4556a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_370/has_interest/41f969da43d8b3a4f6dc>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_interest/6c19b43387ff98896f73>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_interest/be3fe94a1309eddbae12>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_interest/d145adaa38840f0e9e7a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_370/has_occupation/516ef07baebd5e4fbf1c>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_occupation/8a8ba35d43f9e7fe8d41>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_occupation/91f85cb764b4f5517d96>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_occupation/dc6c03a618f176596874> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_370/has_social_role/516ef07baebd5e4fbf1c>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_social_role/8a8ba35d43f9e7fe8d41>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_social_role/91f85cb764b4f5517d96>,
+        <https://w3id.org/llm-persona/instance/persona_370/has_social_role/dc6c03a618f176596874> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_370/has_stance/08345739aff70a90a174> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_370/has_tenor/dc6c03a618f176596874> .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_career_position/516ef07baebd5e4fbf1c> a bio:Position ;
+    rdfs:label "public health expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_career_position/8a8ba35d43f9e7fe8d41> a bio:Position ;
+    rdfs:label "emergency room physician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_career_position/91f85cb764b4f5517d96> a bio:Position ;
+    rdfs:label "pediatrician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_domain_understanding/6c19b43387ff98896f73> a llmp:DomainUnderstanding ;
+    rdfs:label "and treatment of choking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_domain_understanding/d145adaa38840f0e9e7a> a llmp:DomainUnderstanding ;
+    rdfs:label "symptoms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_domain_understanding/f48e8cbe464af58d2f8d> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the causes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_goal/1f943bc05f40ff3d4900> a llmp:Goal ;
+    rdfs:label "promoting safe and effective choking prevention strategies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_goal/56440ebcb65e20663aa5> a llmp:Goal ;
+    rdfs:label "reducing the incidence of choking incidents in children"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_goal/feab61fd7b5ebca4556a> a llmp:Goal ;
+    rdfs:label "improving public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_interest/41f969da43d8b3a4f6dc> a llmp:PreferenceStatement ;
+    rdfs:label "educating the public on how to recognize and respond to choking incidents"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_interest/6c19b43387ff98896f73> a llmp:PreferenceStatement ;
+    rdfs:label "and treatment of choking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_interest/be3fe94a1309eddbae12> a llmp:PreferenceStatement ;
+    rdfs:label "causes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_interest/d145adaa38840f0e9e7a> a llmp:PreferenceStatement ;
+    rdfs:label "symptoms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_occupation/516ef07baebd5e4fbf1c> a schema:Occupation ;
+    rdfs:label "public health expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_occupation/8a8ba35d43f9e7fe8d41> a schema:Occupation ;
+    rdfs:label "emergency room physician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_occupation/91f85cb764b4f5517d96> a schema:Occupation ;
+    rdfs:label "pediatrician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_occupation/dc6c03a618f176596874> a schema:Occupation ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_social_role/516ef07baebd5e4fbf1c> a schema:Role ;
+    rdfs:label "public health expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_social_role/8a8ba35d43f9e7fe8d41> a schema:Role ;
+    rdfs:label "emergency room physician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_social_role/91f85cb764b4f5517d96> a schema:Role ;
+    rdfs:label "pediatrician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_social_role/dc6c03a618f176596874> a schema:Role ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_stance/08345739aff70a90a174> a llmp:Stance ;
+    rdfs:label "dedicated to improving public health and reducing the incidence of choking incidents in children"@en .
+
+<https://w3id.org/llm-persona/instance/persona_370/has_tenor/dc6c03a618f176596874> a llmp:CommunicativeTenor ;
+    rdfs:label "healthcare professional"@en .
+

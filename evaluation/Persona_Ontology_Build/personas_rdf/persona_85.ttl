@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_85> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_85.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_85/has_career_position/ea8450ae9269e979e537> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_85/has_domain_understanding/172b9f88d5ace15a0c97>,
+        <https://w3id.org/llm-persona/instance/persona_85/has_domain_understanding/76992b4eaa792f136029>,
+        <https://w3id.org/llm-persona/instance/persona_85/has_domain_understanding/87ebb8d0b654b889f25a> ;
+    llmp:hasEmotionalTone llmpv:enthusiasticTone ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_85/has_goal/cde7365d2180df004161> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_85/has_interest/060048008ac841728cc4>,
+        <https://w3id.org/llm-persona/instance/persona_85/has_interest/09b60f4cefc60339d0a9>,
+        <https://w3id.org/llm-persona/instance/persona_85/has_interest/3ae84238e10359727edf>,
+        <https://w3id.org/llm-persona/instance/persona_85/has_interest/508445dd76089e605bc3>,
+        <https://w3id.org/llm-persona/instance/persona_85/has_interest/76992b4eaa792f136029>,
+        <https://w3id.org/llm-persona/instance/persona_85/has_interest/87ebb8d0b654b889f25a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_85/has_occupation/ea8450ae9269e979e537> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_85/has_tenor/ea8450ae9269e979e537> .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_career_position/ea8450ae9269e979e537> a bio:Position ;
+    rdfs:label "geologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_domain_understanding/172b9f88d5ace15a0c97> a llmp:DomainUnderstanding ;
+    rdfs:label "landscape evolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_domain_understanding/76992b4eaa792f136029> a llmp:DomainUnderstanding ;
+    rdfs:label "volcanic geology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_domain_understanding/87ebb8d0b654b889f25a> a llmp:DomainUnderstanding ;
+    rdfs:label "tectonic processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_goal/cde7365d2180df004161> a llmp:Goal ;
+    rdfs:label "explore the possibilities of basaltic lava flows invading into the delta and forming sea cliffs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_interest/060048008ac841728cc4> a llmp:PreferenceStatement ;
+    rdfs:label "lava flow and lava intrusion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_interest/09b60f4cefc60339d0a9> a llmp:PreferenceStatement ;
+    rdfs:label "evolution of landscapes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_interest/3ae84238e10359727edf> a llmp:PreferenceStatement ;
+    rdfs:label "beauty and complexity of the sea cliffs near Hug Point in Oregon"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_interest/508445dd76089e605bc3> a llmp:PreferenceStatement ;
+    rdfs:label "evidence of basaltic lava flows and sandstone exposures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_interest/76992b4eaa792f136029> a llmp:PreferenceStatement ;
+    rdfs:label "volcanic geology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_interest/87ebb8d0b654b889f25a> a llmp:PreferenceStatement ;
+    rdfs:label "tectonic processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_occupation/ea8450ae9269e979e537> a schema:Occupation ;
+    rdfs:label "geologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_85/has_tenor/ea8450ae9269e979e537> a llmp:CommunicativeTenor ;
+    rdfs:label "geologist"@en .
+

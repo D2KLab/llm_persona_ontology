@@ -1,0 +1,75 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_78> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_78.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "importance of clean water"@en,
+        "importance of the natural environment"@en,
+        "potential consequences of pollution"@en,
+        "potential threats to water resources from rapid residential and agricultural development"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_78/has_domain_understanding/2b496b35eeba73de1216>,
+        <https://w3id.org/llm-persona/instance/persona_78/has_domain_understanding/3ad4966403eced2e3668>,
+        <https://w3id.org/llm-persona/instance/persona_78/has_domain_understanding/611fe8d1652c176387f6> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_78/has_goal/4e7b6714745ad14dfbf5>,
+        <https://w3id.org/llm-persona/instance/persona_78/has_goal/bd92093c50f49f9b0b8b>,
+        <https://w3id.org/llm-persona/instance/persona_78/has_goal/cb9a105def801349e84b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_78/has_interest/2b496b35eeba73de1216>,
+        <https://w3id.org/llm-persona/instance/persona_78/has_interest/3ad4966403eced2e3668>,
+        <https://w3id.org/llm-persona/instance/persona_78/has_interest/4e7b6714745ad14dfbf5>,
+        <https://w3id.org/llm-persona/instance/persona_78/has_interest/65fc6ebbe018ca974763>,
+        <https://w3id.org/llm-persona/instance/persona_78/has_interest/d3a055baf4e616fe818e> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_78/has_preference/7ee3b1ff2456f57561b3> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_78/has_social_role/217e8e3d55238f5e27d7> ;
+    llmp:hasSocialStatus "citizen"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_78/has_stance/4e7b6714745ad14dfbf5>,
+        <https://w3id.org/llm-persona/instance/persona_78/has_stance/cb9a105def801349e84b> .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_domain_understanding/2b496b35eeba73de1216> a llmp:DomainUnderstanding ;
+    rdfs:label "geology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_domain_understanding/3ad4966403eced2e3668> a llmp:DomainUnderstanding ;
+    rdfs:label "hydrology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_domain_understanding/611fe8d1652c176387f6> a llmp:DomainUnderstanding ;
+    rdfs:label "and water use in western Wisconsin"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_goal/4e7b6714745ad14dfbf5> a llmp:Goal ;
+    rdfs:label "protecting the water resources in western Wisconsin"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_goal/bd92093c50f49f9b0b8b> a llmp:Goal ;
+    rdfs:label "particularly the groundwater and the Kinnickinnic River"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_goal/cb9a105def801349e84b> a llmp:Goal ;
+    rdfs:label "protecting the groundwater and the Kinnickinnic River for future generations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_interest/2b496b35eeba73de1216> a llmp:PreferenceStatement ;
+    rdfs:label "geology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_interest/3ad4966403eced2e3668> a llmp:PreferenceStatement ;
+    rdfs:label "hydrology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_interest/4e7b6714745ad14dfbf5> a llmp:PreferenceStatement ;
+    rdfs:label "protecting the water resources in western Wisconsin"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_interest/65fc6ebbe018ca974763> a llmp:PreferenceStatement ;
+    rdfs:label "water use in the area"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_interest/d3a055baf4e616fe818e> a llmp:PreferenceStatement ;
+    rdfs:label "the beauty and importance of the natural environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_preference/7ee3b1ff2456f57561b3> a llmp:PreferenceStatement ;
+    rdfs:label "beauty and importance of the natural environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_social_role/217e8e3d55238f5e27d7> a schema:Role ;
+    rdfs:label "protector"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_stance/4e7b6714745ad14dfbf5> a llmp:Stance ;
+    rdfs:label "protecting the water resources in western Wisconsin"@en .
+
+<https://w3id.org/llm-persona/instance/persona_78/has_stance/cb9a105def801349e84b> a llmp:Stance ;
+    rdfs:label "protecting the groundwater and the Kinnickinnic River for future generations"@en .
+

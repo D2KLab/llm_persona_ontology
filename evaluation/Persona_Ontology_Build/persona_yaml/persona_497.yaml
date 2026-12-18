@@ -1,0 +1,20 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- engineer
+- scientist
+hasDomainUnderstanding:
+- electronic devices
+- physics and chemistry of thin film deposition
+- semiconductor materials
+- thin film deposition
+- vacuum technology
+hasInterest:
+- particularly those used in the fabrication of electronic devices and semiconductor materials
+- the development and application of advanced sources for the production of thin films
+hasOccupation:
+- engineer
+- scientist
+hasTenor: scientist or engineer
+hasToolUseBehavior:
+- including resistively heated sources
+- selecting and using various types of sources

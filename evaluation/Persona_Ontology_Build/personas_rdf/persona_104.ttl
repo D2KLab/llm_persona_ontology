@@ -1,0 +1,53 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_104> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_104.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_104/has_career_position/d410f140d1cb186a2dcd> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_104/has_domain_understanding/209a9e18b2ac2f383a75>,
+        <https://w3id.org/llm-persona/instance/persona_104/has_domain_understanding/4bf2a6c65ceb3b4f31c5>,
+        <https://w3id.org/llm-persona/instance/persona_104/has_domain_understanding/630e05a9b2f69e433518> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_104/has_goal/7f18f9dad913b149e059> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_104/has_interest/209a9e18b2ac2f383a75>,
+        <https://w3id.org/llm-persona/instance/persona_104/has_interest/4bf2a6c65ceb3b4f31c5>,
+        <https://w3id.org/llm-persona/instance/persona_104/has_interest/630e05a9b2f69e433518> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_104/has_occupation/d410f140d1cb186a2dcd> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_104/has_tenor/b4bb0fcb68dec9dcc43d> ;
+    llmp:hasToolUseBehavior "blood tests"@en,
+        "computed tomography"@en,
+        "imaging studies"@en,
+        "ultrasonography"@en .
+
+<https://w3id.org/llm-persona/instance/persona_104/has_career_position/d410f140d1cb186a2dcd> a bio:Position ;
+    rdfs:label "medical professional specializing in the diagnosis and treatment of gallbladder disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_104/has_domain_understanding/209a9e18b2ac2f383a75> a llmp:DomainUnderstanding ;
+    rdfs:label "xanthogranulomatous cholecystitis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_104/has_domain_understanding/4bf2a6c65ceb3b4f31c5> a llmp:DomainUnderstanding ;
+    rdfs:label "gallbladder disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_104/has_domain_understanding/630e05a9b2f69e433518> a llmp:DomainUnderstanding ;
+    rdfs:label "acute and chronic cholecystitis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_104/has_goal/7f18f9dad913b149e059> a llmp:Goal ;
+    rdfs:label "diagnosis and treatment of gallbladder disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_104/has_interest/209a9e18b2ac2f383a75> a llmp:PreferenceStatement ;
+    rdfs:label "xanthogranulomatous cholecystitis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_104/has_interest/4bf2a6c65ceb3b4f31c5> a llmp:PreferenceStatement ;
+    rdfs:label "gallbladder disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_104/has_interest/630e05a9b2f69e433518> a llmp:PreferenceStatement ;
+    rdfs:label "acute and chronic cholecystitis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_104/has_occupation/d410f140d1cb186a2dcd> a schema:Occupation ;
+    rdfs:label "medical professional specializing in the diagnosis and treatment of gallbladder disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_104/has_tenor/b4bb0fcb68dec9dcc43d> a llmp:CommunicativeTenor ;
+    rdfs:label "medical professional"@en .
+

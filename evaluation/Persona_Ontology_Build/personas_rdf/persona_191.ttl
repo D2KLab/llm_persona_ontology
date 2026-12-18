@@ -1,0 +1,97 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_191> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_191.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_191/has_achievement_event/3ec0cb6cc74e1dce837e>,
+        <https://w3id.org/llm-persona/instance/persona_191/has_achievement_event/dc98cbabda970c5b00e3> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_191/has_affiliation/965b2bdb329bd123a9dd> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_191/has_career_position/52696dc27596fff178df>,
+        <https://w3id.org/llm-persona/instance/persona_191/has_career_position/52eaab6ac79de3f873d8>,
+        <https://w3id.org/llm-persona/instance/persona_191/has_career_position/677a30494a27ddf2be6d>,
+        <https://w3id.org/llm-persona/instance/persona_191/has_career_position/ec5c56629a9f42289880> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_191/has_community/965b2bdb329bd123a9dd> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_191/has_domain_understanding/04ac20dd186678ea16f7> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_191/has_home_location/4a69f705fc64dc9ce39d>,
+        <https://w3id.org/llm-persona/instance/persona_191/has_home_location/4f0ab8ad79593c7e7b38> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_191/has_life_event/351d8e773497a382df55> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_191/has_nationality/cac3a15cd8404ad4158e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_191/has_occupation/52696dc27596fff178df>,
+        <https://w3id.org/llm-persona/instance/persona_191/has_occupation/52eaab6ac79de3f873d8>,
+        <https://w3id.org/llm-persona/instance/persona_191/has_occupation/677a30494a27ddf2be6d>,
+        <https://w3id.org/llm-persona/instance/persona_191/has_occupation/ec5c56629a9f42289880> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_191/has_social_role/52696dc27596fff178df>,
+        <https://w3id.org/llm-persona/instance/persona_191/has_social_role/52eaab6ac79de3f873d8>,
+        <https://w3id.org/llm-persona/instance/persona_191/has_social_role/677a30494a27ddf2be6d>,
+        <https://w3id.org/llm-persona/instance/persona_191/has_social_role/ec5c56629a9f42289880> ;
+    llmp:hasSocialStatus "respected figure in the Lithuanian literary community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_achievement_event/3ec0cb6cc74e1dce837e> a bio:Event ;
+    rdfs:label "translated many works into Lithuanian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_achievement_event/dc98cbabda970c5b00e3> a bio:Event ;
+    rdfs:label "contributions to Lithuanian literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_affiliation/965b2bdb329bd123a9dd> a schema:Thing ;
+    rdfs:label "Lithuanian literary community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_career_position/52696dc27596fff178df> a bio:Position ;
+    rdfs:label "translator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_career_position/52eaab6ac79de3f873d8> a bio:Position ;
+    rdfs:label "dissident"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_career_position/677a30494a27ddf2be6d> a bio:Position ;
+    rdfs:label "poet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_career_position/ec5c56629a9f42289880> a bio:Position ;
+    rdfs:label "political activist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_community/965b2bdb329bd123a9dd> a llmp:Community ;
+    rdfs:label "Lithuanian literary community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_domain_understanding/04ac20dd186678ea16f7> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of the Lithuanian language and culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_home_location/4a69f705fc64dc9ce39d> a schema:Place ;
+    rdfs:label "United States"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_home_location/4f0ab8ad79593c7e7b38> a schema:Place ;
+    rdfs:label "Germany"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_life_event/351d8e773497a382df55> a bio:Event ;
+    rdfs:label "lived abroad for many years"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_nationality/cac3a15cd8404ad4158e> a schema:Country ;
+    rdfs:label "Lithuanian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_occupation/52696dc27596fff178df> a schema:Occupation ;
+    rdfs:label "translator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_occupation/52eaab6ac79de3f873d8> a schema:Occupation ;
+    rdfs:label "dissident"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_occupation/677a30494a27ddf2be6d> a schema:Occupation ;
+    rdfs:label "poet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_occupation/ec5c56629a9f42289880> a schema:Occupation ;
+    rdfs:label "political activist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_social_role/52696dc27596fff178df> a schema:Role ;
+    rdfs:label "translator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_social_role/52eaab6ac79de3f873d8> a schema:Role ;
+    rdfs:label "dissident"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_social_role/677a30494a27ddf2be6d> a schema:Role ;
+    rdfs:label "poet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_191/has_social_role/ec5c56629a9f42289880> a schema:Role ;
+    rdfs:label "political activist"@en .
+

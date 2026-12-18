@@ -1,0 +1,34 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_63> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_63.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_63/has_apparent_age/046419ca5ecebeb34fdf> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_63/has_birth_place/542fae80622159f5d5ac> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_63/has_home_location/542fae80622159f5d5ac> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_63/has_interest/28c7a9f03aa6cfb0a17f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_63/has_occupation/1c10f127445d6991c549> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_63/has_preference/28c7a9f03aa6cfb0a17f> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_63/has_apparent_age/046419ca5ecebeb34fdf> a schema:QuantitativeValue ;
+    rdfs:label "20"@en ;
+    schema:value 20 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_63/has_birth_place/542fae80622159f5d5ac> a schema:Place ;
+    rdfs:label "Toronto"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_63/has_home_location/542fae80622159f5d5ac> a schema:Place ;
+    rdfs:label "Toronto"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_63/has_interest/28c7a9f03aa6cfb0a17f> a llmp:PreferenceStatement ;
+    rdfs:label "painting"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_63/has_occupation/1c10f127445d6991c549> a schema:Occupation ;
+    rdfs:label "musician"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_63/has_preference/28c7a9f03aa6cfb0a17f> a llmp:PreferenceStatement ;
+    rdfs:label "painting"@en .
+

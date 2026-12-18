@@ -1,0 +1,56 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_238> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_238.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "omega 3's can be used to modify genetic expression and reduce inflammation"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_238/has_domain_understanding/43bef9c90842e829af57>,
+        <https://w3id.org/llm-persona/instance/persona_238/has_domain_understanding/622c5549097631a23d17>,
+        <https://w3id.org/llm-persona/instance/persona_238/has_domain_understanding/ab5515e83c114e77b1ba>,
+        <https://w3id.org/llm-persona/instance/persona_238/has_domain_understanding/dc9fe572daa9a185946e> ;
+    llmp:hasExpectation "improved health outcomes"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_238/has_goal/17af69659a5056027c09> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_238/has_interest/19e3b1953a8eae127a78>,
+        <https://w3id.org/llm-persona/instance/persona_238/has_interest/26cb01dc50b9c8605936> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_238/has_occupation/dc6c03a618f176596874> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_238/has_stance/54411078676ce1be7120>,
+        <https://w3id.org/llm-persona/instance/persona_238/has_stance/a187131e45c03e9c25a8> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_238/has_tenor/dc6c03a618f176596874> .
+
+<https://w3id.org/llm-persona/instance/persona_238/has_domain_understanding/43bef9c90842e829af57> a llmp:DomainUnderstanding ;
+    rdfs:label "omega 3's as a therapeutic intervention"@en .
+
+<https://w3id.org/llm-persona/instance/persona_238/has_domain_understanding/622c5549097631a23d17> a llmp:DomainUnderstanding ;
+    rdfs:label "homocysteine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_238/has_domain_understanding/ab5515e83c114e77b1ba> a llmp:DomainUnderstanding ;
+    rdfs:label "and genetic expression"@en .
+
+<https://w3id.org/llm-persona/instance/persona_238/has_domain_understanding/dc9fe572daa9a185946e> a llmp:DomainUnderstanding ;
+    rdfs:label "inflammation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_238/has_goal/17af69659a5056027c09> a llmp:Goal ;
+    rdfs:label "incorporate omega 3's into clinical protocols to modify genetic expression and reduce inflammation for improved health outcomes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_238/has_interest/19e3b1953a8eae127a78> a llmp:PreferenceStatement ;
+    rdfs:label "mechanisms of action of omega 3's"@en .
+
+<https://w3id.org/llm-persona/instance/persona_238/has_interest/26cb01dc50b9c8605936> a llmp:PreferenceStatement ;
+    rdfs:label "effects of homocysteine on various conditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_238/has_occupation/dc6c03a618f176596874> a schema:Occupation ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_238/has_stance/54411078676ce1be7120> a llmp:Stance ;
+    rdfs:label "seeking to incorporate omega 3's into clinical protocols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_238/has_stance/a187131e45c03e9c25a8> a llmp:Stance ;
+    rdfs:label "interested in the effects of homocysteine on various conditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_238/has_tenor/dc6c03a618f176596874> a llmp:CommunicativeTenor ;
+    rdfs:label "healthcare professional"@en .
+

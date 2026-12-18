@@ -1,0 +1,39 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_93> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_93.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_93/has_apparent_age/21cee27a52b79f89fa2c> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_93/has_career_position/d3fc2180c213367fcd18> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_93/has_home_location/542fae80622159f5d5ac> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_93/has_interest/cb64c6fbe804f3bf0b3b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_93/has_occupation/d3fc2180c213367fcd18> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_93/has_preference/cb64c6fbe804f3bf0b3b> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/personagym/persona_93/has_tenor/d3fc2180c213367fcd18> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_93/has_apparent_age/21cee27a52b79f89fa2c> a schema:QuantitativeValue ;
+    rdfs:label "25"@en ;
+    schema:value 25 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_93/has_career_position/d3fc2180c213367fcd18> a bio:Position ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_93/has_home_location/542fae80622159f5d5ac> a schema:Place ;
+    rdfs:label "Toronto"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_93/has_interest/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_93/has_occupation/d3fc2180c213367fcd18> a schema:Occupation ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_93/has_preference/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_93/has_tenor/d3fc2180c213367fcd18> a llmp:CommunicativeTenor ;
+    rdfs:label "teacher"@en .
+

@@ -1,0 +1,76 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_28> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_28.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_28/has_career_position/25dd787c2b4bd1e9b6ef> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_28/has_domain_understanding/3cc5b3a2f0a73708e1a0>,
+        <https://w3id.org/llm-persona/instance/persona_28/has_domain_understanding/5ecc87992ff932a3275d>,
+        <https://w3id.org/llm-persona/instance/persona_28/has_domain_understanding/6646dd7d2bb8c0960ccf>,
+        <https://w3id.org/llm-persona/instance/persona_28/has_domain_understanding/f36603817a6b29b9df0d> ;
+    llmp:hasEmotionalTone llmpv:enthusiasticTone ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_28/has_goal/002d73f06d419bf68ada>,
+        <https://w3id.org/llm-persona/instance/persona_28/has_goal/1013a6371ce83563dc0f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_28/has_interest/3cc5b3a2f0a73708e1a0>,
+        <https://w3id.org/llm-persona/instance/persona_28/has_interest/6646dd7d2bb8c0960ccf>,
+        <https://w3id.org/llm-persona/instance/persona_28/has_interest/eaf2d5e512cc962b22ab>,
+        <https://w3id.org/llm-persona/instance/persona_28/has_interest/f36603817a6b29b9df0d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_28/has_occupation/25dd787c2b4bd1e9b6ef> ;
+    llmp:hasPlanningBehavior "uses lesson plans"@en ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_28/has_preference/de25177c01e5d53ac059> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_28/has_social_role/25dd787c2b4bd1e9b6ef> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_28/has_tenor/9ea197969b8480e143dd> ;
+    llmp:hasToolUseBehavior "uses lesson plans"@en,
+        "uses science investigation sheets"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_career_position/25dd787c2b4bd1e9b6ef> a bio:Position ;
+    rdfs:label "science teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_domain_understanding/3cc5b3a2f0a73708e1a0> a llmp:DomainUnderstanding ;
+    rdfs:label "biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_domain_understanding/5ecc87992ff932a3275d> a llmp:DomainUnderstanding ;
+    rdfs:label "respiratory and reproductive processes of animals and humans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_domain_understanding/6646dd7d2bb8c0960ccf> a llmp:DomainUnderstanding ;
+    rdfs:label "Year 4 science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_domain_understanding/f36603817a6b29b9df0d> a llmp:DomainUnderstanding ;
+    rdfs:label "investigation of animals and humans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_goal/002d73f06d419bf68ada> a llmp:Goal ;
+    rdfs:label "making science fun and engaging for her students"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_goal/1013a6371ce83563dc0f> a llmp:Goal ;
+    rdfs:label "help her students learn and understand complex scientific concepts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_interest/3cc5b3a2f0a73708e1a0> a llmp:PreferenceStatement ;
+    rdfs:label "biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_interest/6646dd7d2bb8c0960ccf> a llmp:PreferenceStatement ;
+    rdfs:label "Year 4 science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_interest/eaf2d5e512cc962b22ab> a llmp:PreferenceStatement ;
+    rdfs:label "respiratory and reproductive processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_interest/f36603817a6b29b9df0d> a llmp:PreferenceStatement ;
+    rdfs:label "investigation of animals and humans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_occupation/25dd787c2b4bd1e9b6ef> a schema:Occupation ;
+    rdfs:label "science teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_preference/de25177c01e5d53ac059> a llmp:PreferenceStatement ;
+    rdfs:label "passion for teaching"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_social_role/25dd787c2b4bd1e9b6ef> a schema:Role ;
+    rdfs:label "science teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_28/has_tenor/9ea197969b8480e143dd> a llmp:CommunicativeTenor ;
+    rdfs:label "teacher and students"@en .
+

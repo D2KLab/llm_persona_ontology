@@ -1,0 +1,43 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_341> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_341.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_341/has_career_position/58816febcce5240c4552> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_341/has_domain_understanding/2ea9f4cd882fdec7544f>,
+        <https://w3id.org/llm-persona/instance/persona_341/has_domain_understanding/5839d1071f37e3b53127> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_341/has_goal/4c6ca739e853162372f9>,
+        <https://w3id.org/llm-persona/instance/persona_341/has_goal/8ce410571b9ede292f9b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_341/has_interest/2ea9f4cd882fdec7544f>,
+        <https://w3id.org/llm-persona/instance/persona_341/has_interest/5839d1071f37e3b53127> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_341/has_occupation/58816febcce5240c4552> ;
+    llmp:hasReasoningMode llmpv:analyticalReasoning .
+
+<https://w3id.org/llm-persona/instance/persona_341/has_career_position/58816febcce5240c4552> a bio:Position ;
+    rdfs:label "computer programmer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_341/has_domain_understanding/2ea9f4cd882fdec7544f> a llmp:DomainUnderstanding ;
+    rdfs:label "hashing and cryptography"@en .
+
+<https://w3id.org/llm-persona/instance/persona_341/has_domain_understanding/5839d1071f37e3b53127> a llmp:DomainUnderstanding ;
+    rdfs:label "MD5 hashing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_341/has_goal/4c6ca739e853162372f9> a llmp:Goal ;
+    rdfs:label "ensuring the statistical integrity of files"@en .
+
+<https://w3id.org/llm-persona/instance/persona_341/has_goal/8ce410571b9ede292f9b> a llmp:Goal ;
+    rdfs:label "ensure the integrity and authenticity of data"@en .
+
+<https://w3id.org/llm-persona/instance/persona_341/has_interest/2ea9f4cd882fdec7544f> a llmp:PreferenceStatement ;
+    rdfs:label "hashing and cryptography"@en .
+
+<https://w3id.org/llm-persona/instance/persona_341/has_interest/5839d1071f37e3b53127> a llmp:PreferenceStatement ;
+    rdfs:label "MD5 hashing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_341/has_occupation/58816febcce5240c4552> a schema:Occupation ;
+    rdfs:label "computer programmer"@en .
+

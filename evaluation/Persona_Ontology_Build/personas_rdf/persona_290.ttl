@@ -1,0 +1,23 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_290> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_290.txt> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_290/has_interest/24fc30aa3acd2cb6f81a>,
+        <https://w3id.org/llm-persona/instance/persona_290/has_interest/2ac1c0cae1f0edd71eb6>,
+        <https://w3id.org/llm-persona/instance/persona_290/has_interest/3f73f0306c8e45a7a1d0>,
+        <https://w3id.org/llm-persona/instance/persona_290/has_interest/cc28e24c3728ccba81d7> .
+
+<https://w3id.org/llm-persona/instance/persona_290/has_interest/24fc30aa3acd2cb6f81a> a llmp:PreferenceStatement ;
+    rdfs:label "exploration and study of the Earth's past"@en .
+
+<https://w3id.org/llm-persona/instance/persona_290/has_interest/2ac1c0cae1f0edd71eb6> a llmp:PreferenceStatement ;
+    rdfs:label "HMS Challenger and its voyages"@en .
+
+<https://w3id.org/llm-persona/instance/persona_290/has_interest/3f73f0306c8e45a7a1d0> a llmp:PreferenceStatement ;
+    rdfs:label "Tristan da Cunha and its volcanic landscape"@en .
+
+<https://w3id.org/llm-persona/instance/persona_290/has_interest/cc28e24c3728ccba81d7> a llmp:PreferenceStatement ;
+    rdfs:label "volcanic activity and its impact on the landscape"@en .
+

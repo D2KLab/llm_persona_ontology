@@ -1,0 +1,74 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_297> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_297.txt> ;
+    llmp:hasBeliefOrAssumption "studying and protecting marine ecosystems is important"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_297/has_career_position/d61e329b7b0820165d2e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_297/has_domain_understanding/a83efe3c15413d3eb705>,
+        <https://w3id.org/llm-persona/instance/persona_297/has_domain_understanding/d934330714623450ba41>,
+        <https://w3id.org/llm-persona/instance/persona_297/has_domain_understanding/dc780ff43bc5ac31313f> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_297/has_goal/c57f63c95a5a2ecd162d>,
+        <https://w3id.org/llm-persona/instance/persona_297/has_goal/ca0021fa5bac684b1da0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_297/has_interest/16a55f0bd215b1b7e613>,
+        <https://w3id.org/llm-persona/instance/persona_297/has_interest/a83efe3c15413d3eb705>,
+        <https://w3id.org/llm-persona/instance/persona_297/has_interest/b5129e4994e58206ebdf>,
+        <https://w3id.org/llm-persona/instance/persona_297/has_interest/d934330714623450ba41>,
+        <https://w3id.org/llm-persona/instance/persona_297/has_interest/dc780ff43bc5ac31313f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_297/has_occupation/d61e329b7b0820165d2e> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_297/has_social_role/d61e329b7b0820165d2e> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_297/has_stance/0d24a6ecd6af7a73a488>,
+        <https://w3id.org/llm-persona/instance/persona_297/has_stance/3e7c2fafdab742f2e6ff> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_297/has_tenor/d61e329b7b0820165d2e> .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_career_position/d61e329b7b0820165d2e> a bio:Position ;
+    rdfs:label "fisheries expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_domain_understanding/a83efe3c15413d3eb705> a llmp:DomainUnderstanding ;
+    rdfs:label "sustainable fisheries management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_domain_understanding/d934330714623450ba41> a llmp:DomainUnderstanding ;
+    rdfs:label "biology and ecology of sharks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_domain_understanding/dc780ff43bc5ac31313f> a llmp:DomainUnderstanding ;
+    rdfs:label "shark populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_goal/c57f63c95a5a2ecd162d> a llmp:Goal ;
+    rdfs:label "managing and protecting marine resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_goal/ca0021fa5bac684b1da0> a llmp:Goal ;
+    rdfs:label "studying and protecting marine ecosystems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_interest/16a55f0bd215b1b7e613> a llmp:PreferenceStatement ;
+    rdfs:label "marine ecosystems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_interest/a83efe3c15413d3eb705> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable fisheries management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_interest/b5129e4994e58206ebdf> a llmp:PreferenceStatement ;
+    rdfs:label "gummy shark population and its sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_interest/d934330714623450ba41> a llmp:PreferenceStatement ;
+    rdfs:label "biology and ecology of sharks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_interest/dc780ff43bc5ac31313f> a llmp:PreferenceStatement ;
+    rdfs:label "shark populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_occupation/d61e329b7b0820165d2e> a schema:Occupation ;
+    rdfs:label "fisheries expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_social_role/d61e329b7b0820165d2e> a schema:Role ;
+    rdfs:label "fisheries expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_stance/0d24a6ecd6af7a73a488> a llmp:Stance ;
+    rdfs:label "keen interest in the current state of the gummy shark population and its sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_stance/3e7c2fafdab742f2e6ff> a llmp:Stance ;
+    rdfs:label "passion for studying and protecting marine ecosystems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_297/has_tenor/d61e329b7b0820165d2e> a llmp:CommunicativeTenor ;
+    rdfs:label "fisheries expert"@en .
+

@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_33> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_33.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_33/has_career_position/84545e46fcb96f69f274> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_33/has_domain_understanding/3b65e64c5571449ab70b>,
+        <https://w3id.org/llm-persona/instance/persona_33/has_domain_understanding/5072322da823336b722f>,
+        <https://w3id.org/llm-persona/instance/persona_33/has_domain_understanding/628bd8736da98a62c1d3>,
+        <https://w3id.org/llm-persona/instance/persona_33/has_domain_understanding/9770b5b8bc3a47daab12>,
+        <https://w3id.org/llm-persona/instance/persona_33/has_domain_understanding/c9327cea5b08660d0551> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_33/has_interest/19efe46718d2fc2a0e7a>,
+        <https://w3id.org/llm-persona/instance/persona_33/has_interest/5072322da823336b722f>,
+        <https://w3id.org/llm-persona/instance/persona_33/has_interest/5e1896961b9cd3740f15>,
+        <https://w3id.org/llm-persona/instance/persona_33/has_interest/7e3341c8cd8899eda3a4>,
+        <https://w3id.org/llm-persona/instance/persona_33/has_interest/c644baac6365a3aa73e5>,
+        <https://w3id.org/llm-persona/instance/persona_33/has_interest/cd440c1458e63b98bfc8>,
+        <https://w3id.org/llm-persona/instance/persona_33/has_interest/d25861c5f21482e3f1bd>,
+        <https://w3id.org/llm-persona/instance/persona_33/has_interest/f5071fbb7511b95144c2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_33/has_occupation/84545e46fcb96f69f274> .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_career_position/84545e46fcb96f69f274> a bio:Position ;
+    rdfs:label "Linguist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_domain_understanding/3b65e64c5571449ab70b> a llmp:DomainUnderstanding ;
+    rdfs:label "creolization"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_domain_understanding/5072322da823336b722f> a llmp:DomainUnderstanding ;
+    rdfs:label "sign languages"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_domain_understanding/628bd8736da98a62c1d3> a llmp:DomainUnderstanding ;
+    rdfs:label "linguistics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_domain_understanding/9770b5b8bc3a47daab12> a llmp:DomainUnderstanding ;
+    rdfs:label "language typology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_domain_understanding/c9327cea5b08660d0551> a llmp:DomainUnderstanding ;
+    rdfs:label "relexification"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_interest/19efe46718d2fc2a0e7a> a llmp:PreferenceStatement ;
+    rdfs:label "sign language typology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_interest/5072322da823336b722f> a llmp:PreferenceStatement ;
+    rdfs:label "sign languages"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_interest/5e1896961b9cd3740f15> a llmp:PreferenceStatement ;
+    rdfs:label "writing systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_interest/7e3341c8cd8899eda3a4> a llmp:PreferenceStatement ;
+    rdfs:label "relationship between sign languages and spoken languages"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_interest/c644baac6365a3aa73e5> a llmp:PreferenceStatement ;
+    rdfs:label "Eastern Arabic sign languages"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_interest/cd440c1458e63b98bfc8> a llmp:PreferenceStatement ;
+    rdfs:label "differences between sign languages and oral languages"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_interest/d25861c5f21482e3f1bd> a llmp:PreferenceStatement ;
+    rdfs:label "production of sounds"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_interest/f5071fbb7511b95144c2> a llmp:PreferenceStatement ;
+    rdfs:label "classification of sign languages"@en .
+
+<https://w3id.org/llm-persona/instance/persona_33/has_occupation/84545e46fcb96f69f274> a schema:Occupation ;
+    rdfs:label "Linguist"@en .
+

@@ -1,0 +1,23 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- archaeologist
+- military historian
+hasDomainUnderstanding:
+- preservation of historical sites
+- the impact of terrain on military strategy and tactics
+- the role of civilians in military operations
+- World War II military operations
+hasGender: man
+hasGoal: Reconstruct the events and actions of military campaigns.
+hasInterest:
+- impact of terrain on military strategy and tactics
+- preservation of historical sites
+- role of civilians in military operations
+- World War II military operations
+hasOccupation:
+- archaeologist
+- military historian
+hasToolUseBehavior:
+- and analysis of historical artifacts.
+- fieldwork
+- Uses secondary sources

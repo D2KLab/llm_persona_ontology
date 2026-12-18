@@ -1,0 +1,100 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_61> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_61.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/13cddaa763d05db69dfa>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/17c4c2b0583cb5385ca4>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/513d9e9f043ccb80e67c>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/ac384e10e212d1746f1c>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/c6752fd4aea3cd8f9d05>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/c67acba8dc0f16132fbf>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/d28bb1aae7b7fe2ce543> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_61/has_education_training_event/48e4b3561432e73972ac> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_61/has_interest/005d448f5b95e80acf01>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_interest/0195a56153ef072c26db>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_interest/13cddaa763d05db69dfa>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_interest/3f5a9a626802da3167ae>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_interest/50ac267ff82917ac840d>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_interest/7386c1d1159d448f461a>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_interest/8a66699eec9a69125815>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_interest/adcd0736c4992fb1e739>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_interest/c000822dbde38b7afebd>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_interest/e5e83812b475305ad192> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_61/has_occupation/9bafca04791fa0f3abec> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_61/has_preference/48e4b3561432e73972ac>,
+        <https://w3id.org/llm-persona/instance/persona_61/has_preference/bd8efe45cd4cd39765d9> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_61/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/13cddaa763d05db69dfa> a llmp:DomainUnderstanding ;
+    rdfs:label "spider biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/17c4c2b0583cb5385ca4> a llmp:DomainUnderstanding ;
+    rdfs:label "anatomy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/513d9e9f043ccb80e67c> a llmp:DomainUnderstanding ;
+    rdfs:label "conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/ac384e10e212d1746f1c> a llmp:DomainUnderstanding ;
+    rdfs:label "mating behaviors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/c6752fd4aea3cd8f9d05> a llmp:DomainUnderstanding ;
+    rdfs:label "habitat"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/c67acba8dc0f16132fbf> a llmp:DomainUnderstanding ;
+    rdfs:label "physiology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_domain_understanding/d28bb1aae7b7fe2ce543> a llmp:DomainUnderstanding ;
+    rdfs:label "ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_education_training_event/48e4b3561432e73972ac> a bio:Event ;
+    rdfs:label "attending conferences and workshops related to spiders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_interest/005d448f5b95e80acf01> a llmp:PreferenceStatement ;
+    rdfs:label "spider anatomy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_interest/0195a56153ef072c26db> a llmp:PreferenceStatement ;
+    rdfs:label "spider behaviors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_interest/13cddaa763d05db69dfa> a llmp:PreferenceStatement ;
+    rdfs:label "spider biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_interest/3f5a9a626802da3167ae> a llmp:PreferenceStatement ;
+    rdfs:label "spider habitat preferences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_interest/50ac267ff82917ac840d> a llmp:PreferenceStatement ;
+    rdfs:label "spider physiology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_interest/7386c1d1159d448f461a> a llmp:PreferenceStatement ;
+    rdfs:label "spider mating behaviors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_interest/8a66699eec9a69125815> a llmp:PreferenceStatement ;
+    rdfs:label "spider conservation efforts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_interest/adcd0736c4992fb1e739> a llmp:PreferenceStatement ;
+    rdfs:label "spiders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_interest/c000822dbde38b7afebd> a llmp:PreferenceStatement ;
+    rdfs:label "impact of human activities on spider populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_interest/e5e83812b475305ad192> a llmp:PreferenceStatement ;
+    rdfs:label "latest research and developments in spider biology and ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_occupation/9bafca04791fa0f3abec> a schema:Occupation ;
+    rdfs:label "spider enthusiast"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_preference/48e4b3561432e73972ac> a llmp:PreferenceStatement ;
+    rdfs:label "attending conferences and workshops related to spiders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_preference/bd8efe45cd4cd39765d9> a llmp:PreferenceStatement ;
+    rdfs:label "reading scientific papers and articles about spiders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_61/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

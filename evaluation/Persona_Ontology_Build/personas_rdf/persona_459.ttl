@@ -1,0 +1,69 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_459> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_459.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_459/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_459/has_domain_understanding/187ed49594991a937719>,
+        <https://w3id.org/llm-persona/instance/persona_459/has_domain_understanding/afb9f793b66c1c9ef0e5> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_459/has_goal/2bf1308a29b2ad86f65b>,
+        <https://w3id.org/llm-persona/instance/persona_459/has_goal/3407fd10c5d366f616ce>,
+        <https://w3id.org/llm-persona/instance/persona_459/has_goal/4accbd07f04c4d571453>,
+        <https://w3id.org/llm-persona/instance/persona_459/has_goal/983fc21fb221571c7b0b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_459/has_interest/2bf1308a29b2ad86f65b>,
+        <https://w3id.org/llm-persona/instance/persona_459/has_interest/4accbd07f04c4d571453>,
+        <https://w3id.org/llm-persona/instance/persona_459/has_interest/7e24815349edf47028f6>,
+        <https://w3id.org/llm-persona/instance/persona_459/has_interest/940f8138d5ee16d5ef09>,
+        <https://w3id.org/llm-persona/instance/persona_459/has_interest/e4560402755575988ccb>,
+        <https://w3id.org/llm-persona/instance/persona_459/has_interest/f65e1f868eb26c1f14d5> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_459/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_459/has_social_role/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_domain_understanding/187ed49594991a937719> a llmp:DomainUnderstanding ;
+    rdfs:label "study of the Columbian Exchange and its impact on the world"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_domain_understanding/afb9f793b66c1c9ef0e5> a llmp:DomainUnderstanding ;
+    rdfs:label "historical events and causes and effects of the exchange"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_goal/2bf1308a29b2ad86f65b> a llmp:Goal ;
+    rdfs:label "and the rise of new crop cultivation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_goal/3407fd10c5d366f616ce> a llmp:Goal ;
+    rdfs:label "exploring the impact of the exchange on different regions and populations and how it has shaped the world we live in today"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_goal/4accbd07f04c4d571453> a llmp:Goal ;
+    rdfs:label "population shifts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_goal/983fc21fb221571c7b0b> a llmp:Goal ;
+    rdfs:label "exploring the connections between the exchange and the spread of diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_interest/2bf1308a29b2ad86f65b> a llmp:PreferenceStatement ;
+    rdfs:label "and the rise of new crop cultivation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_interest/4accbd07f04c4d571453> a llmp:PreferenceStatement ;
+    rdfs:label "population shifts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_interest/7e24815349edf47028f6> a llmp:PreferenceStatement ;
+    rdfs:label "how it has shaped the world we live in today"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_interest/940f8138d5ee16d5ef09> a llmp:PreferenceStatement ;
+    rdfs:label "the Columbian Exchange and its impact on the world"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_interest/e4560402755575988ccb> a llmp:PreferenceStatement ;
+    rdfs:label "the impact of the exchange on different regions and populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_interest/f65e1f868eb26c1f14d5> a llmp:PreferenceStatement ;
+    rdfs:label "connections between the exchange and the spread of diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_459/has_social_role/eb936d191c1484f714af> a schema:Role ;
+    rdfs:label "historian"@en .
+

@@ -1,0 +1,14 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_13> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_13.txt> ;
+    llmp:hasBeliefOrAssumption "atheist"@en ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_13/has_stance/68bc09199aaf635278b7> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_13/has_stance/68bc09199aaf635278b7> a llmp:Stance ;
+    rdfs:label "Atheist"@en .
+

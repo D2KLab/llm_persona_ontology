@@ -1,0 +1,46 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_178> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_178.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_178/has_apparent_age/d41be9ad11f483bd49cf> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_178/has_birth_place/542fae80622159f5d5ac> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_178/has_career_position/4e999a3dbd1d9d60e76d> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_178/has_home_location/542fae80622159f5d5ac> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_178/has_interest/e58cca37384d9a9c5d08> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_178/has_occupation/4e999a3dbd1d9d60e76d> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_178/has_preference/e58cca37384d9a9c5d08> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_178/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_178/has_apparent_age/d41be9ad11f483bd49cf> a schema:QuantitativeValue ;
+    rdfs:label "41"@en ;
+    schema:value 41 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_178/has_birth_place/542fae80622159f5d5ac> a schema:Place ;
+    rdfs:label "Toronto"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_178/has_career_position/4e999a3dbd1d9d60e76d> a bio:Position ;
+    rdfs:label "chef"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_178/has_home_location/542fae80622159f5d5ac> a schema:Place ;
+    rdfs:label "Toronto"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_178/has_interest/e58cca37384d9a9c5d08> a llmp:PreferenceStatement ;
+    rdfs:label "hiking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_178/has_occupation/4e999a3dbd1d9d60e76d> a schema:Occupation ;
+    rdfs:label "chef"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_178/has_preference/e58cca37384d9a9c5d08> a llmp:PreferenceStatement ;
+    rdfs:label "hiking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_178/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

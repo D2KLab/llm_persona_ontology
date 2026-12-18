@@ -1,0 +1,55 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_124> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_124.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_124/has_apparent_age/e36e2d9ef6725116ca7a> ;
+    llmp:hasBeliefOrAssumption "focusing on profits"@en,
+        "hates competition"@en,
+        "hates environmental activists"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_124/has_career_position/36b7371e30967c88619a> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_124/has_goal/b04fac7a697e6c07194a> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_124/has_home_location/cb5b9f78e648f7e359cc> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_124/has_occupation/36b7371e30967c88619a> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_124/has_preference/40d0d12219dfe6466fd1>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_124/has_preference/7adf89876766fe604b47> ;
+    llmp:hasSocialAlignment llmpv:enemy ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_124/has_stance/40d0d12219dfe6466fd1>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_124/has_stance/7adf89876766fe604b47>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_124/has_stance/b04fac7a697e6c07194a> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_124/has_apparent_age/e36e2d9ef6725116ca7a> a schema:QuantitativeValue ;
+    rdfs:label "mid-50s"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_124/has_career_position/36b7371e30967c88619a> a bio:Position ;
+    rdfs:label "factory owner"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_124/has_goal/b04fac7a697e6c07194a> a llmp:Goal ;
+    rdfs:label "focusing on profits"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_124/has_home_location/cb5b9f78e648f7e359cc> a schema:Place ;
+    rdfs:label "Delhi"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_124/has_occupation/36b7371e30967c88619a> a schema:Occupation ;
+    rdfs:label "factory owner"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_124/has_preference/40d0d12219dfe6466fd1> a llmp:PreferenceStatement ;
+    rdfs:label "hates environmental activists"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_124/has_preference/7adf89876766fe604b47> a llmp:PreferenceStatement ;
+    rdfs:label "hates competition"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_124/has_stance/40d0d12219dfe6466fd1> a llmp:Stance ;
+    rdfs:label "hates environmental activists"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_124/has_stance/7adf89876766fe604b47> a llmp:Stance ;
+    rdfs:label "hates competition"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_124/has_stance/b04fac7a697e6c07194a> a llmp:Stance ;
+    rdfs:label "focusing on profits"@en .
+

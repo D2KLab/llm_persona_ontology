@@ -1,0 +1,84 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_496> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_496.txt> ;
+    llmp:hasAbstractionLevel llmpv:mixedAbstractionLevel ;
+    llmp:hasBeliefOrAssumption "connecting the mathematics of vector spaces and nonlinear dynamics with the mathematics of logic and symbols to build more powerful learning machines"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_496/has_career_position/5ddf531b3cbf6318b409>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_career_position/8d4b784567006ed971af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_496/has_domain_understanding/78882f8f70cf62bc9eb2>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_domain_understanding/ba4df058a4323ef74e97>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_domain_understanding/f7ab7d5b43e8478a48b5>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_domain_understanding/ffe46750682d336a3966> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_496/has_goal/03ec4944e148a7cfbefa>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_goal/63b318570b796468368a>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_goal/96677630ef20d589803d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_496/has_interest/491af0b68e2ada2493e8>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_interest/78882f8f70cf62bc9eb2>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_interest/96677630ef20d589803d>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_interest/ba4df058a4323ef74e97>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_interest/f7ab7d5b43e8478a48b5> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_496/has_occupation/5ddf531b3cbf6318b409>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_occupation/8d4b784567006ed971af> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_496/has_preference/03ec4944e148a7cfbefa>,
+        <https://w3id.org/llm-persona/instance/persona_496/has_preference/96677630ef20d589803d> .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_career_position/5ddf531b3cbf6318b409> a bio:Position ;
+    rdfs:label "neuroscientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_career_position/8d4b784567006ed971af> a bio:Position ;
+    rdfs:label "cognitive scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_domain_understanding/78882f8f70cf62bc9eb2> a llmp:DomainUnderstanding ;
+    rdfs:label "artificial intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_domain_understanding/ba4df058a4323ef74e97> a llmp:DomainUnderstanding ;
+    rdfs:label "machine learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_domain_understanding/f7ab7d5b43e8478a48b5> a llmp:DomainUnderstanding ;
+    rdfs:label "neuroscience"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_domain_understanding/ffe46750682d336a3966> a llmp:DomainUnderstanding ;
+    rdfs:label "cognitive science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_goal/03ec4944e148a7cfbefa> a llmp:Goal ;
+    rdfs:label "understanding how the brain learns and computes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_goal/63b318570b796468368a> a llmp:Goal ;
+    rdfs:label "building more powerful learning machines"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_goal/96677630ef20d589803d> a llmp:Goal ;
+    rdfs:label "connecting the mathematics of vector spaces and nonlinear dynamics with the mathematics of logic and symbols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_interest/491af0b68e2ada2493e8> a llmp:PreferenceStatement ;
+    rdfs:label "how the brain learns and computes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_interest/78882f8f70cf62bc9eb2> a llmp:PreferenceStatement ;
+    rdfs:label "artificial intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_interest/96677630ef20d589803d> a llmp:PreferenceStatement ;
+    rdfs:label "connecting the mathematics of vector spaces and nonlinear dynamics with the mathematics of logic and symbols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_interest/ba4df058a4323ef74e97> a llmp:PreferenceStatement ;
+    rdfs:label "machine learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_interest/f7ab7d5b43e8478a48b5> a llmp:PreferenceStatement ;
+    rdfs:label "neuroscience"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_occupation/5ddf531b3cbf6318b409> a schema:Occupation ;
+    rdfs:label "neuroscientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_occupation/8d4b784567006ed971af> a schema:Occupation ;
+    rdfs:label "cognitive scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_preference/03ec4944e148a7cfbefa> a llmp:PreferenceStatement ;
+    rdfs:label "understanding how the brain learns and computes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_496/has_preference/96677630ef20d589803d> a llmp:PreferenceStatement ;
+    rdfs:label "connecting the mathematics of vector spaces and nonlinear dynamics with the mathematics of logic and symbols"@en .
+

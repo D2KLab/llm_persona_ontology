@@ -1,0 +1,66 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_119> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_119.txt> ;
+    llmp:hasBeliefOrAssumption "emerging chemical and microbial contaminants pose a significant threat to the environment"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_119/has_career_position/22b030be06b2e5b03a6b>,
+        <https://w3id.org/llm-persona/instance/persona_119/has_career_position/9f220c80bae8033d8033> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_119/has_domain_understanding/edcb1633ca9c7e1f2d8e> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_119/has_goal/f866ea6ee1092c24b9dd> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_119/has_interest/0d9dd974c564a1d98a07>,
+        <https://w3id.org/llm-persona/instance/persona_119/has_interest/13be72e5d371a2586e37>,
+        <https://w3id.org/llm-persona/instance/persona_119/has_interest/613c5ac70670a1b74919>,
+        <https://w3id.org/llm-persona/instance/persona_119/has_interest/bf4391d4b741ccc56383>,
+        <https://w3id.org/llm-persona/instance/persona_119/has_interest/da5054724e85056acd05> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_119/has_occupation/22b030be06b2e5b03a6b>,
+        <https://w3id.org/llm-persona/instance/persona_119/has_occupation/9f220c80bae8033d8033> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_119/has_social_role/22b030be06b2e5b03a6b>,
+        <https://w3id.org/llm-persona/instance/persona_119/has_social_role/9f220c80bae8033d8033> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_119/has_tenor/c1f7ce5be680de907293> .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_career_position/22b030be06b2e5b03a6b> a bio:Position ;
+    rdfs:label "Researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_career_position/9f220c80bae8033d8033> a bio:Position ;
+    rdfs:label "Scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_domain_understanding/edcb1633ca9c7e1f2d8e> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental health and emerging contaminants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_goal/f866ea6ee1092c24b9dd> a llmp:Goal ;
+    rdfs:label "minimize ecological effects of emerging chemical and microbial contaminants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_interest/0d9dd974c564a1d98a07> a llmp:PreferenceStatement ;
+    rdfs:label "and hydrologic processes affecting contaminant partitioning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_interest/13be72e5d371a2586e37> a llmp:PreferenceStatement ;
+    rdfs:label "chemical"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_interest/613c5ac70670a1b74919> a llmp:PreferenceStatement ;
+    rdfs:label "chemical and microbial transformation of contaminants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_interest/bf4391d4b741ccc56383> a llmp:PreferenceStatement ;
+    rdfs:label "biologic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_interest/da5054724e85056acd05> a llmp:PreferenceStatement ;
+    rdfs:label "emerging chemical and microbial contaminants that pose a significant threat to the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_occupation/22b030be06b2e5b03a6b> a schema:Occupation ;
+    rdfs:label "Researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_occupation/9f220c80bae8033d8033> a schema:Occupation ;
+    rdfs:label "Scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_social_role/22b030be06b2e5b03a6b> a schema:Role ;
+    rdfs:label "Researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_social_role/9f220c80bae8033d8033> a schema:Role ;
+    rdfs:label "Scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_119/has_tenor/c1f7ce5be680de907293> a llmp:CommunicativeTenor ;
+    rdfs:label "researcher or scientist"@en .
+

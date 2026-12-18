@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_12> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_12.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_12/has_achievement_event/1b1873bc7fe759aa6a73>,
+        <https://w3id.org/llm-persona/instance/persona_12/has_achievement_event/8036a47a1b929d8c6b24> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "racial theories"@en,
+        "views on race and ethnicity"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_12/has_career_position/30c2fc82460fed01ea99>,
+        <https://w3id.org/llm-persona/instance/persona_12/has_career_position/5b5af6efd389d71b796e> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_12/has_community/628bd8736da98a62c1d3>,
+        <https://w3id.org/llm-persona/instance/persona_12/has_community/64361afac3314aaf38fe> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_12/has_domain_understanding/0f519470b2645f7f89d2> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_12/has_goal/cb98ce2ce051daab0e24> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_12/has_interest/6eb53fe1adf2f7a781f5>,
+        <https://w3id.org/llm-persona/instance/persona_12/has_interest/97319a336b255033b832> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_12/has_occupation/30c2fc82460fed01ea99>,
+        <https://w3id.org/llm-persona/instance/persona_12/has_occupation/5b5af6efd389d71b796e> ;
+    llmp:hasSocialStatus "influential in the field of anthropology and linguistics"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_12/has_stance/7bd0a5a769720a71be03> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_12/has_tenor/353d53f9fb952c9bb437> .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_achievement_event/1b1873bc7fe759aa6a73> a bio:Event ;
+    rdfs:label "efforts to popularize anthropology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_achievement_event/8036a47a1b929d8c6b24> a bio:Event ;
+    rdfs:label "contributions to the field of anthropology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_career_position/30c2fc82460fed01ea99> a bio:Position ;
+    rdfs:label "ethnologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_career_position/5b5af6efd389d71b796e> a bio:Position ;
+    rdfs:label "linguist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_community/628bd8736da98a62c1d3> a llmp:Community ;
+    rdfs:label "linguistics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_community/64361afac3314aaf38fe> a llmp:Community ;
+    rdfs:label "anthropology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_domain_understanding/0f519470b2645f7f89d2> a llmp:DomainUnderstanding ;
+    rdfs:label "human languages and cultures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_goal/cb98ce2ce051daab0e24> a llmp:Goal ;
+    rdfs:label "popularize anthropology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_interest/6eb53fe1adf2f7a781f5> a llmp:PreferenceStatement ;
+    rdfs:label "history and development of languages and cultures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_interest/97319a336b255033b832> a llmp:PreferenceStatement ;
+    rdfs:label "linguistic and cultural differences between the British Isles and India"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_occupation/30c2fc82460fed01ea99> a schema:Occupation ;
+    rdfs:label "ethnologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_occupation/5b5af6efd389d71b796e> a schema:Occupation ;
+    rdfs:label "linguist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_stance/7bd0a5a769720a71be03> a llmp:Stance ;
+    rdfs:label "controversial views on race and ethnicity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_12/has_tenor/353d53f9fb952c9bb437> a llmp:CommunicativeTenor ;
+    rdfs:label "linguist and ethnologist"@en .
+

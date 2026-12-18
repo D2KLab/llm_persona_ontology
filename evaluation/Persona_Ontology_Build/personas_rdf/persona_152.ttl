@@ -1,0 +1,72 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_152> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_152.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_152/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_152/has_domain_understanding/37a6bb9df3fc6154eccd>,
+        <https://w3id.org/llm-persona/instance/persona_152/has_domain_understanding/4bb15b06de8123207f78>,
+        <https://w3id.org/llm-persona/instance/persona_152/has_domain_understanding/d729072a45825070c5f7>,
+        <https://w3id.org/llm-persona/instance/persona_152/has_domain_understanding/fad251cb16823ccfd8be> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_152/has_interest/37a6bb9df3fc6154eccd>,
+        <https://w3id.org/llm-persona/instance/persona_152/has_interest/4bb15b06de8123207f78>,
+        <https://w3id.org/llm-persona/instance/persona_152/has_interest/937066505d28907202bf>,
+        <https://w3id.org/llm-persona/instance/persona_152/has_interest/98d18be3045ef85ee237>,
+        <https://w3id.org/llm-persona/instance/persona_152/has_interest/b8623499733ade48f7ac>,
+        <https://w3id.org/llm-persona/instance/persona_152/has_interest/cb03387d3fd8fb1b3a8b>,
+        <https://w3id.org/llm-persona/instance/persona_152/has_interest/fcc3c39db09f86bddad9>,
+        <https://w3id.org/llm-persona/instance/persona_152/has_interest/fcd7ab7966ba8a82cf6f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_152/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_152/has_social_role/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_domain_understanding/37a6bb9df3fc6154eccd> a llmp:DomainUnderstanding ;
+    rdfs:label "political and social structures of ancient Rome"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_domain_understanding/4bb15b06de8123207f78> a llmp:DomainUnderstanding ;
+    rdfs:label "ancient Roman history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_domain_understanding/d729072a45825070c5f7> a llmp:DomainUnderstanding ;
+    rdfs:label "development of democracy in Pompeii"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_domain_understanding/fad251cb16823ccfd8be> a llmp:DomainUnderstanding ;
+    rdfs:label "role of religion and mythology in ancient Roman politics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_interest/37a6bb9df3fc6154eccd> a llmp:PreferenceStatement ;
+    rdfs:label "political and social structures of ancient Rome"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_interest/4bb15b06de8123207f78> a llmp:PreferenceStatement ;
+    rdfs:label "ancient Roman history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_interest/937066505d28907202bf> a llmp:PreferenceStatement ;
+    rdfs:label "the role of the Roman Empire in shaping the course of history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_interest/98d18be3045ef85ee237> a llmp:PreferenceStatement ;
+    rdfs:label "the period of the Roman Empire"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_interest/b8623499733ade48f7ac> a llmp:PreferenceStatement ;
+    rdfs:label "the development of democracy in Pompeii"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_interest/cb03387d3fd8fb1b3a8b> a llmp:PreferenceStatement ;
+    rdfs:label "the implications of democracy for society and its citizens"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_interest/fcc3c39db09f86bddad9> a llmp:PreferenceStatement ;
+    rdfs:label "how such ideas were expressed in the political systems of Pompeii and the Roman Empire"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_interest/fcd7ab7966ba8a82cf6f> a llmp:PreferenceStatement ;
+    rdfs:label "the role of religion and mythology in shaping the political landscape of ancient Rome"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_152/has_social_role/eb936d191c1484f714af> a schema:Role ;
+    rdfs:label "historian"@en .
+

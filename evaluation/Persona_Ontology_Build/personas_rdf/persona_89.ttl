@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_89> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_89.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_89/has_career_position/2d88cba89ab3e3438568>,
+        <https://w3id.org/llm-persona/instance/persona_89/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_89/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_89/has_goal/ed69652dbfe4c73a98a9> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_89/has_interest/09515637032949525ce2>,
+        <https://w3id.org/llm-persona/instance/persona_89/has_interest/1832cf265a885bc07740>,
+        <https://w3id.org/llm-persona/instance/persona_89/has_interest/33a8133f9b4e15b78d49>,
+        <https://w3id.org/llm-persona/instance/persona_89/has_interest/5c19e1f5cf87a16323c3>,
+        <https://w3id.org/llm-persona/instance/persona_89/has_interest/5ebb4bb33f6e0ac2f961>,
+        <https://w3id.org/llm-persona/instance/persona_89/has_interest/d61dc4cb0061c077b618> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_89/has_occupation/2d88cba89ab3e3438568>,
+        <https://w3id.org/llm-persona/instance/persona_89/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_89/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_career_position/2d88cba89ab3e3438568> a bio:Position ;
+    rdfs:label "anthropologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_goal/ed69652dbfe4c73a98a9> a llmp:Goal ;
+    rdfs:label "understanding the complex and diverse practices of traditional healers and their role in promoting health and wellbeing in Mexican American communities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_interest/09515637032949525ce2> a llmp:PreferenceStatement ;
+    rdfs:label "Mexican American folk medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_interest/1832cf265a885bc07740> a llmp:PreferenceStatement ;
+    rdfs:label "impact of Mexican American folk medicine on mental health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_interest/33a8133f9b4e15b78d49> a llmp:PreferenceStatement ;
+    rdfs:label "influence of cultural beliefs and practices on mental health and wellbeing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_interest/5c19e1f5cf87a16323c3> a llmp:PreferenceStatement ;
+    rdfs:label "cultural significance of Mexican American folk medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_interest/5ebb4bb33f6e0ac2f961> a llmp:PreferenceStatement ;
+    rdfs:label "study of folk medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_interest/d61dc4cb0061c077b618> a llmp:PreferenceStatement ;
+    rdfs:label "cross-cultural studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_occupation/2d88cba89ab3e3438568> a schema:Occupation ;
+    rdfs:label "anthropologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_89/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

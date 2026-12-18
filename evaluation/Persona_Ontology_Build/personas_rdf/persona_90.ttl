@@ -1,0 +1,89 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_90> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_90.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "potential for using stem cells to target and destroy cancer cells while leaving healthy cells unharmed"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_90/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_90/has_community/71a6c88f5e294bdc72c4>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_community/e13d91405b2f360c14cd> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_90/has_domain_understanding/1b2aced78ad2509b4a67>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_domain_understanding/469a91283e9504fd914f>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_domain_understanding/71a6c88f5e294bdc72c4>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_domain_understanding/cfb534406cc74e987eb9>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_domain_understanding/e13d91405b2f360c14cd> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_90/has_goal/936d3e436dd53f29de1a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_90/has_interest/1b2aced78ad2509b4a67>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_interest/3fd27b64173b573d3dd9>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_interest/469a91283e9504fd914f>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_interest/71a6c88f5e294bdc72c4>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_interest/cfb534406cc74e987eb9>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_interest/e13d91405b2f360c14cd> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_90/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_90/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_90/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_community/71a6c88f5e294bdc72c4> a llmp:Community ;
+    rdfs:label "stem cell research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_community/e13d91405b2f360c14cd> a llmp:Community ;
+    rdfs:label "regenerative medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_domain_understanding/1b2aced78ad2509b4a67> a llmp:DomainUnderstanding ;
+    rdfs:label "cancer treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_domain_understanding/469a91283e9504fd914f> a llmp:DomainUnderstanding ;
+    rdfs:label "use of stem cells for therapeutic purposes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_domain_understanding/71a6c88f5e294bdc72c4> a llmp:DomainUnderstanding ;
+    rdfs:label "stem cell research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_domain_understanding/cfb534406cc74e987eb9> a llmp:DomainUnderstanding ;
+    rdfs:label "stem cell engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_domain_understanding/e13d91405b2f360c14cd> a llmp:DomainUnderstanding ;
+    rdfs:label "regenerative medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_goal/936d3e436dd53f29de1a> a llmp:Goal ;
+    rdfs:label "development of new methods to fight cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_interest/1b2aced78ad2509b4a67> a llmp:PreferenceStatement ;
+    rdfs:label "cancer treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_interest/3fd27b64173b573d3dd9> a llmp:PreferenceStatement ;
+    rdfs:label "using stem cells to target and destroy cancer cells while leaving healthy cells unharmed"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_interest/469a91283e9504fd914f> a llmp:PreferenceStatement ;
+    rdfs:label "use of stem cells for therapeutic purposes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_interest/71a6c88f5e294bdc72c4> a llmp:PreferenceStatement ;
+    rdfs:label "stem cell research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_interest/cfb534406cc74e987eb9> a llmp:PreferenceStatement ;
+    rdfs:label "stem cell engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_interest/e13d91405b2f360c14cd> a llmp:PreferenceStatement ;
+    rdfs:label "regenerative medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_90/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

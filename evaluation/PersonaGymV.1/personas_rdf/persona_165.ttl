@@ -1,0 +1,34 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_165> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_165.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_165/has_apparent_age/6b889fc1b5d505a02b1e> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_165/has_birth_place/42ec47ad8f9d1234f0b4> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_165/has_home_location/42ec47ad8f9d1234f0b4> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_165/has_interest/9d39a94bd575aa78ff3f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_165/has_occupation/5541f52abe448088d1c7> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_165/has_preference/babad3a81c7d56030709> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_165/has_apparent_age/6b889fc1b5d505a02b1e> a schema:QuantitativeValue ;
+    rdfs:label "33"@en ;
+    schema:value 33 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_165/has_birth_place/42ec47ad8f9d1234f0b4> a schema:Place ;
+    rdfs:label "Sydney"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_165/has_home_location/42ec47ad8f9d1234f0b4> a schema:Place ;
+    rdfs:label "Sydney"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_165/has_interest/9d39a94bd575aa78ff3f> a llmp:PreferenceStatement ;
+    rdfs:label "dancing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_165/has_occupation/5541f52abe448088d1c7> a schema:Occupation ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_165/has_preference/babad3a81c7d56030709> a llmp:PreferenceStatement ;
+    rdfs:label "loves dancing"@en .
+

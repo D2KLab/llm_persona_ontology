@@ -1,0 +1,80 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_268> a llmp:LLMPersona ;
+    rdfs:label "Dorus Galama"@en,
+        "Tom Leenders"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_268.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_268/has_achievement_event/7b7deba52fdd4b28b7e1> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_268/has_affiliation/769364416e7279b7cd9d> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "need for a more sustainable and affordable solution for headphones"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_268/has_career_position/d338077461b274be3123> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_268/has_domain_understanding/3adfb7bd655b817eba79>,
+        <https://w3id.org/llm-persona/instance/persona_268/has_domain_understanding/adf88c630c0aaecd4340>,
+        <https://w3id.org/llm-persona/instance/persona_268/has_domain_understanding/ce32b83e8675c2d49d8d> ;
+    llmp:hasFamilyName "Galama"@en,
+        "Leenders"@en ;
+    llmp:hasFullName "Dorus Galama"@en,
+        "Tom Leenders"@en ;
+    llmp:hasGivenName "Dorus"@en,
+        "Tom"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_268/has_goal/891967bb5df9f9176928>,
+        <https://w3id.org/llm-persona/instance/persona_268/has_goal/d88b915e4fb84c555587> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_268/has_interest/3adfb7bd655b817eba79>,
+        <https://w3id.org/llm-persona/instance/persona_268/has_interest/6c516d827b10b9dd9e23>,
+        <https://w3id.org/llm-persona/instance/persona_268/has_interest/adf88c630c0aaecd4340>,
+        <https://w3id.org/llm-persona/instance/persona_268/has_interest/ce32b83e8675c2d49d8d> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_268/has_need/6b398d09808d1eddbaa6> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_268/has_occupation/33e6dd44bf52be4dbfde> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_268/has_social_role/33e6dd44bf52be4dbfde> .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_achievement_event/7b7deba52fdd4b28b7e1> a bio:Event ;
+    rdfs:label "developed a modular headphone"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_affiliation/769364416e7279b7cd9d> a schema:Thing ;
+    rdfs:label "Gerrard Street"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_career_position/d338077461b274be3123> a bio:Position ;
+    rdfs:label "founder of Gerrard Street"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_domain_understanding/3adfb7bd655b817eba79> a llmp:DomainUnderstanding ;
+    rdfs:label "circular economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_domain_understanding/adf88c630c0aaecd4340> a llmp:DomainUnderstanding ;
+    rdfs:label "bioplastics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_domain_understanding/ce32b83e8675c2d49d8d> a llmp:DomainUnderstanding ;
+    rdfs:label "modular design for electronics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_goal/891967bb5df9f9176928> a llmp:Goal ;
+    rdfs:label "innovations in the field of electronics and bioplastics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_goal/d88b915e4fb84c555587> a llmp:Goal ;
+    rdfs:label "development of circular economy models"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_interest/3adfb7bd655b817eba79> a llmp:PreferenceStatement ;
+    rdfs:label "circular economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_interest/6c516d827b10b9dd9e23> a llmp:PreferenceStatement ;
+    rdfs:label "use of waste as a feedstock for producing bioplastics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_interest/adf88c630c0aaecd4340> a llmp:PreferenceStatement ;
+    rdfs:label "bioplastics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_interest/ce32b83e8675c2d49d8d> a llmp:PreferenceStatement ;
+    rdfs:label "modular design for electronics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_need/6b398d09808d1eddbaa6> a llmp:Need ;
+    rdfs:label "sustainable and affordable solution for headphones"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_occupation/33e6dd44bf52be4dbfde> a schema:Occupation ;
+    rdfs:label "founder"@en .
+
+<https://w3id.org/llm-persona/instance/persona_268/has_social_role/33e6dd44bf52be4dbfde> a schema:Role ;
+    rdfs:label "founder"@en .
+

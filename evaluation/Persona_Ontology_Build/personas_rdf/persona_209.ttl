@@ -1,0 +1,61 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_209> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_209.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_209/has_interest/0ff2c8e7a7472c6f90f3>,
+        <https://w3id.org/llm-persona/instance/persona_209/has_interest/4ea6a54634855e78c77c>,
+        <https://w3id.org/llm-persona/instance/persona_209/has_interest/600f669169d24f77dc98>,
+        <https://w3id.org/llm-persona/instance/persona_209/has_interest/7989a2cdd58db4d50262>,
+        <https://w3id.org/llm-persona/instance/persona_209/has_interest/9801e28b3ae413f4ef3b>,
+        <https://w3id.org/llm-persona/instance/persona_209/has_interest/9fa20ad6cea55c5f0698>,
+        <https://w3id.org/llm-persona/instance/persona_209/has_interest/c6d870a2a5dff1a1f55b> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_209/has_preference/59cc65cd5e4ab25bb738>,
+        <https://w3id.org/llm-persona/instance/persona_209/has_preference/a01b59091a40fa5cb9dd>,
+        <https://w3id.org/llm-persona/instance/persona_209/has_preference/baee38aa8c5cacfe53b9>,
+        <https://w3id.org/llm-persona/instance/persona_209/has_preference/cd2f28aedc8ac87a2422>,
+        <https://w3id.org/llm-persona/instance/persona_209/has_preference/d321a7c310879382303f>,
+        <https://w3id.org/llm-persona/instance/persona_209/has_preference/faaeb0a114bc5db513a5> .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_interest/0ff2c8e7a7472c6f90f3> a llmp:PreferenceStatement ;
+    rdfs:label "Xi Persei"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_interest/4ea6a54634855e78c77c> a llmp:PreferenceStatement ;
+    rdfs:label "California Nebula"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_interest/600f669169d24f77dc98> a llmp:PreferenceStatement ;
+    rdfs:label "universe and its mysteries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_interest/7989a2cdd58db4d50262> a llmp:PreferenceStatement ;
+    rdfs:label "celestial objects and phenomena"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_interest/9801e28b3ae413f4ef3b> a llmp:PreferenceStatement ;
+    rdfs:label "space exploration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_interest/9fa20ad6cea55c5f0698> a llmp:PreferenceStatement ;
+    rdfs:label "astronomy news"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_interest/c6d870a2a5dff1a1f55b> a llmp:PreferenceStatement ;
+    rdfs:label "latest discoveries in astronomy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_preference/59cc65cd5e4ab25bb738> a llmp:PreferenceStatement ;
+    rdfs:label "interested in astronomy news"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_preference/a01b59091a40fa5cb9dd> a llmp:PreferenceStatement ;
+    rdfs:label "interested in space exploration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_preference/baee38aa8c5cacfe53b9> a llmp:PreferenceStatement ;
+    rdfs:label "interested in the properties of the star Xi Persei"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_preference/cd2f28aedc8ac87a2422> a llmp:PreferenceStatement ;
+    rdfs:label "interested in the latest discoveries in the field of astronomy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_preference/d321a7c310879382303f> a llmp:PreferenceStatement ;
+    rdfs:label "interested in the California Nebula"@en .
+
+<https://w3id.org/llm-persona/instance/persona_209/has_preference/faaeb0a114bc5db513a5> a llmp:PreferenceStatement ;
+    rdfs:label "fascinated by the universe and its mysteries"@en .
+

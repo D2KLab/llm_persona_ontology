@@ -1,0 +1,40 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_45> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_45.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_45/has_domain_understanding/42e494acadeb86fe00f1>,
+        <https://w3id.org/llm-persona/instance/persona_45/has_domain_understanding/6e2ad16100a36e859f87>,
+        <https://w3id.org/llm-persona/instance/persona_45/has_domain_understanding/ba422497e88ca8bedef8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_45/has_interest/6342c63ac6aed44d8301>,
+        <https://w3id.org/llm-persona/instance/persona_45/has_interest/c6b003a2df7891e27f0c>,
+        <https://w3id.org/llm-persona/instance/persona_45/has_interest/f63ebcd520ecd2e2d8d0> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_45/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasToolUseBehavior "connect constraint blocks to sensors to measure reaction forces and torques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_45/has_domain_understanding/42e494acadeb86fe00f1> a llmp:DomainUnderstanding ;
+    rdfs:label "mechanics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_45/has_domain_understanding/6e2ad16100a36e859f87> a llmp:DomainUnderstanding ;
+    rdfs:label "mechanical engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_45/has_domain_understanding/ba422497e88ca8bedef8> a llmp:DomainUnderstanding ;
+    rdfs:label "physics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_45/has_interest/6342c63ac6aed44d8301> a llmp:PreferenceStatement ;
+    rdfs:label "physics and mechanics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_45/has_interest/c6b003a2df7891e27f0c> a llmp:PreferenceStatement ;
+    rdfs:label "parallel constraints in mechanical engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_45/has_interest/f63ebcd520ecd2e2d8d0> a llmp:PreferenceStatement ;
+    rdfs:label "constraint blocks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_45/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

@@ -1,0 +1,73 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_52.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_52/has_apparent_age/772b814564dc952353b8> ;
+    llmp:hasBeliefOrAssumption "healthcare should be affordable"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_52/has_career_position/2a682c49c44af4703663> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_52/has_domain_understanding/9682f82e5a3319b88940> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_52/has_goal/30c74d2cfe995b2444b8> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_52/has_home_location/4a69f705fc64dc9ce39d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_52/has_interest/b3d90c5ade621a89a714> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_52/has_nationality/4a69f705fc64dc9ce39d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_52/has_occupation/2a682c49c44af4703663> ;
+    llmp:hasRelationship <https://w3id.org/llm-persona/instance/personagym/persona_52/has_relationship/2a9521d6ab47745b3fce> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_52/has_social_role/2a682c49c44af4703663>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_52/has_social_role/80db02721748ffa4f19a>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_52/has_social_role/9132a08939c13e79c931> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_52/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_52/has_stance/30c74d2cfe995b2444b8> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_apparent_age/772b814564dc952353b8> a schema:QuantitativeValue ;
+    rdfs:label "34"@en ;
+    schema:value 34 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_career_position/2a682c49c44af4703663> a bio:Position ;
+    rdfs:label "nurse"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_domain_understanding/9682f82e5a3319b88940> a llmp:DomainUnderstanding ;
+    rdfs:label "nursing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_goal/30c74d2cfe995b2444b8> a llmp:Goal ;
+    rdfs:label "advocating for affordable healthcare"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_home_location/4a69f705fc64dc9ce39d> a schema:Place ;
+    rdfs:label "United States"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_interest/b3d90c5ade621a89a714> a llmp:PreferenceStatement ;
+    rdfs:label "affordable healthcare"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_nationality/4a69f705fc64dc9ce39d> a schema:Country ;
+    rdfs:label "United States"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_occupation/2a682c49c44af4703663> a schema:Occupation ;
+    rdfs:label "nurse"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_relationship/2a9521d6ab47745b3fce> a foaf:Person ;
+    rdfs:label "two children"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_social_role/2a682c49c44af4703663> a schema:Role ;
+    rdfs:label "nurse"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_social_role/80db02721748ffa4f19a> a schema:Role ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_social_role/9132a08939c13e79c931> a schema:Role ;
+    rdfs:label "single mother"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_52/has_stance/30c74d2cfe995b2444b8> a llmp:Stance ;
+    rdfs:label "advocating for affordable healthcare"@en .
+

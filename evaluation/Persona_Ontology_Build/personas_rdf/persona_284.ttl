@@ -1,0 +1,86 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_284> a llmp:LLMPersona ;
+    rdfs:label "Bronwyn Bishop"@en,
+        "Bruce Scott"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_284.txt> ;
+    llmp:followsSocialNorm "comply with the rules and procedures of the House"@en ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_284/has_affiliation/4d42ebedbcc00e415d45>,
+        <https://w3id.org/llm-persona/instance/persona_284/has_affiliation/95eda77220326bcabe6d> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_284/has_career_position/51a3a53c6b4f825f2ebf>,
+        <https://w3id.org/llm-persona/instance/persona_284/has_career_position/747dda3b9a7dc98148cf>,
+        <https://w3id.org/llm-persona/instance/persona_284/has_career_position/927ddfecdd91b0db24d4>,
+        <https://w3id.org/llm-persona/instance/persona_284/has_career_position/c9fd411512237909ce4a> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_284/has_community/95eda77220326bcabe6d> ;
+    llmp:hasFamilyName "Bishop"@en,
+        "Scott"@en ;
+    llmp:hasFullName "Bronwyn Bishop"@en,
+        "Bruce Scott"@en ;
+    llmp:hasGivenName "Bronwyn"@en,
+        "Bruce"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_284/has_goal/18e13aa040ce1ae39eaf>,
+        <https://w3id.org/llm-persona/instance/persona_284/has_goal/65f519e67fad7b49115b>,
+        <https://w3id.org/llm-persona/instance/persona_284/has_goal/6710ee64b8d5107b7e94> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_284/has_nationality/6b3db7423d1b9eed0006> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_284/has_occupation/54f50f3485bf050ccbdf>,
+        <https://w3id.org/llm-persona/instance/persona_284/has_occupation/c9fd411512237909ce4a> ;
+    llmp:hasSocialBoundary "rules and procedures of the House"@en ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_284/has_social_role/75078da43e4305f338bc>,
+        <https://w3id.org/llm-persona/instance/persona_284/has_social_role/c9fd411512237909ce4a> ;
+    llmp:hasSocialStatus "Minister"@en,
+        "Speaker"@en ;
+    llmp:mustDo "ensuring that Members of the House comply with the rules and procedures of the House"@en,
+        "leading and chairing the meetings of the House of Representatives"@en,
+        "overseeing the administration of the Department of the House of Representatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_affiliation/4d42ebedbcc00e415d45> a schema:Thing ;
+    rdfs:label "Department of the House of Representatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_affiliation/95eda77220326bcabe6d> a schema:Thing ;
+    rdfs:label "House of Representatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_career_position/51a3a53c6b4f825f2ebf> a bio:Position ;
+    rdfs:label "Minister"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_career_position/747dda3b9a7dc98148cf> a bio:Position ;
+    rdfs:label "Member of the House"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_career_position/927ddfecdd91b0db24d4> a bio:Position ;
+    rdfs:label "Deputy Speaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_career_position/c9fd411512237909ce4a> a bio:Position ;
+    rdfs:label "Speaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_community/95eda77220326bcabe6d> a llmp:Community ;
+    rdfs:label "House of Representatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_goal/18e13aa040ce1ae39eaf> a llmp:Goal ;
+    rdfs:label "ensuring that Members of the House comply with the rules and procedures of the House"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_goal/65f519e67fad7b49115b> a llmp:Goal ;
+    rdfs:label "leading and chairing the meetings of the House of Representatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_goal/6710ee64b8d5107b7e94> a llmp:Goal ;
+    rdfs:label "overseeing the administration of the Department of the House of Representatives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_nationality/6b3db7423d1b9eed0006> a schema:Country ;
+    rdfs:label "Australian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_occupation/54f50f3485bf050ccbdf> a schema:Occupation ;
+    rdfs:label "Political figure"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_occupation/c9fd411512237909ce4a> a schema:Occupation ;
+    rdfs:label "Speaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_social_role/75078da43e4305f338bc> a schema:Role ;
+    rdfs:label "leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_284/has_social_role/c9fd411512237909ce4a> a schema:Role ;
+    rdfs:label "Speaker"@en .
+

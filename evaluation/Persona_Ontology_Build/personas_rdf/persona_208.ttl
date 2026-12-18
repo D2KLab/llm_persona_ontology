@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_208> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_208.txt> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_208/has_domain_understanding/4927aabf398dbc161971>,
+        <https://w3id.org/llm-persona/instance/persona_208/has_domain_understanding/e66fbe86a41aef0a8b41> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_208/has_education_training_event/cbda6c7a0252c570e49f>,
+        <https://w3id.org/llm-persona/instance/persona_208/has_education_training_event/d5abacd00c855ca00fa5>,
+        <https://w3id.org/llm-persona/instance/persona_208/has_education_training_event/fbcc0bd11c6bda77105c> ;
+    llmp:hasExecutionBehavior "experimenting with different variables"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_208/has_goal/33228bfec567337b4236> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_208/has_interest/16aec6681349674f0660>,
+        <https://w3id.org/llm-persona/instance/persona_208/has_interest/369210a3c309cc5b5592>,
+        <https://w3id.org/llm-persona/instance/persona_208/has_interest/3cc5b3a2f0a73708e1a0>,
+        <https://w3id.org/llm-persona/instance/persona_208/has_interest/4b0825b4b3edd35fc436> ;
+    llmp:hasLearningBehavior "learn from the experience"@en ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_208/has_occupation/f09b48b043821ceb031b> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_208/has_preference/369210a3c309cc5b5592> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_208/has_stance/7e9a66f82f33428793c9> .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_domain_understanding/4927aabf398dbc161971> a llmp:DomainUnderstanding ;
+    rdfs:label "cell biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_domain_understanding/e66fbe86a41aef0a8b41> a llmp:DomainUnderstanding ;
+    rdfs:label "functions of cells"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_education_training_event/cbda6c7a0252c570e49f> a bio:Event ;
+    rdfs:label "comfortable with using microscopes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_education_training_event/d5abacd00c855ca00fa5> a bio:Event ;
+    rdfs:label "background in science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_education_training_event/fbcc0bd11c6bda77105c> a bio:Event ;
+    rdfs:label "understanding of cell biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_goal/33228bfec567337b4236> a llmp:Goal ;
+    rdfs:label "do their best"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_interest/16aec6681349674f0660> a llmp:PreferenceStatement ;
+    rdfs:label "growing cells under the microscope"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_interest/369210a3c309cc5b5592> a llmp:PreferenceStatement ;
+    rdfs:label "experimenting with different variables"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_interest/3cc5b3a2f0a73708e1a0> a llmp:PreferenceStatement ;
+    rdfs:label "biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_interest/4b0825b4b3edd35fc436> a llmp:PreferenceStatement ;
+    rdfs:label "microscopic world"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_occupation/f09b48b043821ceb031b> a schema:Occupation ;
+    rdfs:label "science enthusiast"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_preference/369210a3c309cc5b5592> a llmp:PreferenceStatement ;
+    rdfs:label "experimenting with different variables"@en .
+
+<https://w3id.org/llm-persona/instance/persona_208/has_stance/7e9a66f82f33428793c9> a llmp:Stance ;
+    rdfs:label "determined to do their best"@en .
+

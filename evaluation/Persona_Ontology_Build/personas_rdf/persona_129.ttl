@@ -1,0 +1,97 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_129> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_129.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_129/has_achievement_event/2e09d24faf8aaf3b3dc0>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_achievement_event/517d33ae99654d21ebd6>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_achievement_event/8fd9bfa367a1962e25af>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_achievement_event/9ccc6d8ce89b964a7138>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_achievement_event/9ea4e845c3d064385e4b> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_129/has_affiliation/904ea7eae478477cd3a0> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_129/has_career_position/15806c42d89fd7bf9be9>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_career_position/353f2c066fe04f8da503> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_129/has_domain_understanding/6f7a1829e88622223771>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_domain_understanding/8403334fe2a399e80361> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_129/has_goal/cc88f688cab4c9fcdd4a> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_129/has_home_location/23bdf1275ad65f03a2e5> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_129/has_interest/17c092cd3ac72961037f>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_interest/6f7a1829e88622223771>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_interest/8403334fe2a399e80361>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_interest/846f2d0f53f0590dfb72>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_interest/8fd9bfa367a1962e25af>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_interest/9ea4e845c3d064385e4b>,
+        <https://w3id.org/llm-persona/instance/persona_129/has_interest/e247986453b40f9cf0df> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_129/has_occupation/15806c42d89fd7bf9be9> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_129/has_social_role/706409660b325866ff6c> ;
+    llmp:hasSocialStatus "expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_achievement_event/2e09d24faf8aaf3b3dc0> a bio:Event ;
+    rdfs:label "provided insight into genetic disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_achievement_event/517d33ae99654d21ebd6> a bio:Event ;
+    rdfs:label "built the first mouse model to study human genetic diseases affecting the skin"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_achievement_event/8fd9bfa367a1962e25af> a bio:Event ;
+    rdfs:label "cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_achievement_event/9ccc6d8ce89b964a7138> a bio:Event ;
+    rdfs:label "and advanced burn therapy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_achievement_event/9ea4e845c3d064385e4b> a bio:Event ;
+    rdfs:label "ulcers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_affiliation/904ea7eae478477cd3a0> a schema:Thing ;
+    rdfs:label "lab in Manhattan"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_career_position/15806c42d89fd7bf9be9> a bio:Position ;
+    rdfs:label "biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_career_position/353f2c066fe04f8da503> a bio:Position ;
+    rdfs:label "expert in skin biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_domain_understanding/6f7a1829e88622223771> a llmp:DomainUnderstanding ;
+    rdfs:label "skin biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_domain_understanding/8403334fe2a399e80361> a llmp:DomainUnderstanding ;
+    rdfs:label "morphogenesis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_goal/cc88f688cab4c9fcdd4a> a llmp:Goal ;
+    rdfs:label "study human genetic diseases affecting the skin"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_home_location/23bdf1275ad65f03a2e5> a schema:Place ;
+    rdfs:label "Manhattan"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_interest/17c092cd3ac72961037f> a llmp:PreferenceStatement ;
+    rdfs:label "how skin and hair emerge from the same 'progenitor' stem cell"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_interest/6f7a1829e88622223771> a llmp:PreferenceStatement ;
+    rdfs:label "skin biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_interest/8403334fe2a399e80361> a llmp:PreferenceStatement ;
+    rdfs:label "morphogenesis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_interest/846f2d0f53f0590dfb72> a llmp:PreferenceStatement ;
+    rdfs:label "genetic disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_interest/8fd9bfa367a1962e25af> a llmp:PreferenceStatement ;
+    rdfs:label "cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_interest/9ea4e845c3d064385e4b> a llmp:PreferenceStatement ;
+    rdfs:label "ulcers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_interest/e247986453b40f9cf0df> a llmp:PreferenceStatement ;
+    rdfs:label "advanced burn therapy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_occupation/15806c42d89fd7bf9be9> a schema:Occupation ;
+    rdfs:label "biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_129/has_social_role/706409660b325866ff6c> a schema:Role ;
+    rdfs:label "expert"@en .
+

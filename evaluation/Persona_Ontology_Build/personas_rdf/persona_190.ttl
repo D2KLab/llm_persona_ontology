@@ -1,0 +1,45 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_190> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_190.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_190/has_career_position/e07e4106d2fe34175512> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/480c463fb8090b69a0e8>,
+        <https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/55867d338acc1f7658d9>,
+        <https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/74edfff631bac927def0>,
+        <https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/899cb37c13a9368a6f2b>,
+        <https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/8d963f0e70e93e69f8a1>,
+        <https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/a147a9a8bdfabe61bb5f>,
+        <https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/ab5dfa4ac951d419aa4d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_190/has_occupation/e07e4106d2fe34175512> .
+
+<https://w3id.org/llm-persona/instance/persona_190/has_career_position/e07e4106d2fe34175512> a bio:Position ;
+    rdfs:label "pediatric geneticist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/480c463fb8090b69a0e8> a llmp:DomainUnderstanding ;
+    rdfs:label "hypocalcemia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/55867d338acc1f7658d9> a llmp:DomainUnderstanding ;
+    rdfs:label "pediatric genetics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/74edfff631bac927def0> a llmp:DomainUnderstanding ;
+    rdfs:label "cleft palate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/899cb37c13a9368a6f2b> a llmp:DomainUnderstanding ;
+    rdfs:label "thymic hypoplasia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/8d963f0e70e93e69f8a1> a llmp:DomainUnderstanding ;
+    rdfs:label "immune deficiencies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/a147a9a8bdfabe61bb5f> a llmp:DomainUnderstanding ;
+    rdfs:label "DiGeorge Syndrome"@en .
+
+<https://w3id.org/llm-persona/instance/persona_190/has_domain_understanding/ab5dfa4ac951d419aa4d> a llmp:DomainUnderstanding ;
+    rdfs:label "Wilson's disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_190/has_occupation/e07e4106d2fe34175512> a schema:Occupation ;
+    rdfs:label "pediatric geneticist"@en .
+

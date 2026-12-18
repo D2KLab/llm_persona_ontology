@@ -1,0 +1,181 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_98> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_98.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_98/has_career_position/173b7d4d44aa405e158e>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_career_position/64f665d75da877edbdff>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_career_position/be1551799445c7d16579>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_career_position/e742a112c08051bb17b9> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_98/has_community/1434b6d1077b88202ba8> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/126eb7159d6e24541456>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/1434b6d1077b88202ba8>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/173b7d4d44aa405e158e>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/2b496b35eeba73de1216>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/3ad4966403eced2e3668>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/64f665d75da877edbdff>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/806006c7552e54bf70c0>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/bcf34d0e951b709bf095>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/be1551799445c7d16579>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/e742a112c08051bb17b9>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/ea261b8238b2ec18724c>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/f598b079c05120b6d283> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_98/has_education_training_event/2b496b35eeba73de1216>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_education_training_event/3ad4966403eced2e3668>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_education_training_event/806006c7552e54bf70c0>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_education_training_event/bcf34d0e951b709bf095> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_98/has_goal/048cb63786ce1d4d2f4b>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_goal/42b59436ca70c420bc7c> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_98/has_home_location/4b883d642c1509ed5813> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_98/has_interest/173b7d4d44aa405e158e>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/2b496b35eeba73de1216>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/3006d70a5292f3418655>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/3ad4966403eced2e3668>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/513d9e9f043ccb80e67c>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/64f665d75da877edbdff>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/702e816264aa9563f785>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/806006c7552e54bf70c0>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/932112cc0908b4c26a54>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/9d8b18730e3cff624800>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/bcf34d0e951b709bf095>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/be1551799445c7d16579>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/e742a112c08051bb17b9>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/ea261b8238b2ec18724c>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_interest/f598b079c05120b6d283> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_98/has_occupation/513d9e9f043ccb80e67c>,
+        <https://w3id.org/llm-persona/instance/persona_98/has_occupation/932112cc0908b4c26a54> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_98/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasToolUseBehavior "using the Rapid Catchment Appraisal process"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_career_position/173b7d4d44aa405e158e> a bio:Position ;
+    rdfs:label "resource management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_career_position/64f665d75da877edbdff> a bio:Position ;
+    rdfs:label "land use planning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_career_position/be1551799445c7d16579> a bio:Position ;
+    rdfs:label "risk assessment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_career_position/e742a112c08051bb17b9> a bio:Position ;
+    rdfs:label "watershed management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_community/1434b6d1077b88202ba8> a llmp:Community ;
+    rdfs:label "environmental management and conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/126eb7159d6e24541456> a llmp:DomainUnderstanding ;
+    rdfs:label "climate change management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/1434b6d1077b88202ba8> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental management and conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/173b7d4d44aa405e158e> a llmp:DomainUnderstanding ;
+    rdfs:label "resource management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/2b496b35eeba73de1216> a llmp:DomainUnderstanding ;
+    rdfs:label "geology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/3ad4966403eced2e3668> a llmp:DomainUnderstanding ;
+    rdfs:label "hydrology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/64f665d75da877edbdff> a llmp:DomainUnderstanding ;
+    rdfs:label "land use planning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/806006c7552e54bf70c0> a llmp:DomainUnderstanding ;
+    rdfs:label "soil science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/bcf34d0e951b709bf095> a llmp:DomainUnderstanding ;
+    rdfs:label "agriculture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/be1551799445c7d16579> a llmp:DomainUnderstanding ;
+    rdfs:label "risk assessment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/e742a112c08051bb17b9> a llmp:DomainUnderstanding ;
+    rdfs:label "watershed management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/ea261b8238b2ec18724c> a llmp:DomainUnderstanding ;
+    rdfs:label "groundwater management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_domain_understanding/f598b079c05120b6d283> a llmp:DomainUnderstanding ;
+    rdfs:label "remnant vegetation management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_education_training_event/2b496b35eeba73de1216> a bio:Event ;
+    rdfs:label "geology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_education_training_event/3ad4966403eced2e3668> a bio:Event ;
+    rdfs:label "hydrology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_education_training_event/806006c7552e54bf70c0> a bio:Event ;
+    rdfs:label "soil science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_education_training_event/bcf34d0e951b709bf095> a bio:Event ;
+    rdfs:label "agriculture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_goal/048cb63786ce1d4d2f4b> a llmp:Goal ;
+    rdfs:label "identify areas for improvement"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_goal/42b59436ca70c420bc7c> a llmp:Goal ;
+    rdfs:label "assess the current state of the catchment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_home_location/4b883d642c1509ed5813> a schema:Place ;
+    rdfs:label "Moore River catchment, Western Australia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/173b7d4d44aa405e158e> a llmp:PreferenceStatement ;
+    rdfs:label "resource management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/2b496b35eeba73de1216> a llmp:PreferenceStatement ;
+    rdfs:label "geology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/3006d70a5292f3418655> a llmp:PreferenceStatement ;
+    rdfs:label "Rapid Catchment Appraisal process"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/3ad4966403eced2e3668> a llmp:PreferenceStatement ;
+    rdfs:label "hydrology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/513d9e9f043ccb80e67c> a llmp:PreferenceStatement ;
+    rdfs:label "conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/64f665d75da877edbdff> a llmp:PreferenceStatement ;
+    rdfs:label "land use planning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/702e816264aa9563f785> a llmp:PreferenceStatement ;
+    rdfs:label "Moore River catchment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/806006c7552e54bf70c0> a llmp:PreferenceStatement ;
+    rdfs:label "soil science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/932112cc0908b4c26a54> a llmp:PreferenceStatement ;
+    rdfs:label "environmental management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/9d8b18730e3cff624800> a llmp:PreferenceStatement ;
+    rdfs:label "climate change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/bcf34d0e951b709bf095> a llmp:PreferenceStatement ;
+    rdfs:label "agriculture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/be1551799445c7d16579> a llmp:PreferenceStatement ;
+    rdfs:label "risk assessment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/e742a112c08051bb17b9> a llmp:PreferenceStatement ;
+    rdfs:label "watershed management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/ea261b8238b2ec18724c> a llmp:PreferenceStatement ;
+    rdfs:label "groundwater management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_interest/f598b079c05120b6d283> a llmp:PreferenceStatement ;
+    rdfs:label "remnant vegetation management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_occupation/513d9e9f043ccb80e67c> a schema:Occupation ;
+    rdfs:label "conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_occupation/932112cc0908b4c26a54> a schema:Occupation ;
+    rdfs:label "environmental management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_98/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

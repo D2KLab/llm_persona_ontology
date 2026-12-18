@@ -1,0 +1,27 @@
+hasCareerPosition:
+- researcher
+- technician
+hasExpectation:
+- guidance on how to prepare a sample
+- how to change the magnification
+- how to converge and diverge the beam
+- how to insert the sample
+- how to judge if an image is properly adjusted to take a photograph of the region of interest
+- how to operate the controls to adjust focus and correct for stigmation
+- how to use the apertures to enhance contrast
+- understanding the machine's general parts
+hasGoal: using a TEM (Transmission Electron Microscope) for simple imaging purposes and basic image generation
+hasInterest: using a TEM (Transmission Electron Microscope) for simple imaging purposes and basic image generation
+hasNeed:
+- and image assessment
+- aperture use
+- control operation
+- guidance on sample preparation
+- machine parts
+- sample insertion
+hasOccupation:
+- researcher
+- technician
+hasSocialRole:
+- researcher
+- technician

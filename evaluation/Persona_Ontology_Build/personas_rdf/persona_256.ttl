@@ -1,0 +1,50 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_256> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_256.txt> ;
+    llmp:hasAttentionPattern "detail-oriented"@en ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_256/has_domain_understanding/2e725dffb5a9ef48d550> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_256/has_goal/5f5d1990a721ab757a73> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_256/has_interest/a81b6413b279072a8f8a>,
+        <https://w3id.org/llm-persona/instance/persona_256/has_interest/bbc8f5c64a3d977bd775>,
+        <https://w3id.org/llm-persona/instance/persona_256/has_interest/c1980a4c61e1de1fbf8e>,
+        <https://w3id.org/llm-persona/instance/persona_256/has_interest/f219844cec55e6903802>,
+        <https://w3id.org/llm-persona/instance/persona_256/has_interest/f735522b9abb2a77a048> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_256/has_preference/5f5d1990a721ab757a73>,
+        <https://w3id.org/llm-persona/instance/persona_256/has_preference/d2143f5b5424332a8b7e> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_256/has_stance/9c8043408e49520d509a> .
+
+<https://w3id.org/llm-persona/instance/persona_256/has_domain_understanding/2e725dffb5a9ef48d550> a llmp:DomainUnderstanding ;
+    rdfs:label "marine biology and ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_256/has_goal/5f5d1990a721ab757a73> a llmp:Goal ;
+    rdfs:label "learning about various marine animals and their behaviors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_256/has_interest/a81b6413b279072a8f8a> a llmp:PreferenceStatement ;
+    rdfs:label "conservation efforts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_256/has_interest/bbc8f5c64a3d977bd775> a llmp:PreferenceStatement ;
+    rdfs:label "biology and ecology of small marine creatures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_256/has_interest/c1980a4c61e1de1fbf8e> a llmp:PreferenceStatement ;
+    rdfs:label "marine animals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_256/has_interest/f219844cec55e6903802> a llmp:PreferenceStatement ;
+    rdfs:label "impact of human activities on marine ecosystems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_256/has_interest/f735522b9abb2a77a048> a llmp:PreferenceStatement ;
+    rdfs:label "sand gobies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_256/has_preference/5f5d1990a721ab757a73> a llmp:PreferenceStatement ;
+    rdfs:label "learning about various marine animals and their behaviors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_256/has_preference/d2143f5b5424332a8b7e> a llmp:PreferenceStatement ;
+    rdfs:label "fascinating details and unique adaptations of marine creatures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_256/has_stance/9c8043408e49520d509a> a llmp:Stance ;
+    rdfs:label "interested in the impact of human activities on marine ecosystems and the conservation efforts to protect these creatures"@en .
+

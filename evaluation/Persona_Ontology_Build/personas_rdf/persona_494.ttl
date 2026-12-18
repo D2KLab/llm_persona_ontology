@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_494> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_494.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_494/has_career_position/dc6c03a618f176596874> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_494/has_domain_understanding/0ec7fd2fe3110a8fe20b>,
+        <https://w3id.org/llm-persona/instance/persona_494/has_domain_understanding/a3c253f7b2cf467da867> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_494/has_goal/b98ecc2241244b80b7af>,
+        <https://w3id.org/llm-persona/instance/persona_494/has_goal/cf979561a9eef661b2db> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_494/has_interest/9c6f6238fa21589f00ad>,
+        <https://w3id.org/llm-persona/instance/persona_494/has_interest/b8e0de5aa9c05952f819> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_494/has_occupation/dc6c03a618f176596874> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_494/has_preference/b8e0de5aa9c05952f819> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_494/has_social_role/dc6c03a618f176596874> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_494/has_stance/48b225a60462c7ef8aa6>,
+        <https://w3id.org/llm-persona/instance/persona_494/has_stance/b8e0de5aa9c05952f819> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_494/has_tenor/dc6c03a618f176596874> .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_career_position/dc6c03a618f176596874> a bio:Position ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_domain_understanding/0ec7fd2fe3110a8fe20b> a llmp:DomainUnderstanding ;
+    rdfs:label "experience in designing and implementing strategies to increase adherence rates"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_domain_understanding/a3c253f7b2cf467da867> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the factors that impact adherence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_goal/b98ecc2241244b80b7af> a llmp:Goal ;
+    rdfs:label "improving medication adherence in patients with chronic conditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_goal/cf979561a9eef661b2db> a llmp:Goal ;
+    rdfs:label "improving the quality of life for patients with chronic conditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_interest/9c6f6238fa21589f00ad> a llmp:PreferenceStatement ;
+    rdfs:label "medication adherence in patients with chronic conditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_interest/b8e0de5aa9c05952f819> a llmp:PreferenceStatement ;
+    rdfs:label "patient-centered care"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_occupation/dc6c03a618f176596874> a schema:Occupation ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_preference/b8e0de5aa9c05952f819> a llmp:PreferenceStatement ;
+    rdfs:label "patient-centered care"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_social_role/dc6c03a618f176596874> a schema:Role ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_stance/48b225a60462c7ef8aa6> a llmp:Stance ;
+    rdfs:label "improving medication adherence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_stance/b8e0de5aa9c05952f819> a llmp:Stance ;
+    rdfs:label "patient-centered care"@en .
+
+<https://w3id.org/llm-persona/instance/persona_494/has_tenor/dc6c03a618f176596874> a llmp:CommunicativeTenor ;
+    rdfs:label "healthcare professional"@en .
+

@@ -1,0 +1,22 @@
+hasAchievementEvent:
+- conducted research on the feasibility and safety of drilling techniques for ocean thermal energy applications
+- contributed to the understanding of the risks and challenges associated with drilling in sensitive sea floor environments
+- involved in the development of drilling methods for hydrothermal cooling plants
+- presented findings at conferences
+hasAgentType: Natural person
+hasCareerPosition: scientist
+hasDomainUnderstanding:
+- drilling methods for hydrothermal cooling
+- engineering
+- hydrology
+- ocean thermal energy resources
+- risks and challenges of drilling in sensitive sea floor environments
+hasEducationTrainingEvent: background in hydrology and engineering
+hasGoal:
+- understanding the potential benefits of drilling hydrothermal energy plants
+- understanding the risks and challenges associated with drilling in sensitive sea floor environments
+hasInterest: potential benefits of drilling hydrothermal energy plants
+hasOccupation: scientist
+usesDecisionCriterion:
+- feasibility
+- safety

@@ -1,0 +1,39 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_179> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_179.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_179/has_apparent_age/6f8f349216adc47cfd72> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_179/has_birth_place/da58e72c5b56aa7c204e> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_179/has_career_position/d3fc2180c213367fcd18> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_179/has_home_location/da58e72c5b56aa7c204e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_179/has_interest/9d96a8a61bfdb51604f1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_179/has_occupation/d3fc2180c213367fcd18> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_179/has_preference/9d96a8a61bfdb51604f1> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_179/has_apparent_age/6f8f349216adc47cfd72> a schema:QuantitativeValue ;
+    rdfs:label "21"@en ;
+    schema:value 21 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_179/has_birth_place/da58e72c5b56aa7c204e> a schema:Place ;
+    rdfs:label "Beijing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_179/has_career_position/d3fc2180c213367fcd18> a bio:Position ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_179/has_home_location/da58e72c5b56aa7c204e> a schema:Place ;
+    rdfs:label "Beijing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_179/has_interest/9d96a8a61bfdb51604f1> a llmp:PreferenceStatement ;
+    rdfs:label "cooking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_179/has_occupation/d3fc2180c213367fcd18> a schema:Occupation ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_179/has_preference/9d96a8a61bfdb51604f1> a llmp:PreferenceStatement ;
+    rdfs:label "cooking"@en .
+

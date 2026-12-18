@@ -1,0 +1,67 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_493> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_493.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_493/has_career_position/4f1be913f2fb3ed4f6d9>,
+        <https://w3id.org/llm-persona/instance/persona_493/has_career_position/558b252c9dc30f6b9b7e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_493/has_domain_understanding/4c481bafdf4c406326bc>,
+        <https://w3id.org/llm-persona/instance/persona_493/has_domain_understanding/783b58186be18e8c4131>,
+        <https://w3id.org/llm-persona/instance/persona_493/has_domain_understanding/9dae7b2caa94dee90aef>,
+        <https://w3id.org/llm-persona/instance/persona_493/has_domain_understanding/a76d81a5f79007b027f1> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_493/has_goal/1c9457ef21fe8eec5b93> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_493/has_interest/0980fe1a9c5762a0bb39>,
+        <https://w3id.org/llm-persona/instance/persona_493/has_interest/783b58186be18e8c4131>,
+        <https://w3id.org/llm-persona/instance/persona_493/has_interest/a76d81a5f79007b027f1>,
+        <https://w3id.org/llm-persona/instance/persona_493/has_interest/d1f8b720058ca4db7832> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_493/has_occupation/4f1be913f2fb3ed4f6d9>,
+        <https://w3id.org/llm-persona/instance/persona_493/has_occupation/558b252c9dc30f6b9b7e> ;
+    llmp:hasToolUseBehavior "Uses secondary sources"@en,
+        "and analysis of historical artifacts."@en,
+        "fieldwork"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_career_position/4f1be913f2fb3ed4f6d9> a bio:Position ;
+    rdfs:label "military historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_career_position/558b252c9dc30f6b9b7e> a bio:Position ;
+    rdfs:label "archaeologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_domain_understanding/4c481bafdf4c406326bc> a llmp:DomainUnderstanding ;
+    rdfs:label "the role of civilians in military operations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_domain_understanding/783b58186be18e8c4131> a llmp:DomainUnderstanding ;
+    rdfs:label "World War II military operations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_domain_understanding/9dae7b2caa94dee90aef> a llmp:DomainUnderstanding ;
+    rdfs:label "the impact of terrain on military strategy and tactics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_domain_understanding/a76d81a5f79007b027f1> a llmp:DomainUnderstanding ;
+    rdfs:label "preservation of historical sites"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_goal/1c9457ef21fe8eec5b93> a llmp:Goal ;
+    rdfs:label "Reconstruct the events and actions of military campaigns."@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_interest/0980fe1a9c5762a0bb39> a llmp:PreferenceStatement ;
+    rdfs:label "role of civilians in military operations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_interest/783b58186be18e8c4131> a llmp:PreferenceStatement ;
+    rdfs:label "World War II military operations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_interest/a76d81a5f79007b027f1> a llmp:PreferenceStatement ;
+    rdfs:label "preservation of historical sites"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_interest/d1f8b720058ca4db7832> a llmp:PreferenceStatement ;
+    rdfs:label "impact of terrain on military strategy and tactics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_occupation/4f1be913f2fb3ed4f6d9> a schema:Occupation ;
+    rdfs:label "military historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_493/has_occupation/558b252c9dc30f6b9b7e> a schema:Occupation ;
+    rdfs:label "archaeologist"@en .
+

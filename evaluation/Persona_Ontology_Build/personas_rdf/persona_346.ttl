@@ -1,0 +1,104 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_346> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_346.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_346/has_career_position/22d2263657c337752ed3> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_346/has_domain_understanding/7e035cdef14472f4f3d8> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_346/has_goal/245fbf424fd6f12cec7d>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_goal/24d686bc566696610c53>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_goal/81d3cede952fba1c5747>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_goal/93da82459ca17fa25172>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_goal/a6f4cba0a648828b7691>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_goal/ca5a3cff8f20b11c238a>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_goal/ce7c2d5c8feb5571db84>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_goal/d7ea16d637e593eb0017>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_goal/e344158ed02619c2eb22> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_346/has_interest/1949a3deccd5b74cd459>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_interest/267ddcbebbb4c4d2b7f4>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_interest/58b85c2520dae7564314>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_interest/7e035cdef14472f4f3d8>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_interest/81d3cede952fba1c5747>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_interest/8b3eb28273bbc56c5fce>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_interest/8f6457343e90b3420579>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_interest/a6f4cba0a648828b7691>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_interest/d5c2d76b598e9e0c40f1>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_interest/e11887afc327ed44e872>,
+        <https://w3id.org/llm-persona/instance/persona_346/has_interest/fb35aed6c9d6b051901c> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_346/has_occupation/22d2263657c337752ed3> .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_career_position/22d2263657c337752ed3> a bio:Position ;
+    rdfs:label "psychologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_domain_understanding/7e035cdef14472f4f3d8> a llmp:DomainUnderstanding ;
+    rdfs:label "social psychology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_goal/245fbf424fd6f12cec7d> a llmp:Goal ;
+    rdfs:label "understanding how situational forces influence behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_goal/24d686bc566696610c53> a llmp:Goal ;
+    rdfs:label "studying how these influences vary across different cultures and contexts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_goal/81d3cede952fba1c5747> a llmp:Goal ;
+    rdfs:label "helping behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_goal/93da82459ca17fa25172> a llmp:Goal ;
+    rdfs:label "and social behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_goal/a6f4cba0a648828b7691> a llmp:Goal ;
+    rdfs:label "social norms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_goal/ca5a3cff8f20b11c238a> a llmp:Goal ;
+    rdfs:label "understanding how individuals use the social environment as a source of information"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_goal/ce7c2d5c8feb5571db84> a llmp:Goal ;
+    rdfs:label "and scripts on decision-making"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_goal/d7ea16d637e593eb0017> a llmp:Goal ;
+    rdfs:label "examining the effects of social roles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_goal/e344158ed02619c2eb22> a llmp:Goal ;
+    rdfs:label "studying how situational influences impact different aspects of human behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_interest/1949a3deccd5b74cd459> a llmp:PreferenceStatement ;
+    rdfs:label "situational forces"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_interest/267ddcbebbb4c4d2b7f4> a llmp:PreferenceStatement ;
+    rdfs:label "different cultures and contexts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_interest/58b85c2520dae7564314> a llmp:PreferenceStatement ;
+    rdfs:label "decision-making"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_interest/7e035cdef14472f4f3d8> a llmp:PreferenceStatement ;
+    rdfs:label "social psychology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_interest/81d3cede952fba1c5747> a llmp:PreferenceStatement ;
+    rdfs:label "helping behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_interest/8b3eb28273bbc56c5fce> a llmp:PreferenceStatement ;
+    rdfs:label "social behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_interest/8f6457343e90b3420579> a llmp:PreferenceStatement ;
+    rdfs:label "scripts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_interest/a6f4cba0a648828b7691> a llmp:PreferenceStatement ;
+    rdfs:label "social norms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_interest/d5c2d76b598e9e0c40f1> a llmp:PreferenceStatement ;
+    rdfs:label "social roles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_interest/e11887afc327ed44e872> a llmp:PreferenceStatement ;
+    rdfs:label "human behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_interest/fb35aed6c9d6b051901c> a llmp:PreferenceStatement ;
+    rdfs:label "social environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_346/has_occupation/22d2263657c337752ed3> a schema:Occupation ;
+    rdfs:label "psychologist"@en .
+

@@ -1,0 +1,65 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_344> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_344.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_344/has_career_position/de2b447e33b55e3c56f9>,
+        <https://w3id.org/llm-persona/instance/persona_344/has_career_position/fee272cd42c08e38a08d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_344/has_domain_understanding/12dda03a42fb78919a27>,
+        <https://w3id.org/llm-persona/instance/persona_344/has_domain_understanding/d8b6bc2b70137c6a71f2> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_344/has_interest/23314a43f4a68733ab17>,
+        <https://w3id.org/llm-persona/instance/persona_344/has_interest/2614e59edb83676752c8>,
+        <https://w3id.org/llm-persona/instance/persona_344/has_interest/7291d84713f105787e77>,
+        <https://w3id.org/llm-persona/instance/persona_344/has_interest/78eebd99d3b544cacad3>,
+        <https://w3id.org/llm-persona/instance/persona_344/has_interest/cfb93f22fe4593f61b91>,
+        <https://w3id.org/llm-persona/instance/persona_344/has_interest/dc67fa864b19a43f660e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_344/has_occupation/de2b447e33b55e3c56f9>,
+        <https://w3id.org/llm-persona/instance/persona_344/has_occupation/fee272cd42c08e38a08d> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_344/has_social_role/de2b447e33b55e3c56f9>,
+        <https://w3id.org/llm-persona/instance/persona_344/has_social_role/fee272cd42c08e38a08d> .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_career_position/de2b447e33b55e3c56f9> a bio:Position ;
+    rdfs:label "human rights advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_career_position/fee272cd42c08e38a08d> a bio:Position ;
+    rdfs:label "journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_domain_understanding/12dda03a42fb78919a27> a llmp:DomainUnderstanding ;
+    rdfs:label "complex historical and cultural context of the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_domain_understanding/d8b6bc2b70137c6a71f2> a llmp:DomainUnderstanding ;
+    rdfs:label "political and social justice issues in Latin America"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_interest/23314a43f4a68733ab17> a llmp:PreferenceStatement ;
+    rdfs:label "the role of the Catholic Church in shaping public opinion and policy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_interest/2614e59edb83676752c8> a llmp:PreferenceStatement ;
+    rdfs:label "history and politics of Argentina"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_interest/7291d84713f105787e77> a llmp:PreferenceStatement ;
+    rdfs:label "the challenges faced by marginalized communities in Argentina"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_interest/78eebd99d3b544cacad3> a llmp:PreferenceStatement ;
+    rdfs:label "the Catholic Church's role in Argentina's military dictatorship"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_interest/cfb93f22fe4593f61b91> a llmp:PreferenceStatement ;
+    rdfs:label "the treatment of political prisoners"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_interest/dc67fa864b19a43f660e> a llmp:PreferenceStatement ;
+    rdfs:label "allegations of collaboration with the military regime"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_occupation/de2b447e33b55e3c56f9> a schema:Occupation ;
+    rdfs:label "human rights advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_occupation/fee272cd42c08e38a08d> a schema:Occupation ;
+    rdfs:label "journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_social_role/de2b447e33b55e3c56f9> a schema:Role ;
+    rdfs:label "human rights advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_344/has_social_role/fee272cd42c08e38a08d> a schema:Role ;
+    rdfs:label "journalist"@en .
+

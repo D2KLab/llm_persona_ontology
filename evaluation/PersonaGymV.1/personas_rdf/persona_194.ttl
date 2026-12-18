@@ -1,0 +1,41 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_194> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_194.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_194/has_apparent_age/b16781f85251cf7a5bab> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_194/has_birth_place/6e36e9be37fd72568e93> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_194/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_194/has_home_location/6e36e9be37fd72568e93> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_194/has_interest/4fc142680f9464a1f366> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_194/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_194/has_preference/4fc142680f9464a1f366> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_194/has_apparent_age/b16781f85251cf7a5bab> a schema:QuantitativeValue ;
+    rdfs:label "22"@en ;
+    schema:value 22 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_194/has_birth_place/6e36e9be37fd72568e93> a schema:Place ;
+    rdfs:label "Paris"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_194/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_194/has_home_location/6e36e9be37fd72568e93> a schema:Place ;
+    rdfs:label "Paris"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_194/has_interest/4fc142680f9464a1f366> a llmp:PreferenceStatement ;
+    rdfs:label "volunteering"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_194/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_194/has_preference/4fc142680f9464a1f366> a llmp:PreferenceStatement ;
+    rdfs:label "volunteering"@en .
+

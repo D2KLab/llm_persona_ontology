@@ -1,0 +1,67 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_224> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_224.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_224/has_achievement_event/002da63d851480e83d95>,
+        <https://w3id.org/llm-persona/instance/persona_224/has_achievement_event/c43c5e76937b651f630e> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_224/has_career_position/743610b526a2f9a598b5> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_224/has_domain_understanding/6609b60f8252f97f6638>,
+        <https://w3id.org/llm-persona/instance/persona_224/has_domain_understanding/869278643f400fcb969c>,
+        <https://w3id.org/llm-persona/instance/persona_224/has_domain_understanding/dacaa8407496aedc5e7e>,
+        <https://w3id.org/llm-persona/instance/persona_224/has_domain_understanding/e49411957ce94daa0bb4> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_224/has_goal/f42c5df5a9a4470a9724> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_224/has_interest/06c71e0a7ee1637a9db8>,
+        <https://w3id.org/llm-persona/instance/persona_224/has_interest/6609b60f8252f97f6638>,
+        <https://w3id.org/llm-persona/instance/persona_224/has_interest/869278643f400fcb969c>,
+        <https://w3id.org/llm-persona/instance/persona_224/has_interest/dacaa8407496aedc5e7e>,
+        <https://w3id.org/llm-persona/instance/persona_224/has_interest/e49411957ce94daa0bb4> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_224/has_occupation/743610b526a2f9a598b5> .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_achievement_event/002da63d851480e83d95> a bio:Event ;
+    rdfs:label "published numerous papers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_achievement_event/c43c5e76937b651f630e> a bio:Event ;
+    rdfs:label "made significant contributions to our understanding of the crucifixion of Jesus Christ"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_career_position/743610b526a2f9a598b5> a bio:Position ;
+    rdfs:label "medical anthropologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_domain_understanding/6609b60f8252f97f6638> a llmp:DomainUnderstanding ;
+    rdfs:label "forensic anthropology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_domain_understanding/869278643f400fcb969c> a llmp:DomainUnderstanding ;
+    rdfs:label "ancient skeletal remains"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_domain_understanding/dacaa8407496aedc5e7e> a llmp:DomainUnderstanding ;
+    rdfs:label "ancient Roman and Jewish cultures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_domain_understanding/e49411957ce94daa0bb4> a llmp:DomainUnderstanding ;
+    rdfs:label "medical anthropology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_goal/f42c5df5a9a4470a9724> a llmp:Goal ;
+    rdfs:label "understanding the crucifixion of Jesus Christ"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_interest/06c71e0a7ee1637a9db8> a llmp:PreferenceStatement ;
+    rdfs:label "crucifixion of Jesus Christ"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_interest/6609b60f8252f97f6638> a llmp:PreferenceStatement ;
+    rdfs:label "forensic anthropology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_interest/869278643f400fcb969c> a llmp:PreferenceStatement ;
+    rdfs:label "ancient skeletal remains"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_interest/dacaa8407496aedc5e7e> a llmp:PreferenceStatement ;
+    rdfs:label "ancient Roman and Jewish cultures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_interest/e49411957ce94daa0bb4> a llmp:PreferenceStatement ;
+    rdfs:label "medical anthropology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_224/has_occupation/743610b526a2f9a598b5> a schema:Occupation ;
+    rdfs:label "medical anthropologist"@en .
+

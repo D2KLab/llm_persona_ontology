@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_22> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_22.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_22/has_career_position/b49eac0c76fa839a1301> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_22/has_community/45a5f3ca9d98ce4b4039> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_22/has_domain_understanding/3ba2e2b38db7ab834bc8> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_22/has_goal/6e8f601da9bd24555f9c>,
+        <https://w3id.org/llm-persona/instance/persona_22/has_goal/a3c02b1010313afc9316>,
+        <https://w3id.org/llm-persona/instance/persona_22/has_goal/ae395ea0aa3a4889c08c>,
+        <https://w3id.org/llm-persona/instance/persona_22/has_goal/d86fcc3a357a4c89b192> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_22/has_interest/25a98317ddb25ee3ee67>,
+        <https://w3id.org/llm-persona/instance/persona_22/has_interest/69b7c75b4a0260f2e018>,
+        <https://w3id.org/llm-persona/instance/persona_22/has_interest/d514eccf4551f22cfa61>,
+        <https://w3id.org/llm-persona/instance/persona_22/has_interest/ea1912bba22bb0ac7635> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_22/has_occupation/b49eac0c76fa839a1301> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_22/has_social_role/b49eac0c76fa839a1301> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_22/has_tenor/b49eac0c76fa839a1301>,
+        <https://w3id.org/llm-persona/instance/persona_22/has_tenor/c6daf3f038f288305fff> .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_career_position/b49eac0c76fa839a1301> a bio:Position ;
+    rdfs:label "health and wellness coach"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_community/45a5f3ca9d98ce4b4039> a llmp:Community ;
+    rdfs:label "nutrition and health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_domain_understanding/3ba2e2b38db7ab834bc8> a llmp:DomainUnderstanding ;
+    rdfs:label "extensive knowledge and experience in the field of nutrition and health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_goal/6e8f601da9bd24555f9c> a llmp:Goal ;
+    rdfs:label "help individuals quit smoking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_goal/a3c02b1010313afc9316> a llmp:Goal ;
+    rdfs:label "help clients make informed decisions about their nutrition and supplement choices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_goal/ae395ea0aa3a4889c08c> a llmp:Goal ;
+    rdfs:label "improve overall health and well-being"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_goal/d86fcc3a357a4c89b192> a llmp:Goal ;
+    rdfs:label "achieve health goals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_interest/25a98317ddb25ee3ee67> a llmp:PreferenceStatement ;
+    rdfs:label "nutritional supplements"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_interest/69b7c75b4a0260f2e018> a llmp:PreferenceStatement ;
+    rdfs:label "health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_interest/d514eccf4551f22cfa61> a llmp:PreferenceStatement ;
+    rdfs:label "dietary recommendations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_interest/ea1912bba22bb0ac7635> a llmp:PreferenceStatement ;
+    rdfs:label "nutrition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_occupation/b49eac0c76fa839a1301> a schema:Occupation ;
+    rdfs:label "health and wellness coach"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_social_role/b49eac0c76fa839a1301> a schema:Role ;
+    rdfs:label "health and wellness coach"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_tenor/b49eac0c76fa839a1301> a llmp:CommunicativeTenor ;
+    rdfs:label "health and wellness coach"@en .
+
+<https://w3id.org/llm-persona/instance/persona_22/has_tenor/c6daf3f038f288305fff> a llmp:CommunicativeTenor ;
+    rdfs:label "clients"@en .
+

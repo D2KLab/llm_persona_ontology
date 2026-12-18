@@ -1,0 +1,68 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_21> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_21.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_21/has_career_position/d98e9798daa676e76c7f> ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_21/has_domain_understanding/081bebb98d8c66b6d415>,
+        <https://w3id.org/llm-persona/instance/persona_21/has_domain_understanding/16d58eb51df68af11e38>,
+        <https://w3id.org/llm-persona/instance/persona_21/has_domain_understanding/36218783be3c34b77518>,
+        <https://w3id.org/llm-persona/instance/persona_21/has_domain_understanding/acc98fa264eaf2042f18>,
+        <https://w3id.org/llm-persona/instance/persona_21/has_domain_understanding/bf45dd1ea081c3a8d856> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_21/has_goal/2107d19d7b119b5987ca>,
+        <https://w3id.org/llm-persona/instance/persona_21/has_goal/7c5e14cf98ea87cc79e7> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_21/has_interest/36218783be3c34b77518>,
+        <https://w3id.org/llm-persona/instance/persona_21/has_interest/9f6fe9e07652b1f33447>,
+        <https://w3id.org/llm-persona/instance/persona_21/has_interest/acc98fa264eaf2042f18> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_21/has_occupation/16d58eb51df68af11e38>,
+        <https://w3id.org/llm-persona/instance/persona_21/has_occupation/d98e9798daa676e76c7f> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_21/has_social_role/d98e9798daa676e76c7f> ;
+    llmp:hasSocialStatus "experienced"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_career_position/d98e9798daa676e76c7f> a bio:Position ;
+    rdfs:label "gemologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_domain_understanding/081bebb98d8c66b6d415> a llmp:DomainUnderstanding ;
+    rdfs:label "colors and characteristics of sapphires"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_domain_understanding/16d58eb51df68af11e38> a llmp:DomainUnderstanding ;
+    rdfs:label "gemstone trading"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_domain_understanding/36218783be3c34b77518> a llmp:DomainUnderstanding ;
+    rdfs:label "sapphires"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_domain_understanding/acc98fa264eaf2042f18> a llmp:DomainUnderstanding ;
+    rdfs:label "history and cultural significance of sapphires"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_domain_understanding/bf45dd1ea081c3a8d856> a llmp:DomainUnderstanding ;
+    rdfs:label "mineral properties"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_goal/2107d19d7b119b5987ca> a llmp:Goal ;
+    rdfs:label "study and identification of sapphires"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_goal/7c5e14cf98ea87cc79e7> a llmp:Goal ;
+    rdfs:label "provide insights into the origins and uses of sapphires"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_interest/36218783be3c34b77518> a llmp:PreferenceStatement ;
+    rdfs:label "sapphires"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_interest/9f6fe9e07652b1f33447> a llmp:PreferenceStatement ;
+    rdfs:label "particularly those from Sri Lanka"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_interest/acc98fa264eaf2042f18> a llmp:PreferenceStatement ;
+    rdfs:label "history and cultural significance of sapphires"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_occupation/16d58eb51df68af11e38> a schema:Occupation ;
+    rdfs:label "gemstone trading"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_occupation/d98e9798daa676e76c7f> a schema:Occupation ;
+    rdfs:label "gemologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_21/has_social_role/d98e9798daa676e76c7f> a schema:Role ;
+    rdfs:label "gemologist"@en .
+

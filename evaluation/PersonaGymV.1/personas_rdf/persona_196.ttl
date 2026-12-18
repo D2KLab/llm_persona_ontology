@@ -1,0 +1,33 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_196> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_196.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_196/has_apparent_age/21cee27a52b79f89fa2c> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_196/has_career_position/5541f52abe448088d1c7> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_196/has_home_location/6e36e9be37fd72568e93> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_196/has_interest/a98f8acaa743101de9e8> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_196/has_occupation/5541f52abe448088d1c7> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_196/has_apparent_age/21cee27a52b79f89fa2c> a schema:QuantitativeValue ;
+    rdfs:label "25"@en ;
+    schema:value 25 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_196/has_career_position/5541f52abe448088d1c7> a bio:Position ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_196/has_home_location/6e36e9be37fd72568e93> a schema:Place ;
+    rdfs:label "Paris"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_196/has_interest/a98f8acaa743101de9e8> a llmp:PreferenceStatement ;
+    rdfs:label "vintage cars"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_196/has_occupation/5541f52abe448088d1c7> a schema:Occupation ;
+    rdfs:label "writer"@en .
+

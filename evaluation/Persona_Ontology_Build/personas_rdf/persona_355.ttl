@@ -1,0 +1,39 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_355> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_355.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_355/has_career_position/2df1689c77b797661b89> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_355/has_domain_understanding/13fb5cad203f9eaf9c55>,
+        <https://w3id.org/llm-persona/instance/persona_355/has_domain_understanding/4d41746b91216771b2a3>,
+        <https://w3id.org/llm-persona/instance/persona_355/has_domain_understanding/7c519b007ce9d731ef57> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_355/has_interest/a37a0b28c2d774899a8c> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_355/has_occupation/2df1689c77b797661b89> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_355/has_social_role/2df1689c77b797661b89> .
+
+<https://w3id.org/llm-persona/instance/persona_355/has_career_position/2df1689c77b797661b89> a bio:Position ;
+    rdfs:label "dairy farmer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_355/has_domain_understanding/13fb5cad203f9eaf9c55> a llmp:DomainUnderstanding ;
+    rdfs:label "Holstein cow characteristics and traits"@en .
+
+<https://w3id.org/llm-persona/instance/persona_355/has_domain_understanding/4d41746b91216771b2a3> a llmp:DomainUnderstanding ;
+    rdfs:label "challenges and difficulties of raising dairy cows"@en .
+
+<https://w3id.org/llm-persona/instance/persona_355/has_domain_understanding/7c519b007ce9d731ef57> a llmp:DomainUnderstanding ;
+    rdfs:label "dairy cow breeds and their characteristics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_355/has_interest/a37a0b28c2d774899a8c> a llmp:PreferenceStatement ;
+    rdfs:label "raising Holstein cows"@en .
+
+<https://w3id.org/llm-persona/instance/persona_355/has_occupation/2df1689c77b797661b89> a schema:Occupation ;
+    rdfs:label "dairy farmer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_355/has_social_role/2df1689c77b797661b89> a schema:Role ;
+    rdfs:label "dairy farmer"@en .
+

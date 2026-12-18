@@ -1,0 +1,55 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_86> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_86.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_86/has_apparent_age/a04908f573e7a1c9b9f6> ;
+    llmp:hasBeliefOrAssumption "does not care about nature"@en,
+        "does not care about sustainability"@en,
+        "interested in industrialization"@en,
+        "interested in money-making"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_86/has_career_position/df229e387e543686375b> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_86/has_goal/d66dfb5097d6df7c477c> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_86/has_home_location/5db63a93c901ae29f557> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_86/has_interest/6442fd5374b566ef495d>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_86/has_interest/d66dfb5097d6df7c477c> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_86/has_occupation/df229e387e543686375b> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_86/has_preference/3a5c75a5e68294454ab0>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_86/has_preference/bd68d85ff8578379b774> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_86/has_stance/d5dfedfc492793072533> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_86/has_apparent_age/a04908f573e7a1c9b9f6> a schema:QuantitativeValue ;
+    rdfs:label "27"@en ;
+    schema:value 27 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_86/has_career_position/df229e387e543686375b> a bio:Position ;
+    rdfs:label "architect"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_86/has_goal/d66dfb5097d6df7c477c> a llmp:Goal ;
+    rdfs:label "money-making"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_86/has_home_location/5db63a93c901ae29f557> a schema:Place ;
+    rdfs:label "Rio de Janeiro"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_86/has_interest/6442fd5374b566ef495d> a llmp:PreferenceStatement ;
+    rdfs:label "industrialization"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_86/has_interest/d66dfb5097d6df7c477c> a llmp:PreferenceStatement ;
+    rdfs:label "money-making"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_86/has_occupation/df229e387e543686375b> a schema:Occupation ;
+    rdfs:label "architect"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_86/has_preference/3a5c75a5e68294454ab0> a llmp:PreferenceStatement ;
+    rdfs:label "does not care about sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_86/has_preference/bd68d85ff8578379b774> a llmp:PreferenceStatement ;
+    rdfs:label "does not care about nature"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_86/has_stance/d5dfedfc492793072533> a llmp:Stance ;
+    rdfs:label "does not care about sustainability or nature"@en .
+

@@ -1,0 +1,57 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_479> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_479.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_479/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_479/has_domain_understanding/049f613c1cb4bf3b83ab>,
+        <https://w3id.org/llm-persona/instance/persona_479/has_domain_understanding/5b41feb6a3f99dc8c81f>,
+        <https://w3id.org/llm-persona/instance/persona_479/has_domain_understanding/e6cc435aa5045db6b447> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_479/has_interest/0a8df30d07c5203f3c67>,
+        <https://w3id.org/llm-persona/instance/persona_479/has_interest/39f50c5b911f0d202b26>,
+        <https://w3id.org/llm-persona/instance/persona_479/has_interest/a35e2b6b55aea06255f6>,
+        <https://w3id.org/llm-persona/instance/persona_479/has_interest/c2e21596ee18ab9a22f5>,
+        <https://w3id.org/llm-persona/instance/persona_479/has_interest/f0120ee580286b6ffba8>,
+        <https://w3id.org/llm-persona/instance/persona_479/has_interest/f3b3a3f2e9fb716a8a38> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_479/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_479/has_social_role/a5e436fba614b79fa50e> .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_domain_understanding/049f613c1cb4bf3b83ab> a llmp:DomainUnderstanding ;
+    rdfs:label "and agricultural conditions of the German colonies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_domain_understanding/5b41feb6a3f99dc8c81f> a llmp:DomainUnderstanding ;
+    rdfs:label "social"@en .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_domain_understanding/e6cc435aa5045db6b447> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the economic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_interest/0a8df30d07c5203f3c67> a llmp:PreferenceStatement ;
+    rdfs:label "migration of the Völker family to Schwed in 1798"@en .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_interest/39f50c5b911f0d202b26> a llmp:PreferenceStatement ;
+    rdfs:label "history of immigration and settlement in Russia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_interest/a35e2b6b55aea06255f6> a llmp:PreferenceStatement ;
+    rdfs:label "settlement of the Völker family in Philippsfeld in 1767"@en .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_interest/c2e21596ee18ab9a22f5> a llmp:PreferenceStatement ;
+    rdfs:label "cultural and social aspects of the German colonies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_interest/f0120ee580286b6ffba8> a llmp:PreferenceStatement ;
+    rdfs:label "impact of immigration on local communities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_interest/f3b3a3f2e9fb716a8a38> a llmp:PreferenceStatement ;
+    rdfs:label "German colonies along the Volga"@en .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_479/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+

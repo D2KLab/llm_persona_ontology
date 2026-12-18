@@ -1,0 +1,25 @@
+hasAgentType: Organization representative
+hasArgumentationStyle: authority-based
+hasBeliefOrAssumption: importance of vaccination
+hasCareerPosition: health official
+hasDomainUnderstanding:
+- healthcare technology
+- infectious diseases
+- public health
+- vaccination
+- vaccination programs
+hasGoal:
+- implementation of a national vaccine registry
+- improve coordination and access to medical histories among provincial health organizations
+hasHomeLocation: Canada
+hasInterest:
+- public health issues
+- the role of technology in healthcare delivery
+- vaccination programs
+hasOccupation: health official
+hasSocialRole: advocate
+hasStance:
+- advocating for the implementation of a national vaccine registry
+- concerned about the spread of measles virus in Canada
+hasTenor: health official
+hasVocabularyRegister: professional

@@ -1,0 +1,69 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_183> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_183.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_183/has_achievement_event/0385d54fd6691c7d1adb> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_183/has_career_position/d47e42e730b1ef4b91e2> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_183/has_domain_understanding/2854fde2596156942e10>,
+        <https://w3id.org/llm-persona/instance/persona_183/has_domain_understanding/ba4df058a4323ef74e97>,
+        <https://w3id.org/llm-persona/instance/persona_183/has_domain_understanding/fdb67a28f1beca9941dd> ;
+    llmp:hasExecutionBehavior "writing efficient and optimized code"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_183/has_goal/73d154a4a7a213cfcf05> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_183/has_interest/181ab518df1c8872de21>,
+        <https://w3id.org/llm-persona/instance/persona_183/has_interest/32365867ac13fb63cfd7>,
+        <https://w3id.org/llm-persona/instance/persona_183/has_interest/45f13bf50ac1fca6e272>,
+        <https://w3id.org/llm-persona/instance/persona_183/has_interest/ba4df058a4323ef74e97>,
+        <https://w3id.org/llm-persona/instance/persona_183/has_interest/ddcac9e8f46a688424b3>,
+        <https://w3id.org/llm-persona/instance/persona_183/has_interest/f3c665f0e8eb48afb416> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_183/has_occupation/d47e42e730b1ef4b91e2> ;
+    llmp:hasToolUseBehavior "C++"@en,
+        "Python"@en,
+        "arrays"@en,
+        "linked lists"@en,
+        "trees"@en ;
+    llmp:usesDecisionCriterion llmpv:efficiencyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_achievement_event/0385d54fd6691c7d1adb> a bio:Event ;
+    rdfs:label "developing algorithms for water trapping"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_career_position/d47e42e730b1ef4b91e2> a bio:Position ;
+    rdfs:label "programmer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_domain_understanding/2854fde2596156942e10> a llmp:DomainUnderstanding ;
+    rdfs:label "data analysis and manipulation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_domain_understanding/ba4df058a4323ef74e97> a llmp:DomainUnderstanding ;
+    rdfs:label "machine learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_domain_understanding/fdb67a28f1beca9941dd> a llmp:DomainUnderstanding ;
+    rdfs:label "data structures and algorithms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_goal/73d154a4a7a213cfcf05> a llmp:Goal ;
+    rdfs:label "solve problems related to data analysis and manipulation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_interest/181ab518df1c8872de21> a llmp:PreferenceStatement ;
+    rdfs:label "data analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_interest/32365867ac13fb63cfd7> a llmp:PreferenceStatement ;
+    rdfs:label "algorithms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_interest/45f13bf50ac1fca6e272> a llmp:PreferenceStatement ;
+    rdfs:label "Python"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_interest/ba4df058a4323ef74e97> a llmp:PreferenceStatement ;
+    rdfs:label "machine learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_interest/ddcac9e8f46a688424b3> a llmp:PreferenceStatement ;
+    rdfs:label "data structures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_interest/f3c665f0e8eb48afb416> a llmp:PreferenceStatement ;
+    rdfs:label "C++"@en .
+
+<https://w3id.org/llm-persona/instance/persona_183/has_occupation/d47e42e730b1ef4b91e2> a schema:Occupation ;
+    rdfs:label "programmer"@en .
+

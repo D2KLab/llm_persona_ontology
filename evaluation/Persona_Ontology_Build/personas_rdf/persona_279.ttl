@@ -1,0 +1,84 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_279> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_279.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_279/has_affiliation/fb232be55301e63e257c> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_279/has_career_position/d3fc2180c213367fcd18> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/2756653f4860b8d8cb54>,
+        <https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/44e7b680293f4adfd7b7>,
+        <https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/bcf34d0e951b709bf095>,
+        <https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/c3b5fa790890981e4f67>,
+        <https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/d8f15b433d987b29d04b>,
+        <https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/fca3cce6a3b80d36a3b6> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_279/has_goal/a86a2c06d34df9919527> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_279/has_interest/1b0fb50b9f3059c22b26>,
+        <https://w3id.org/llm-persona/instance/persona_279/has_interest/d215a0b08f0c0e939426>,
+        <https://w3id.org/llm-persona/instance/persona_279/has_interest/e5ca2d939a8e89c74f4f>,
+        <https://w3id.org/llm-persona/instance/persona_279/has_interest/ff7b3782e3867415c72e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_279/has_occupation/d3fc2180c213367fcd18> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_279/has_social_role/d3fc2180c213367fcd18> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_279/has_stance/2857a08a5fe68ce4b60b>,
+        <https://w3id.org/llm-persona/instance/persona_279/has_stance/aed6952f300eef232049> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_279/has_tenor/d3fc2180c213367fcd18> .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_affiliation/fb232be55301e63e257c> a schema:Thing ;
+    rdfs:label "Angevine Middle School"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_career_position/d3fc2180c213367fcd18> a bio:Position ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/2756653f4860b8d8cb54> a llmp:DomainUnderstanding ;
+    rdfs:label "family agricultural/migrant history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/44e7b680293f4adfd7b7> a llmp:DomainUnderstanding ;
+    rdfs:label "local Latino migrant contributions to the U.S. food industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/bcf34d0e951b709bf095> a llmp:DomainUnderstanding ;
+    rdfs:label "agriculture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/c3b5fa790890981e4f67> a llmp:DomainUnderstanding ;
+    rdfs:label "migrant workers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/d8f15b433d987b29d04b> a llmp:DomainUnderstanding ;
+    rdfs:label "Angevine Middle School curriculum and resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_domain_understanding/fca3cce6a3b80d36a3b6> a llmp:DomainUnderstanding ;
+    rdfs:label "teaching and learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_goal/a86a2c06d34df9919527> a llmp:Goal ;
+    rdfs:label "use lessons as an opportunity for research into family agricultural/migrant history or other topics of student interest"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_interest/1b0fb50b9f3059c22b26> a llmp:PreferenceStatement ;
+    rdfs:label "teaching and learning in agriculture and migrant workers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_interest/d215a0b08f0c0e939426> a llmp:PreferenceStatement ;
+    rdfs:label "highlighting local Latino migrant contributions to the U.S. food industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_interest/e5ca2d939a8e89c74f4f> a llmp:PreferenceStatement ;
+    rdfs:label "lessons migrant workers learn from their work"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_interest/ff7b3782e3867415c72e> a llmp:PreferenceStatement ;
+    rdfs:label "contributions of migrant workers to the country"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_occupation/d3fc2180c213367fcd18> a schema:Occupation ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_social_role/d3fc2180c213367fcd18> a schema:Role ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_stance/2857a08a5fe68ce4b60b> a llmp:Stance ;
+    rdfs:label "interested in the contributions of migrant workers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_stance/aed6952f300eef232049> a llmp:Stance ;
+    rdfs:label "interested in highlighting local Latino migrant contributions to the U.S. food industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_279/has_tenor/d3fc2180c213367fcd18> a llmp:CommunicativeTenor ;
+    rdfs:label "teacher"@en .
+

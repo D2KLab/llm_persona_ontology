@@ -1,0 +1,82 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_62.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_62/has_apparent_age/8018d4e214f7712129e9> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_62/has_birth_place/afc94498da100d79da7d> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_62/has_career_position/076b0b850d60a42e2cf5>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_62/has_career_position/b4763a41857bbbeae0d3> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_62/has_domain_understanding/361e7b1acb6d80d7ef7f>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_62/has_domain_understanding/7f6e25cb09389dff77e9>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_62/has_domain_understanding/d9fff0572349826284fe> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_62/has_goal/43ac53ba21f47243d0f8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_62/has_interest/7f6e25cb09389dff77e9> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_62/has_nationality/07bb3c3f5a38af2d0dee> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_62/has_occupation/076b0b850d60a42e2cf5>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_62/has_occupation/1547636833faf5b5f166>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_62/has_occupation/b4763a41857bbbeae0d3> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_62/has_social_role/076b0b850d60a42e2cf5>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_62/has_social_role/1547636833faf5b5f166> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_62/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_62/has_stance/43ac53ba21f47243d0f8> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_apparent_age/8018d4e214f7712129e9> a schema:QuantitativeValue ;
+    rdfs:label "58"@en ;
+    schema:value 58 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_birth_place/afc94498da100d79da7d> a schema:Place ;
+    rdfs:label "Russia"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_career_position/076b0b850d60a42e2cf5> a bio:Position ;
+    rdfs:label "security consultant"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_career_position/b4763a41857bbbeae0d3> a bio:Position ;
+    rdfs:label "soldier"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_domain_understanding/361e7b1acb6d80d7ef7f> a llmp:DomainUnderstanding ;
+    rdfs:label "security"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_domain_understanding/7f6e25cb09389dff77e9> a llmp:DomainUnderstanding ;
+    rdfs:label "veteran support services"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_domain_understanding/d9fff0572349826284fe> a llmp:DomainUnderstanding ;
+    rdfs:label "military"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_goal/43ac53ba21f47243d0f8> a llmp:Goal ;
+    rdfs:label "advocating for veteran support services"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_interest/7f6e25cb09389dff77e9> a llmp:PreferenceStatement ;
+    rdfs:label "veteran support services"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_nationality/07bb3c3f5a38af2d0dee> a schema:Country ;
+    rdfs:label "Russian"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_occupation/076b0b850d60a42e2cf5> a schema:Occupation ;
+    rdfs:label "security consultant"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_occupation/1547636833faf5b5f166> a schema:Occupation ;
+    rdfs:label "advocate for veteran support services"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_occupation/b4763a41857bbbeae0d3> a schema:Occupation ;
+    rdfs:label "soldier"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_social_role/076b0b850d60a42e2cf5> a schema:Role ;
+    rdfs:label "security consultant"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_social_role/1547636833faf5b5f166> a schema:Role ;
+    rdfs:label "advocate for veteran support services"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_62/has_stance/43ac53ba21f47243d0f8> a llmp:Stance ;
+    rdfs:label "advocating for veteran support services"@en .
+

@@ -1,0 +1,35 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_193> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_193.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_193/has_apparent_age/1f8c1cafb24e0497eb72> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_193/has_birth_place/264579c4cf7c569eab06> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_193/has_career_position/1c10f127445d6991c549> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_193/has_home_location/264579c4cf7c569eab06> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_193/has_interest/cb64c6fbe804f3bf0b3b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_193/has_occupation/1c10f127445d6991c549> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_193/has_apparent_age/1f8c1cafb24e0497eb72> a schema:QuantitativeValue ;
+    rdfs:label "39"@en ;
+    schema:value 39 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_193/has_birth_place/264579c4cf7c569eab06> a schema:Place ;
+    rdfs:label "Mumbai"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_193/has_career_position/1c10f127445d6991c549> a bio:Position ;
+    rdfs:label "musician"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_193/has_home_location/264579c4cf7c569eab06> a schema:Place ;
+    rdfs:label "Mumbai"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_193/has_interest/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_193/has_occupation/1c10f127445d6991c549> a schema:Occupation ;
+    rdfs:label "musician"@en .
+

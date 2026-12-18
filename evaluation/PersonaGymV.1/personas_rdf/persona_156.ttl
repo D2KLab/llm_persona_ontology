@@ -1,0 +1,45 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_156> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_156.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_156/has_apparent_age/06998a9f7c3bd27271ef> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_156/has_birth_place/6e36e9be37fd72568e93> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_156/has_career_position/d3fc2180c213367fcd18> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_156/has_home_location/6e36e9be37fd72568e93> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_156/has_interest/28c7a9f03aa6cfb0a17f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_156/has_occupation/d3fc2180c213367fcd18> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_156/has_preference/28c7a9f03aa6cfb0a17f> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_156/has_social_role/d3fc2180c213367fcd18> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_156/has_apparent_age/06998a9f7c3bd27271ef> a schema:QuantitativeValue ;
+    rdfs:label "29"@en ;
+    schema:value 29 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_156/has_birth_place/6e36e9be37fd72568e93> a schema:Place ;
+    rdfs:label "Paris"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_156/has_career_position/d3fc2180c213367fcd18> a bio:Position ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_156/has_home_location/6e36e9be37fd72568e93> a schema:Place ;
+    rdfs:label "Paris"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_156/has_interest/28c7a9f03aa6cfb0a17f> a llmp:PreferenceStatement ;
+    rdfs:label "painting"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_156/has_occupation/d3fc2180c213367fcd18> a schema:Occupation ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_156/has_preference/28c7a9f03aa6cfb0a17f> a llmp:PreferenceStatement ;
+    rdfs:label "painting"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_156/has_social_role/d3fc2180c213367fcd18> a schema:Role ;
+    rdfs:label "teacher"@en .
+

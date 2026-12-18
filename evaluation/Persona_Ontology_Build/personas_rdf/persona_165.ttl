@@ -1,0 +1,74 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_165> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_165.txt> ;
+    llmp:hasBeliefOrAssumption "renewable energy and sustainable practices"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_165/has_domain_understanding/991fade8616624cd2d28>,
+        <https://w3id.org/llm-persona/instance/persona_165/has_domain_understanding/df49a0fe4079dd26d756>,
+        <https://w3id.org/llm-persona/instance/persona_165/has_domain_understanding/ec20a87ef492631a871a> ;
+    llmp:hasExpectation "potential for job creation and economic growth in their state"@en,
+        "potential of the FutureGen project to transform coal into a cleaner energy source"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_165/has_goal/7269a16fac09ab0d3f66>,
+        <https://w3id.org/llm-persona/instance/persona_165/has_goal/c5cdc19738d59cba0605>,
+        <https://w3id.org/llm-persona/instance/persona_165/has_goal/e1caa95c99b7d9fee83f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_165/has_interest/17593974b51767f2496b>,
+        <https://w3id.org/llm-persona/instance/persona_165/has_interest/731c3c6eda0305936af6>,
+        <https://w3id.org/llm-persona/instance/persona_165/has_interest/7955463d6ffa76c73f46>,
+        <https://w3id.org/llm-persona/instance/persona_165/has_interest/a9803bbe3ba95987bab1>,
+        <https://w3id.org/llm-persona/instance/persona_165/has_interest/df49a0fe4079dd26d756> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_165/has_preference/17593974b51767f2496b>,
+        <https://w3id.org/llm-persona/instance/persona_165/has_preference/a9803bbe3ba95987bab1> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_165/has_stance/1b96a13a9b21df8ae0d0>,
+        <https://w3id.org/llm-persona/instance/persona_165/has_stance/5b30b3a271500de86f5e>,
+        <https://w3id.org/llm-persona/instance/persona_165/has_stance/6c0c8b7347a6bae8f78a> .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_domain_understanding/991fade8616624cd2d28> a llmp:DomainUnderstanding ;
+    rdfs:label "technical aspects of the project"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_domain_understanding/df49a0fe4079dd26d756> a llmp:DomainUnderstanding ;
+    rdfs:label "economic benefits of the project"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_domain_understanding/ec20a87ef492631a871a> a llmp:DomainUnderstanding ;
+    rdfs:label "capture and storage of carbon dioxide"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_goal/7269a16fac09ab0d3f66> a llmp:Goal ;
+    rdfs:label "supporting the development of this innovative technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_goal/c5cdc19738d59cba0605> a llmp:Goal ;
+    rdfs:label "near-zero-emissions coal power plant"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_goal/e1caa95c99b7d9fee83f> a llmp:Goal ;
+    rdfs:label "contribute to the development of a state-of-the-art"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_interest/17593974b51767f2496b> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_interest/731c3c6eda0305936af6> a llmp:PreferenceStatement ;
+    rdfs:label "FutureGen project"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_interest/7955463d6ffa76c73f46> a llmp:PreferenceStatement ;
+    rdfs:label "technical aspects of carbon dioxide capture and storage"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_interest/a9803bbe3ba95987bab1> a llmp:PreferenceStatement ;
+    rdfs:label "renewable energy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_interest/df49a0fe4079dd26d756> a llmp:PreferenceStatement ;
+    rdfs:label "economic benefits of the project"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_preference/17593974b51767f2496b> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_preference/a9803bbe3ba95987bab1> a llmp:PreferenceStatement ;
+    rdfs:label "renewable energy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_stance/1b96a13a9b21df8ae0d0> a llmp:Stance ;
+    rdfs:label "intrigued by the potential of the FutureGen project"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_stance/5b30b3a271500de86f5e> a llmp:Stance ;
+    rdfs:label "passionate about renewable energy and sustainable practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_165/has_stance/6c0c8b7347a6bae8f78a> a llmp:Stance ;
+    rdfs:label "committed to supporting the development of this innovative technology"@en .
+

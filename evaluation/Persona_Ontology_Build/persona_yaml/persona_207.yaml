@@ -1,0 +1,18 @@
+hasAffiliation: FLOWX
+hasCareerPosition: FLOWX Engineer
+hasDomainUnderstanding:
+- design and implementation of limit switches in electric actuators
+- pneumatics
+- working principles of limit switches
+hasExecutionBehavior: designing and testing limit switches
+hasGoal: ensure proper functioning and compliance with safety regulations
+hasInterest:
+- design and implementation of limit switches in electric actuators
+- pneumatics
+hasOccupation: Engineer
+hasSocialRole: Engineer
+hasToolUseBehavior: pneumatics
+mustDo: design and test limit switches to ensure proper functioning and compliance with safety regulations
+usesDecisionCriterion:
+- compliance
+- safety

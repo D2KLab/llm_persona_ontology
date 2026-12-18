@@ -1,0 +1,74 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_469> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_469.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_469/has_achievement_event/564c80b0bfaa69ef6061> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_469/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_469/has_community/1d70331cec7ab2910c0a> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_469/has_domain_understanding/1d70331cec7ab2910c0a>,
+        <https://w3id.org/llm-persona/instance/persona_469/has_domain_understanding/90fd1894d78ea29d2d47>,
+        <https://w3id.org/llm-persona/instance/persona_469/has_domain_understanding/c2c4ad6c452f984f825f> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_469/has_education_training_event/3bd4944db972896a4d5a>,
+        <https://w3id.org/llm-persona/instance/persona_469/has_education_training_event/fda9f67ec86e888b6a78> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_469/has_goal/44db028c3d8616731de1> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_469/has_interest/32c13f9db823e4359608>,
+        <https://w3id.org/llm-persona/instance/persona_469/has_interest/a1f3e84f8e966bee5365>,
+        <https://w3id.org/llm-persona/instance/persona_469/has_interest/d46eff257d2ece12a0b5>,
+        <https://w3id.org/llm-persona/instance/persona_469/has_interest/df18ba1071cec2f3b66a> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_469/has_life_event/fde035ad524bf515e6b6> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_469/has_occupation/45d4779c23bde8b7c753> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_469/has_social_role/a5e436fba614b79fa50e> ;
+    llmp:mayDo "conducted research on natural killer cells using animal models"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_achievement_event/564c80b0bfaa69ef6061> a bio:Event ;
+    rdfs:label "conducted research on natural killer cells using animal models"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_community/1d70331cec7ab2910c0a> a llmp:Community ;
+    rdfs:label "immunology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_domain_understanding/1d70331cec7ab2910c0a> a llmp:DomainUnderstanding ;
+    rdfs:label "immunology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_domain_understanding/90fd1894d78ea29d2d47> a llmp:DomainUnderstanding ;
+    rdfs:label "and the development and function of natural killer cells"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_domain_understanding/c2c4ad6c452f984f825f> a llmp:DomainUnderstanding ;
+    rdfs:label "genetic and molecular biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_education_training_event/3bd4944db972896a4d5a> a bio:Event ;
+    rdfs:label "expertise in immunology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_education_training_event/fda9f67ec86e888b6a78> a bio:Event ;
+    rdfs:label "expertise in genetic and molecular biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_goal/44db028c3d8616731de1> a llmp:Goal ;
+    rdfs:label "develop further research in this area"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_interest/32c13f9db823e4359608> a llmp:PreferenceStatement ;
+    rdfs:label "how they contribute to the immune response in the context of disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_interest/a1f3e84f8e966bee5365> a llmp:PreferenceStatement ;
+    rdfs:label "using these findings to develop further research in this area"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_interest/d46eff257d2ece12a0b5> a llmp:PreferenceStatement ;
+    rdfs:label "development and function of natural killer cells"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_interest/df18ba1071cec2f3b66a> a llmp:PreferenceStatement ;
+    rdfs:label "how the development of natural killer cells is regulated"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_life_event/fde035ad524bf515e6b6> a bio:Event ;
+    rdfs:label "conducted research on natural killer cells"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_occupation/45d4779c23bde8b7c753> a schema:Occupation ;
+    rdfs:label "researcher in immunology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_469/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+

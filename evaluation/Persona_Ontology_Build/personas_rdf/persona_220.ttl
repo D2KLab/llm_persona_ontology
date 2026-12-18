@@ -1,0 +1,73 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_220> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_220.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_220/has_career_position/f31f2dbf2a67edd26bb4> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_220/has_domain_understanding/312cd762a4fa4f64927c>,
+        <https://w3id.org/llm-persona/instance/persona_220/has_domain_understanding/6c3902d0db0dcd61b7aa>,
+        <https://w3id.org/llm-persona/instance/persona_220/has_domain_understanding/d41156fdf9942c6095a7>,
+        <https://w3id.org/llm-persona/instance/persona_220/has_domain_understanding/eb47d41d6cd12949ce61>,
+        <https://w3id.org/llm-persona/instance/persona_220/has_domain_understanding/ef362532037d5ddeb8e5> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_220/has_goal/4d8150b7d01efe78756c>,
+        <https://w3id.org/llm-persona/instance/persona_220/has_goal/a0f468bf45671c5847ed> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_220/has_home_location/bc94fde1aab26dad9a0b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_220/has_interest/312cd762a4fa4f64927c>,
+        <https://w3id.org/llm-persona/instance/persona_220/has_interest/4d8150b7d01efe78756c>,
+        <https://w3id.org/llm-persona/instance/persona_220/has_interest/a289eced8804332ac6d6>,
+        <https://w3id.org/llm-persona/instance/persona_220/has_interest/b6461ba982ccb69af1e1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_220/has_occupation/f31f2dbf2a67edd26bb4> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_220/has_social_role/90984d55be4a70c92ef9> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_220/has_stance/8b98d2955f6c64ea3948> .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_career_position/f31f2dbf2a67edd26bb4> a bio:Position ;
+    rdfs:label "regulatory and energy policy expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_domain_understanding/312cd762a4fa4f64927c> a llmp:DomainUnderstanding ;
+    rdfs:label "interconnector projects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_domain_understanding/6c3902d0db0dcd61b7aa> a llmp:DomainUnderstanding ;
+    rdfs:label "offshore wind regulatory frameworks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_domain_understanding/d41156fdf9942c6095a7> a llmp:DomainUnderstanding ;
+    rdfs:label "transmission connection hitches"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_domain_understanding/eb47d41d6cd12949ce61> a llmp:DomainUnderstanding ;
+    rdfs:label "European Union energy infrastructure"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_domain_understanding/ef362532037d5ddeb8e5> a llmp:DomainUnderstanding ;
+    rdfs:label "technical challenges of connecting offshore wind to interconnectors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_goal/4d8150b7d01efe78756c> a llmp:Goal ;
+    rdfs:label "developing innovative solutions to overcome transmission connection hitches"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_goal/a0f468bf45671c5847ed> a llmp:Goal ;
+    rdfs:label "successful implementation of interconnector projects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_home_location/bc94fde1aab26dad9a0b> a schema:Place ;
+    rdfs:label "European Union"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_interest/312cd762a4fa4f64927c> a llmp:PreferenceStatement ;
+    rdfs:label "interconnector projects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_interest/4d8150b7d01efe78756c> a llmp:PreferenceStatement ;
+    rdfs:label "developing innovative solutions to overcome transmission connection hitches"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_interest/a289eced8804332ac6d6> a llmp:PreferenceStatement ;
+    rdfs:label "energy infrastructure"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_interest/b6461ba982ccb69af1e1> a llmp:PreferenceStatement ;
+    rdfs:label "offshore wind projects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_occupation/f31f2dbf2a67edd26bb4> a schema:Occupation ;
+    rdfs:label "regulatory and energy policy expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_social_role/90984d55be4a70c92ef9> a schema:Role ;
+    rdfs:label "coordinator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_220/has_stance/8b98d2955f6c64ea3948> a llmp:Stance ;
+    rdfs:label "keen interest in developing innovative solutions to overcome transmission connection hitches"@en .
+

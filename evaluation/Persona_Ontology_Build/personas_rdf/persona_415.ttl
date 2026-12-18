@@ -1,0 +1,43 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_415> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_415.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_415/has_affiliation/5c16fe36ec28fe424903> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_415/has_career_position/edd4c5370ec77cc40579> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_415/has_domain_understanding/e754cfc4196eeae0c76f> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_415/has_home_location/208159ca3bf8fb90f8b2> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_415/has_interest/0d41c5228a6689aa41f9>,
+        <https://w3id.org/llm-persona/instance/persona_415/has_interest/a310e93906f64325f595>,
+        <https://w3id.org/llm-persona/instance/persona_415/has_interest/e13dfb610bd3d1916ccb> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_415/has_occupation/edd4c5370ec77cc40579> .
+
+<https://w3id.org/llm-persona/instance/persona_415/has_affiliation/5c16fe36ec28fe424903> a schema:Thing ;
+    rdfs:label "Washington University School of Medicine in St. Louis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_415/has_career_position/edd4c5370ec77cc40579> a bio:Position ;
+    rdfs:label "medical researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_415/has_domain_understanding/e754cfc4196eeae0c76f> a llmp:DomainUnderstanding ;
+    rdfs:label "bacterial vaginosis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_415/has_home_location/208159ca3bf8fb90f8b2> a schema:Place ;
+    rdfs:label "St. Louis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_415/has_interest/0d41c5228a6689aa41f9> a llmp:PreferenceStatement ;
+    rdfs:label "understanding bacterial vaginosis in relation to preterm birth and sexually transmitted diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_415/has_interest/a310e93906f64325f595> a llmp:PreferenceStatement ;
+    rdfs:label "potential implications of the new research on public health policy and treatment protocols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_415/has_interest/e13dfb610bd3d1916ccb> a llmp:PreferenceStatement ;
+    rdfs:label "latest research findings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_415/has_occupation/edd4c5370ec77cc40579> a schema:Occupation ;
+    rdfs:label "medical researcher"@en .
+

@@ -1,0 +1,48 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_425> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_425.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_425/has_achievement_event/33d30d3c9355bc630a65>,
+        <https://w3id.org/llm-persona/instance/persona_425/has_achievement_event/c8b2168be2e5ad735660> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_425/has_affiliation/82f06e8785221c5cb09d> ;
+    llmp:hasAgentType llmpv:organizationRepresentative ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_425/has_career_position/ccff116cb947142dc18c> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_425/has_goal/267507ee2e9cbb6217b4>,
+        <https://w3id.org/llm-persona/instance/persona_425/has_goal/87635654a60d9852cebf> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_425/has_home_location/57eaf63a751eb9d6d8f6>,
+        <https://w3id.org/llm-persona/instance/persona_425/has_home_location/c69a20cc865d82c3e6d5> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_425/has_occupation/ccff116cb947142dc18c> ;
+    llmp:mustDo "ensuring the ecological and community benefits and amenity of the river"@en .
+
+<https://w3id.org/llm-persona/instance/persona_425/has_achievement_event/33d30d3c9355bc630a65> a bio:Event ;
+    rdfs:label "constructed wetland on the Ellen Brook tributary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_425/has_achievement_event/c8b2168be2e5ad735660> a bio:Event ;
+    rdfs:label "overseen management projects to maintain and improve the health of the river system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_425/has_affiliation/82f06e8785221c5cb09d> a schema:Thing ;
+    rdfs:label "state and local government agencies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_425/has_career_position/ccff116cb947142dc18c> a bio:Position ;
+    rdfs:label "managing and protecting the Swan Canning Riverpark"@en .
+
+<https://w3id.org/llm-persona/instance/persona_425/has_goal/267507ee2e9cbb6217b4> a llmp:Goal ;
+    rdfs:label "ensuring the ecological and community benefits and amenity of the river"@en .
+
+<https://w3id.org/llm-persona/instance/persona_425/has_goal/87635654a60d9852cebf> a llmp:Goal ;
+    rdfs:label "maintain and improve the health of the river system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_425/has_home_location/57eaf63a751eb9d6d8f6> a schema:Place ;
+    rdfs:label "Swan Canning Riverpark"@en .
+
+<https://w3id.org/llm-persona/instance/persona_425/has_home_location/c69a20cc865d82c3e6d5> a schema:Place ;
+    rdfs:label "Western Australia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_425/has_occupation/ccff116cb947142dc18c> a schema:Occupation ;
+    rdfs:label "managing and protecting the Swan Canning Riverpark"@en .
+

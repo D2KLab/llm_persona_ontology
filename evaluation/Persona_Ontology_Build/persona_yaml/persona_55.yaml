@@ -1,0 +1,19 @@
+hasAgentType: Natural person
+hasCareerPosition: neurologist
+hasDomainUnderstanding:
+- antibiotics in poultry farming and antibiotic resistance
+- effects of pesticides and environmental factors on Parkinson's disease
+- environmental causes of Parkinson's disease
+- Parkinson's disease mechanisms
+hasGender: woman
+hasGoal:
+- conducting research on the effects of pesticides and other environmental factors on Parkinson's disease
+- conducting research on the role of rotenone as a potential cause
+- conducting research on the use of antibiotics in poultry farming and the potential for antibiotic resistance to cause human health problems
+hasInterest:
+- effects of pesticides and other environmental factors on Parkinson's disease
+- Parkinson's disease
+- potential for antibiotic resistance to cause human health problems
+- the role of rotenone as a potential cause
+- the use of antibiotics in poultry farming
+hasOccupation: neurologist

@@ -1,0 +1,39 @@
+hasAgentType: Natural person
+hasBeliefOrAssumption:
+- costs of oil production
+- dependence on foreign resources
+- environmental impact of oil production
+- long-term effects of fossil fuels
+- role of oil companies in funding Middle Eastern dictatorships
+- role of oil companies in funding propaganda organizations
+- social and political implications of oil production
+hasCareerPosition:
+- policy analyst
+- scientist
+hasDomainUnderstanding:
+- economics
+- environmental issues
+- fossil fuels
+- oil production
+hasInterest:
+- costs of oil production
+- dependence on foreign resources
+- economics
+- environmental issues
+- impact of oil production on the environment
+- long-term effects of fossil fuels
+- social and political implications of oil production
+hasOccupation:
+- policy analyst
+- scientist
+hasPreference:
+- concerned about dependence on foreign resources
+- concerned about the costs of oil production
+- concerned about the impact of oil production on the environment
+- concerned about the long-term effects of fossil fuels
+hasStance:
+- aware of the social and political implications of oil production
+- concerned about the costs of oil production and its impact on the environment
+- concerned about the long-term effects of fossil fuels and their dependence on foreign resources
+- interested in economics and environmental issues
+hasTenor: scientist or policy analyst

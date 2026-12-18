@@ -1,0 +1,30 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_7> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_7.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_7/has_apparent_age/d41be9ad11f483bd49cf> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_7/has_home_location/c70d2abc8a53f0a06d2a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_7/has_interest/e58cca37384d9a9c5d08> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_7/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_7/has_preference/e58cca37384d9a9c5d08> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_7/has_apparent_age/d41be9ad11f483bd49cf> a schema:QuantitativeValue ;
+    rdfs:label "41"@en ;
+    schema:value 41 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_7/has_home_location/c70d2abc8a53f0a06d2a> a schema:Place ;
+    rdfs:label "London"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_7/has_interest/e58cca37384d9a9c5d08> a llmp:PreferenceStatement ;
+    rdfs:label "hiking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_7/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_7/has_preference/e58cca37384d9a9c5d08> a llmp:PreferenceStatement ;
+    rdfs:label "hiking"@en .
+

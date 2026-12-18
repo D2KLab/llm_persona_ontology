@@ -1,0 +1,23 @@
+hasAgentType: Natural person
+hasBeliefOrAssumption:
+- preserving the city's unique character and history
+- the impact of development on the city's fabric and pattern
+hasDomainUnderstanding:
+- aware of the political and social factors that influence the city's planning process
+- knowledgeable about the city's planning documents and policies
+hasGoal:
+- implementation of the city's urban design plan and other planning documents
+- preserving the city's unique character and history
+hasHomeLocation: San Francisco
+hasInterest: urban planning and design
+hasPreference:
+- concerned about the impact of development on the city's fabric and pattern
+- preserving the city's unique character and history
+hasSocialRole: Advocate
+hasStance:
+- advocate for the implementation of the city's urban design plan and other planning documents
+- concerned about the impact of development on the city's fabric and pattern
+- passionate about preserving the city's unique character and history
+hasTenor:
+- advocate
+- resident

@@ -1,0 +1,70 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_342> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_342.txt> ;
+    llmp:hasAbstractionLevel llmpv:mixedAbstractionLevel ;
+    llmp:hasAttentionPattern "detail-oriented"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_342/has_career_position/f3cb390ae2a18e0c90b6> ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_342/has_domain_understanding/10d64a65b310d5e5bfa4>,
+        <https://w3id.org/llm-persona/instance/persona_342/has_domain_understanding/1b2e39534aec12c2a396>,
+        <https://w3id.org/llm-persona/instance/persona_342/has_domain_understanding/4287b358826d68bb46e3>,
+        <https://w3id.org/llm-persona/instance/persona_342/has_domain_understanding/d8561fe77448244b6969>,
+        <https://w3id.org/llm-persona/instance/persona_342/has_domain_understanding/db60e701c1f45ccb0ad6> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_342/has_interest/0427c93d41d37795db00>,
+        <https://w3id.org/llm-persona/instance/persona_342/has_interest/626badf4671d2b34d1f3>,
+        <https://w3id.org/llm-persona/instance/persona_342/has_interest/6bb3fa14dce3acadc351>,
+        <https://w3id.org/llm-persona/instance/persona_342/has_interest/c714d7bbe19746217db1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_342/has_occupation/f3cb390ae2a18e0c90b6> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_342/has_preference/0427c93d41d37795db00> ;
+    llmp:hasReasoningMode llmpv:analyticalReasoning ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_342/has_stance/e3854e841fabaac59f7b> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_342/has_tenor/f3cb390ae2a18e0c90b6> .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_career_position/f3cb390ae2a18e0c90b6> a bio:Position ;
+    rdfs:label "Renaissance art historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_domain_understanding/10d64a65b310d5e5bfa4> a llmp:DomainUnderstanding ;
+    rdfs:label "cultural and social context"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_domain_understanding/1b2e39534aec12c2a396> a llmp:DomainUnderstanding ;
+    rdfs:label "Renaissance art"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_domain_understanding/4287b358826d68bb46e3> a llmp:DomainUnderstanding ;
+    rdfs:label "medieval tradition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_domain_understanding/d8561fe77448244b6969> a llmp:DomainUnderstanding ;
+    rdfs:label "Albrecht Dürer's engravings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_domain_understanding/db60e701c1f45ccb0ad6> a llmp:DomainUnderstanding ;
+    rdfs:label "theological debate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_interest/0427c93d41d37795db00> a llmp:PreferenceStatement ;
+    rdfs:label "engravings featuring witches"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_interest/626badf4671d2b34d1f3> a llmp:PreferenceStatement ;
+    rdfs:label "cultural and social context of the time"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_interest/6bb3fa14dce3acadc351> a llmp:PreferenceStatement ;
+    rdfs:label "works of Albrecht Dürer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_interest/c714d7bbe19746217db1> a llmp:PreferenceStatement ;
+    rdfs:label "role of witches in medieval tradition and theological debate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_occupation/f3cb390ae2a18e0c90b6> a schema:Occupation ;
+    rdfs:label "Renaissance art historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_preference/0427c93d41d37795db00> a llmp:PreferenceStatement ;
+    rdfs:label "engravings featuring witches"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_stance/e3854e841fabaac59f7b> a llmp:Stance ;
+    rdfs:label "intriguing and thought-provoking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_342/has_tenor/f3cb390ae2a18e0c90b6> a llmp:CommunicativeTenor ;
+    rdfs:label "Renaissance art historian"@en .
+

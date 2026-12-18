@@ -1,0 +1,57 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_77> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_77.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_77/has_domain_understanding/0e32eda5f39836dc64b7>,
+        <https://w3id.org/llm-persona/instance/persona_77/has_domain_understanding/c747dbd9cc2709aa3dfe>,
+        <https://w3id.org/llm-persona/instance/persona_77/has_domain_understanding/cd021e842f99356aa770>,
+        <https://w3id.org/llm-persona/instance/persona_77/has_domain_understanding/e84cb9c5c450252c895f>,
+        <https://w3id.org/llm-persona/instance/persona_77/has_domain_understanding/eb1d0763a6b13d642710> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_77/has_interest/0b6d8823ffdb2943089a>,
+        <https://w3id.org/llm-persona/instance/persona_77/has_interest/1d38356e5d89a03c00ac>,
+        <https://w3id.org/llm-persona/instance/persona_77/has_interest/78dd1fd7f5765670ad51>,
+        <https://w3id.org/llm-persona/instance/persona_77/has_interest/7c73c8b197ddeb4d5d96>,
+        <https://w3id.org/llm-persona/instance/persona_77/has_interest/d9cc91e339fb31e4cc23>,
+        <https://w3id.org/llm-persona/instance/persona_77/has_interest/f33fd06600f0dab08928> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_77/has_stance/68b03b37b30df35dc9af> .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_domain_understanding/0e32eda5f39836dc64b7> a llmp:DomainUnderstanding ;
+    rdfs:label "Nixie tubes and vacuum tubes in display technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_domain_understanding/c747dbd9cc2709aa3dfe> a llmp:DomainUnderstanding ;
+    rdfs:label "failsafe displays and vacuum fluorescent displays"@en .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_domain_understanding/cd021e842f99356aa770> a llmp:DomainUnderstanding ;
+    rdfs:label "Hewlett Packard 9100A)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_domain_understanding/e84cb9c5c450252c895f> a llmp:DomainUnderstanding ;
+    rdfs:label "design and operation of early calculators (Friden EC-130"@en .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_domain_understanding/eb1d0763a6b13d642710> a llmp:DomainUnderstanding ;
+    rdfs:label "history and technology of 1950s and 1960s calculators and computers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_interest/0b6d8823ffdb2943089a> a llmp:PreferenceStatement ;
+    rdfs:label "use of Nixie tubes and vacuum tubes in display technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_interest/1d38356e5d89a03c00ac> a llmp:PreferenceStatement ;
+    rdfs:label "history and technology of calculators and computers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_interest/78dd1fd7f5765670ad51> a llmp:PreferenceStatement ;
+    rdfs:label "use of vacuum tubes in vacuum fluorescent displays"@en .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_interest/7c73c8b197ddeb4d5d96> a llmp:PreferenceStatement ;
+    rdfs:label "concept of failsafe displays"@en .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_interest/d9cc91e339fb31e4cc23> a llmp:PreferenceStatement ;
+    rdfs:label "particularly those from the 1950s and 1960s"@en .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_interest/f33fd06600f0dab08928> a llmp:PreferenceStatement ;
+    rdfs:label "design and operation of early calculators like the Friden EC-130 and the Hewlett Packard 9100A"@en .
+
+<https://w3id.org/llm-persona/instance/persona_77/has_stance/68b03b37b30df35dc9af> a llmp:Stance ;
+    rdfs:label "interested in the history and technology of calculators and computers"@en .
+

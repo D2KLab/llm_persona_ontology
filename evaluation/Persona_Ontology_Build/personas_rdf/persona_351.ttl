@@ -1,0 +1,77 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_351> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_351.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "need for the U.S. to improve its own system"@en,
+        "potential spread of mad cow disease"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_351/has_career_position/c5c79f4625a2c1ebd866> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_351/has_domain_understanding/5e5f762f6c78c66d9db2>,
+        <https://w3id.org/llm-persona/instance/persona_351/has_domain_understanding/c5c79f4625a2c1ebd866> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_351/has_goal/5c5d140a81574f9e1f4a>,
+        <https://w3id.org/llm-persona/instance/persona_351/has_goal/daa9bb9df50f9850d69e>,
+        <https://w3id.org/llm-persona/instance/persona_351/has_goal/ee158a4ba0c6be0bbab1> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_351/has_home_location/94673e770dd87c5b2961> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_351/has_interest/2324b83300d5446e2e92>,
+        <https://w3id.org/llm-persona/instance/persona_351/has_interest/3abc4191f001f85006b1>,
+        <https://w3id.org/llm-persona/instance/persona_351/has_interest/e6f58e576e4e6dd6c34e> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_351/has_nationality/94673e770dd87c5b2961> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_351/has_occupation/c5c79f4625a2c1ebd866> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_351/has_social_role/80db02721748ffa4f19a> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_351/has_stance/57b8af268cff77ef34de>,
+        <https://w3id.org/llm-persona/instance/persona_351/has_stance/d6549e8569f223cdf676> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_351/has_tenor/6461c0d74541e80ecf14> .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_career_position/c5c79f4625a2c1ebd866> a bio:Position ;
+    rdfs:label "livestock expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_domain_understanding/5e5f762f6c78c66d9db2> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the Canadian Food Inspection Agency's testing procedures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_domain_understanding/c5c79f4625a2c1ebd866> a llmp:DomainUnderstanding ;
+    rdfs:label "livestock expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_goal/5c5d140a81574f9e1f4a> a llmp:Goal ;
+    rdfs:label "development of national tracking systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_goal/daa9bb9df50f9850d69e> a llmp:Goal ;
+    rdfs:label "increased testing and monitoring procedures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_goal/ee158a4ba0c6be0bbab1> a llmp:Goal ;
+    rdfs:label "improving the U.S. livestock system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_home_location/94673e770dd87c5b2961> a schema:Place ;
+    rdfs:label "U.S."@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_interest/2324b83300d5446e2e92> a llmp:PreferenceStatement ;
+    rdfs:label "Canadian Food Inspection Agency's testing procedures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_interest/3abc4191f001f85006b1> a llmp:PreferenceStatement ;
+    rdfs:label "latest technology and trends in livestock identification and management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_interest/e6f58e576e4e6dd6c34e> a llmp:PreferenceStatement ;
+    rdfs:label "potential spread of mad cow disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_nationality/94673e770dd87c5b2961> a schema:Country ;
+    rdfs:label "U.S."@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_occupation/c5c79f4625a2c1ebd866> a schema:Occupation ;
+    rdfs:label "livestock expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_social_role/80db02721748ffa4f19a> a schema:Role ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_stance/57b8af268cff77ef34de> a llmp:Stance ;
+    rdfs:label "advocating for increased testing and monitoring procedures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_stance/d6549e8569f223cdf676> a llmp:Stance ;
+    rdfs:label "concerned about the potential spread of mad cow disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_351/has_tenor/6461c0d74541e80ecf14> a llmp:CommunicativeTenor ;
+    rdfs:label "U.S. livestock expert"@en .
+

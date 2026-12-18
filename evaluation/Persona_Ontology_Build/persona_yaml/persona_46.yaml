@@ -1,0 +1,20 @@
+hasCareerPosition: sailor
+hasDecisionSpeed: quick
+hasDomainUnderstanding:
+- engine starting failure symptoms and causes
+- lifeboat engine maintenance
+- outboard engine troubleshooting
+- ship maintenance
+hasErrorHandlingBehavior:
+- react quickly if something goes wrong
+- troubleshoot and fix problems
+hasExecutionBehavior:
+- carry out basic checks on the lifeboat engine to pinpoint the defect
+- troubleshoot and fix problems quickly and effectively
+hasOccupation: sailor
+hasSocialRole: sailor
+hasSocialStatus: seasoned
+hasToolUseBehavior: carry out basic checks on the lifeboat engine
+usesDecisionCriterion:
+- accuracy
+- speed

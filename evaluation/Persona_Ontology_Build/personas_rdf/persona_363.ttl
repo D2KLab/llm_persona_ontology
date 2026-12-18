@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_363> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_363.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_363/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_363/has_domain_understanding/0546bedc73fd13c9bcc6> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_363/has_interest/0dbd057afeb5b67aeb72>,
+        <https://w3id.org/llm-persona/instance/persona_363/has_interest/134604738682b709b84c>,
+        <https://w3id.org/llm-persona/instance/persona_363/has_interest/1d86f39eeff87d0d6079>,
+        <https://w3id.org/llm-persona/instance/persona_363/has_interest/22e14c771ce94bb3bb86>,
+        <https://w3id.org/llm-persona/instance/persona_363/has_interest/2fccdee28681fc5855af>,
+        <https://w3id.org/llm-persona/instance/persona_363/has_interest/35789a7e794171582ea1>,
+        <https://w3id.org/llm-persona/instance/persona_363/has_interest/b68d015c3c67c21a0886>,
+        <https://w3id.org/llm-persona/instance/persona_363/has_interest/b84b4a25679ab763fcaf> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_363/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_363/has_social_role/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_domain_understanding/0546bedc73fd13c9bcc6> a llmp:DomainUnderstanding ;
+    rdfs:label "life and times of Mary Magdalene"@en .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_interest/0dbd057afeb5b67aeb72> a llmp:PreferenceStatement ;
+    rdfs:label "the legacy of Mary Magdalene in modern times"@en .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_interest/134604738682b709b84c> a llmp:PreferenceStatement ;
+    rdfs:label "the life and times of Mary Magdalene"@en .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_interest/1d86f39eeff87d0d6079> a llmp:PreferenceStatement ;
+    rdfs:label "how Mary Magdalene's story is used to promote political or religious agendas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_interest/22e14c771ce94bb3bb86> a llmp:PreferenceStatement ;
+    rdfs:label "the events that shaped Mary Magdalene's life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_interest/2fccdee28681fc5855af> a llmp:PreferenceStatement ;
+    rdfs:label "the role of women in early Christianity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_interest/35789a7e794171582ea1> a llmp:PreferenceStatement ;
+    rdfs:label "the cultural significance of the story of Mary Magdalene"@en .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_interest/b68d015c3c67c21a0886> a llmp:PreferenceStatement ;
+    rdfs:label "the impact of the papacy on the spread of Christianity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_interest/b84b4a25679ab763fcaf> a llmp:PreferenceStatement ;
+    rdfs:label "the historical and cultural context of Mary Magdalene's life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_363/has_social_role/eb936d191c1484f714af> a schema:Role ;
+    rdfs:label "historian"@en .
+

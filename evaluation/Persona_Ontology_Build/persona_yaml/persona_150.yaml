@@ -1,0 +1,36 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- researcher
+- scientist
+hasCommunity: researchers
+hasDomainUnderstanding:
+- genetic knockout techniques
+- vertebrate genetics and development
+hasGoal:
+- and health
+- behavior
+- improving public access to genetic knockout techniques
+- understanding the role of genes in development
+hasInterest:
+- alternative methods of genetic modification
+- and health
+- behavior
+- genetic research and development
+- the role of genes in development
+- vertebrate genetics and development
+hasOccupation:
+- researcher
+- scientist
+hasSocialAlignment: ally
+hasSocialRole: researcher
+hasStance:
+- and health
+- behavior
+- interested in alternative methods of genetic modification
+- interested in understanding the role of genes in development
+- passionate about genetic research and development
+- seeking to improve public access to genetic knockout techniques
+- willing to collaborate with other researchers to integrate these sources of data
+hasTenor:
+- researcher
+- scientist

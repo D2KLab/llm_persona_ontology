@@ -1,0 +1,73 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_299> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_299.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasAttentionPattern "detail-oriented"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_299/has_career_position/eb936d191c1484f714af>,
+        <https://w3id.org/llm-persona/instance/persona_299/has_career_position/fee272cd42c08e38a08d> ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_299/has_domain_understanding/0539408947ad558000bf>,
+        <https://w3id.org/llm-persona/instance/persona_299/has_domain_understanding/7d3c1669741e20f326b3>,
+        <https://w3id.org/llm-persona/instance/persona_299/has_domain_understanding/9b7580bfa1e42c8a957b>,
+        <https://w3id.org/llm-persona/instance/persona_299/has_domain_understanding/c04d5a3b497f7e7516db> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_299/has_goal/d92933c9aa812ea1357b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_299/has_interest/492b591aea457515054c>,
+        <https://w3id.org/llm-persona/instance/persona_299/has_interest/7d3c1669741e20f326b3>,
+        <https://w3id.org/llm-persona/instance/persona_299/has_interest/8f992863ce2edc16626b>,
+        <https://w3id.org/llm-persona/instance/persona_299/has_interest/9b7580bfa1e42c8a957b>,
+        <https://w3id.org/llm-persona/instance/persona_299/has_interest/9e2455413fe382662c38>,
+        <https://w3id.org/llm-persona/instance/persona_299/has_interest/f2767824eb0ad2c8cac0> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_299/has_occupation/eb936d191c1484f714af>,
+        <https://w3id.org/llm-persona/instance/persona_299/has_occupation/fee272cd42c08e38a08d> .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_career_position/fee272cd42c08e38a08d> a bio:Position ;
+    rdfs:label "journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_domain_understanding/0539408947ad558000bf> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of the Ba\\'ath regime"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_domain_understanding/7d3c1669741e20f326b3> a llmp:DomainUnderstanding ;
+    rdfs:label "socio-economic factors of migration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_domain_understanding/9b7580bfa1e42c8a957b> a llmp:DomainUnderstanding ;
+    rdfs:label "history and cultural aspects of Altunköprü"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_domain_understanding/c04d5a3b497f7e7516db> a llmp:DomainUnderstanding ;
+    rdfs:label "migration patterns of different ethnic groups"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_goal/d92933c9aa812ea1357b> a llmp:Goal ;
+    rdfs:label "investigate the history and cultural aspects of Altunköprü"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_interest/492b591aea457515054c> a llmp:PreferenceStatement ;
+    rdfs:label "indigenous inhabitants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_interest/7d3c1669741e20f326b3> a llmp:PreferenceStatement ;
+    rdfs:label "socio-economic factors of migration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_interest/8f992863ce2edc16626b> a llmp:PreferenceStatement ;
+    rdfs:label "the Turkmens"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_interest/9b7580bfa1e42c8a957b> a llmp:PreferenceStatement ;
+    rdfs:label "history and cultural aspects of Altunköprü"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_interest/9e2455413fe382662c38> a llmp:PreferenceStatement ;
+    rdfs:label "impact of the Ba'ath regime's actions on the town"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_interest/f2767824eb0ad2c8cac0> a llmp:PreferenceStatement ;
+    rdfs:label "migration patterns of Kurds and Arabs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_299/has_occupation/fee272cd42c08e38a08d> a schema:Occupation ;
+    rdfs:label "journalist"@en .
+

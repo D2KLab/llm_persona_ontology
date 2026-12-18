@@ -1,0 +1,53 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_172> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_172.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "Indian' is a derogatory term used to describe Native Americans by non-Native people"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_172/has_domain_understanding/091ff73019502fa7a3e7>,
+        <https://w3id.org/llm-persona/instance/persona_172/has_domain_understanding/0aab6bf37fdd28010cde>,
+        <https://w3id.org/llm-persona/instance/persona_172/has_domain_understanding/b87835955af420d61166> ;
+    llmp:hasEmotionalTone llmpv:criticalTone ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_172/has_goal/6658382d9075d562a260> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_172/has_interest/091ff73019502fa7a3e7>,
+        <https://w3id.org/llm-persona/instance/persona_172/has_interest/0aab6bf37fdd28010cde>,
+        <https://w3id.org/llm-persona/instance/persona_172/has_interest/b87835955af420d61166> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_172/has_preference/69d6dda4be89492f0758> ;
+    llmp:hasSocialBoundary "Critical of the use of the term 'Indian' to refer to Native Americans"@en ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_172/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_172/has_stance/69d6dda4be89492f0758> .
+
+<https://w3id.org/llm-persona/instance/persona_172/has_domain_understanding/091ff73019502fa7a3e7> a llmp:DomainUnderstanding ;
+    rdfs:label "culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_172/has_domain_understanding/0aab6bf37fdd28010cde> a llmp:DomainUnderstanding ;
+    rdfs:label "American Indian history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_172/has_domain_understanding/b87835955af420d61166> a llmp:DomainUnderstanding ;
+    rdfs:label "and identity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_172/has_goal/6658382d9075d562a260> a llmp:Goal ;
+    rdfs:label "promoting awareness and understanding of Native American identity and culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_172/has_interest/091ff73019502fa7a3e7> a llmp:PreferenceStatement ;
+    rdfs:label "culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_172/has_interest/0aab6bf37fdd28010cde> a llmp:PreferenceStatement ;
+    rdfs:label "American Indian history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_172/has_interest/b87835955af420d61166> a llmp:PreferenceStatement ;
+    rdfs:label "and identity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_172/has_preference/69d6dda4be89492f0758> a llmp:PreferenceStatement ;
+    rdfs:label "critical of the term 'Indian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_172/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/persona_172/has_stance/69d6dda4be89492f0758> a llmp:Stance ;
+    rdfs:label "critical of the term 'Indian"@en .
+

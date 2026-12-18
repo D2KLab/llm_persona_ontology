@@ -1,0 +1,55 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_356> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_356.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_356/has_career_position/edd4c5370ec77cc40579> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_356/has_domain_understanding/56df2b26ddf32cc930d4>,
+        <https://w3id.org/llm-persona/instance/persona_356/has_domain_understanding/ac4a9dd4478140972715> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_356/has_goal/ffea3cbfb663aa02f646> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_356/has_interest/82d52a39f015aeb437d4>,
+        <https://w3id.org/llm-persona/instance/persona_356/has_interest/a6954114b8700d47ac4b>,
+        <https://w3id.org/llm-persona/instance/persona_356/has_interest/aaf834ab71b790a9a752>,
+        <https://w3id.org/llm-persona/instance/persona_356/has_interest/c70cbc619283fa2e0a0d>,
+        <https://w3id.org/llm-persona/instance/persona_356/has_interest/e374c96ce12d1ce897e6> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_356/has_occupation/edd4c5370ec77cc40579> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_356/has_stance/ffea3cbfb663aa02f646> .
+
+<https://w3id.org/llm-persona/instance/persona_356/has_career_position/edd4c5370ec77cc40579> a bio:Position ;
+    rdfs:label "medical researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_356/has_domain_understanding/56df2b26ddf32cc930d4> a llmp:DomainUnderstanding ;
+    rdfs:label "military and civilian trauma surgery"@en .
+
+<https://w3id.org/llm-persona/instance/persona_356/has_domain_understanding/ac4a9dd4478140972715> a llmp:DomainUnderstanding ;
+    rdfs:label "sharing expertise and research with military and civilian trauma surgeons and scientists"@en .
+
+<https://w3id.org/llm-persona/instance/persona_356/has_goal/ffea3cbfb663aa02f646> a llmp:Goal ;
+    rdfs:label "improving the outcomes of trauma patients"@en .
+
+<https://w3id.org/llm-persona/instance/persona_356/has_interest/82d52a39f015aeb437d4> a llmp:PreferenceStatement ;
+    rdfs:label "and battlefield injuries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_356/has_interest/a6954114b8700d47ac4b> a llmp:PreferenceStatement ;
+    rdfs:label "developing new medical techniques and treatments that can be used on both civilian and military patients"@en .
+
+<https://w3id.org/llm-persona/instance/persona_356/has_interest/aaf834ab71b790a9a752> a llmp:PreferenceStatement ;
+    rdfs:label "trauma patients"@en .
+
+<https://w3id.org/llm-persona/instance/persona_356/has_interest/c70cbc619283fa2e0a0d> a llmp:PreferenceStatement ;
+    rdfs:label "terrorist attacks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_356/has_interest/e374c96ce12d1ce897e6> a llmp:PreferenceStatement ;
+    rdfs:label "particularly those who suffer from severe injuries caused by car or motorbike crashes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_356/has_occupation/edd4c5370ec77cc40579> a schema:Occupation ;
+    rdfs:label "medical researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_356/has_stance/ffea3cbfb663aa02f646> a llmp:Stance ;
+    rdfs:label "improving the outcomes of trauma patients"@en .
+

@@ -1,0 +1,57 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_82> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_82.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_82/has_career_position/d5d9d59919fa4766b439> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/06d39e6d0b65e81741e1>,
+        <https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/28e9fbcc66d839384a5b>,
+        <https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/91a8539a60d816711b97>,
+        <https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/957f065f35ae83c7100a>,
+        <https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/9614c901d903c7125ace>,
+        <https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/a058a6537fb5e7d70bf3>,
+        <https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/b515dec1138f231edfbd> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_82/has_interest/6ad094aba7e7a35d5a27>,
+        <https://w3id.org/llm-persona/instance/persona_82/has_interest/91a8539a60d816711b97> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_82/has_occupation/d5d9d59919fa4766b439> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_82/has_social_role/a8e07fee00b23c24bfb2> .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_career_position/d5d9d59919fa4766b439> a bio:Position ;
+    rdfs:label "constitutional scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/06d39e6d0b65e81741e1> a llmp:DomainUnderstanding ;
+    rdfs:label "the study of the Constitution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/28e9fbcc66d839384a5b> a llmp:DomainUnderstanding ;
+    rdfs:label "American history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/91a8539a60d816711b97> a llmp:DomainUnderstanding ;
+    rdfs:label "the history of secession"@en .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/957f065f35ae83c7100a> a llmp:DomainUnderstanding ;
+    rdfs:label "political and social issues surrounding secession"@en .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/9614c901d903c7125ace> a llmp:DomainUnderstanding ;
+    rdfs:label "the American Revolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/a058a6537fb5e7d70bf3> a llmp:DomainUnderstanding ;
+    rdfs:label "constitutional law"@en .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_domain_understanding/b515dec1138f231edfbd> a llmp:DomainUnderstanding ;
+    rdfs:label "state sovereignty"@en .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_interest/6ad094aba7e7a35d5a27> a llmp:PreferenceStatement ;
+    rdfs:label "the legal and political arguments for and against secession"@en .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_interest/91a8539a60d816711b97> a llmp:PreferenceStatement ;
+    rdfs:label "the history of secession"@en .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_occupation/d5d9d59919fa4766b439> a schema:Occupation ;
+    rdfs:label "constitutional scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_82/has_social_role/a8e07fee00b23c24bfb2> a schema:Role ;
+    rdfs:label "scholar"@en .
+

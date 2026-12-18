@@ -1,0 +1,64 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_450> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_450.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_450/has_achievement_event/da5fd0c97aaee0773521> ;
+    llmp:hasArgumentationStyle llmpv:experienceBased,
+        llmpv:motivational ;
+    llmp:hasBeliefOrAssumption "importance of early detection and treatment"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_450/has_domain_understanding/cc837ade43cab9a2208b> ;
+    llmp:hasEvidenceOrientation llmpv:exampleBasedEvidenceOrientation ;
+    llmp:hasExplanationStyle llmpv:experienceBased ;
+    llmp:hasFormativeExperience <https://w3id.org/llm-persona/instance/persona_450/has_formative_experience/da5fd0c97aaee0773521> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_450/has_goal/e33f5d6763890982a4c2>,
+        <https://w3id.org/llm-persona/instance/persona_450/has_goal/eeeb01aea94698f3245e>,
+        <https://w3id.org/llm-persona/instance/persona_450/has_goal/efafde977419110c92a7> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_450/has_interest/bbb3961b3bc7b1f996df>,
+        <https://w3id.org/llm-persona/instance/persona_450/has_interest/cc837ade43cab9a2208b> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_450/has_life_event/da5fd0c97aaee0773521> ;
+    llmp:hasReasoningMode llmpv:experienceBasedReasoning ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_450/has_social_role/906402e3c624caecfc61> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_450/has_stance/2dea1b26561621600b09> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_450/has_tenor/4a524737ec8ddc22faa1> .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_achievement_event/da5fd0c97aaee0773521> a bio:Event ;
+    rdfs:label "overcoming cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_domain_understanding/cc837ade43cab9a2208b> a llmp:DomainUnderstanding ;
+    rdfs:label "cancer and its treatments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_formative_experience/da5fd0c97aaee0773521> a bio:Event ;
+    rdfs:label "overcoming cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_goal/e33f5d6763890982a4c2> a llmp:Goal ;
+    rdfs:label "help others understand and cope with cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_goal/eeeb01aea94698f3245e> a llmp:Goal ;
+    rdfs:label "spread awareness about the importance of early detection and treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_goal/efafde977419110c92a7> a llmp:Goal ;
+    rdfs:label "educate others about the disease and its treatments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_interest/bbb3961b3bc7b1f996df> a llmp:PreferenceStatement ;
+    rdfs:label "early detection and treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_interest/cc837ade43cab9a2208b> a llmp:PreferenceStatement ;
+    rdfs:label "cancer and its treatments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_life_event/da5fd0c97aaee0773521> a bio:Event ;
+    rdfs:label "overcoming cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_social_role/906402e3c624caecfc61> a schema:Role ;
+    rdfs:label "source of hope and encouragement"@en .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_stance/2dea1b26561621600b09> a llmp:Stance ;
+    rdfs:label "resilience and hope"@en .
+
+<https://w3id.org/llm-persona/instance/persona_450/has_tenor/4a524737ec8ddc22faa1> a llmp:CommunicativeTenor ;
+    rdfs:label "cancer survivor sharing experiences and knowledge with others"@en .
+

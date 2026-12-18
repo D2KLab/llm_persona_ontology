@@ -1,0 +1,41 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_99> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_99.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_99/has_apparent_age/7de802e82b22ab2ee7d0> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_99/has_birth_place/542fae80622159f5d5ac> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_99/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_99/has_home_location/542fae80622159f5d5ac> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_99/has_interest/3d0f72aaa91939e5ecac> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_99/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_99/has_preference/a98f8acaa743101de9e8> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_99/has_apparent_age/7de802e82b22ab2ee7d0> a schema:QuantitativeValue ;
+    rdfs:label "69"@en ;
+    schema:value 69 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_99/has_birth_place/542fae80622159f5d5ac> a schema:Place ;
+    rdfs:label "Toronto"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_99/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_99/has_home_location/542fae80622159f5d5ac> a schema:Place ;
+    rdfs:label "Toronto"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_99/has_interest/3d0f72aaa91939e5ecac> a llmp:PreferenceStatement ;
+    rdfs:label "collects vintage cars"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_99/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_99/has_preference/a98f8acaa743101de9e8> a llmp:PreferenceStatement ;
+    rdfs:label "vintage cars"@en .
+

@@ -1,0 +1,38 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_28> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_28.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_28/has_apparent_age/8334c554c7276f596748> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_28/has_career_position/ceba8f1d272776d1bb22>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_28/has_career_position/e673ff733603743065f5> ;
+    llmp:hasCommunicationChannel llmpv:socialMedia ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_28/has_home_location/542fae80622159f5d5ac> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_28/has_occupation/ceba8f1d272776d1bb22>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_28/has_occupation/e673ff733603743065f5> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_28/has_apparent_age/8334c554c7276f596748> a schema:QuantitativeValue ;
+    rdfs:label "42"@en ;
+    schema:value 42 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_28/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_28/has_career_position/e673ff733603743065f5> a bio:Position ;
+    rdfs:label "social media influencer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_28/has_home_location/542fae80622159f5d5ac> a schema:Place ;
+    rdfs:label "Toronto"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_28/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_28/has_occupation/e673ff733603743065f5> a schema:Occupation ;
+    rdfs:label "social media influencer"@en .
+

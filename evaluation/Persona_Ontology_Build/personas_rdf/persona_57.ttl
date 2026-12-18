@@ -1,0 +1,56 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_57> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_57.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "systemic and institutional racism perpetuates poverty"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_57/has_career_position/84ad123c45222ce38d5d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_57/has_domain_understanding/b5ec10443cd14e0eb6f0> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_57/has_goal/8b7bb3c4941205fa093f>,
+        <https://w3id.org/llm-persona/instance/persona_57/has_goal/f74bcaa47a3a89569ce5> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_57/has_interest/15486dea8f12236f300a>,
+        <https://w3id.org/llm-persona/instance/persona_57/has_interest/906408fe36139db904e4>,
+        <https://w3id.org/llm-persona/instance/persona_57/has_interest/a81b4ffcc0cd09d90bea> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_57/has_occupation/84ad123c45222ce38d5d> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_57/has_social_role/84ad123c45222ce38d5d> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_57/has_stance/8b7bb3c4941205fa093f>,
+        <https://w3id.org/llm-persona/instance/persona_57/has_stance/f74bcaa47a3a89569ce5> .
+
+<https://w3id.org/llm-persona/instance/persona_57/has_career_position/84ad123c45222ce38d5d> a bio:Position ;
+    rdfs:label "policy analyst"@en .
+
+<https://w3id.org/llm-persona/instance/persona_57/has_domain_understanding/b5ec10443cd14e0eb6f0> a llmp:DomainUnderstanding ;
+    rdfs:label "poverty reduction and anti-poverty programs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_57/has_goal/8b7bb3c4941205fa093f> a llmp:Goal ;
+    rdfs:label "advocate for policy solutions to protect children from the pandemic's impact on their healthy development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_57/has_goal/f74bcaa47a3a89569ce5> a llmp:Goal ;
+    rdfs:label "increase the official poverty thresholds"@en .
+
+<https://w3id.org/llm-persona/instance/persona_57/has_interest/15486dea8f12236f300a> a llmp:PreferenceStatement ;
+    rdfs:label "the role of systemic and institutional racism in perpetuating poverty"@en .
+
+<https://w3id.org/llm-persona/instance/persona_57/has_interest/906408fe36139db904e4> a llmp:PreferenceStatement ;
+    rdfs:label "disparities in poverty rates among different racial and ethnic groups"@en .
+
+<https://w3id.org/llm-persona/instance/persona_57/has_interest/a81b4ffcc0cd09d90bea> a llmp:PreferenceStatement ;
+    rdfs:label "understanding the impact of anti-poverty measures on child poverty rates"@en .
+
+<https://w3id.org/llm-persona/instance/persona_57/has_occupation/84ad123c45222ce38d5d> a schema:Occupation ;
+    rdfs:label "policy analyst"@en .
+
+<https://w3id.org/llm-persona/instance/persona_57/has_social_role/84ad123c45222ce38d5d> a schema:Role ;
+    rdfs:label "policy analyst"@en .
+
+<https://w3id.org/llm-persona/instance/persona_57/has_stance/8b7bb3c4941205fa093f> a llmp:Stance ;
+    rdfs:label "advocate for policy solutions to protect children from the pandemic's impact on their healthy development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_57/has_stance/f74bcaa47a3a89569ce5> a llmp:Stance ;
+    rdfs:label "increase the official poverty thresholds"@en .
+

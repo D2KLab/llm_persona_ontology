@@ -1,0 +1,69 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_266> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_266.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_266/has_affiliation/c3c770f48ff42c887d13> ;
+    llmp:hasBeliefOrAssumption "protecting the rights and interests of the American colonies"@en,
+        "the need for a stronger central administration to control the colonies"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_266/has_career_position/2aefa8badb7c679c1cb0> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_266/has_community/c3c770f48ff42c887d13> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_266/has_domain_understanding/7348cd618be620d9b25f> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_266/has_goal/87baacd05bd08ae7d98c> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_266/has_home_location/c3c770f48ff42c887d13> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_266/has_interest/7348cd618be620d9b25f>,
+        <https://w3id.org/llm-persona/instance/persona_266/has_interest/78b9d5912f76f4ab5b76>,
+        <https://w3id.org/llm-persona/instance/persona_266/has_interest/829acbd719cbf24fb2a1>,
+        <https://w3id.org/llm-persona/instance/persona_266/has_interest/ebd17e3228e9a7b9a05c> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_266/has_life_event/ebd17e3228e9a7b9a05c> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_266/has_occupation/2aefa8badb7c679c1cb0> ;
+    llmp:hasSocialAlignment llmpv:protector ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_266/has_social_role/5bb7023f8ba7dc729f6a> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_266/has_stance/87baacd05bd08ae7d98c> .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_affiliation/c3c770f48ff42c887d13> a schema:Thing ;
+    rdfs:label "American colonies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_career_position/2aefa8badb7c679c1cb0> a bio:Position ;
+    rdfs:label "colonial legislator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_community/c3c770f48ff42c887d13> a llmp:Community ;
+    rdfs:label "American colonies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_domain_understanding/7348cd618be620d9b25f> a llmp:DomainUnderstanding ;
+    rdfs:label "intricacies of colonial self-government"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_goal/87baacd05bd08ae7d98c> a llmp:Goal ;
+    rdfs:label "protecting the rights and interests of the American colonies against the oppressive policies of the British government"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_home_location/c3c770f48ff42c887d13> a schema:Place ;
+    rdfs:label "American colonies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_interest/7348cd618be620d9b25f> a llmp:PreferenceStatement ;
+    rdfs:label "intricacies of colonial self-government"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_interest/78b9d5912f76f4ab5b76> a llmp:PreferenceStatement ;
+    rdfs:label "consequences of the Sugar Act and the Currency Act"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_interest/829acbd719cbf24fb2a1> a llmp:PreferenceStatement ;
+    rdfs:label "the need for a stronger central administration to control the colonies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_interest/ebd17e3228e9a7b9a05c> a llmp:PreferenceStatement ;
+    rdfs:label "political and legal battles between the colonies and the British Empire"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_life_event/ebd17e3228e9a7b9a05c> a bio:Event ;
+    rdfs:label "political and legal battles between the colonies and the British Empire"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_occupation/2aefa8badb7c679c1cb0> a schema:Occupation ;
+    rdfs:label "colonial legislator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_social_role/5bb7023f8ba7dc729f6a> a schema:Role ;
+    rdfs:label "legislator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_266/has_stance/87baacd05bd08ae7d98c> a llmp:Stance ;
+    rdfs:label "protecting the rights and interests of the American colonies against the oppressive policies of the British government"@en .
+

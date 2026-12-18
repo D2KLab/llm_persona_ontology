@@ -1,0 +1,24 @@
+hasAttentionPattern: detail-oriented
+hasCareerPosition:
+- news reporter
+- photographer
+hasCommunicationChannel: multimodal interaction
+hasDetailOrientation: detail-oriented
+hasDomainUnderstanding: capturing unique and visually striking images
+hasGoal:
+- capturing unique and visually striking images
+- reporting on new and interesting stories
+hasInterest:
+- exploring the world
+- new and interesting stories
+hasOccupation:
+- news reporter
+- photographer
+hasRiskAttitude: risk seeking
+hasSocialRole:
+- news reporter
+- photographer
+hasToolUseBehavior:
+- or video to tell stories
+- text
+- using images

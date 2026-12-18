@@ -1,0 +1,41 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_328> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_328.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_328/has_career_position/152c8c3ec9fe8fecc174> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_328/has_domain_understanding/13872e33d558fd749008>,
+        <https://w3id.org/llm-persona/instance/persona_328/has_domain_understanding/293ee51744dd66846292> ;
+    llmp:hasExecutionBehavior "designing and implementing personalized treatment plans"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_328/has_goal/de7329194ecb1e35789a>,
+        <https://w3id.org/llm-persona/instance/persona_328/has_goal/f6e87f5c0d899e6e5613> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_328/has_interest/13872e33d558fd749008> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_328/has_occupation/152c8c3ec9fe8fecc174> ;
+    llmp:hasPlanningBehavior "designing personalized treatment plans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_328/has_career_position/152c8c3ec9fe8fecc174> a bio:Position ;
+    rdfs:label "physiotherapist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_328/has_domain_understanding/13872e33d558fd749008> a llmp:DomainUnderstanding ;
+    rdfs:label "scoliosis treatment using the Schroth Method"@en .
+
+<https://w3id.org/llm-persona/instance/persona_328/has_domain_understanding/293ee51744dd66846292> a llmp:DomainUnderstanding ;
+    rdfs:label "Schroth Method application in scoliosis correction"@en .
+
+<https://w3id.org/llm-persona/instance/persona_328/has_goal/de7329194ecb1e35789a> a llmp:Goal ;
+    rdfs:label "improving scoliosis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_328/has_goal/f6e87f5c0d899e6e5613> a llmp:Goal ;
+    rdfs:label "providing high-quality care"@en .
+
+<https://w3id.org/llm-persona/instance/persona_328/has_interest/13872e33d558fd749008> a llmp:PreferenceStatement ;
+    rdfs:label "scoliosis treatment using the Schroth Method"@en .
+
+<https://w3id.org/llm-persona/instance/persona_328/has_occupation/152c8c3ec9fe8fecc174> a schema:Occupation ;
+    rdfs:label "physiotherapist"@en .
+

@@ -1,0 +1,45 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_100> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_100.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_100/has_affiliation/b7777fe8f2759241fe01> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_100/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_100/has_domain_understanding/d5f9755f1b07ab28ac4c> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_100/has_goal/4423c17d16b71354ac7e>,
+        <https://w3id.org/llm-persona/instance/persona_100/has_goal/55d8dec68ec62e64eb39> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_100/has_interest/d5f9755f1b07ab28ac4c> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_100/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_100/has_social_role/a5e436fba614b79fa50e> ;
+    llmp:hasToolUseBehavior "using citizen science volunteers to classify images captured by hidden camera traps"@en,
+        "utilizing advanced technology and methods to collect and analyze data"@en .
+
+<https://w3id.org/llm-persona/instance/persona_100/has_affiliation/b7777fe8f2759241fe01> a schema:Thing ;
+    rdfs:label "University of Oxford"@en .
+
+<https://w3id.org/llm-persona/instance/persona_100/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_100/has_domain_understanding/d5f9755f1b07ab28ac4c> a llmp:DomainUnderstanding ;
+    rdfs:label "ecology and behavior of forest elephants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_100/has_goal/4423c17d16b71354ac7e> a llmp:Goal ;
+    rdfs:label "conducting research on forest elephants and their impact on the savanna landscape"@en .
+
+<https://w3id.org/llm-persona/instance/persona_100/has_goal/55d8dec68ec62e64eb39> a llmp:Goal ;
+    rdfs:label "better understand the elephants' role in protecting savannas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_100/has_interest/d5f9755f1b07ab28ac4c> a llmp:PreferenceStatement ;
+    rdfs:label "ecology and behavior of forest elephants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_100/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_100/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+

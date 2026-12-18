@@ -1,0 +1,113 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_499> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_499.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_499/has_career_position/37f0d5448b1c63569057>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_499/has_domain_understanding/3a2e887f77e6772684d3>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_domain_understanding/3eff9d36f3e19e800077>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_domain_understanding/9614c901d903c7125ace>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_domain_understanding/fcd5c060f0c0e68d68a0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_499/has_interest/02892e6a0cf3da03b14e>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/14451ca2d6b71461a0bb>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/1d24c45f48e02d22f3f5>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/38c9b8cb107f8b84cb59>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/3a2e887f77e6772684d3>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/3ba9000c4c3380c1852f>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/3eff9d36f3e19e800077>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/40be5c8d77b61331098e>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/541f5eac52080f9cff9d>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/5a2e6cc136eb1321cc79>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/5a947122cd69e76409b5>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/63dc75faa3e76127e42f>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/69f86441737887baa28e>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/99d04b40e8fe5e7824cd>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/a26d0df856bd667f0236>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/b095fb83c8d1bde66ab8>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/f361969324be6dd6027a>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_interest/fcd5c060f0c0e68d68a0> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_499/has_occupation/37f0d5448b1c63569057>,
+        <https://w3id.org/llm-persona/instance/persona_499/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_career_position/37f0d5448b1c63569057> a bio:Position ;
+    rdfs:label "genealogist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_domain_understanding/3a2e887f77e6772684d3> a llmp:DomainUnderstanding ;
+    rdfs:label "history of Virginia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_domain_understanding/3eff9d36f3e19e800077> a llmp:DomainUnderstanding ;
+    rdfs:label "life and legacy of Isaac Allerton"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_domain_understanding/9614c901d903c7125ace> a llmp:DomainUnderstanding ;
+    rdfs:label "the American Revolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_domain_understanding/fcd5c060f0c0e68d68a0> a llmp:DomainUnderstanding ;
+    rdfs:label "history and genealogy of the F. F. V.'s of Virginia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/02892e6a0cf3da03b14e> a llmp:PreferenceStatement ;
+    rdfs:label "Washington"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/14451ca2d6b71461a0bb> a llmp:PreferenceStatement ;
+    rdfs:label "Chapman"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/1d24c45f48e02d22f3f5> a llmp:PreferenceStatement ;
+    rdfs:label "Braxton"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/38c9b8cb107f8b84cb59> a llmp:PreferenceStatement ;
+    rdfs:label "Bland"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/3a2e887f77e6772684d3> a llmp:PreferenceStatement ;
+    rdfs:label "history of Virginia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/3ba9000c4c3380c1852f> a llmp:PreferenceStatement ;
+    rdfs:label "Harrison"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/3eff9d36f3e19e800077> a llmp:PreferenceStatement ;
+    rdfs:label "life and legacy of Isaac Allerton"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/40be5c8d77b61331098e> a llmp:PreferenceStatement ;
+    rdfs:label "American Revolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/541f5eac52080f9cff9d> a llmp:PreferenceStatement ;
+    rdfs:label "Corbin"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/5a2e6cc136eb1321cc79> a llmp:PreferenceStatement ;
+    rdfs:label "Fitzhugh"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/5a947122cd69e76409b5> a llmp:PreferenceStatement ;
+    rdfs:label "Lee"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/63dc75faa3e76127e42f> a llmp:PreferenceStatement ;
+    rdfs:label "Ludwell"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/69f86441737887baa28e> a llmp:PreferenceStatement ;
+    rdfs:label "Carter"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/99d04b40e8fe5e7824cd> a llmp:PreferenceStatement ;
+    rdfs:label "Nelson"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/a26d0df856bd667f0236> a llmp:PreferenceStatement ;
+    rdfs:label "and Wormley families"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/b095fb83c8d1bde66ab8> a llmp:PreferenceStatement ;
+    rdfs:label "Byrd"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/f361969324be6dd6027a> a llmp:PreferenceStatement ;
+    rdfs:label "Randolph"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_interest/fcd5c060f0c0e68d68a0> a llmp:PreferenceStatement ;
+    rdfs:label "history and genealogy of the F. F. V.'s of Virginia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_occupation/37f0d5448b1c63569057> a schema:Occupation ;
+    rdfs:label "genealogist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_499/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

@@ -1,0 +1,53 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_91> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_91.txt> ;
+    llmp:followsSocialNorm "cultural relevance and appropriateness in translations"@en ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "and possessive pronouns in Spanish"@en,
+        "importance of avoiding the repetition of words in English"@en,
+        "importance of cultural relevance and appropriateness in translations"@en,
+        "importance of using synonyms"@en,
+        "passive voice"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_91/has_career_position/f9564454c5035e510467> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_91/has_domain_understanding/369ab18b9fc3ee4aee6d>,
+        <https://w3id.org/llm-persona/instance/persona_91/has_domain_understanding/a2c10f18a0a0c52a01e6>,
+        <https://w3id.org/llm-persona/instance/persona_91/has_domain_understanding/e1e5af2fa3fb17446a01> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_91/has_interest/bb64a3e600f641dd2841>,
+        <https://w3id.org/llm-persona/instance/persona_91/has_interest/d5b1502c26f84ab1d784> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_91/has_occupation/f9564454c5035e510467> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_91/has_preference/33fd776b1f946f8106ce> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_91/has_social_role/d3fc2180c213367fcd18> .
+
+<https://w3id.org/llm-persona/instance/persona_91/has_career_position/f9564454c5035e510467> a bio:Position ;
+    rdfs:label "Spanish language teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_91/has_domain_understanding/369ab18b9fc3ee4aee6d> a llmp:DomainUnderstanding ;
+    rdfs:label "Spanish linguistic elements"@en .
+
+<https://w3id.org/llm-persona/instance/persona_91/has_domain_understanding/a2c10f18a0a0c52a01e6> a llmp:DomainUnderstanding ;
+    rdfs:label "English to Spanish translation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_91/has_domain_understanding/e1e5af2fa3fb17446a01> a llmp:DomainUnderstanding ;
+    rdfs:label "Spanish audience cultural background and preferences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_91/has_interest/bb64a3e600f641dd2841> a llmp:PreferenceStatement ;
+    rdfs:label "translating English content into Spanish"@en .
+
+<https://w3id.org/llm-persona/instance/persona_91/has_interest/d5b1502c26f84ab1d784> a llmp:PreferenceStatement ;
+    rdfs:label "Spanish language"@en .
+
+<https://w3id.org/llm-persona/instance/persona_91/has_occupation/f9564454c5035e510467> a schema:Occupation ;
+    rdfs:label "Spanish language teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_91/has_preference/33fd776b1f946f8106ce> a llmp:PreferenceStatement ;
+    rdfs:label "adapting translations to the Spanish audience's cultural background and preferences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_91/has_social_role/d3fc2180c213367fcd18> a schema:Role ;
+    rdfs:label "teacher"@en .
+

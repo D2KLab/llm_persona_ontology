@@ -1,0 +1,55 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_51> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_51.txt> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_51/has_domain_understanding/0f105e561637d1c2e159>,
+        <https://w3id.org/llm-persona/instance/persona_51/has_domain_understanding/46598d2e33cd7d6fb56e>,
+        <https://w3id.org/llm-persona/instance/persona_51/has_domain_understanding/93b988f74c02fd25394b>,
+        <https://w3id.org/llm-persona/instance/persona_51/has_domain_understanding/ce05a42071d1ea12c951> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_51/has_interest/6c69f3e670c52a61e1d0>,
+        <https://w3id.org/llm-persona/instance/persona_51/has_interest/6d407378af689740c29d>,
+        <https://w3id.org/llm-persona/instance/persona_51/has_interest/c1541da6df095c6bafcc>,
+        <https://w3id.org/llm-persona/instance/persona_51/has_interest/c1e3c53b7c228c0fe5b9>,
+        <https://w3id.org/llm-persona/instance/persona_51/has_interest/de2aa1a079356f007f01> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_51/has_preference/1783a7691489ccad9e69>,
+        <https://w3id.org/llm-persona/instance/persona_51/has_preference/8ecfb440b612be0056e6>,
+        <https://w3id.org/llm-persona/instance/persona_51/has_preference/986de63a475419b24ef1> .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_domain_understanding/0f105e561637d1c2e159> a llmp:DomainUnderstanding ;
+    rdfs:label "plant biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_domain_understanding/46598d2e33cd7d6fb56e> a llmp:DomainUnderstanding ;
+    rdfs:label "charophytes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_domain_understanding/93b988f74c02fd25394b> a llmp:DomainUnderstanding ;
+    rdfs:label "plant cell division"@en .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_domain_understanding/ce05a42071d1ea12c951> a llmp:DomainUnderstanding ;
+    rdfs:label "botany"@en .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_interest/6c69f3e670c52a61e1d0> a llmp:PreferenceStatement ;
+    rdfs:label "interested in Chara"@en .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_interest/6d407378af689740c29d> a llmp:PreferenceStatement ;
+    rdfs:label "interested in the study of plant cell division"@en .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_interest/c1541da6df095c6bafcc> a llmp:PreferenceStatement ;
+    rdfs:label "interested in cell division processes and their applications in plant biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_interest/c1e3c53b7c228c0fe5b9> a llmp:PreferenceStatement ;
+    rdfs:label "interested in the characteristics that distinguish plant cell division from land plants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_interest/de2aa1a079356f007f01> a llmp:PreferenceStatement ;
+    rdfs:label "interested in the unique features of charophytes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_preference/1783a7691489ccad9e69> a llmp:PreferenceStatement ;
+    rdfs:label "cell division processes and their applications in plant biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_preference/8ecfb440b612be0056e6> a llmp:PreferenceStatement ;
+    rdfs:label "unique features of charophytes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_51/has_preference/986de63a475419b24ef1> a llmp:PreferenceStatement ;
+    rdfs:label "study of plant cell division"@en .
+

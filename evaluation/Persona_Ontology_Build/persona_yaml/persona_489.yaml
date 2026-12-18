@@ -1,0 +1,19 @@
+hasAgentType: Audience segment persona
+hasCommunity: ophthalmology
+hasDomainUnderstanding:
+- anatomy
+- ophthalmology
+- pathology
+- physiology
+hasGoal:
+- learning about the different layers of the eye and their roles
+- learning about the role of the posterior pigmented epithelium in maintaining the health and function of the eye
+- understanding the anatomy and physiology of the eye
+hasInterest:
+- anatomy and physiology of the eye
+- development and function of the eye
+- different layers of the eye
+- posterior pigmented epithelium of the iris
+hasOccupation:
+- professional in ophthalmology
+- student

@@ -1,0 +1,78 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_95> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_95.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_95/has_achievement_event/c9a8855fcade931ee0e1> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_95/has_career_position/3f3edee44b51203486b0>,
+        <https://w3id.org/llm-persona/instance/persona_95/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_95/has_domain_understanding/2337f045e3b533d70c4e>,
+        <https://w3id.org/llm-persona/instance/persona_95/has_domain_understanding/4db2576c4d127718e2f1> ;
+    llmp:hasExpectation "an industrial partner to build their supercapacitors on a large scale"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_95/has_goal/0c3615e68c05933fe9d5>,
+        <https://w3id.org/llm-persona/instance/persona_95/has_goal/4af0bd12d382b23f74c8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_95/has_interest/2337f045e3b533d70c4e>,
+        <https://w3id.org/llm-persona/instance/persona_95/has_interest/4af0bd12d382b23f74c8>,
+        <https://w3id.org/llm-persona/instance/persona_95/has_interest/4db2576c4d127718e2f1> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_95/has_need/4fddb139027c5f885d1e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_95/has_occupation/3f3edee44b51203486b0>,
+        <https://w3id.org/llm-persona/instance/persona_95/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_95/has_stance/15ba0e8390ed83d27f76>,
+        <https://w3id.org/llm-persona/instance/persona_95/has_stance/a29397edb0a5c1ec1367> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_95/has_tenor/3f3edee44b51203486b0>,
+        <https://w3id.org/llm-persona/instance/persona_95/has_tenor/a5e436fba614b79fa50e> .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_achievement_event/c9a8855fcade931ee0e1> a bio:Event ;
+    rdfs:label "successfully scaling up technology for industrial use"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_career_position/3f3edee44b51203486b0> a bio:Position ;
+    rdfs:label "inventor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_domain_understanding/2337f045e3b533d70c4e> a llmp:DomainUnderstanding ;
+    rdfs:label "materials science and engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_domain_understanding/4db2576c4d127718e2f1> a llmp:DomainUnderstanding ;
+    rdfs:label "graphene supercapacitors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_goal/0c3615e68c05933fe9d5> a llmp:Goal ;
+    rdfs:label "building supercapacitors on a large scale"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_goal/4af0bd12d382b23f74c8> a llmp:Goal ;
+    rdfs:label "developing new technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_interest/2337f045e3b533d70c4e> a llmp:PreferenceStatement ;
+    rdfs:label "materials science and engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_interest/4af0bd12d382b23f74c8> a llmp:PreferenceStatement ;
+    rdfs:label "developing new technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_interest/4db2576c4d127718e2f1> a llmp:PreferenceStatement ;
+    rdfs:label "graphene supercapacitors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_need/4fddb139027c5f885d1e> a llmp:Need ;
+    rdfs:label "an industrial partner to build their supercapacitors on a large scale"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_occupation/3f3edee44b51203486b0> a schema:Occupation ;
+    rdfs:label "inventor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_stance/15ba0e8390ed83d27f76> a llmp:Stance ;
+    rdfs:label "passionate about developing new technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_stance/a29397edb0a5c1ec1367> a llmp:Stance ;
+    rdfs:label "eager to share their knowledge and expertise"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_tenor/3f3edee44b51203486b0> a llmp:CommunicativeTenor ;
+    rdfs:label "inventor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_95/has_tenor/a5e436fba614b79fa50e> a llmp:CommunicativeTenor ;
+    rdfs:label "researcher"@en .
+

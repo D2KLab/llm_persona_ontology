@@ -1,0 +1,61 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_313> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_313.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "mental health and well-being is an important issue"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_313/has_career_position/4ed2bc22d00ff0b8cded> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_313/has_domain_understanding/ec9fe39a5dd325b66384> ;
+    llmp:hasEmotionalTone llmpv:enthusiasticTone ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_313/has_goal/4690cb3122a0523c7b53>,
+        <https://w3id.org/llm-persona/instance/persona_313/has_goal/5ab7db149e789026212b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_313/has_interest/42b917e04775bc4a9c8a>,
+        <https://w3id.org/llm-persona/instance/persona_313/has_interest/5d7a1f2c3760155557ee> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_313/has_occupation/4ed2bc22d00ff0b8cded> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_313/has_preference/97f8bba4644a04079518> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_313/has_social_role/35b2896d036ebd5b3a98> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_313/has_stance/1e1182c0cb5971fad9e2>,
+        <https://w3id.org/llm-persona/instance/persona_313/has_stance/be41c2476ef74d0b66a7> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_313/has_tenor/8ab4e99e052d2cd3fe79> .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_career_position/4ed2bc22d00ff0b8cded> a bio:Position ;
+    rdfs:label "school teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_domain_understanding/ec9fe39a5dd325b66384> a llmp:DomainUnderstanding ;
+    rdfs:label "statistics and challenges related to mental health among children"@en .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_goal/4690cb3122a0523c7b53> a llmp:Goal ;
+    rdfs:label "making a positive impact on the lives of young people"@en .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_goal/5ab7db149e789026212b> a llmp:Goal ;
+    rdfs:label "providing expert advice and guidance to teachers on how to support their pupils' mental health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_interest/42b917e04775bc4a9c8a> a llmp:PreferenceStatement ;
+    rdfs:label "mental health and well-being"@en .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_interest/5d7a1f2c3760155557ee> a llmp:PreferenceStatement ;
+    rdfs:label "exploring emotional health and well-being with young people in a safe environment through PSHE programmes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_occupation/4ed2bc22d00ff0b8cded> a schema:Occupation ;
+    rdfs:label "school teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_preference/97f8bba4644a04079518> a llmp:PreferenceStatement ;
+    rdfs:label "more resources being made available to support schools"@en .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_social_role/35b2896d036ebd5b3a98> a schema:Role ;
+    rdfs:label "guide"@en .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_stance/1e1182c0cb5971fad9e2> a llmp:Stance ;
+    rdfs:label "passionate about mental health and well-being"@en .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_stance/be41c2476ef74d0b66a7> a llmp:Stance ;
+    rdfs:label "committed to making a positive impact on the lives of young people"@en .
+
+<https://w3id.org/llm-persona/instance/persona_313/has_tenor/8ab4e99e052d2cd3fe79> a llmp:CommunicativeTenor ;
+    rdfs:label "school teacher providing expert advice and guidance to teachers"@en .
+

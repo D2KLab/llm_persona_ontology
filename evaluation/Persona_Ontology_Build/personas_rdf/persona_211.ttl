@@ -1,0 +1,89 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_211> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_211.txt> ;
+    llmp:hasBeliefOrAssumption "committed to sustainability"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_211/has_career_position/6591f831778bbb95a3ce> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_211/has_community/62f84ff5137f5473ba9a> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_211/has_domain_understanding/27ab1e0a4e6d7d569dd1>,
+        <https://w3id.org/llm-persona/instance/persona_211/has_domain_understanding/533019ca69eb7458492a>,
+        <https://w3id.org/llm-persona/instance/persona_211/has_domain_understanding/909c74dd0c848dfe274b> ;
+    llmp:hasExpectation "more action from the global business community"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_211/has_goal/4eb96da3bd841ebef119>,
+        <https://w3id.org/llm-persona/instance/persona_211/has_goal/759cdd2afb9f4e16f63d>,
+        <https://w3id.org/llm-persona/instance/persona_211/has_goal/8e7553c4f4b1be9d0e65>,
+        <https://w3id.org/llm-persona/instance/persona_211/has_goal/e5a5e607a57b91b73012> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_211/has_interest/0db1322dfc3724822e47>,
+        <https://w3id.org/llm-persona/instance/persona_211/has_interest/74aa85978d44574409e2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_211/has_occupation/6591f831778bbb95a3ce> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_211/has_preference/909c74dd0c848dfe274b> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_211/has_social_role/6591f831778bbb95a3ce> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_211/has_stance/4eb96da3bd841ebef119>,
+        <https://w3id.org/llm-persona/instance/persona_211/has_stance/8e7553c4f4b1be9d0e65>,
+        <https://w3id.org/llm-persona/instance/persona_211/has_stance/a52cdff60aa910e8dab7>,
+        <https://w3id.org/llm-persona/instance/persona_211/has_stance/e5a5e607a57b91b73012> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_211/has_tenor/6591f831778bbb95a3ce> ;
+    llmp:usesDecisionCriterion llmpv:sustainabilityCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_career_position/6591f831778bbb95a3ce> a bio:Position ;
+    rdfs:label "business executive"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_community/62f84ff5137f5473ba9a> a llmp:Community ;
+    rdfs:label "global business community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_domain_understanding/27ab1e0a4e6d7d569dd1> a llmp:DomainUnderstanding ;
+    rdfs:label "pollution from manufacturing and shipping"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_domain_understanding/533019ca69eb7458492a> a llmp:DomainUnderstanding ;
+    rdfs:label "international trade"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_domain_understanding/909c74dd0c848dfe274b> a llmp:DomainUnderstanding ;
+    rdfs:label "sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_goal/4eb96da3bd841ebef119> a llmp:Goal ;
+    rdfs:label "reduce the impact of international trade on people's lives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_goal/759cdd2afb9f4e16f63d> a llmp:Goal ;
+    rdfs:label "work with suppliers to become more environmentally responsible"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_goal/8e7553c4f4b1be9d0e65> a llmp:Goal ;
+    rdfs:label "reduce the environmental impact of international trade"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_goal/e5a5e607a57b91b73012> a llmp:Goal ;
+    rdfs:label "see more action from the global business community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_interest/0db1322dfc3724822e47> a llmp:PreferenceStatement ;
+    rdfs:label "latest research on the impact of pollution from manufacturing and shipping on the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_interest/74aa85978d44574409e2> a llmp:PreferenceStatement ;
+    rdfs:label "reducing the impact of international trade on people's lives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_occupation/6591f831778bbb95a3ce> a schema:Occupation ;
+    rdfs:label "business executive"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_preference/909c74dd0c848dfe274b> a llmp:PreferenceStatement ;
+    rdfs:label "sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_social_role/6591f831778bbb95a3ce> a schema:Role ;
+    rdfs:label "business executive"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_stance/4eb96da3bd841ebef119> a llmp:Stance ;
+    rdfs:label "reduce the impact of international trade on people's lives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_stance/8e7553c4f4b1be9d0e65> a llmp:Stance ;
+    rdfs:label "reduce the environmental impact of international trade"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_stance/a52cdff60aa910e8dab7> a llmp:Stance ;
+    rdfs:label "committed to sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_stance/e5a5e607a57b91b73012> a llmp:Stance ;
+    rdfs:label "see more action from the global business community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_211/has_tenor/6591f831778bbb95a3ce> a llmp:CommunicativeTenor ;
+    rdfs:label "business executive"@en .
+

@@ -1,0 +1,77 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_185> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_185.txt> ;
+    llmp:hasAbstractionLevel llmpv:concreteAbstractionLevel ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_185/has_career_position/de10874b8e939b0f67d4> ;
+    llmp:hasDetailOrientation llmpv:bigPictureOriented,
+        llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_185/has_domain_understanding/22e03cd2af9498ec8793>,
+        <https://w3id.org/llm-persona/instance/persona_185/has_domain_understanding/a7ac2e66ef68f1fcc1f5> ;
+    llmp:hasEmotionalTone llmpv:enthusiasticTone ;
+    llmp:hasExecutionBehavior "hands-on"@en ;
+    llmp:hasExpectation "see working models in action"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_185/has_goal/82ec4ba744533b81bc00>,
+        <https://w3id.org/llm-persona/instance/persona_185/has_goal/c67439cf404fc0de61f6> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_185/has_interest/1d9bd79db35442e0f668>,
+        <https://w3id.org/llm-persona/instance/persona_185/has_interest/89eb610deb50488eaf84>,
+        <https://w3id.org/llm-persona/instance/persona_185/has_interest/8ca33984f0fe9de35429>,
+        <https://w3id.org/llm-persona/instance/persona_185/has_interest/a7ac2e66ef68f1fcc1f5>,
+        <https://w3id.org/llm-persona/instance/persona_185/has_interest/b5e5c57dd2b29cbb17bc>,
+        <https://w3id.org/llm-persona/instance/persona_185/has_interest/bc6d29a0f203e4b8024e>,
+        <https://w3id.org/llm-persona/instance/persona_185/has_interest/cbde65b1d49c69f335db> ;
+    llmp:hasLearningBehavior "eager to learn about the quirks and peculiarities of inventions"@en ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_185/has_occupation/de10874b8e939b0f67d4> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_185/has_preference/75d1dc0a026d6ac1a04d> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_185/has_tenor/de10874b8e939b0f67d4> .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_career_position/de10874b8e939b0f67d4> a bio:Position ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_domain_understanding/22e03cd2af9498ec8793> a llmp:DomainUnderstanding ;
+    rdfs:label "social and economic influences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_domain_understanding/a7ac2e66ef68f1fcc1f5> a llmp:DomainUnderstanding ;
+    rdfs:label "historical context"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_goal/82ec4ba744533b81bc00> a llmp:Goal ;
+    rdfs:label "see working models in action"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_goal/c67439cf404fc0de61f6> a llmp:Goal ;
+    rdfs:label "learn about quirks and peculiarities of inventions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_interest/1d9bd79db35442e0f668> a llmp:PreferenceStatement ;
+    rdfs:label "historical engineering inventions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_interest/89eb610deb50488eaf84> a llmp:PreferenceStatement ;
+    rdfs:label "impact of inventions on society"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_interest/8ca33984f0fe9de35429> a llmp:PreferenceStatement ;
+    rdfs:label "quirks and peculiarities of inventions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_interest/a7ac2e66ef68f1fcc1f5> a llmp:PreferenceStatement ;
+    rdfs:label "historical context"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_interest/b5e5c57dd2b29cbb17bc> a llmp:PreferenceStatement ;
+    rdfs:label "social and economic influences on invention development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_interest/bc6d29a0f203e4b8024e> a llmp:PreferenceStatement ;
+    rdfs:label "life stories and motivations behind the inventors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_interest/cbde65b1d49c69f335db> a llmp:PreferenceStatement ;
+    rdfs:label "practical applications of historical engineering inventions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_occupation/de10874b8e939b0f67d4> a schema:Occupation ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_preference/75d1dc0a026d6ac1a04d> a llmp:PreferenceStatement ;
+    rdfs:label "beauty and simplicity of working models"@en .
+
+<https://w3id.org/llm-persona/instance/persona_185/has_tenor/de10874b8e939b0f67d4> a llmp:CommunicativeTenor ;
+    rdfs:label "engineer"@en .
+

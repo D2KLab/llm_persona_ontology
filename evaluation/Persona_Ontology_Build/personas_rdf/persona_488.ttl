@@ -1,0 +1,65 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_488> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_488.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_488/has_career_position/8358ead6d781bf910551> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_488/has_domain_understanding/059ffa8d5354df77307f>,
+        <https://w3id.org/llm-persona/instance/persona_488/has_domain_understanding/098591d67d6bcbea9714>,
+        <https://w3id.org/llm-persona/instance/persona_488/has_domain_understanding/506958335bf145c99b02>,
+        <https://w3id.org/llm-persona/instance/persona_488/has_domain_understanding/8fb73bf5ba23c1f107d1> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_488/has_interest/059ffa8d5354df77307f>,
+        <https://w3id.org/llm-persona/instance/persona_488/has_interest/276f478638bc72dbbcd7>,
+        <https://w3id.org/llm-persona/instance/persona_488/has_interest/5a127f4e5a76e7101405>,
+        <https://w3id.org/llm-persona/instance/persona_488/has_interest/6e6a852fd9e7d1528171>,
+        <https://w3id.org/llm-persona/instance/persona_488/has_interest/7e0123966414f420c0a0>,
+        <https://w3id.org/llm-persona/instance/persona_488/has_interest/944b91e4a50c588c4103>,
+        <https://w3id.org/llm-persona/instance/persona_488/has_interest/9dcbe7df46a4b2427031>,
+        <https://w3id.org/llm-persona/instance/persona_488/has_interest/e03c32934ede5d1e6a03> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_488/has_occupation/8358ead6d781bf910551> .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_career_position/8358ead6d781bf910551> a bio:Position ;
+    rdfs:label "geneticist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_domain_understanding/059ffa8d5354df77307f> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of selenium and melatonin on thyroid hormone levels"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_domain_understanding/098591d67d6bcbea9714> a llmp:DomainUnderstanding ;
+    rdfs:label "autoimmune thyroid diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_domain_understanding/506958335bf145c99b02> a llmp:DomainUnderstanding ;
+    rdfs:label "TSHR gene"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_domain_understanding/8fb73bf5ba23c1f107d1> a llmp:DomainUnderstanding ;
+    rdfs:label "PTPN22 gene"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_interest/059ffa8d5354df77307f> a llmp:PreferenceStatement ;
+    rdfs:label "effects of selenium and melatonin on thyroid hormone levels"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_interest/276f478638bc72dbbcd7> a llmp:PreferenceStatement ;
+    rdfs:label "genetic variants in the PTPN22 gene"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_interest/5a127f4e5a76e7101405> a llmp:PreferenceStatement ;
+    rdfs:label "Graves' disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_interest/6e6a852fd9e7d1528171> a llmp:PreferenceStatement ;
+    rdfs:label "implications of genetic variations on thyroid health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_interest/7e0123966414f420c0a0> a llmp:PreferenceStatement ;
+    rdfs:label "genetic factors in autoimmune thyroid diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_interest/944b91e4a50c588c4103> a llmp:PreferenceStatement ;
+    rdfs:label "genetic variants in the TSHR gene"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_interest/9dcbe7df46a4b2427031> a llmp:PreferenceStatement ;
+    rdfs:label "Hashimoto's thyroiditis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_interest/e03c32934ede5d1e6a03> a llmp:PreferenceStatement ;
+    rdfs:label "genetic testing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_488/has_occupation/8358ead6d781bf910551> a schema:Occupation ;
+    rdfs:label "geneticist"@en .
+

@@ -1,0 +1,35 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_55> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_55.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_55/has_apparent_age/5defc92d11f38e34facc> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_55/has_career_position/5ceade2f26c1425ec7df> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_55/has_home_location/745fd3ab09c557878eb8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_55/has_interest/0f0b1aa0311d24ca56b6>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_55/has_interest/e58064ef8bfcda1603ba> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_55/has_occupation/5ceade2f26c1425ec7df> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_55/has_apparent_age/5defc92d11f38e34facc> a schema:QuantitativeValue ;
+    rdfs:label "28"@en ;
+    schema:value 28 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_55/has_career_position/5ceade2f26c1425ec7df> a bio:Position ;
+    rdfs:label "software engineer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_55/has_home_location/745fd3ab09c557878eb8> a schema:Place ;
+    rdfs:label "Seoul"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_55/has_interest/0f0b1aa0311d24ca56b6> a llmp:PreferenceStatement ;
+    rdfs:label "collecting rare video games"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_55/has_interest/e58064ef8bfcda1603ba> a llmp:PreferenceStatement ;
+    rdfs:label "gaming"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_55/has_occupation/5ceade2f26c1425ec7df> a schema:Occupation ;
+    rdfs:label "software engineer"@en .
+

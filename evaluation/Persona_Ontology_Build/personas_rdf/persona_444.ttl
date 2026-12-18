@@ -1,0 +1,79 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_444> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_444.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_444/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_444/has_career_position/de10874b8e939b0f67d4> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_444/has_community/0da68113e474d8e56c4b> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/0da68113e474d8e56c4b>,
+        <https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/70026613291992c1508b>,
+        <https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/cc0bcf55439d5ac39703>,
+        <https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/cf19299386127185021a>,
+        <https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/d0c870798fc276d1d100>,
+        <https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/dc8c4451b476cc203a89> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_444/has_goal/e6d8b391605ecdc8e3eb> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_444/has_interest/0da68113e474d8e56c4b>,
+        <https://w3id.org/llm-persona/instance/persona_444/has_interest/70026613291992c1508b>,
+        <https://w3id.org/llm-persona/instance/persona_444/has_interest/7a3efa59513084b54384>,
+        <https://w3id.org/llm-persona/instance/persona_444/has_interest/cc0bcf55439d5ac39703>,
+        <https://w3id.org/llm-persona/instance/persona_444/has_interest/dc8c4451b476cc203a89> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_444/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_444/has_occupation/de10874b8e939b0f67d4> .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_career_position/de10874b8e939b0f67d4> a bio:Position ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_community/0da68113e474d8e56c4b> a llmp:Community ;
+    rdfs:label "computer vision"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/0da68113e474d8e56c4b> a llmp:DomainUnderstanding ;
+    rdfs:label "computer vision"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/70026613291992c1508b> a llmp:DomainUnderstanding ;
+    rdfs:label "stereo vision"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/cc0bcf55439d5ac39703> a llmp:DomainUnderstanding ;
+    rdfs:label "epipolar geometry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/cf19299386127185021a> a llmp:DomainUnderstanding ;
+    rdfs:label "3D point reconstruction from 2D images"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/d0c870798fc276d1d100> a llmp:DomainUnderstanding ;
+    rdfs:label "mathematical principles of stereo vision"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_domain_understanding/dc8c4451b476cc203a89> a llmp:DomainUnderstanding ;
+    rdfs:label "pinhole camera model"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_goal/e6d8b391605ecdc8e3eb> a llmp:Goal ;
+    rdfs:label "understanding how epipolar geometry can be used in special cases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_interest/0da68113e474d8e56c4b> a llmp:PreferenceStatement ;
+    rdfs:label "computer vision"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_interest/70026613291992c1508b> a llmp:PreferenceStatement ;
+    rdfs:label "stereo vision"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_interest/7a3efa59513084b54384> a llmp:PreferenceStatement ;
+    rdfs:label "epipolar geometry in special cases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_interest/cc0bcf55439d5ac39703> a llmp:PreferenceStatement ;
+    rdfs:label "epipolar geometry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_interest/dc8c4451b476cc203a89> a llmp:PreferenceStatement ;
+    rdfs:label "pinhole camera model"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_444/has_occupation/de10874b8e939b0f67d4> a schema:Occupation ;
+    rdfs:label "engineer"@en .
+

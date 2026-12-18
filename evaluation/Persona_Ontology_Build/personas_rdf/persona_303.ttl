@@ -1,0 +1,57 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_303> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_303.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "health and well-being of their child is important"@en ;
+    llmp:hasExpectation "advice on how to cope with common health issues"@en,
+        "information on common childhood injuries and illnesses"@en,
+        "information on how to manage common health issues"@en,
+        "treatments and self-care tips"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_303/has_goal/02d50a9d62b18f1bcaac>,
+        <https://w3id.org/llm-persona/instance/persona_303/has_goal/2e31b1f890c15ed7a05e>,
+        <https://w3id.org/llm-persona/instance/persona_303/has_goal/ad57be6f7d4c8f5517c5>,
+        <https://w3id.org/llm-persona/instance/persona_303/has_goal/d36c3b969d3a7678be56> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_303/has_interest/4598cb7a29f1d8b35c45>,
+        <https://w3id.org/llm-persona/instance/persona_303/has_interest/9cbf974dd813190cbac1>,
+        <https://w3id.org/llm-persona/instance/persona_303/has_interest/ad57be6f7d4c8f5517c5> ;
+    llmp:hasMisconception "miscarriage and peripheral artery disease are common childhood health issues"@en ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_303/has_need/509b1e4f9ca5d8d7c7a5> ;
+    llmp:hasRelationship <https://w3id.org/llm-persona/instance/persona_303/has_relationship/0afbc7c3c11c0f7d165f> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_303/has_social_role/e31e1f443ba5da4f9525> .
+
+<https://w3id.org/llm-persona/instance/persona_303/has_goal/02d50a9d62b18f1bcaac> a llmp:Goal ;
+    rdfs:label "seeking information on how to manage common health issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_303/has_goal/2e31b1f890c15ed7a05e> a llmp:Goal ;
+    rdfs:label "seeking advice on how to cope with common health issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_303/has_goal/ad57be6f7d4c8f5517c5> a llmp:Goal ;
+    rdfs:label "treatments and self-care tips"@en .
+
+<https://w3id.org/llm-persona/instance/persona_303/has_goal/d36c3b969d3a7678be56> a llmp:Goal ;
+    rdfs:label "seeking information on common childhood injuries and illnesses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_303/has_interest/4598cb7a29f1d8b35c45> a llmp:PreferenceStatement ;
+    rdfs:label "common childhood injuries and illnesses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_303/has_interest/9cbf974dd813190cbac1> a llmp:PreferenceStatement ;
+    rdfs:label "common health issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_303/has_interest/ad57be6f7d4c8f5517c5> a llmp:PreferenceStatement ;
+    rdfs:label "treatments and self-care tips"@en .
+
+<https://w3id.org/llm-persona/instance/persona_303/has_need/509b1e4f9ca5d8d7c7a5> a llmp:Need ;
+    rdfs:label "health and well-being of their child"@en .
+
+<https://w3id.org/llm-persona/instance/persona_303/has_relationship/0afbc7c3c11c0f7d165f> a foaf:Person ;
+    rdfs:label "child"@en .
+
+<https://w3id.org/llm-persona/instance/persona_303/has_social_role/e31e1f443ba5da4f9525> a schema:Role ;
+    rdfs:label "parent"@en .
+

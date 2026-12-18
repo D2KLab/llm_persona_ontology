@@ -1,0 +1,61 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_241> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_241.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_241/has_achievement_event/8c74fccefc7670b61819>,
+        <https://w3id.org/llm-persona/instance/persona_241/has_achievement_event/ab528c4a6badc0f86e4f>,
+        <https://w3id.org/llm-persona/instance/persona_241/has_achievement_event/c93179d6fe584036b359> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_241/has_affiliation/352d9156124fdf3381d3> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_241/has_career_position/d9f4db7b80f676c87cdc> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_241/has_community/352d9156124fdf3381d3> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_241/has_domain_understanding/a81ace99356880c5c0d6>,
+        <https://w3id.org/llm-persona/instance/persona_241/has_domain_understanding/d7c58005a52a005d4eea>,
+        <https://w3id.org/llm-persona/instance/persona_241/has_domain_understanding/e3e7d3b58414410f3ab2> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_241/has_goal/adee490bf8b697fe59c0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_241/has_interest/ebae19375fd5d4c9ae02> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_241/has_occupation/d9f4db7b80f676c87cdc> ;
+    llmp:hasSocialStatus "recognized by the scientific community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_achievement_event/8c74fccefc7670b61819> a bio:Event ;
+    rdfs:label "published several papers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_achievement_event/ab528c4a6badc0f86e4f> a bio:Event ;
+    rdfs:label "conducted extensive research on the oarfish"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_achievement_event/c93179d6fe584036b359> a bio:Event ;
+    rdfs:label "received numerous awards"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_affiliation/352d9156124fdf3381d3> a schema:Thing ;
+    rdfs:label "scientific community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_career_position/d9f4db7b80f676c87cdc> a bio:Position ;
+    rdfs:label "marine biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_community/352d9156124fdf3381d3> a llmp:Community ;
+    rdfs:label "scientific community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_domain_understanding/a81ace99356880c5c0d6> a llmp:DomainUnderstanding ;
+    rdfs:label "and ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_domain_understanding/d7c58005a52a005d4eea> a llmp:DomainUnderstanding ;
+    rdfs:label "extensive research on oarfish biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_domain_understanding/e3e7d3b58414410f3ab2> a llmp:DomainUnderstanding ;
+    rdfs:label "behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_goal/adee490bf8b697fe59c0> a llmp:Goal ;
+    rdfs:label "studying the oarfish"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_interest/ebae19375fd5d4c9ae02> a llmp:PreferenceStatement ;
+    rdfs:label "implications of oarfish behavior for oceanography and conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_241/has_occupation/d9f4db7b80f676c87cdc> a schema:Occupation ;
+    rdfs:label "marine biologist"@en .
+

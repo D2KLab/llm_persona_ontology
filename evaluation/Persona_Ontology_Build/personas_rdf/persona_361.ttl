@@ -1,0 +1,37 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_361> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_361.txt> ;
+    llmp:hasBeliefOrAssumption "but lose as they get older"@en,
+        "out of body experiences are an illusion where the person's ability to track their body's position in space and time has somehow become externalized"@en,
+        "the ability could be something that everyone is able to do as an infant or child"@en,
+        "the ability is present in infancy but lost without regular practice"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_361/has_career_position/5ddf531b3cbf6318b409> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_361/has_domain_understanding/f55871cdc9931c419035>,
+        <https://w3id.org/llm-persona/instance/persona_361/has_domain_understanding/f7ab7d5b43e8478a48b5> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_361/has_goal/74eaf61871f4550aae3f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_361/has_interest/f55871cdc9931c419035> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_361/has_occupation/5ddf531b3cbf6318b409> .
+
+<https://w3id.org/llm-persona/instance/persona_361/has_career_position/5ddf531b3cbf6318b409> a bio:Position ;
+    rdfs:label "neuroscientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_361/has_domain_understanding/f55871cdc9931c419035> a llmp:DomainUnderstanding ;
+    rdfs:label "out of body experiences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_361/has_domain_understanding/f7ab7d5b43e8478a48b5> a llmp:DomainUnderstanding ;
+    rdfs:label "neuroscience"@en .
+
+<https://w3id.org/llm-persona/instance/persona_361/has_goal/74eaf61871f4550aae3f> a llmp:Goal ;
+    rdfs:label "studying the phenomenon of 'out of body experiences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_361/has_interest/f55871cdc9931c419035> a llmp:PreferenceStatement ;
+    rdfs:label "out of body experiences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_361/has_occupation/5ddf531b3cbf6318b409> a schema:Occupation ;
+    rdfs:label "neuroscientist"@en .
+

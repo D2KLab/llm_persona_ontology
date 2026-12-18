@@ -1,0 +1,14 @@
+hasCareerPosition:
+- researcher
+- scientist
+hasDomainUnderstanding:
+- chemistry
+- mathematics
+- physics
+- X-ray diffraction
+hasInterest: teaching and instructing others
+hasLearningBehavior: active learning
+hasOccupation:
+- researcher
+- scientist
+hasToolUseBehavior: using computers and electronics

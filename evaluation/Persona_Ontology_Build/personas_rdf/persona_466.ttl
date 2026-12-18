@@ -1,0 +1,77 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_466> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_466.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_466/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_466/has_career_position/a8e07fee00b23c24bfb2> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/033a2c204c4b7fe4b61c>,
+        <https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/6a79ff6cb08cb434d23b>,
+        <https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/6bbfc82683c8d8300425>,
+        <https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/75229e2de50dd2c3f4e0>,
+        <https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/7cf8a56eb6ada1bb9c3d>,
+        <https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/bedfb7a834802a43e349> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_466/has_goal/f05c86348de8400abc7e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_466/has_interest/6a79ff6cb08cb434d23b>,
+        <https://w3id.org/llm-persona/instance/persona_466/has_interest/7cf8a56eb6ada1bb9c3d>,
+        <https://w3id.org/llm-persona/instance/persona_466/has_interest/bedfb7a834802a43e349>,
+        <https://w3id.org/llm-persona/instance/persona_466/has_interest/fbb6a93be1f0d8082710> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_466/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_466/has_occupation/a8e07fee00b23c24bfb2> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_466/has_social_role/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_466/has_social_role/a8e07fee00b23c24bfb2> .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_career_position/a8e07fee00b23c24bfb2> a bio:Position ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/033a2c204c4b7fe4b61c> a llmp:DomainUnderstanding ;
+    rdfs:label "geography and cultural aspects of the time period"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/6a79ff6cb08cb434d23b> a llmp:DomainUnderstanding ;
+    rdfs:label "the Exodus story"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/6bbfc82683c8d8300425> a llmp:DomainUnderstanding ;
+    rdfs:label "scientific and geographical aspects of the Nile river"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/75229e2de50dd2c3f4e0> a llmp:DomainUnderstanding ;
+    rdfs:label "Hebrew language and its roots"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/7cf8a56eb6ada1bb9c3d> a llmp:DomainUnderstanding ;
+    rdfs:label "ancient Egyptian history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_domain_understanding/bedfb7a834802a43e349> a llmp:DomainUnderstanding ;
+    rdfs:label "the Bible"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_goal/f05c86348de8400abc7e> a llmp:Goal ;
+    rdfs:label "exploring the historical and cultural contexts of the Bible"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_interest/6a79ff6cb08cb434d23b> a llmp:PreferenceStatement ;
+    rdfs:label "the Exodus story"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_interest/7cf8a56eb6ada1bb9c3d> a llmp:PreferenceStatement ;
+    rdfs:label "ancient Egyptian history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_interest/bedfb7a834802a43e349> a llmp:PreferenceStatement ;
+    rdfs:label "the Bible"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_interest/fbb6a93be1f0d8082710> a llmp:PreferenceStatement ;
+    rdfs:label "scientific and geographical aspects of the Nile river and its history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_occupation/a8e07fee00b23c24bfb2> a schema:Occupation ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_466/has_social_role/a8e07fee00b23c24bfb2> a schema:Role ;
+    rdfs:label "scholar"@en .
+

@@ -1,0 +1,27 @@
+hasAffiliation: rural clinics
+hasAgentType: Natural person
+hasApparentAge: 67
+hasBeliefOrAssumption: healthcare should be accessible
+hasCareerPosition: nurse
+hasCommunity: rural clinics
+hasDomainUnderstanding:
+- nursing
+- rural healthcare
+hasGoal:
+- advocating for accessible healthcare
+- volunteering in rural clinics
+hasHomeLocation: India
+hasInterest:
+- accessible healthcare
+- rural clinics
+hasNationality: India
+hasOccupation:
+- advocate
+- nurse
+- volunteer
+hasSocialRole:
+- advocate
+- volunteer
+hasSocialStatus: retired
+hasStance: accessible healthcare
+usesDecisionCriterion: accessibility

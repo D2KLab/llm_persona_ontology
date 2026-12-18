@@ -1,0 +1,23 @@
+hasAgentType: Audience segment persona
+hasCareerPosition:
+- bone health expert
+- health researcher
+hasDomainUnderstanding:
+- bone health
+- dentistry
+- medicine
+- public health
+hasEducationTrainingEvent:
+- background in public health
+- dentistry
+- or medicine
+hasExpectation: scientific evidence behind claims
+hasGoal: understand the scientific evidence behind the potential benefits and risks of water fluoridation
+hasInterest:
+- effects of fluoride on bone health
+- impact on the population's overall health
+- latest research findings on the topic
+- potential benefits and risks of water fluoridation
+hasOccupation:
+- bone health expert
+- health researcher

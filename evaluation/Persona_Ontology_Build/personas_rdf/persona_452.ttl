@@ -1,0 +1,37 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_452> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_452.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_452/has_career_position/15806c42d89fd7bf9be9> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_452/has_domain_understanding/3922e429c35a3e5886e8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_452/has_interest/20cddc8d411a17e4bc33>,
+        <https://w3id.org/llm-persona/instance/persona_452/has_interest/57ee518355f1fc6fbaf1>,
+        <https://w3id.org/llm-persona/instance/persona_452/has_interest/78f97f0ba78d1df779b9>,
+        <https://w3id.org/llm-persona/instance/persona_452/has_interest/a4379d783956ffc362a1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_452/has_occupation/15806c42d89fd7bf9be9> .
+
+<https://w3id.org/llm-persona/instance/persona_452/has_career_position/15806c42d89fd7bf9be9> a bio:Position ;
+    rdfs:label "biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_452/has_domain_understanding/3922e429c35a3e5886e8> a llmp:DomainUnderstanding ;
+    rdfs:label "metabolism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_452/has_interest/20cddc8d411a17e4bc33> a llmp:PreferenceStatement ;
+    rdfs:label "breakdown of complex molecules"@en .
+
+<https://w3id.org/llm-persona/instance/persona_452/has_interest/57ee518355f1fc6fbaf1> a llmp:PreferenceStatement ;
+    rdfs:label "release of energy during metabolic processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_452/has_interest/78f97f0ba78d1df779b9> a llmp:PreferenceStatement ;
+    rdfs:label "mechanisms of catabolism in living organisms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_452/has_interest/a4379d783956ffc362a1> a llmp:PreferenceStatement ;
+    rdfs:label "the difference between catabolism and synthesis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_452/has_occupation/15806c42d89fd7bf9be9> a schema:Occupation ;
+    rdfs:label "biologist"@en .
+

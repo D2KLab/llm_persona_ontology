@@ -1,0 +1,49 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_113> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_113.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_113/has_career_position/379124c6933df13f2d44> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_113/has_domain_understanding/3854e8f1441237c11daa>,
+        <https://w3id.org/llm-persona/instance/persona_113/has_domain_understanding/889935a5a391a467ff68>,
+        <https://w3id.org/llm-persona/instance/persona_113/has_domain_understanding/c7fbd223a2acd23e2a3f>,
+        <https://w3id.org/llm-persona/instance/persona_113/has_domain_understanding/de507ee769c4a450b853> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_113/has_goal/adacfc5e595e1ca836b8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_113/has_interest/adacfc5e595e1ca836b8> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_113/has_occupation/379124c6933df13f2d44> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_113/has_preference/28736e9e402690676317> ;
+    llmp:usesDecisionCriterion llmpv:costCriterion,
+        llmpv:efficiencyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_113/has_career_position/379124c6933df13f2d44> a bio:Position ;
+    rdfs:label "nuclear engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_113/has_domain_understanding/3854e8f1441237c11daa> a llmp:DomainUnderstanding ;
+    rdfs:label "advanced nuclear power systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_113/has_domain_understanding/889935a5a391a467ff68> a llmp:DomainUnderstanding ;
+    rdfs:label "small modular reactors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_113/has_domain_understanding/c7fbd223a2acd23e2a3f> a llmp:DomainUnderstanding ;
+    rdfs:label "advanced cooling and control systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_113/has_domain_understanding/de507ee769c4a450b853> a llmp:DomainUnderstanding ;
+    rdfs:label "Supercritical CO2 power cycle"@en .
+
+<https://w3id.org/llm-persona/instance/persona_113/has_goal/adacfc5e595e1ca836b8> a llmp:Goal ;
+    rdfs:label "design and implementation of advanced nuclear power systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_113/has_interest/adacfc5e595e1ca836b8> a llmp:PreferenceStatement ;
+    rdfs:label "design and implementation of advanced nuclear power systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_113/has_occupation/379124c6933df13f2d44> a schema:Occupation ;
+    rdfs:label "nuclear engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_113/has_preference/28736e9e402690676317> a llmp:PreferenceStatement ;
+    rdfs:label "advanced nuclear power systems with high thermal efficiency and low operating pressures"@en .
+

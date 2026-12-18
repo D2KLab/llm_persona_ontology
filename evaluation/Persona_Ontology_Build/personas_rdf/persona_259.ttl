@@ -1,0 +1,52 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_259> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_259.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_259/has_affiliation/ded9b7afbf39dfc18dd3> ;
+    llmp:hasBeliefOrAssumption "impact of choice set size on typeface selections"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_259/has_career_position/b658f0bfd363960a8e72> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_259/has_domain_understanding/9abd7f84e9b438ef5237>,
+        <https://w3id.org/llm-persona/instance/persona_259/has_domain_understanding/c7d47da27b665acf1ac6> ;
+    llmp:hasExpectation "increased likelihood of selecting an optimal typeface"@en,
+        "simplified typeface selection process"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_259/has_goal/4018cee055d44637fcc4>,
+        <https://w3id.org/llm-persona/instance/persona_259/has_goal/4c0a9b3e7a40d85f9c2d>,
+        <https://w3id.org/llm-persona/instance/persona_259/has_goal/bb2040163bd4018beccd> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_259/has_interest/682873bd4b38b703817c>,
+        <https://w3id.org/llm-persona/instance/persona_259/has_interest/e5a0e8c050e3516c2c0d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_259/has_occupation/b658f0bfd363960a8e72> .
+
+<https://w3id.org/llm-persona/instance/persona_259/has_affiliation/ded9b7afbf39dfc18dd3> a schema:Thing ;
+    rdfs:label "design or marketing team"@en .
+
+<https://w3id.org/llm-persona/instance/persona_259/has_career_position/b658f0bfd363960a8e72> a bio:Position ;
+    rdfs:label "typographer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_259/has_domain_understanding/9abd7f84e9b438ef5237> a llmp:DomainUnderstanding ;
+    rdfs:label "typography"@en .
+
+<https://w3id.org/llm-persona/instance/persona_259/has_domain_understanding/c7d47da27b665acf1ac6> a llmp:DomainUnderstanding ;
+    rdfs:label "choice set principles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_259/has_goal/4018cee055d44637fcc4> a llmp:Goal ;
+    rdfs:label "improve typeface effectiveness and impact"@en .
+
+<https://w3id.org/llm-persona/instance/persona_259/has_goal/4c0a9b3e7a40d85f9c2d> a llmp:Goal ;
+    rdfs:label "simplify the process of choosing a typeface"@en .
+
+<https://w3id.org/llm-persona/instance/persona_259/has_goal/bb2040163bd4018beccd> a llmp:Goal ;
+    rdfs:label "increase the likelihood of selecting an optimal typeface"@en .
+
+<https://w3id.org/llm-persona/instance/persona_259/has_interest/682873bd4b38b703817c> a llmp:PreferenceStatement ;
+    rdfs:label "application of choice set principles to typeface selection"@en .
+
+<https://w3id.org/llm-persona/instance/persona_259/has_interest/e5a0e8c050e3516c2c0d> a llmp:PreferenceStatement ;
+    rdfs:label "exploring different strategies and design elements to improve the process"@en .
+
+<https://w3id.org/llm-persona/instance/persona_259/has_occupation/b658f0bfd363960a8e72> a schema:Occupation ;
+    rdfs:label "typographer"@en .
+

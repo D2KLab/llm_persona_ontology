@@ -1,0 +1,35 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_46> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_46.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_46/has_apparent_age/6d344e2afcdf5d589894> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_46/has_career_position/7cc9c2149838e421d9d5> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_46/has_home_location/c70d2abc8a53f0a06d2a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_46/has_interest/9d39a94bd575aa78ff3f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_46/has_occupation/7cc9c2149838e421d9d5> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_46/has_preference/babad3a81c7d56030709> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_46/has_apparent_age/6d344e2afcdf5d589894> a schema:QuantitativeValue ;
+    rdfs:label "61"@en ;
+    schema:value 61 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_46/has_career_position/7cc9c2149838e421d9d5> a bio:Position ;
+    rdfs:label "photographer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_46/has_home_location/c70d2abc8a53f0a06d2a> a schema:Place ;
+    rdfs:label "London"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_46/has_interest/9d39a94bd575aa78ff3f> a llmp:PreferenceStatement ;
+    rdfs:label "dancing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_46/has_occupation/7cc9c2149838e421d9d5> a schema:Occupation ;
+    rdfs:label "photographer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_46/has_preference/babad3a81c7d56030709> a llmp:PreferenceStatement ;
+    rdfs:label "loves dancing"@en .
+

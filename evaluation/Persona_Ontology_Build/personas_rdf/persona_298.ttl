@@ -1,0 +1,37 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_298> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_298.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_298/has_career_position/247f7ba793950dd5b2a9> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_298/has_community/34dadf9d9843b122cc58> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_298/has_domain_understanding/3d0e2d361bbf1290ba1f> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_298/has_goal/80cfd04351b970526b44>,
+        <https://w3id.org/llm-persona/instance/persona_298/has_goal/c82f82017fc6eb4a40c1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_298/has_occupation/247f7ba793950dd5b2a9> ;
+    llmp:mustDo "ensure results are accurate and useful for the school"@en,
+        "ensure tests are administered correctly"@en .
+
+<https://w3id.org/llm-persona/instance/persona_298/has_career_position/247f7ba793950dd5b2a9> a bio:Position ;
+    rdfs:label "school administrator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_298/has_community/34dadf9d9843b122cc58> a llmp:Community ;
+    rdfs:label "independent schools"@en .
+
+<https://w3id.org/llm-persona/instance/persona_298/has_domain_understanding/3d0e2d361bbf1290ba1f> a llmp:DomainUnderstanding ;
+    rdfs:label "GL Progress Test and GL Group Reading Test administration and testing process"@en .
+
+<https://w3id.org/llm-persona/instance/persona_298/has_goal/80cfd04351b970526b44> a llmp:Goal ;
+    rdfs:label "ensure tests are administered correctly"@en .
+
+<https://w3id.org/llm-persona/instance/persona_298/has_goal/c82f82017fc6eb4a40c1> a llmp:Goal ;
+    rdfs:label "ensure results are accurate and useful for the school"@en .
+
+<https://w3id.org/llm-persona/instance/persona_298/has_occupation/247f7ba793950dd5b2a9> a schema:Occupation ;
+    rdfs:label "school administrator"@en .
+

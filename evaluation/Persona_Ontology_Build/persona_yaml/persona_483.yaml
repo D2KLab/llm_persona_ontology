@@ -1,0 +1,28 @@
+hasAffiliation: organization
+hasAgentType: Organization representative
+hasBeliefOrAssumption: significant energy requirements of groundwater pumping and irrigation
+hasCareerPosition: water utility manager
+hasDomainUnderstanding:
+- energy intensity of water systems
+- groundwater pumping and irrigation energy requirements
+- managing energy and water demands
+hasExecutionBehavior: actively exploring and implementing strategies
+hasGoal:
+- ensuring the organization is energy-efficient
+- maintaining a sustainable water supply
+- managing peak energy demand and related expenses
+- minimizing greenhouse gas emissions
+- reducing energy demands
+hasHomeLocation: California
+hasInterest:
+- energy intensity of their water system
+- energy requirements of groundwater pumping and irrigation
+hasOccupation: water utility manager
+hasSocialRole: manager
+mustDo:
+- ensuring the organization is energy-efficient
+- minimizing greenhouse gas emissions
+usesDecisionCriterion:
+- cost
+- efficiency
+- sustainability

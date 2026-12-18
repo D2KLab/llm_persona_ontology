@@ -1,0 +1,55 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_7> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_7.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_7/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_7/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_7/has_domain_understanding/c48d8f9b6d3e51933cd7> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_7/has_interest/0a3f9b9f579d0526b2d6>,
+        <https://w3id.org/llm-persona/instance/persona_7/has_interest/3157a4a73e4d4415f688>,
+        <https://w3id.org/llm-persona/instance/persona_7/has_interest/5fb36518bcd88dd03c37>,
+        <https://w3id.org/llm-persona/instance/persona_7/has_interest/69b657edf8bd553b1463>,
+        <https://w3id.org/llm-persona/instance/persona_7/has_interest/c06eb15b32980182e914>,
+        <https://w3id.org/llm-persona/instance/persona_7/has_interest/f8f25b0d58e190231446> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_7/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_7/has_occupation/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_7/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_7/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_7/has_domain_understanding/c48d8f9b6d3e51933cd7> a llmp:DomainUnderstanding ;
+    rdfs:label "familiar with research methods and techniques used in the study of gene expression and brain function"@en .
+
+<https://w3id.org/llm-persona/instance/persona_7/has_interest/0a3f9b9f579d0526b2d6> a llmp:PreferenceStatement ;
+    rdfs:label "molecular and cellular mechanisms underlying the development of autism spectrum disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_7/has_interest/3157a4a73e4d4415f688> a llmp:PreferenceStatement ;
+    rdfs:label "neurobiology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_7/has_interest/5fb36518bcd88dd03c37> a llmp:PreferenceStatement ;
+    rdfs:label "genetics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_7/has_interest/69b657edf8bd553b1463> a llmp:PreferenceStatement ;
+    rdfs:label "the role of environmental factors in the development of autism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_7/has_interest/c06eb15b32980182e914> a llmp:PreferenceStatement ;
+    rdfs:label "how genetic factors interact with environmental factors to contribute to the onset and severity of the condition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_7/has_interest/f8f25b0d58e190231446> a llmp:PreferenceStatement ;
+    rdfs:label "brain development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_7/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_7/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+

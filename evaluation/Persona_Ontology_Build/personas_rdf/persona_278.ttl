@@ -1,0 +1,54 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_278> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_278.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_278/has_career_position/d9f4db7b80f676c87cdc> ;
+    llmp:hasComparisonStyle "comparing this biotope with other similar biotopes in the UK"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_278/has_domain_understanding/7f1329e7de57b6b35c48>,
+        <https://w3id.org/llm-persona/instance/persona_278/has_domain_understanding/c199c94a92f8467d2d73>,
+        <https://w3id.org/llm-persona/instance/persona_278/has_domain_understanding/c38bb4e2bb8c6626f403>,
+        <https://w3id.org/llm-persona/instance/persona_278/has_domain_understanding/cb70e923dfb2b1bc0e17> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_278/has_goal/6cb48a88963c9e303504> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_278/has_interest/39e30e605bdddd37c4d7>,
+        <https://w3id.org/llm-persona/instance/persona_278/has_interest/9fa63c1bfce8d7dddcf6>,
+        <https://w3id.org/llm-persona/instance/persona_278/has_interest/dcbe91527e71e4ab3e47> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_278/has_occupation/d9f4db7b80f676c87cdc> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_278/has_social_role/d9f4db7b80f676c87cdc> .
+
+<https://w3id.org/llm-persona/instance/persona_278/has_career_position/d9f4db7b80f676c87cdc> a bio:Position ;
+    rdfs:label "marine biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_278/has_domain_understanding/7f1329e7de57b6b35c48> a llmp:DomainUnderstanding ;
+    rdfs:label "specifically the wrack Fucus vesiculosus"@en .
+
+<https://w3id.org/llm-persona/instance/persona_278/has_domain_understanding/c199c94a92f8467d2d73> a llmp:DomainUnderstanding ;
+    rdfs:label "physical and biological features of Fucus vesiculosus on mid eulittoral boulders and stable mixed substrata"@en .
+
+<https://w3id.org/llm-persona/instance/persona_278/has_domain_understanding/c38bb4e2bb8c6626f403> a llmp:DomainUnderstanding ;
+    rdfs:label "and its habitat characteristics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_278/has_domain_understanding/cb70e923dfb2b1bc0e17> a llmp:DomainUnderstanding ;
+    rdfs:label "study of seaweeds"@en .
+
+<https://w3id.org/llm-persona/instance/persona_278/has_goal/6cb48a88963c9e303504> a llmp:Goal ;
+    rdfs:label "gain insights into the dynamics and processes that shape the marine environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_278/has_interest/39e30e605bdddd37c4d7> a llmp:PreferenceStatement ;
+    rdfs:label "comparing biotopes in the UK"@en .
+
+<https://w3id.org/llm-persona/instance/persona_278/has_interest/9fa63c1bfce8d7dddcf6> a llmp:PreferenceStatement ;
+    rdfs:label "habitat characteristics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_278/has_interest/dcbe91527e71e4ab3e47> a llmp:PreferenceStatement ;
+    rdfs:label "seaweeds (specifically Fucus vesiculosus)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_278/has_occupation/d9f4db7b80f676c87cdc> a schema:Occupation ;
+    rdfs:label "marine biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_278/has_social_role/d9f4db7b80f676c87cdc> a schema:Role ;
+    rdfs:label "marine biologist"@en .
+

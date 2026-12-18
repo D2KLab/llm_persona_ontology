@@ -1,0 +1,25 @@
+hasAgentType: Audience segment persona
+hasDomainUnderstanding: optical lens design and the principles of optical imaging
+hasEvidenceOrientation: example-based
+hasExpectation:
+- chapter summaries
+- comprehensive guide
+- formulary
+- further reading list
+- related software
+hasGoal:
+- and exercises
+- case studies
+- learning basics of optical system design
+- practical training through worked examples
+hasInterest:
+- how to design an optical system
+- optical lens design
+- principles of optical imaging
+- purposes for various types of lenses
+hasPreference:
+- book that presents interrelationships and dependencies in optical systems
+- book with a formulary
+- book with a further reading list
+- book with chapter summaries
+- related software

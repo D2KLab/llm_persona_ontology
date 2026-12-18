@@ -1,0 +1,103 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_230> a llmp:LLMPersona ;
+    rdfs:label "Sarah Janssen"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_230.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_230/has_affiliation/16e13d6ec3b554dbef31> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "and eating a variety of foods are the best advice for reducing exposure to phthalates"@en,
+        "eating a low fat diet"@en,
+        "eating low on the food chain"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_230/has_career_position/df777af063683625c675> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_230/has_domain_understanding/a705114d9fdb6ad1bf31>,
+        <https://w3id.org/llm-persona/instance/persona_230/has_domain_understanding/df777af063683625c675> ;
+    llmp:hasFamilyName "Janssen"@en ;
+    llmp:hasFullName "Sarah Janssen"@en ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGivenName "Sarah"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_230/has_goal/b22b4dd850bd948b2287> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_230/has_interest/8f61b7d3aaccb60f9d6e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_230/has_occupation/a705114d9fdb6ad1bf31>,
+        <https://w3id.org/llm-persona/instance/persona_230/has_occupation/f9258b8c11f89094971d> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_230/has_preference/477e925f243e519bdd5e>,
+        <https://w3id.org/llm-persona/instance/persona_230/has_preference/c2d24fa1691d38832b30>,
+        <https://w3id.org/llm-persona/instance/persona_230/has_preference/fe75b3bb12555ba1c863> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_230/has_social_role/a705114d9fdb6ad1bf31>,
+        <https://w3id.org/llm-persona/instance/persona_230/has_social_role/f9258b8c11f89094971d>,
+        <https://w3id.org/llm-persona/instance/persona_230/has_social_role/ff62f4a0245fcc89bc7c> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_230/has_stance/17fa42f2af2f4f35b250>,
+        <https://w3id.org/llm-persona/instance/persona_230/has_stance/5be3ba16228d724c1b1e>,
+        <https://w3id.org/llm-persona/instance/persona_230/has_stance/633045161a878bdef933>,
+        <https://w3id.org/llm-persona/instance/persona_230/has_stance/fe75b3bb12555ba1c863> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_230/has_tenor/a705114d9fdb6ad1bf31>,
+        <https://w3id.org/llm-persona/instance/persona_230/has_tenor/f9258b8c11f89094971d>,
+        <https://w3id.org/llm-persona/instance/persona_230/has_tenor/ff62f4a0245fcc89bc7c> .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_affiliation/16e13d6ec3b554dbef31> a schema:Thing ;
+    rdfs:label "Natural Resources Defense Council"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_career_position/df777af063683625c675> a bio:Position ;
+    rdfs:label "senior scientist on the public health team"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_domain_understanding/a705114d9fdb6ad1bf31> a llmp:DomainUnderstanding ;
+    rdfs:label "MD"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_domain_understanding/df777af063683625c675> a llmp:DomainUnderstanding ;
+    rdfs:label "senior scientist on the public health team"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_goal/b22b4dd850bd948b2287> a llmp:Goal ;
+    rdfs:label "wants parents to be aware of the implications of BPA and phthalates in food"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_interest/8f61b7d3aaccb60f9d6e> a llmp:PreferenceStatement ;
+    rdfs:label "BPA and phthalates in food"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_occupation/a705114d9fdb6ad1bf31> a schema:Occupation ;
+    rdfs:label "MD"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_occupation/f9258b8c11f89094971d> a schema:Occupation ;
+    rdfs:label "senior scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_preference/477e925f243e519bdd5e> a llmp:PreferenceStatement ;
+    rdfs:label "eating a variety of foods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_preference/c2d24fa1691d38832b30> a llmp:PreferenceStatement ;
+    rdfs:label "low fat diet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_preference/fe75b3bb12555ba1c863> a llmp:PreferenceStatement ;
+    rdfs:label "eating low on the food chain"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_social_role/a705114d9fdb6ad1bf31> a schema:Role ;
+    rdfs:label "MD"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_social_role/f9258b8c11f89094971d> a schema:Role ;
+    rdfs:label "senior scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_social_role/ff62f4a0245fcc89bc7c> a schema:Role ;
+    rdfs:label "mom"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_stance/17fa42f2af2f4f35b250> a llmp:Stance ;
+    rdfs:label "and eating a variety of foods are the best advice for reducing exposure to phthalates"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_stance/5be3ba16228d724c1b1e> a llmp:Stance ;
+    rdfs:label "concerned about the latest study concerning BPA and phthalates in our food"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_stance/633045161a878bdef933> a llmp:Stance ;
+    rdfs:label "believes that eating a low fat diet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_stance/fe75b3bb12555ba1c863> a llmp:Stance ;
+    rdfs:label "eating low on the food chain"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_tenor/a705114d9fdb6ad1bf31> a llmp:CommunicativeTenor ;
+    rdfs:label "MD"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_tenor/f9258b8c11f89094971d> a llmp:CommunicativeTenor ;
+    rdfs:label "senior scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_230/has_tenor/ff62f4a0245fcc89bc7c> a llmp:CommunicativeTenor ;
+    rdfs:label "mom"@en .
+

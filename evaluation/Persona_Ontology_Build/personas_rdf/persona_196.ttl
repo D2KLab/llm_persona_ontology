@@ -1,0 +1,48 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_196> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_196.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_196/has_career_position/d67e5e46679a222c8037> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_196/has_domain_understanding/380423feac517275f23a>,
+        <https://w3id.org/llm-persona/instance/persona_196/has_domain_understanding/843c230f167cd29ebc25>,
+        <https://w3id.org/llm-persona/instance/persona_196/has_domain_understanding/9e16910b912a05634dfd> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_196/has_education_training_event/44a257cf940c359e46f0> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_196/has_goal/7ed0f4cbe0eb6cfaa5ba> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_196/has_interest/1879c59dfb4cd51f2b12>,
+        <https://w3id.org/llm-persona/instance/persona_196/has_interest/431cf1be36aaa7a78e45> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_196/has_occupation/d67e5e46679a222c8037> ;
+    llmp:usesDecisionCriterion llmpv:accuracyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_196/has_career_position/d67e5e46679a222c8037> a bio:Position ;
+    rdfs:label "materials scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_196/has_domain_understanding/380423feac517275f23a> a llmp:DomainUnderstanding ;
+    rdfs:label "X-ray diffraction principles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_196/has_domain_understanding/843c230f167cd29ebc25> a llmp:DomainUnderstanding ;
+    rdfs:label "crystallography"@en .
+
+<https://w3id.org/llm-persona/instance/persona_196/has_domain_understanding/9e16910b912a05634dfd> a llmp:DomainUnderstanding ;
+    rdfs:label "high-resolution XRD systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_196/has_education_training_event/44a257cf940c359e46f0> a bio:Event ;
+    rdfs:label "strong background in crystallography"@en .
+
+<https://w3id.org/llm-persona/instance/persona_196/has_goal/7ed0f4cbe0eb6cfaa5ba> a llmp:Goal ;
+    rdfs:label "improve the accuracy and precision of XRD experiments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_196/has_interest/1879c59dfb4cd51f2b12> a llmp:PreferenceStatement ;
+    rdfs:label "identification and quantification of crystalline phases in materials"@en .
+
+<https://w3id.org/llm-persona/instance/persona_196/has_interest/431cf1be36aaa7a78e45> a llmp:PreferenceStatement ;
+    rdfs:label "analysis and characterization of materials using X-ray diffraction techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_196/has_occupation/d67e5e46679a222c8037> a schema:Occupation ;
+    rdfs:label "materials scientist"@en .
+

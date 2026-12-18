@@ -1,0 +1,60 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_308> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_308.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_308/has_achievement_event/0af37ad45aa6cd221fcb>,
+        <https://w3id.org/llm-persona/instance/persona_308/has_achievement_event/b762c9e7dff1633ade57> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_308/has_affiliation/7687be0eb721ca7260be> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_308/has_career_position/b912b0e8544966765870> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_308/has_domain_understanding/94a8b1e5297ae53c19d8>,
+        <https://w3id.org/llm-persona/instance/persona_308/has_domain_understanding/ecb807b4eab2d2778c58>,
+        <https://w3id.org/llm-persona/instance/persona_308/has_domain_understanding/f15561fc7bf4afddd0b1> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_308/has_interest/423552bf5ef0df9dfb37>,
+        <https://w3id.org/llm-persona/instance/persona_308/has_interest/6f517d33974b531da8d9>,
+        <https://w3id.org/llm-persona/instance/persona_308/has_interest/94a8b1e5297ae53c19d8> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_308/has_occupation/b912b0e8544966765870> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_308/has_social_role/b912b0e8544966765870> .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_achievement_event/0af37ad45aa6cd221fcb> a bio:Event ;
+    rdfs:label "conducted research on the impact of race on the criminal-justice system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_achievement_event/b762c9e7dff1633ade57> a bio:Event ;
+    rdfs:label "uncovered evidence of juror racial bias"@en .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_affiliation/7687be0eb721ca7260be> a schema:Thing ;
+    rdfs:label "Cornell"@en .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_career_position/b912b0e8544966765870> a bio:Position ;
+    rdfs:label "law professor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_domain_understanding/94a8b1e5297ae53c19d8> a llmp:DomainUnderstanding ;
+    rdfs:label "cases involving the shooting of African Americans by white police officers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_domain_understanding/ecb807b4eab2d2778c58> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of race on the criminal-justice system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_domain_understanding/f15561fc7bf4afddd0b1> a llmp:DomainUnderstanding ;
+    rdfs:label "criminal justice"@en .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_interest/423552bf5ef0df9dfb37> a llmp:PreferenceStatement ;
+    rdfs:label "study of criminal justice"@en .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_interest/6f517d33974b531da8d9> a llmp:PreferenceStatement ;
+    rdfs:label "the impact of race on the criminal-justice system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_interest/94a8b1e5297ae53c19d8> a llmp:PreferenceStatement ;
+    rdfs:label "cases involving the shooting of African Americans by white police officers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_occupation/b912b0e8544966765870> a schema:Occupation ;
+    rdfs:label "law professor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_308/has_social_role/b912b0e8544966765870> a schema:Role ;
+    rdfs:label "law professor"@en .
+

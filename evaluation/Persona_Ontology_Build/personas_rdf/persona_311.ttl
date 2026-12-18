@@ -1,0 +1,58 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_311> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_311.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "early intervention of struggling readers and writers is crucial for success"@en,
+        "early intervention should start at a young age"@en,
+        "reading and writing are essential life skills for child development and future success"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_311/has_career_position/d3fc2180c213367fcd18> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_311/has_goal/3f9090cf69bf674ff288>,
+        <https://w3id.org/llm-persona/instance/persona_311/has_goal/6f46b8fcf96f16ba62d8>,
+        <https://w3id.org/llm-persona/instance/persona_311/has_goal/73c497743cfd90cc7baf> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_311/has_interest/a977b91f7793a938740d>,
+        <https://w3id.org/llm-persona/instance/persona_311/has_interest/cb64c6fbe804f3bf0b3b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_311/has_occupation/d3fc2180c213367fcd18> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_311/has_preference/3a435da1dbea65be54a4> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_311/has_social_role/d3fc2180c213367fcd18> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_311/has_stance/e9d22a67338e6bc40474>,
+        <https://w3id.org/llm-persona/instance/persona_311/has_stance/f7fb3ef05f4ed65026c5> .
+
+<https://w3id.org/llm-persona/instance/persona_311/has_career_position/d3fc2180c213367fcd18> a bio:Position ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_311/has_goal/3f9090cf69bf674ff288> a llmp:Goal ;
+    rdfs:label "help students overcome reading and writing difficulties"@en .
+
+<https://w3id.org/llm-persona/instance/persona_311/has_goal/6f46b8fcf96f16ba62d8> a llmp:Goal ;
+    rdfs:label "ensure young children have the necessary skills to succeed"@en .
+
+<https://w3id.org/llm-persona/instance/persona_311/has_goal/73c497743cfd90cc7baf> a llmp:Goal ;
+    rdfs:label "early intervention of struggling readers and writers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_311/has_interest/a977b91f7793a938740d> a llmp:PreferenceStatement ;
+    rdfs:label "writing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_311/has_interest/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/persona_311/has_occupation/d3fc2180c213367fcd18> a schema:Occupation ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_311/has_preference/3a435da1dbea65be54a4> a llmp:PreferenceStatement ;
+    rdfs:label "early intervention starting at a young age"@en .
+
+<https://w3id.org/llm-persona/instance/persona_311/has_social_role/d3fc2180c213367fcd18> a schema:Role ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_311/has_stance/e9d22a67338e6bc40474> a llmp:Stance ;
+    rdfs:label "prioritizes early intervention of struggling readers and writers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_311/has_stance/f7fb3ef05f4ed65026c5> a llmp:Stance ;
+    rdfs:label "reading and writing are essential for child development and future success"@en .
+

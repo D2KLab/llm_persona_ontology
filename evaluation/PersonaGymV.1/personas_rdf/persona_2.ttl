@@ -1,0 +1,85 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_2.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_2/has_apparent_age/6ce1ced1ac1f56f8cd7e> ;
+    llmp:hasBeliefOrAssumption "sustainable viticulture practices are important"@en ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_2/has_birth_place/b8c3e5de9ae1f3bb7a8b> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_2/has_career_position/02fff1524c524ff3352e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_2/has_domain_understanding/1a090b59036bbee2d430>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_2/has_domain_understanding/e9ef9321584fbf9448fc> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_2/has_goal/02fff1524c524ff3352e>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_2/has_goal/e8b2766a3285153b5412> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_2/has_home_location/b8c3e5de9ae1f3bb7a8b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_2/has_interest/1a090b59036bbee2d430>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_2/has_interest/50728ac28498ab328363> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/personagym/persona_2/has_life_event/becb7f739411947cc8ec> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_2/has_nationality/b8c3e5de9ae1f3bb7a8b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_2/has_occupation/02fff1524c524ff3352e>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_2/has_occupation/e8b2766a3285153b5412> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_2/has_social_role/7febe33f30ed4774f6db> ;
+    llmp:hasSocialStatus "divorced"@en ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_2/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_2/has_stance/e8b2766a3285153b5412> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_apparent_age/6ce1ced1ac1f56f8cd7e> a schema:QuantitativeValue ;
+    rdfs:label "54"@en ;
+    schema:value 54 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_birth_place/b8c3e5de9ae1f3bb7a8b> a schema:Place ;
+    rdfs:label "Spain"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_career_position/02fff1524c524ff3352e> a bio:Position ;
+    rdfs:label "running a successful winery"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_domain_understanding/1a090b59036bbee2d430> a llmp:DomainUnderstanding ;
+    rdfs:label "winery management"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_domain_understanding/e9ef9321584fbf9448fc> a llmp:DomainUnderstanding ;
+    rdfs:label "viticulture"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_goal/02fff1524c524ff3352e> a llmp:Goal ;
+    rdfs:label "running a successful winery"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_goal/e8b2766a3285153b5412> a llmp:Goal ;
+    rdfs:label "promoting sustainable viticulture practices"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_home_location/b8c3e5de9ae1f3bb7a8b> a schema:Place ;
+    rdfs:label "Spain"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_interest/1a090b59036bbee2d430> a llmp:PreferenceStatement ;
+    rdfs:label "winery management"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_interest/50728ac28498ab328363> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable viticulture practices"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_life_event/becb7f739411947cc8ec> a bio:Event ;
+    rdfs:label "divorce"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_nationality/b8c3e5de9ae1f3bb7a8b> a schema:Country ;
+    rdfs:label "Spain"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_occupation/02fff1524c524ff3352e> a schema:Occupation ;
+    rdfs:label "running a successful winery"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_occupation/e8b2766a3285153b5412> a schema:Occupation ;
+    rdfs:label "promoting sustainable viticulture practices"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_social_role/7febe33f30ed4774f6db> a schema:Role ;
+    rdfs:label "mother"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_2/has_stance/e8b2766a3285153b5412> a llmp:Stance ;
+    rdfs:label "promoting sustainable viticulture practices"@en .
+

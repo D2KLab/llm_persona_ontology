@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_304> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_304.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_304/has_career_position/5541f52abe448088d1c7>,
+        <https://w3id.org/llm-persona/instance/persona_304/has_career_position/5b5af6efd389d71b796e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/22b9c6e768e3385095d4>,
+        <https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/396e3cd6e2b52898c8de>,
+        <https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/40d1759ac3ed45a20a08>,
+        <https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/bb36ccaec71d11614c75>,
+        <https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/d490b13bf671cafee169>,
+        <https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/eb78ea7ccf212084d02f> ;
+    llmp:hasExplanationStyle llmpv:exampleBased ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_304/has_goal/3225cc2b69fad0d9539d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_304/has_interest/6ccd46d65341d364fdab>,
+        <https://w3id.org/llm-persona/instance/persona_304/has_interest/70c2ff444238d6d935da> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_304/has_occupation/5541f52abe448088d1c7>,
+        <https://w3id.org/llm-persona/instance/persona_304/has_occupation/5b5af6efd389d71b796e> .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_career_position/5541f52abe448088d1c7> a bio:Position ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_career_position/5b5af6efd389d71b796e> a bio:Position ;
+    rdfs:label "linguist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/22b9c6e768e3385095d4> a llmp:DomainUnderstanding ;
+    rdfs:label "playwriting"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/396e3cd6e2b52898c8de> a llmp:DomainUnderstanding ;
+    rdfs:label "uses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/40d1759ac3ed45a20a08> a llmp:DomainUnderstanding ;
+    rdfs:label "role of the em dash in literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/bb36ccaec71d11614c75> a llmp:DomainUnderstanding ;
+    rdfs:label "history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/d490b13bf671cafee169> a llmp:DomainUnderstanding ;
+    rdfs:label "and technical writing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_domain_understanding/eb78ea7ccf212084d02f> a llmp:DomainUnderstanding ;
+    rdfs:label "and nuances of the em dash in writing and communication"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_goal/3225cc2b69fad0d9539d> a llmp:Goal ;
+    rdfs:label "help others understand the importance and versatility of the em dash"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_interest/6ccd46d65341d364fdab> a llmp:PreferenceStatement ;
+    rdfs:label "em dash"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_interest/70c2ff444238d6d935da> a llmp:PreferenceStatement ;
+    rdfs:label "punctuation marks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_occupation/5541f52abe448088d1c7> a schema:Occupation ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_304/has_occupation/5b5af6efd389d71b796e> a schema:Occupation ;
+    rdfs:label "linguist"@en .
+

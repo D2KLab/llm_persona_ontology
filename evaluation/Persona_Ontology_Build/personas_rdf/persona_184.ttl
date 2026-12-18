@@ -1,0 +1,57 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_184> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_184.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_184/has_career_position/e3bcc663e9c203e395f5> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_184/has_domain_understanding/27628d7e0eb71fa91072>,
+        <https://w3id.org/llm-persona/instance/persona_184/has_domain_understanding/2b6a49a97a1528b50741>,
+        <https://w3id.org/llm-persona/instance/persona_184/has_domain_understanding/41d33676ee22cf433d53>,
+        <https://w3id.org/llm-persona/instance/persona_184/has_domain_understanding/afa555a5fe632e7226e4> ;
+    llmp:hasExpectation "additional information about individual energy stores from other biomarkers"@en,
+        "new methods to improve the accuracy and reliability of body condition assessments"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_184/has_goal/4a04604289358087c6ae> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_184/has_interest/27628d7e0eb71fa91072>,
+        <https://w3id.org/llm-persona/instance/persona_184/has_interest/afa555a5fe632e7226e4>,
+        <https://w3id.org/llm-persona/instance/persona_184/has_interest/e896daf8cee0b616aa2d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_184/has_occupation/e3bcc663e9c203e395f5> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_184/has_tenor/e3bcc663e9c203e395f5> ;
+    llmp:usesDecisionCriterion llmpv:accuracyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_184/has_career_position/e3bcc663e9c203e395f5> a bio:Position ;
+    rdfs:label "conservation biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_184/has_domain_understanding/27628d7e0eb71fa91072> a llmp:DomainUnderstanding ;
+    rdfs:label "energy stores of cetaceans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_184/has_domain_understanding/2b6a49a97a1528b50741> a llmp:DomainUnderstanding ;
+    rdfs:label "inaccessible animals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_184/has_domain_understanding/41d33676ee22cf433d53> a llmp:DomainUnderstanding ;
+    rdfs:label "challenges of collecting tissue samples from large"@en .
+
+<https://w3id.org/llm-persona/instance/persona_184/has_domain_understanding/afa555a5fe632e7226e4> a llmp:DomainUnderstanding ;
+    rdfs:label "total lipid content in dart biopsy samples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_184/has_goal/4a04604289358087c6ae> a llmp:Goal ;
+    rdfs:label "improve the accuracy and reliability of body condition assessments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_184/has_interest/27628d7e0eb71fa91072> a llmp:PreferenceStatement ;
+    rdfs:label "energy stores of cetaceans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_184/has_interest/afa555a5fe632e7226e4> a llmp:PreferenceStatement ;
+    rdfs:label "total lipid content in dart biopsy samples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_184/has_interest/e896daf8cee0b616aa2d> a llmp:PreferenceStatement ;
+    rdfs:label "other biomarkers in the blubber"@en .
+
+<https://w3id.org/llm-persona/instance/persona_184/has_occupation/e3bcc663e9c203e395f5> a schema:Occupation ;
+    rdfs:label "conservation biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_184/has_tenor/e3bcc663e9c203e395f5> a llmp:CommunicativeTenor ;
+    rdfs:label "conservation biologist"@en .
+

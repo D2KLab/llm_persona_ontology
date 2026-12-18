@@ -1,0 +1,57 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_451> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_451.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_451/has_career_position/b70eeeb6e13040afa767> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/23fdb2d8f08fc7ed8582>,
+        <https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/2951ac15620e9ee3068a>,
+        <https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/2b72c13830148e052faa>,
+        <https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/80be2eb0944c0453a6ad>,
+        <https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/86ee9bd38be471b8a147>,
+        <https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/f704cc1997079257701e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_451/has_interest/83d9533e24ca4cea5900>,
+        <https://w3id.org/llm-persona/instance/persona_451/has_interest/c33899a97969658fb78e>,
+        <https://w3id.org/llm-persona/instance/persona_451/has_interest/cd69efae42861e006803>,
+        <https://w3id.org/llm-persona/instance/persona_451/has_interest/f1f00e052931f46a71da> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_451/has_occupation/b70eeeb6e13040afa767> .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_career_position/b70eeeb6e13040afa767> a bio:Position ;
+    rdfs:label "economist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/23fdb2d8f08fc7ed8582> a llmp:DomainUnderstanding ;
+    rdfs:label "government policies and regulations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/2951ac15620e9ee3068a> a llmp:DomainUnderstanding ;
+    rdfs:label "supply of joint products"@en .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/2b72c13830148e052faa> a llmp:DomainUnderstanding ;
+    rdfs:label "and consumption of goods and services"@en .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/80be2eb0944c0453a6ad> a llmp:DomainUnderstanding ;
+    rdfs:label "production"@en .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/86ee9bd38be471b8a147> a llmp:DomainUnderstanding ;
+    rdfs:label "distribution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_domain_understanding/f704cc1997079257701e> a llmp:DomainUnderstanding ;
+    rdfs:label "demand for raw materials and labor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_interest/83d9533e24ca4cea5900> a llmp:PreferenceStatement ;
+    rdfs:label "how these policies impact the supply and demand for joint products"@en .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_interest/c33899a97969658fb78e> a llmp:PreferenceStatement ;
+    rdfs:label "how these factors affect the supply of joint products such as beef and hides"@en .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_interest/cd69efae42861e006803> a llmp:PreferenceStatement ;
+    rdfs:label "factors that influence the demand for raw materials and labor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_interest/f1f00e052931f46a71da> a llmp:PreferenceStatement ;
+    rdfs:label "the role of government policies and regulations in shaping the market for raw materials and labor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_451/has_occupation/b70eeeb6e13040afa767> a schema:Occupation ;
+    rdfs:label "economist"@en .
+

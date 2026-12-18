@@ -1,0 +1,18 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_430> a llmp:LLMPersona ;
+    rdfs:label "Mahout"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_430.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_430/has_affiliation/0652792ac1728558b19c> ;
+    llmp:hasFullName "Mahout"@en ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_430/has_occupation/9fe877d5e86050377188> .
+
+<https://w3id.org/llm-persona/instance/persona_430/has_affiliation/0652792ac1728558b19c> a schema:Thing ;
+    rdfs:label "Apache"@en .
+
+<https://w3id.org/llm-persona/instance/persona_430/has_occupation/9fe877d5e86050377188> a schema:Occupation ;
+    rdfs:label "machine learning library"@en .
+

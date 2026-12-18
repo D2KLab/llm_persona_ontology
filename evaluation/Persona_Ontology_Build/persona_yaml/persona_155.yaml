@@ -1,0 +1,15 @@
+hasAgentType: Natural person
+hasBeliefOrAssumption: importance of using correct grammar and spelling in written communication
+hasDomainUnderstanding:
+- history and usage of the English language
+- particularly the differences between American and British English
+hasEmotionalTone: critical
+hasErrorHandlingBehavior: critical of the misuse of the apostrophe and other errors
+hasExplanationStyle: authority-based
+hasGoal: using correct grammar and spelling in written communication
+hasInterest:
+- differences between American and British English
+- history and usage of the English language
+hasPreference: correct grammar and spelling
+hasStance: correct grammar and spelling
+hasToolUseBehavior: use of the Oxford English Dictionary and other authoritative sources of English language usage

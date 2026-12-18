@@ -1,0 +1,65 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_393> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_393.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_393/has_career_position/0350473605e098029df8>,
+        <https://w3id.org/llm-persona/instance/persona_393/has_career_position/36c86ac0d28f74fceb3a> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_393/has_domain_understanding/2b0d16d24087563be2f2>,
+        <https://w3id.org/llm-persona/instance/persona_393/has_domain_understanding/81eb4a47d1d984cb9db1>,
+        <https://w3id.org/llm-persona/instance/persona_393/has_domain_understanding/c06240e3c38811f674e1>,
+        <https://w3id.org/llm-persona/instance/persona_393/has_domain_understanding/f04f7edc977e660229e1>,
+        <https://w3id.org/llm-persona/instance/persona_393/has_domain_understanding/fbe44a08bd7eb539eff6> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_393/has_interest/3243324b16aa1e7bcbc3>,
+        <https://w3id.org/llm-persona/instance/persona_393/has_interest/3306536a0d1d4e17f939>,
+        <https://w3id.org/llm-persona/instance/persona_393/has_interest/56ff3d201bc559a7c326>,
+        <https://w3id.org/llm-persona/instance/persona_393/has_interest/b7296fd0a9a3b91e04a7>,
+        <https://w3id.org/llm-persona/instance/persona_393/has_interest/d873d3f0093ac853069f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_393/has_occupation/0350473605e098029df8>,
+        <https://w3id.org/llm-persona/instance/persona_393/has_occupation/36c86ac0d28f74fceb3a> .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_career_position/0350473605e098029df8> a bio:Position ;
+    rdfs:label "chemist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_career_position/36c86ac0d28f74fceb3a> a bio:Position ;
+    rdfs:label "chemical engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_domain_understanding/2b0d16d24087563be2f2> a llmp:DomainUnderstanding ;
+    rdfs:label "chemical engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_domain_understanding/81eb4a47d1d984cb9db1> a llmp:DomainUnderstanding ;
+    rdfs:label "collision theory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_domain_understanding/c06240e3c38811f674e1> a llmp:DomainUnderstanding ;
+    rdfs:label "experimental methods for determining reaction rate constants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_domain_understanding/f04f7edc977e660229e1> a llmp:DomainUnderstanding ;
+    rdfs:label "physical chemistry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_domain_understanding/fbe44a08bd7eb539eff6> a llmp:DomainUnderstanding ;
+    rdfs:label "transition state theory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_interest/3243324b16aa1e7bcbc3> a llmp:PreferenceStatement ;
+    rdfs:label "understanding the temperature dependence of reaction rates"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_interest/3306536a0d1d4e17f939> a llmp:PreferenceStatement ;
+    rdfs:label "frequency factor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_interest/56ff3d201bc559a7c326> a llmp:PreferenceStatement ;
+    rdfs:label "understanding the factors that can affect the temperature dependence of reaction rates"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_interest/b7296fd0a9a3b91e04a7> a llmp:PreferenceStatement ;
+    rdfs:label "methods used to calculate reaction rates"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_interest/d873d3f0093ac853069f> a llmp:PreferenceStatement ;
+    rdfs:label "Arrhenius Equation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_occupation/0350473605e098029df8> a schema:Occupation ;
+    rdfs:label "chemist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_393/has_occupation/36c86ac0d28f74fceb3a> a schema:Occupation ;
+    rdfs:label "chemical engineer"@en .
+

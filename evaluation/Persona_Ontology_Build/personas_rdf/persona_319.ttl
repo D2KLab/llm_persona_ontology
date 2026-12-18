@@ -1,0 +1,72 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_319> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_319.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_319/has_career_position/ce184bfd330463b49379> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_319/has_domain_understanding/10c430f2ac2111f97d1c>,
+        <https://w3id.org/llm-persona/instance/persona_319/has_domain_understanding/181ab518df1c8872de21>,
+        <https://w3id.org/llm-persona/instance/persona_319/has_domain_understanding/2b43ea1ebcd3e496421c>,
+        <https://w3id.org/llm-persona/instance/persona_319/has_domain_understanding/aadfd71cce18f61b6d1b>,
+        <https://w3id.org/llm-persona/instance/persona_319/has_domain_understanding/d8d0b2c534a57446fb22> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_319/has_goal/44fce6c9b4e05c75dee0>,
+        <https://w3id.org/llm-persona/instance/persona_319/has_goal/79670433ab30a60943e9>,
+        <https://w3id.org/llm-persona/instance/persona_319/has_goal/e6930953f27def25a7cb> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_319/has_interest/126664c04a689c6ec87a>,
+        <https://w3id.org/llm-persona/instance/persona_319/has_interest/81f34dbe508b4a9da06b>,
+        <https://w3id.org/llm-persona/instance/persona_319/has_interest/862c4995c42d0dbd7df8>,
+        <https://w3id.org/llm-persona/instance/persona_319/has_interest/a8ff6f3d07c88296d81e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_319/has_occupation/ce184bfd330463b49379> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_319/has_social_role/a5e436fba614b79fa50e> ;
+    llmp:hasToolUseBehavior "remote sensing techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_career_position/ce184bfd330463b49379> a bio:Position ;
+    rdfs:label "researcher in ecology and conservation biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_domain_understanding/10c430f2ac2111f97d1c> a llmp:DomainUnderstanding ;
+    rdfs:label "bat species and habitat preferences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_domain_understanding/181ab518df1c8872de21> a llmp:DomainUnderstanding ;
+    rdfs:label "data analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_domain_understanding/2b43ea1ebcd3e496421c> a llmp:DomainUnderstanding ;
+    rdfs:label "remote sensing techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_domain_understanding/aadfd71cce18f61b6d1b> a llmp:DomainUnderstanding ;
+    rdfs:label "ecology and conservation biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_domain_understanding/d8d0b2c534a57446fb22> a llmp:DomainUnderstanding ;
+    rdfs:label "fieldwork"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_goal/44fce6c9b4e05c75dee0> a llmp:Goal ;
+    rdfs:label "understanding how habitat structure and wing morphology influence their distribution and behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_goal/79670433ab30a60943e9> a llmp:Goal ;
+    rdfs:label "understanding the vertical stratification of bats in old-growth rain forests"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_goal/e6930953f27def25a7cb> a llmp:Goal ;
+    rdfs:label "understanding the ecological significance of small differences in wing morphology and how they may promote species diversity in complex habitats"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_interest/126664c04a689c6ec87a> a llmp:PreferenceStatement ;
+    rdfs:label "ecological significance of small differences in wing morphology and how they may promote species diversity in complex habitats"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_interest/81f34dbe508b4a9da06b> a llmp:PreferenceStatement ;
+    rdfs:label "bat species and their habitat preferences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_interest/862c4995c42d0dbd7df8> a llmp:PreferenceStatement ;
+    rdfs:label "how habitat structure and wing morphology influence their distribution and behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_interest/a8ff6f3d07c88296d81e> a llmp:PreferenceStatement ;
+    rdfs:label "vertical stratification of bats in old-growth rain forests"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_occupation/ce184bfd330463b49379> a schema:Occupation ;
+    rdfs:label "researcher in ecology and conservation biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_319/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+

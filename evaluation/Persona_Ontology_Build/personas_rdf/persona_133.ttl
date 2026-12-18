@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_133> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_133.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_133/has_career_position/43820a73f2ae143dfc07> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_133/has_community/78882f8f70cf62bc9eb2> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_133/has_domain_understanding/6111913502d8c06e5c7c>,
+        <https://w3id.org/llm-persona/instance/persona_133/has_domain_understanding/78882f8f70cf62bc9eb2>,
+        <https://w3id.org/llm-persona/instance/persona_133/has_domain_understanding/83a40f8694413eda3442>,
+        <https://w3id.org/llm-persona/instance/persona_133/has_domain_understanding/99d3c5b82e23c0e5b344>,
+        <https://w3id.org/llm-persona/instance/persona_133/has_domain_understanding/e6b62217a307cfeca7d0> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_133/has_goal/0d790e467b22d192ed48>,
+        <https://w3id.org/llm-persona/instance/persona_133/has_goal/8c463c8ee32f2038eb5f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_133/has_interest/8e8c6f6b1c1a8afaed2b>,
+        <https://w3id.org/llm-persona/instance/persona_133/has_interest/e9611cfea9c0617d5f8b>,
+        <https://w3id.org/llm-persona/instance/persona_133/has_interest/f57d20054949a9fb9c5b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_133/has_occupation/a5e436fba614b79fa50e> .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_career_position/43820a73f2ae143dfc07> a bio:Position ;
+    rdfs:label "researcher in the field of artificial intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_community/78882f8f70cf62bc9eb2> a llmp:Community ;
+    rdfs:label "artificial intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_domain_understanding/6111913502d8c06e5c7c> a llmp:DomainUnderstanding ;
+    rdfs:label "possibility theory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_domain_understanding/78882f8f70cf62bc9eb2> a llmp:DomainUnderstanding ;
+    rdfs:label "artificial intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_domain_understanding/83a40f8694413eda3442> a llmp:DomainUnderstanding ;
+    rdfs:label "subjective probabilities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_domain_understanding/99d3c5b82e23c0e5b344> a llmp:DomainUnderstanding ;
+    rdfs:label "uncertainty judgments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_domain_understanding/e6b62217a307cfeca7d0> a llmp:DomainUnderstanding ;
+    rdfs:label "uncertainty analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_goal/0d790e467b22d192ed48> a llmp:Goal ;
+    rdfs:label "evaluating the validity of predictions in real-life situations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_goal/8c463c8ee32f2038eb5f> a llmp:Goal ;
+    rdfs:label "developing formal models for interactive checking of arguments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_interest/8e8c6f6b1c1a8afaed2b> a llmp:PreferenceStatement ;
+    rdfs:label "the study of uncertainty judgments and their impact on subjective probabilities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_interest/e9611cfea9c0617d5f8b> a llmp:PreferenceStatement ;
+    rdfs:label "including possibility theory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_interest/f57d20054949a9fb9c5b> a llmp:PreferenceStatement ;
+    rdfs:label "various frameworks and models used in uncertainty analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_133/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+

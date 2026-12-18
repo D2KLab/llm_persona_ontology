@@ -1,0 +1,17 @@
+hasAgentType: Natural person
+hasBeliefOrAssumption: omega 3's can be used to modify genetic expression and reduce inflammation
+hasDomainUnderstanding:
+- and genetic expression
+- homocysteine
+- inflammation
+- omega 3's as a therapeutic intervention
+hasExpectation: improved health outcomes
+hasGoal: incorporate omega 3's into clinical protocols to modify genetic expression and reduce inflammation for improved health outcomes
+hasInterest:
+- effects of homocysteine on various conditions
+- mechanisms of action of omega 3's
+hasOccupation: healthcare professional
+hasStance:
+- interested in the effects of homocysteine on various conditions
+- seeking to incorporate omega 3's into clinical protocols
+hasTenor: healthcare professional

@@ -1,0 +1,29 @@
+hasCareerPosition:
+- hacker
+- security researcher
+hasDomainUnderstanding:
+- BIOS
+- hardware hypervisors
+- hypervisor attacks
+- Intel x86 and x86_64 architectures
+- kernel-level security
+- operating systems
+- rootkits
+- SMRAM
+- System Management Mode (SMM)
+hasGoal:
+- attack hardware hypervisors
+- bypass kernel-level security checks
+- exploit vulnerabilities in Intel x86 and x86_64 architectures
+- gain administrative access
+- hide rootkits in SMRAM
+hasInterest:
+- BIOS
+- hypervisor attacks
+- Intel x86 and x86_64 architectures
+- operating systems
+- rootkits
+- System Management Mode (SMM)
+hasOccupation:
+- hacker
+- security researcher

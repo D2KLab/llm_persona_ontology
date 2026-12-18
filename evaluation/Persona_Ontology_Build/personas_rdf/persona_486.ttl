@@ -1,0 +1,51 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_486> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_486.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_486/has_career_position/95ea06fbcd19eb8b95c1> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_486/has_domain_understanding/370dd389f4b412085715>,
+        <https://w3id.org/llm-persona/instance/persona_486/has_domain_understanding/40e6f4dd736be9bb5c18> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_486/has_interest/2e05d2fb32cbac024c57>,
+        <https://w3id.org/llm-persona/instance/persona_486/has_interest/514df8819ea55fc4fb09>,
+        <https://w3id.org/llm-persona/instance/persona_486/has_interest/5572efe55c72a08f808a>,
+        <https://w3id.org/llm-persona/instance/persona_486/has_interest/8a1e2d5cb8ec7a532974>,
+        <https://w3id.org/llm-persona/instance/persona_486/has_interest/c80520f388bde0ac72b0> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_486/has_occupation/95ea06fbcd19eb8b95c1> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_486/has_social_role/95ea06fbcd19eb8b95c1> .
+
+<https://w3id.org/llm-persona/instance/persona_486/has_career_position/95ea06fbcd19eb8b95c1> a bio:Position ;
+    rdfs:label "philosopher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_486/has_domain_understanding/370dd389f4b412085715> a llmp:DomainUnderstanding ;
+    rdfs:label "early Greek philosophy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_486/has_domain_understanding/40e6f4dd736be9bb5c18> a llmp:DomainUnderstanding ;
+    rdfs:label "works of Anaximenes and Anaxagoras"@en .
+
+<https://w3id.org/llm-persona/instance/persona_486/has_interest/2e05d2fb32cbac024c57> a llmp:PreferenceStatement ;
+    rdfs:label "the simplicity of physical science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_486/has_interest/514df8819ea55fc4fb09> a llmp:PreferenceStatement ;
+    rdfs:label "materialism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_486/has_interest/5572efe55c72a08f808a> a llmp:PreferenceStatement ;
+    rdfs:label "philosophical theories and practices of the ancient Greeks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_486/has_interest/8a1e2d5cb8ec7a532974> a llmp:PreferenceStatement ;
+    rdfs:label "the philosophical ideas of Anaximenes and Anaxagoras"@en .
+
+<https://w3id.org/llm-persona/instance/persona_486/has_interest/c80520f388bde0ac72b0> a llmp:PreferenceStatement ;
+    rdfs:label "the origin and accounting of phenomena"@en .
+
+<https://w3id.org/llm-persona/instance/persona_486/has_occupation/95ea06fbcd19eb8b95c1> a schema:Occupation ;
+    rdfs:label "philosopher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_486/has_social_role/95ea06fbcd19eb8b95c1> a schema:Role ;
+    rdfs:label "philosopher"@en .
+

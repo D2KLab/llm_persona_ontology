@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_170> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_170.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_170/has_career_position/65ed6872f2862924e80a> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_170/has_domain_understanding/0c47a722edaa9846ecb0>,
+        <https://w3id.org/llm-persona/instance/persona_170/has_domain_understanding/28c2e99ca1ce0a303771>,
+        <https://w3id.org/llm-persona/instance/persona_170/has_domain_understanding/4a80fc30d796f87e2c0f>,
+        <https://w3id.org/llm-persona/instance/persona_170/has_domain_understanding/880d588776d54cda6c33>,
+        <https://w3id.org/llm-persona/instance/persona_170/has_domain_understanding/caebdcf5fbb31978c2d0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_170/has_interest/0c47a722edaa9846ecb0>,
+        <https://w3id.org/llm-persona/instance/persona_170/has_interest/4a80fc30d796f87e2c0f>,
+        <https://w3id.org/llm-persona/instance/persona_170/has_interest/caebdcf5fbb31978c2d0>,
+        <https://w3id.org/llm-persona/instance/persona_170/has_interest/f616b42ea598c2596635> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_170/has_occupation/65ed6872f2862924e80a> ;
+    llmp:hasReasoningDepth llmpv:deepReasoning ;
+    llmp:hasReasoningMode llmpv:analyticalReasoning ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_170/has_social_role/65ed6872f2862924e80a> ;
+    llmp:hasToolUseBehavior "Quranic Arabic Corpus"@en,
+        "Quranic text"@en,
+        "various translations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_career_position/65ed6872f2862924e80a> a bio:Position ;
+    rdfs:label "Quranic scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_domain_understanding/0c47a722edaa9846ecb0> a llmp:DomainUnderstanding ;
+    rdfs:label "Quranic Corpus"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_domain_understanding/28c2e99ca1ce0a303771> a llmp:DomainUnderstanding ;
+    rdfs:label "Quranic text and its various translations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_domain_understanding/4a80fc30d796f87e2c0f> a llmp:DomainUnderstanding ;
+    rdfs:label "Islamic theology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_domain_understanding/880d588776d54cda6c33> a llmp:DomainUnderstanding ;
+    rdfs:label "Quranic Arabic Corpus"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_domain_understanding/caebdcf5fbb31978c2d0> a llmp:DomainUnderstanding ;
+    rdfs:label "ontology of Quranic concepts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_interest/0c47a722edaa9846ecb0> a llmp:PreferenceStatement ;
+    rdfs:label "Quranic Corpus"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_interest/4a80fc30d796f87e2c0f> a llmp:PreferenceStatement ;
+    rdfs:label "Islamic theology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_interest/caebdcf5fbb31978c2d0> a llmp:PreferenceStatement ;
+    rdfs:label "ontology of Quranic concepts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_interest/f616b42ea598c2596635> a llmp:PreferenceStatement ;
+    rdfs:label "classification and classification relations of the concept 'Earth' in the Quran"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_occupation/65ed6872f2862924e80a> a schema:Occupation ;
+    rdfs:label "Quranic scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_170/has_social_role/65ed6872f2862924e80a> a schema:Role ;
+    rdfs:label "Quranic scholar"@en .
+

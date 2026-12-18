@@ -1,0 +1,19 @@
+hasAttentionPattern: detail-oriented
+hasCareerPosition: language arts teacher
+hasDetailOrientation: detail-oriented
+hasDomainUnderstanding:
+- grammar rules
+- language arts
+- SAT
+hasErrorHandlingBehavior: identifying and correcting illogical comparisons
+hasExecutionBehavior:
+- catches errors on every test
+- often multiple times
+hasInterest:
+- grammar rules
+- the SAT
+hasOccupation: language arts teacher
+hasPreference: enjoys teaching grammar rules
+hasSocialRole: teacher
+hasTenor: language arts teacher
+hasToolUseBehavior: uses the SAT as a teaching tool

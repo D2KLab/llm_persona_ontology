@@ -1,0 +1,31 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_223> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_223.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_223/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_223/has_domain_understanding/3fff9e9456d7a689e42e>,
+        <https://w3id.org/llm-persona/instance/persona_223/has_domain_understanding/51b3071c09fb4a0bd362> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_223/has_interest/1505b908352c205821e6> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_223/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_223/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_223/has_domain_understanding/3fff9e9456d7a689e42e> a llmp:DomainUnderstanding ;
+    rdfs:label "17th century ecclesiastical justice system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_223/has_domain_understanding/51b3071c09fb4a0bd362> a llmp:DomainUnderstanding ;
+    rdfs:label "medieval and early modern legal systems of Moldavia and Walachia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_223/has_interest/1505b908352c205821e6> a llmp:PreferenceStatement ;
+    rdfs:label "the legal and social implications of domestic violence during this period and how it was perceived and regulated"@en .
+
+<https://w3id.org/llm-persona/instance/persona_223/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

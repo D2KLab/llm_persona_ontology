@@ -1,0 +1,79 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_93> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_93.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_93/has_career_position/707bc4f54f3b728a3977> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/03099ead71ea73e3e763>,
+        <https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/1cf7f9099474a0c8c01a>,
+        <https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/573007e68b7cc0f8df37>,
+        <https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/81cae3301e8accc3a435>,
+        <https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/8b76bea98269d9b9dc01>,
+        <https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/f3cc9d0b026457f7c58a> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_93/has_goal/7b49848372199bcd5c6f>,
+        <https://w3id.org/llm-persona/instance/persona_93/has_goal/cf83c7059ded17a9de4b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_93/has_interest/013b078990c1ee583bd5>,
+        <https://w3id.org/llm-persona/instance/persona_93/has_interest/03099ead71ea73e3e763>,
+        <https://w3id.org/llm-persona/instance/persona_93/has_interest/2ea6eaa3bda08505464e>,
+        <https://w3id.org/llm-persona/instance/persona_93/has_interest/573007e68b7cc0f8df37>,
+        <https://w3id.org/llm-persona/instance/persona_93/has_interest/a726a36bd2f97581c483>,
+        <https://w3id.org/llm-persona/instance/persona_93/has_interest/b94d136ed63576384089> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_93/has_occupation/707bc4f54f3b728a3977> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_93/has_social_role/707bc4f54f3b728a3977> .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_career_position/707bc4f54f3b728a3977> a bio:Position ;
+    rdfs:label "database administrator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/03099ead71ea73e3e763> a llmp:DomainUnderstanding ;
+    rdfs:label "current gets"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/1cf7f9099474a0c8c01a> a llmp:DomainUnderstanding ;
+    rdfs:label "RAC (replicated across nodes)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/573007e68b7cc0f8df37> a llmp:DomainUnderstanding ;
+    rdfs:label "database performance and optimization"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/81cae3301e8accc3a435> a llmp:DomainUnderstanding ;
+    rdfs:label "database systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/8b76bea98269d9b9dc01> a llmp:DomainUnderstanding ;
+    rdfs:label "logical and physical IO"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_domain_understanding/f3cc9d0b026457f7c58a> a llmp:DomainUnderstanding ;
+    rdfs:label "consistent gets"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_goal/7b49848372199bcd5c6f> a llmp:Goal ;
+    rdfs:label "managing and maintaining database systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_goal/cf83c7059ded17a9de4b> a llmp:Goal ;
+    rdfs:label "being useful for other database administrators and users"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_interest/013b078990c1ee583bd5> a llmp:PreferenceStatement ;
+    rdfs:label "differences between logical and physical IO"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_interest/03099ead71ea73e3e763> a llmp:PreferenceStatement ;
+    rdfs:label "current gets"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_interest/2ea6eaa3bda08505464e> a llmp:PreferenceStatement ;
+    rdfs:label "database terms and concepts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_interest/573007e68b7cc0f8df37> a llmp:PreferenceStatement ;
+    rdfs:label "database performance and optimization"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_interest/a726a36bd2f97581c483> a llmp:PreferenceStatement ;
+    rdfs:label "RAC"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_interest/b94d136ed63576384089> a llmp:PreferenceStatement ;
+    rdfs:label "and consistent gets"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_occupation/707bc4f54f3b728a3977> a schema:Occupation ;
+    rdfs:label "database administrator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_93/has_social_role/707bc4f54f3b728a3977> a schema:Role ;
+    rdfs:label "database administrator"@en .
+

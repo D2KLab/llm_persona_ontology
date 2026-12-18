@@ -1,0 +1,52 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_335> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_335.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_335/has_career_position/22b030be06b2e5b03a6b> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_335/has_community/f6f225dee286b5e90afe> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_335/has_domain_understanding/638b2d846a98e55f69e7>,
+        <https://w3id.org/llm-persona/instance/persona_335/has_domain_understanding/f6f225dee286b5e90afe> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_335/has_goal/3de9bced0cd22e51d784> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_335/has_interest/31892f37005c13bf7f85>,
+        <https://w3id.org/llm-persona/instance/persona_335/has_interest/e1a640e1e4bbe44bead4> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_335/has_occupation/ba6e947df3def8a72142> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_335/has_social_role/22b030be06b2e5b03a6b> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_335/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/persona_335/has_career_position/22b030be06b2e5b03a6b> a bio:Position ;
+    rdfs:label "Researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_335/has_community/f6f225dee286b5e90afe> a llmp:Community ;
+    rdfs:label "Mobile Ad Hoc Networks (MANETs) and Broadcasting protocols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_335/has_domain_understanding/638b2d846a98e55f69e7> a llmp:DomainUnderstanding ;
+    rdfs:label "specific requirements and constraints of MANETs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_335/has_domain_understanding/f6f225dee286b5e90afe> a llmp:DomainUnderstanding ;
+    rdfs:label "Mobile Ad Hoc Networks (MANETs) and Broadcasting protocols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_335/has_goal/3de9bced0cd22e51d784> a llmp:Goal ;
+    rdfs:label "developing and analyzing efficient and adaptive broadcasting protocols for MANETs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_335/has_interest/31892f37005c13bf7f85> a llmp:PreferenceStatement ;
+    rdfs:label "Mobile Ad Hoc Networks (MANETs)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_335/has_interest/e1a640e1e4bbe44bead4> a llmp:PreferenceStatement ;
+    rdfs:label "Broadcasting protocols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_335/has_occupation/ba6e947df3def8a72142> a schema:Occupation ;
+    rdfs:label "Researcher in the field of Mobile Ad Hoc Networks (MANETs) and Broadcasting protocols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_335/has_social_role/22b030be06b2e5b03a6b> a schema:Role ;
+    rdfs:label "Researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_335/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

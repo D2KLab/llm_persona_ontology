@@ -1,0 +1,26 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- engineer
+- scientist
+hasDomainUnderstanding:
+- clean energy
+- environmental challenges
+- iron oxide
+- nanomaterials
+- nanotechnology
+- titanium disilicide
+- water splitting
+hasGoal:
+- address environmental challenges such as water pollution and climate change
+- creation of efficient and sustainable energy sources
+hasInterest:
+- particularly titanium disilicide and iron oxide
+- potential of nanotechnology to address environmental challenges such as water pollution and climate change
+- use of nanomaterials
+hasOccupation:
+- engineer
+- scientist
+mayDo:
+- development
+- or implementation of nanotechnology in clean energy applications
+- research

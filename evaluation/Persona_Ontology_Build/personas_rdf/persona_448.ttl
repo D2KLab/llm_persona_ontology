@@ -1,0 +1,85 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_448> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_448.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_448/has_affiliation/59ef6987f12f76b0884c> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_448/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/1adaea629a1a5cc7521e>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/231ad7cb6e614e329917>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/353ee3639c8ac088af8f>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/4b0cc146f6528bc93334>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/5366676e99ef44b91923>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/5476557d026b6e99d608>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/5cd22451796763cc5c50>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/74e133b1df4f937caeda>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/918250441303e09e067b>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/b2dd8d09899973a84736> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_448/has_interest/5bc31943da306d386351>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_interest/5cd22451796763cc5c50>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_interest/74e133b1df4f937caeda>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_interest/918250441303e09e067b>,
+        <https://w3id.org/llm-persona/instance/persona_448/has_interest/b2dd8d09899973a84736> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_448/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_448/has_social_role/a5e436fba614b79fa50e> .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_affiliation/59ef6987f12f76b0884c> a schema:Thing ;
+    rdfs:label "University of Hawaiʻi at Mānoa"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/1adaea629a1a5cc7521e> a llmp:DomainUnderstanding ;
+    rdfs:label "computer science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/231ad7cb6e614e329917> a llmp:DomainUnderstanding ;
+    rdfs:label "cumulative emissions of technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/353ee3639c8ac088af8f> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental impact of electricity consumption"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/4b0cc146f6528bc93334> a llmp:DomainUnderstanding ;
+    rdfs:label "potential for Bitcoin to contribute to global warming"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/5366676e99ef44b91923> a llmp:DomainUnderstanding ;
+    rdfs:label "computational requirements of Bitcoin mining"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/5476557d026b6e99d608> a llmp:DomainUnderstanding ;
+    rdfs:label "energy studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/5cd22451796763cc5c50> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of cryptocurrencies on global temperatures and electricity demand"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/74e133b1df4f937caeda> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/918250441303e09e067b> a llmp:DomainUnderstanding ;
+    rdfs:label "integration of technology into everyday life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_domain_understanding/b2dd8d09899973a84736> a llmp:DomainUnderstanding ;
+    rdfs:label "energy consumption"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_interest/5bc31943da306d386351> a llmp:PreferenceStatement ;
+    rdfs:label "cumulative emissions of technologies like Bitcoin over time"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_interest/5cd22451796763cc5c50> a llmp:PreferenceStatement ;
+    rdfs:label "impact of cryptocurrencies on global temperatures and electricity demand"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_interest/74e133b1df4f937caeda> a llmp:PreferenceStatement ;
+    rdfs:label "environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_interest/918250441303e09e067b> a llmp:PreferenceStatement ;
+    rdfs:label "integration of technology into everyday life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_interest/b2dd8d09899973a84736> a llmp:PreferenceStatement ;
+    rdfs:label "energy consumption"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_448/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+

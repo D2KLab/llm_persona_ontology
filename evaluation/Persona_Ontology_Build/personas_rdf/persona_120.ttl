@@ -1,0 +1,75 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_120> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_120.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_120/has_career_position/3c9b49de14ebddc46d6e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_120/has_domain_understanding/a9f0909b0525f94d6eef>,
+        <https://w3id.org/llm-persona/instance/persona_120/has_domain_understanding/f775dfe4a6fb03add67e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_120/has_interest/1363ff7a9bdd54bac5bf>,
+        <https://w3id.org/llm-persona/instance/persona_120/has_interest/37920c8b375fa21f2d45>,
+        <https://w3id.org/llm-persona/instance/persona_120/has_interest/3ebfce44711f1967438c>,
+        <https://w3id.org/llm-persona/instance/persona_120/has_interest/5d537500662a1e4f88f0>,
+        <https://w3id.org/llm-persona/instance/persona_120/has_interest/61a36a6bb3a83d230df0>,
+        <https://w3id.org/llm-persona/instance/persona_120/has_interest/a5eb489a4fc787ab5b78>,
+        <https://w3id.org/llm-persona/instance/persona_120/has_interest/bb36ccaec71d11614c75>,
+        <https://w3id.org/llm-persona/instance/persona_120/has_interest/bc19bb7b31cb9cf69bc0>,
+        <https://w3id.org/llm-persona/instance/persona_120/has_interest/c94023eef970b921f515>,
+        <https://w3id.org/llm-persona/instance/persona_120/has_interest/e1ea70411ea0fb1483a8>,
+        <https://w3id.org/llm-persona/instance/persona_120/has_interest/f45016aad1e3e0935daf> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_120/has_occupation/3c9b49de14ebddc46d6e> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_120/has_tenor/3c9b49de14ebddc46d6e> .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_career_position/3c9b49de14ebddc46d6e> a bio:Position ;
+    rdfs:label "financial expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_domain_understanding/a9f0909b0525f94d6eef> a llmp:DomainUnderstanding ;
+    rdfs:label "currency history and current affairs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_domain_understanding/f775dfe4a6fb03add67e> a llmp:DomainUnderstanding ;
+    rdfs:label "Haitian gourde and its history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_interest/1363ff7a9bdd54bac5bf> a llmp:PreferenceStatement ;
+    rdfs:label "implications of floating currencies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_interest/37920c8b375fa21f2d45> a llmp:PreferenceStatement ;
+    rdfs:label "and future prospects of the Haitian gourde"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_interest/3ebfce44711f1967438c> a llmp:PreferenceStatement ;
+    rdfs:label "current state"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_interest/5d537500662a1e4f88f0> a llmp:PreferenceStatement ;
+    rdfs:label "challenges of floating currencies for financial stability and economic development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_interest/61a36a6bb3a83d230df0> a llmp:PreferenceStatement ;
+    rdfs:label "historical contexts of currencies in developing countries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_interest/a5eb489a4fc787ab5b78> a llmp:PreferenceStatement ;
+    rdfs:label "currency history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_interest/bb36ccaec71d11614c75> a llmp:PreferenceStatement ;
+    rdfs:label "history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_interest/bc19bb7b31cb9cf69bc0> a llmp:PreferenceStatement ;
+    rdfs:label "impact of economic policies on currency values"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_interest/c94023eef970b921f515> a llmp:PreferenceStatement ;
+    rdfs:label "role of money in society"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_interest/e1ea70411ea0fb1483a8> a llmp:PreferenceStatement ;
+    rdfs:label "evolution of currencies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_interest/f45016aad1e3e0935daf> a llmp:PreferenceStatement ;
+    rdfs:label "current affairs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_occupation/3c9b49de14ebddc46d6e> a schema:Occupation ;
+    rdfs:label "financial expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_120/has_tenor/3c9b49de14ebddc46d6e> a llmp:CommunicativeTenor ;
+    rdfs:label "financial expert"@en .
+

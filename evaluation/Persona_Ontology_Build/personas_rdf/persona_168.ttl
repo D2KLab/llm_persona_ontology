@@ -1,0 +1,76 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_168> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_168.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_168/has_career_position/71ea8fa3c6c4eaff8941> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_168/has_domain_understanding/74e133b1df4f937caeda> ;
+    llmp:hasExpectation "job that will allow them to utilize their skills and knowledge in a meaningful way"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_168/has_goal/0c29a7fbc0efcc302a4b>,
+        <https://w3id.org/llm-persona/instance/persona_168/has_goal/501a87344c4f28f1e4f6> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_168/has_interest/06c93dba7e1dac097507>,
+        <https://w3id.org/llm-persona/instance/persona_168/has_interest/136dcaaf312dc5da4936>,
+        <https://w3id.org/llm-persona/instance/persona_168/has_interest/56b909b854b229eb1805>,
+        <https://w3id.org/llm-persona/instance/persona_168/has_interest/5d6338a64218aea8e060>,
+        <https://w3id.org/llm-persona/instance/persona_168/has_interest/5f8368d643022c015855>,
+        <https://w3id.org/llm-persona/instance/persona_168/has_interest/d49cfdc381203075700d> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_168/has_need/46ae2d04663db09e36b8> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_168/has_occupation/71ea8fa3c6c4eaff8941> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_168/has_preference/136dcaaf312dc5da4936>,
+        <https://w3id.org/llm-persona/instance/persona_168/has_preference/56b909b854b229eb1805>,
+        <https://w3id.org/llm-persona/instance/persona_168/has_preference/5d6338a64218aea8e060>,
+        <https://w3id.org/llm-persona/instance/persona_168/has_preference/d49cfdc381203075700d> ;
+    llmp:usesDecisionCriterion llmpv:ethicalCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_career_position/71ea8fa3c6c4eaff8941> a bio:Position ;
+    rdfs:label "Environmental Scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_domain_understanding/74e133b1df4f937caeda> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_goal/0c29a7fbc0efcc302a4b> a llmp:Goal ;
+    rdfs:label "passion for research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_goal/501a87344c4f28f1e4f6> a llmp:Goal ;
+    rdfs:label "utilize their skills and knowledge in a meaningful way"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_interest/06c93dba7e1dac097507> a llmp:PreferenceStatement ;
+    rdfs:label "interpreting results"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_interest/136dcaaf312dc5da4936> a llmp:PreferenceStatement ;
+    rdfs:label "laboratories"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_interest/56b909b854b229eb1805> a llmp:PreferenceStatement ;
+    rdfs:label "government"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_interest/5d6338a64218aea8e060> a llmp:PreferenceStatement ;
+    rdfs:label "and industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_interest/5f8368d643022c015855> a llmp:PreferenceStatement ;
+    rdfs:label "research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_interest/d49cfdc381203075700d> a llmp:PreferenceStatement ;
+    rdfs:label "working in various settings such as parks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_need/46ae2d04663db09e36b8> a llmp:Need ;
+    rdfs:label "a job that will allow them to utilize their skills and knowledge in a meaningful way"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_occupation/71ea8fa3c6c4eaff8941> a schema:Occupation ;
+    rdfs:label "Environmental Scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_preference/136dcaaf312dc5da4936> a llmp:PreferenceStatement ;
+    rdfs:label "laboratories"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_preference/56b909b854b229eb1805> a llmp:PreferenceStatement ;
+    rdfs:label "government"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_preference/5d6338a64218aea8e060> a llmp:PreferenceStatement ;
+    rdfs:label "and industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_168/has_preference/d49cfdc381203075700d> a llmp:PreferenceStatement ;
+    rdfs:label "working in various settings such as parks"@en .
+

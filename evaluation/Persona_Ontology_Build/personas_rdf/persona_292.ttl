@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_292> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_292.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_292/has_career_position/a6cbd744628e208e086d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_292/has_domain_understanding/37added6e85626cc13f9>,
+        <https://w3id.org/llm-persona/instance/persona_292/has_domain_understanding/613c8014cef87d2ea6f7>,
+        <https://w3id.org/llm-persona/instance/persona_292/has_domain_understanding/752228bcd9448b35cc68> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_292/has_goal/0eea8539858b32c007da>,
+        <https://w3id.org/llm-persona/instance/persona_292/has_goal/4c0b9f74a2b7cd22c283>,
+        <https://w3id.org/llm-persona/instance/persona_292/has_goal/752228bcd9448b35cc68>,
+        <https://w3id.org/llm-persona/instance/persona_292/has_goal/c8768add4386c92be41a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_292/has_interest/57913c8e80b72410309a>,
+        <https://w3id.org/llm-persona/instance/persona_292/has_interest/686353412647614b03b6>,
+        <https://w3id.org/llm-persona/instance/persona_292/has_interest/d657bf8c852da7be2313> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_292/has_occupation/a6cbd744628e208e086d> ;
+    llmp:hasReasoningMode llmpv:analyticalReasoning ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_292/has_social_role/a6cbd744628e208e086d> .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_career_position/a6cbd744628e208e086d> a bio:Position ;
+    rdfs:label "cultural anthropologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_domain_understanding/37added6e85626cc13f9> a llmp:DomainUnderstanding ;
+    rdfs:label "and decision-making in different societies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_domain_understanding/613c8014cef87d2ea6f7> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of individualism and collectivism on social behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_domain_understanding/752228bcd9448b35cc68> a llmp:DomainUnderstanding ;
+    rdfs:label "attitudes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_goal/0eea8539858b32c007da> a llmp:Goal ;
+    rdfs:label "and decision-making"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_goal/4c0b9f74a2b7cd22c283> a llmp:Goal ;
+    rdfs:label "study the impact of individualism and collectivism on social behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_goal/752228bcd9448b35cc68> a llmp:Goal ;
+    rdfs:label "attitudes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_goal/c8768add4386c92be41a> a llmp:Goal ;
+    rdfs:label "identify and understand the key differences between individualistic and collectivist cultures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_interest/57913c8e80b72410309a> a llmp:PreferenceStatement ;
+    rdfs:label "how cultural values shape the way people perceive success"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_interest/686353412647614b03b6> a llmp:PreferenceStatement ;
+    rdfs:label "how individuals can navigate and adapt to the different values and norms of different cultures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_interest/d657bf8c852da7be2313> a llmp:PreferenceStatement ;
+    rdfs:label "the importance of group norms and traditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_occupation/a6cbd744628e208e086d> a schema:Occupation ;
+    rdfs:label "cultural anthropologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_292/has_social_role/a6cbd744628e208e086d> a schema:Role ;
+    rdfs:label "cultural anthropologist"@en .
+

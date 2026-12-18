@@ -1,0 +1,57 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_105> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_105.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_105/has_interest/034ce4603a25d458b3fc>,
+        <https://w3id.org/llm-persona/instance/persona_105/has_interest/0f1bf9179caecf5560fc>,
+        <https://w3id.org/llm-persona/instance/persona_105/has_interest/26809bb05115c6b4e14a>,
+        <https://w3id.org/llm-persona/instance/persona_105/has_interest/493d74d3df2d2d8e43f5>,
+        <https://w3id.org/llm-persona/instance/persona_105/has_interest/4d4e593d6782d2d87619>,
+        <https://w3id.org/llm-persona/instance/persona_105/has_interest/741e355c4666ab41f615>,
+        <https://w3id.org/llm-persona/instance/persona_105/has_interest/cbb2b15fb919439092fe>,
+        <https://w3id.org/llm-persona/instance/persona_105/has_interest/e24aa08f0dc72eff3483> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_105/has_preference/5f9268c9a09de4c85b5e> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_105/has_stance/90a9d456447416351dd3>,
+        <https://w3id.org/llm-persona/instance/persona_105/has_stance/c0e9998aa67c170f458e>,
+        <https://w3id.org/llm-persona/instance/persona_105/has_stance/fb810ee47c54ca11af22> .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_interest/034ce4603a25d458b3fc> a llmp:PreferenceStatement ;
+    rdfs:label "debunking common myths surrounding AI"@en .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_interest/0f1bf9179caecf5560fc> a llmp:PreferenceStatement ;
+    rdfs:label "how AI can be used to solve complex problems and assist humans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_interest/26809bb05115c6b4e14a> a llmp:PreferenceStatement ;
+    rdfs:label "advancements in artificial intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_interest/493d74d3df2d2d8e43f5> a llmp:PreferenceStatement ;
+    rdfs:label "the role of humans in shaping the behavior of AI programs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_interest/4d4e593d6782d2d87619> a llmp:PreferenceStatement ;
+    rdfs:label "understanding the true potential of artificial intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_interest/741e355c4666ab41f615> a llmp:PreferenceStatement ;
+    rdfs:label "works of artists and writers that have depicted hypothetical future technologies and augmented humans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_interest/cbb2b15fb919439092fe> a llmp:PreferenceStatement ;
+    rdfs:label "potential emergence of super-intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_interest/e24aa08f0dc72eff3483> a llmp:PreferenceStatement ;
+    rdfs:label "potential applications of artificial intelligence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_preference/5f9268c9a09de4c85b5e> a llmp:PreferenceStatement ;
+    rdfs:label "exploring the works of artists and writers that have depicted hypothetical future technologies and augmented humans"@en .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_stance/90a9d456447416351dd3> a llmp:Stance ;
+    rdfs:label "AI myths: interested in debunking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_stance/c0e9998aa67c170f458e> a llmp:Stance ;
+    rdfs:label "[AI advancements: fascinated"@en .
+
+<https://w3id.org/llm-persona/instance/persona_105/has_stance/fb810ee47c54ca11af22> a llmp:Stance ;
+    rdfs:label "super-intelligence emergence: aware of concerns]"@en .
+

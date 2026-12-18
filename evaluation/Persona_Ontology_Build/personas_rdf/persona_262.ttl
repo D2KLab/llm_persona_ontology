@@ -1,0 +1,92 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_262> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_262.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_262/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasComparisonStyle "exploring the potential benefits and drawbacks of various therapies and treatments"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_262/has_domain_understanding/070efec5c93981ba0593>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_domain_understanding/0d6ef6ce189dba8be509>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_domain_understanding/3cc5b3a2f0a73708e1a0>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_domain_understanding/46e92b4443d2aa364a1e>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_domain_understanding/d77bedac31578e7efe48> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_262/has_education_training_event/047f4fd6fb1a4f0b0347>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_education_training_event/0d6ef6ce189dba8be509>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_education_training_event/cf1ad743cda76762e6a0> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_262/has_goal/57d9ed1ab904ec96dc09>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_goal/8167cd72051bf04c62b7> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_262/has_interest/90852e7a4fd34cbc9714>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_interest/af94aea37892eed300fb>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_interest/c5564ff76b3eca4a00e0>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_interest/fde95b9e07e37dd1e4cc> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_262/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_262/has_social_role/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_262/has_social_role/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_domain_understanding/070efec5c93981ba0593> a llmp:DomainUnderstanding ;
+    rdfs:label "neuropathy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_domain_understanding/0d6ef6ce189dba8be509> a llmp:DomainUnderstanding ;
+    rdfs:label "chemistry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_domain_understanding/3cc5b3a2f0a73708e1a0> a llmp:DomainUnderstanding ;
+    rdfs:label "biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_domain_understanding/46e92b4443d2aa364a1e> a llmp:DomainUnderstanding ;
+    rdfs:label "neurology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_domain_understanding/d77bedac31578e7efe48> a llmp:DomainUnderstanding ;
+    rdfs:label "medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_education_training_event/047f4fd6fb1a4f0b0347> a bio:Event ;
+    rdfs:label "or medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_education_training_event/0d6ef6ce189dba8be509> a bio:Event ;
+    rdfs:label "chemistry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_education_training_event/cf1ad743cda76762e6a0> a bio:Event ;
+    rdfs:label "background in biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_goal/57d9ed1ab904ec96dc09> a llmp:Goal ;
+    rdfs:label "exploring the potential benefits and drawbacks of various therapies and treatments for neuropathy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_goal/8167cd72051bf04c62b7> a llmp:Goal ;
+    rdfs:label "evaluating treatments for diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_interest/90852e7a4fd34cbc9714> a llmp:PreferenceStatement ;
+    rdfs:label "ascorbic acid or vitamin C as a potential treatment for CMT1A"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_interest/af94aea37892eed300fb> a llmp:PreferenceStatement ;
+    rdfs:label "study of diseases and their treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_interest/c5564ff76b3eca4a00e0> a llmp:PreferenceStatement ;
+    rdfs:label "scientific research and the process of evaluating treatments for diseases"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_interest/fde95b9e07e37dd1e4cc> a llmp:PreferenceStatement ;
+    rdfs:label "neurology and neuropathy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_262/has_social_role/ceba8f1d272776d1bb22> a schema:Role ;
+    rdfs:label "scientist"@en .
+

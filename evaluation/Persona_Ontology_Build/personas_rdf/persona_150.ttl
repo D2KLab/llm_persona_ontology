@@ -1,0 +1,120 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_150> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_150.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_150/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_150/has_community/3a558b4887c1912399cf> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_150/has_domain_understanding/0501d40059d0175d317b>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_domain_understanding/845e9aed4c328d0c3596> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_150/has_goal/89fc1f0c21ab1b55c620>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_goal/e3e7d3b58414410f3ab2>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_goal/eb7be1c4a62490a1226a>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_goal/faddfb21563cc00506f9> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_150/has_interest/0dce197437cb8e7d76e9>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_interest/136b3f6d89595216b43a>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_interest/845e9aed4c328d0c3596>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_interest/b5586d1d67c3ffef9932>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_interest/e3e7d3b58414410f3ab2>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_interest/eb7be1c4a62490a1226a> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_150/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasSocialAlignment llmpv:ally ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_150/has_social_role/a5e436fba614b79fa50e> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_150/has_stance/13b28ad5416d1defac1f>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_stance/3447d70646c53a643962>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_stance/7c9aff4b48fc9035c114>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_stance/e267fc282a8fc3b52df2>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_stance/e2cc555aff2664641a09>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_stance/e3e7d3b58414410f3ab2>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_stance/eb7be1c4a62490a1226a> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_150/has_tenor/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_150/has_tenor/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_community/3a558b4887c1912399cf> a llmp:Community ;
+    rdfs:label "researchers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_domain_understanding/0501d40059d0175d317b> a llmp:DomainUnderstanding ;
+    rdfs:label "genetic knockout techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_domain_understanding/845e9aed4c328d0c3596> a llmp:DomainUnderstanding ;
+    rdfs:label "vertebrate genetics and development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_goal/89fc1f0c21ab1b55c620> a llmp:Goal ;
+    rdfs:label "understanding the role of genes in development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_goal/e3e7d3b58414410f3ab2> a llmp:Goal ;
+    rdfs:label "behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_goal/eb7be1c4a62490a1226a> a llmp:Goal ;
+    rdfs:label "and health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_goal/faddfb21563cc00506f9> a llmp:Goal ;
+    rdfs:label "improving public access to genetic knockout techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_interest/0dce197437cb8e7d76e9> a llmp:PreferenceStatement ;
+    rdfs:label "the role of genes in development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_interest/136b3f6d89595216b43a> a llmp:PreferenceStatement ;
+    rdfs:label "alternative methods of genetic modification"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_interest/845e9aed4c328d0c3596> a llmp:PreferenceStatement ;
+    rdfs:label "vertebrate genetics and development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_interest/b5586d1d67c3ffef9932> a llmp:PreferenceStatement ;
+    rdfs:label "genetic research and development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_interest/e3e7d3b58414410f3ab2> a llmp:PreferenceStatement ;
+    rdfs:label "behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_interest/eb7be1c4a62490a1226a> a llmp:PreferenceStatement ;
+    rdfs:label "and health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_stance/13b28ad5416d1defac1f> a llmp:Stance ;
+    rdfs:label "interested in alternative methods of genetic modification"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_stance/3447d70646c53a643962> a llmp:Stance ;
+    rdfs:label "passionate about genetic research and development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_stance/7c9aff4b48fc9035c114> a llmp:Stance ;
+    rdfs:label "interested in understanding the role of genes in development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_stance/e267fc282a8fc3b52df2> a llmp:Stance ;
+    rdfs:label "willing to collaborate with other researchers to integrate these sources of data"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_stance/e2cc555aff2664641a09> a llmp:Stance ;
+    rdfs:label "seeking to improve public access to genetic knockout techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_stance/e3e7d3b58414410f3ab2> a llmp:Stance ;
+    rdfs:label "behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_stance/eb7be1c4a62490a1226a> a llmp:Stance ;
+    rdfs:label "and health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_tenor/a5e436fba614b79fa50e> a llmp:CommunicativeTenor ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_150/has_tenor/ceba8f1d272776d1bb22> a llmp:CommunicativeTenor ;
+    rdfs:label "scientist"@en .
+

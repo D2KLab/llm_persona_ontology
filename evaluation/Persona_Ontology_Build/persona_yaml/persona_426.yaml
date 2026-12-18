@@ -1,0 +1,25 @@
+hasAchievementEvent:
+- made significant contributions to our understanding of prion biology and its implications for neurodegenerative diseases
+- published numerous papers in peer-reviewed journals
+hasAgentType: Natural person
+hasCareerPosition: scientist
+hasDomainUnderstanding:
+- cellular biology
+- Creutzfeldt-Jakob disease
+- dementia)
+- genetics
+- neurodegenerative diseases (prion diseases
+- parkinson's disease
+- virology
+hasEducationTrainingEvent:
+- and cellular biology
+- background in virology
+- genetics
+hasGoal: investigate the mechanisms underlying prion propagation and disease progression
+hasInterest:
+- and other forms of dementia
+- parkinson's disease
+- the role of prions in the pathogenesis of diseases such as Creutzfeldt-Jakob disease
+hasOccupation: scientist
+hasSocialRole: scientist
+hasToolUseBehavior: use of experimental methods

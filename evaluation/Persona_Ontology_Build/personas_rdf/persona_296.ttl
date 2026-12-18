@@ -1,0 +1,115 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_296> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_296.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_296/has_career_position/95ea06fbcd19eb8b95c1> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/05a0044990b257b8616b>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/0c3395897a85b3db46dc>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/17b2698e2c400985e9fd>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/2b88461ea22c98e03062>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/5810348a2d4275d5b890>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/67f5f64b4dc8f36a006b>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/7a6dcc3f28c36dbca8e0>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/9832d9073387617f534d>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/bb62fc9e0a64ba1eb420>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/c07cd1dd9d5330377763>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/d7ae6f6962e1faa98af1>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/fa34ad733cef51ef3065> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_296/has_interest/05a0044990b257b8616b>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_interest/0be50c8c24350c6b1aa8>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_interest/0c3395897a85b3db46dc>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_interest/44484f36d7d7adbe8084>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_interest/7a6dcc3f28c36dbca8e0>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_interest/7f986566ffe6cf8f10d8>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_interest/96469eb6eeef75931e89>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_interest/9832d9073387617f534d>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_interest/ce5609bf78ae44f78eaf>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_interest/d7ae6f6962e1faa98af1>,
+        <https://w3id.org/llm-persona/instance/persona_296/has_interest/fa34ad733cef51ef3065> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_296/has_occupation/95ea06fbcd19eb8b95c1> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_296/has_social_role/95ea06fbcd19eb8b95c1> .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_career_position/95ea06fbcd19eb8b95c1> a bio:Position ;
+    rdfs:label "philosopher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/05a0044990b257b8616b> a llmp:DomainUnderstanding ;
+    rdfs:label "perception"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/0c3395897a85b3db46dc> a llmp:DomainUnderstanding ;
+    rdfs:label "philosophy of language"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/17b2698e2c400985e9fd> a llmp:DomainUnderstanding ;
+    rdfs:label "integration of abstract concepts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/2b88461ea22c98e03062> a llmp:DomainUnderstanding ;
+    rdfs:label "objectivism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/5810348a2d4275d5b890> a llmp:DomainUnderstanding ;
+    rdfs:label "concept formation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/67f5f64b4dc8f36a006b> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledge acquisition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/7a6dcc3f28c36dbca8e0> a llmp:DomainUnderstanding ;
+    rdfs:label "consciousness"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/9832d9073387617f534d> a llmp:DomainUnderstanding ;
+    rdfs:label "existentialism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/bb62fc9e0a64ba1eb420> a llmp:DomainUnderstanding ;
+    rdfs:label "measurement omission"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/c07cd1dd9d5330377763> a llmp:DomainUnderstanding ;
+    rdfs:label "measurement"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/d7ae6f6962e1faa98af1> a llmp:DomainUnderstanding ;
+    rdfs:label "nature of reality"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_domain_understanding/fa34ad733cef51ef3065> a llmp:DomainUnderstanding ;
+    rdfs:label "philosophy of knowledge"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_interest/05a0044990b257b8616b> a llmp:PreferenceStatement ;
+    rdfs:label "perception"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_interest/0be50c8c24350c6b1aa8> a llmp:PreferenceStatement ;
+    rdfs:label "and their relationship"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_interest/0c3395897a85b3db46dc> a llmp:PreferenceStatement ;
+    rdfs:label "philosophy of language"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_interest/44484f36d7d7adbe8084> a llmp:PreferenceStatement ;
+    rdfs:label "theories of measurement and measurement omission"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_interest/7a6dcc3f28c36dbca8e0> a llmp:PreferenceStatement ;
+    rdfs:label "consciousness"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_interest/7f986566ffe6cf8f10d8> a llmp:PreferenceStatement ;
+    rdfs:label "theories of objectivism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_interest/96469eb6eeef75931e89> a llmp:PreferenceStatement ;
+    rdfs:label "formation and integration of abstract concepts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_interest/9832d9073387617f534d> a llmp:PreferenceStatement ;
+    rdfs:label "existentialism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_interest/ce5609bf78ae44f78eaf> a llmp:PreferenceStatement ;
+    rdfs:label "role of language in knowledge acquisition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_interest/d7ae6f6962e1faa98af1> a llmp:PreferenceStatement ;
+    rdfs:label "nature of reality"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_interest/fa34ad733cef51ef3065> a llmp:PreferenceStatement ;
+    rdfs:label "philosophy of knowledge"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_occupation/95ea06fbcd19eb8b95c1> a schema:Occupation ;
+    rdfs:label "philosopher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_296/has_social_role/95ea06fbcd19eb8b95c1> a schema:Role ;
+    rdfs:label "philosopher"@en .
+

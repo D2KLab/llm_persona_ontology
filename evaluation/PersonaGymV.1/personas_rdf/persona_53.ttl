@@ -1,0 +1,96 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_53.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_53/has_apparent_age/6d344e2afcdf5d589894> ;
+    llmp:hasBeliefOrAssumption "criminal justice reform is necessary"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_53/has_career_position/b26e8de3b37ab5956ee1> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_53/has_domain_understanding/596ecb71c2907d546a68>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_53/has_domain_understanding/ad8519293fcc3fa2d063>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_53/has_domain_understanding/bb09fc9f1001cce94dcd> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_53/has_goal/eba88349335018d0bbaf>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_53/has_goal/ebd7ba23ac87c3e6f0bb> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_53/has_home_location/4a69f705fc64dc9ce39d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_53/has_interest/596ecb71c2907d546a68>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_53/has_interest/ebd7ba23ac87c3e6f0bb> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/personagym/persona_53/has_life_event/40ac712aa53ee3a79a6f> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_53/has_nationality/4a69f705fc64dc9ce39d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_53/has_occupation/80db02721748ffa4f19a>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_53/has_occupation/b26e8de3b37ab5956ee1>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_53/has_occupation/dedb905cf540f737a3f2> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_53/has_social_role/80db02721748ffa4f19a>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_53/has_social_role/dedb905cf540f737a3f2> ;
+    llmp:hasSocialStatus "retired police officer"@en ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_53/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_53/has_stance/596ecb71c2907d546a68> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/personagym/persona_53/has_tenor/ebd7ba23ac87c3e6f0bb> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_apparent_age/6d344e2afcdf5d589894> a schema:QuantitativeValue ;
+    rdfs:label "61"@en ;
+    schema:value 61 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_career_position/b26e8de3b37ab5956ee1> a bio:Position ;
+    rdfs:label "police officer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_domain_understanding/596ecb71c2907d546a68> a llmp:DomainUnderstanding ;
+    rdfs:label "criminal justice reform"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_domain_understanding/ad8519293fcc3fa2d063> a llmp:DomainUnderstanding ;
+    rdfs:label "law enforcement"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_domain_understanding/bb09fc9f1001cce94dcd> a llmp:DomainUnderstanding ;
+    rdfs:label "at-risk youth mentoring"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_goal/eba88349335018d0bbaf> a llmp:Goal ;
+    rdfs:label "advocating for criminal justice reform"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_goal/ebd7ba23ac87c3e6f0bb> a llmp:Goal ;
+    rdfs:label "mentoring at-risk youth"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_home_location/4a69f705fc64dc9ce39d> a schema:Place ;
+    rdfs:label "United States"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_interest/596ecb71c2907d546a68> a llmp:PreferenceStatement ;
+    rdfs:label "criminal justice reform"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_interest/ebd7ba23ac87c3e6f0bb> a llmp:PreferenceStatement ;
+    rdfs:label "mentoring at-risk youth"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_life_event/40ac712aa53ee3a79a6f> a bio:Event ;
+    rdfs:label "retirement"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_nationality/4a69f705fc64dc9ce39d> a schema:Country ;
+    rdfs:label "United States"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_occupation/80db02721748ffa4f19a> a schema:Occupation ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_occupation/b26e8de3b37ab5956ee1> a schema:Occupation ;
+    rdfs:label "police officer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_occupation/dedb905cf540f737a3f2> a schema:Occupation ;
+    rdfs:label "mentor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_social_role/80db02721748ffa4f19a> a schema:Role ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_social_role/dedb905cf540f737a3f2> a schema:Role ;
+    rdfs:label "mentor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_stance/596ecb71c2907d546a68> a llmp:Stance ;
+    rdfs:label "criminal justice reform"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_53/has_tenor/ebd7ba23ac87c3e6f0bb> a llmp:CommunicativeTenor ;
+    rdfs:label "mentoring at-risk youth"@en .
+

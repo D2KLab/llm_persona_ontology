@@ -1,0 +1,73 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_32> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_32.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_32/has_achievement_event/1b8a02e0f6310be3b102>,
+        <https://w3id.org/llm-persona/instance/persona_32/has_achievement_event/25bec7d33e07720fdc63>,
+        <https://w3id.org/llm-persona/instance/persona_32/has_achievement_event/3276998adf58f5deda79>,
+        <https://w3id.org/llm-persona/instance/persona_32/has_achievement_event/8980e30805737fd9ce8f> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_32/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_32/has_domain_understanding/3ad4966403eced2e3668>,
+        <https://w3id.org/llm-persona/instance/persona_32/has_domain_understanding/7452c3c7bfac3cf48f78>,
+        <https://w3id.org/llm-persona/instance/persona_32/has_domain_understanding/e8a9856f9b04da878c91>,
+        <https://w3id.org/llm-persona/instance/persona_32/has_domain_understanding/ee31be1d72eee79f5740>,
+        <https://w3id.org/llm-persona/instance/persona_32/has_domain_understanding/f8fd3ce074fc338a11f3> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_32/has_education_training_event/cc1dea25352bc4af981c> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_32/has_goal/11d3ebecbd665b5d2bea>,
+        <https://w3id.org/llm-persona/instance/persona_32/has_goal/8aa902667855279d11cd> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_32/has_interest/69f5898b7deabd6f8cfe> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_32/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:usesDecisionCriterion llmpv:feasibilityCriterion,
+        llmpv:safetyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_achievement_event/1b8a02e0f6310be3b102> a bio:Event ;
+    rdfs:label "contributed to the understanding of the risks and challenges associated with drilling in sensitive sea floor environments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_achievement_event/25bec7d33e07720fdc63> a bio:Event ;
+    rdfs:label "involved in the development of drilling methods for hydrothermal cooling plants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_achievement_event/3276998adf58f5deda79> a bio:Event ;
+    rdfs:label "presented findings at conferences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_achievement_event/8980e30805737fd9ce8f> a bio:Event ;
+    rdfs:label "conducted research on the feasibility and safety of drilling techniques for ocean thermal energy applications"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_domain_understanding/3ad4966403eced2e3668> a llmp:DomainUnderstanding ;
+    rdfs:label "hydrology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_domain_understanding/7452c3c7bfac3cf48f78> a llmp:DomainUnderstanding ;
+    rdfs:label "ocean thermal energy resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_domain_understanding/e8a9856f9b04da878c91> a llmp:DomainUnderstanding ;
+    rdfs:label "drilling methods for hydrothermal cooling"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_domain_understanding/ee31be1d72eee79f5740> a llmp:DomainUnderstanding ;
+    rdfs:label "engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_domain_understanding/f8fd3ce074fc338a11f3> a llmp:DomainUnderstanding ;
+    rdfs:label "risks and challenges of drilling in sensitive sea floor environments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_education_training_event/cc1dea25352bc4af981c> a bio:Event ;
+    rdfs:label "background in hydrology and engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_goal/11d3ebecbd665b5d2bea> a llmp:Goal ;
+    rdfs:label "understanding the risks and challenges associated with drilling in sensitive sea floor environments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_goal/8aa902667855279d11cd> a llmp:Goal ;
+    rdfs:label "understanding the potential benefits of drilling hydrothermal energy plants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_interest/69f5898b7deabd6f8cfe> a llmp:PreferenceStatement ;
+    rdfs:label "potential benefits of drilling hydrothermal energy plants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_32/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+

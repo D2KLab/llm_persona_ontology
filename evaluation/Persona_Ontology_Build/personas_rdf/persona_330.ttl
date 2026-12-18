@@ -1,0 +1,80 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_330> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_330.txt> ;
+    llmp:followsSocialNorm "maintaining compliance through documentation"@en,
+        "preventing contamination"@en ;
+    llmp:hasBeliefOrAssumption "and effectiveness of medications"@en,
+        "documentation for maintaining compliance"@en,
+        "potency"@en,
+        "preventing contamination"@en,
+        "purity"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_330/has_career_position/75496544fd61efd18fd0> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_330/has_domain_understanding/a137dd79b9f6920085ea>,
+        <https://w3id.org/llm-persona/instance/persona_330/has_domain_understanding/a73cf7b4b5e72be5ae03>,
+        <https://w3id.org/llm-persona/instance/persona_330/has_domain_understanding/b0e3c67a64c3ba01ee2f>,
+        <https://w3id.org/llm-persona/instance/persona_330/has_domain_understanding/f721e9948e2d6e4ceb7a> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_330/has_education_training_event/00bbbe72284732b85886>,
+        <https://w3id.org/llm-persona/instance/persona_330/has_education_training_event/66ad71044fa654b422c4> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_330/has_goal/4e58f2db7752f56e999f>,
+        <https://w3id.org/llm-persona/instance/persona_330/has_goal/a185b61ab90c0dddf81a>,
+        <https://w3id.org/llm-persona/instance/persona_330/has_goal/d71397d7cdc39e1f0a92>,
+        <https://w3id.org/llm-persona/instance/persona_330/has_goal/e02425e5bda0bc59ffb3>,
+        <https://w3id.org/llm-persona/instance/persona_330/has_goal/efa4d7894b472b8f1aa4> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_330/has_home_location/759bb2eab61fb8ff3644> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_330/has_occupation/75496544fd61efd18fd0> ;
+    llmp:mustDo "and effective"@en,
+        "compounding medications"@en,
+        "ensuring medications are pure"@en,
+        "ensuring patient safety"@en,
+        "potent"@en ;
+    llmp:usesDecisionCriterion llmpv:complianceCriterion,
+        llmpv:safetyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_career_position/75496544fd61efd18fd0> a bio:Position ;
+    rdfs:label "pharmacist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_domain_understanding/a137dd79b9f6920085ea> a llmp:DomainUnderstanding ;
+    rdfs:label "compounding habits and practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_domain_understanding/a73cf7b4b5e72be5ae03> a llmp:DomainUnderstanding ;
+    rdfs:label "medication formulation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_domain_understanding/b0e3c67a64c3ba01ee2f> a llmp:DomainUnderstanding ;
+    rdfs:label "compounding medications"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_domain_understanding/f721e9948e2d6e4ceb7a> a llmp:DomainUnderstanding ;
+    rdfs:label "US Pharmacopeia (USP) guidelines"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_education_training_event/00bbbe72284732b85886> a bio:Event ;
+    rdfs:label "familiarity with US Pharmacopeia (USP) guidelines"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_education_training_event/66ad71044fa654b422c4> a bio:Event ;
+    rdfs:label "training in good compounding habits and practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_goal/4e58f2db7752f56e999f> a llmp:Goal ;
+    rdfs:label "potent"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_goal/a185b61ab90c0dddf81a> a llmp:Goal ;
+    rdfs:label "ensuring patient safety"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_goal/d71397d7cdc39e1f0a92> a llmp:Goal ;
+    rdfs:label "maintaining compliance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_goal/e02425e5bda0bc59ffb3> a llmp:Goal ;
+    rdfs:label "ensuring medications are pure"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_goal/efa4d7894b472b8f1aa4> a llmp:Goal ;
+    rdfs:label "and effective"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_home_location/759bb2eab61fb8ff3644> a schema:Place ;
+    rdfs:label "community or hospital pharmacy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_330/has_occupation/75496544fd61efd18fd0> a schema:Occupation ;
+    rdfs:label "pharmacist"@en .
+

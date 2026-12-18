@@ -1,0 +1,41 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_96> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_96.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_96/has_apparent_age/8be13c81ac497232a962> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_96/has_birth_place/8e1faddf90cfdced8d96> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_96/has_home_location/8e1faddf90cfdced8d96> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_96/has_interest/cb64c6fbe804f3bf0b3b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_96/has_occupation/4e999a3dbd1d9d60e76d> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_96/has_preference/cb64c6fbe804f3bf0b3b> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_96/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_96/has_apparent_age/8be13c81ac497232a962> a schema:QuantitativeValue ;
+    rdfs:label "23"@en ;
+    schema:value 23 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_96/has_birth_place/8e1faddf90cfdced8d96> a schema:Place ;
+    rdfs:label "New York"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_96/has_home_location/8e1faddf90cfdced8d96> a schema:Place ;
+    rdfs:label "New York"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_96/has_interest/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_96/has_occupation/4e999a3dbd1d9d60e76d> a schema:Occupation ;
+    rdfs:label "chef"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_96/has_preference/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_96/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

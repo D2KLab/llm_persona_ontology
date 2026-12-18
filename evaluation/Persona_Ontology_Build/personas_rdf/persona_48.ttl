@@ -1,0 +1,87 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_48> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_48.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_48/has_career_position/1b3bdecb62b4082a12da>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_career_position/66c7cd0dbb200b22fe0f>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_48/has_domain_understanding/2a93ce54a69006577c26>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_domain_understanding/99b42e7abd454674b65f>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_domain_understanding/c8a0ece079ca2e75726c>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_domain_understanding/ce0e6c686a2fc28c4d81>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_domain_understanding/fdf4a28305b49028935e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_48/has_interest/27b8ef21c2c8002d0bf9>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_interest/2a93ce54a69006577c26>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_interest/99b42e7abd454674b65f>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_interest/af3069afefe68b9fa42a>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_interest/caba4708578513775104>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_interest/ee1f744bd68ce3e5f69c>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_interest/fb0a20f382992d5259b3>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_interest/fdf4a28305b49028935e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_48/has_occupation/1b3bdecb62b4082a12da>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_occupation/66c7cd0dbb200b22fe0f>,
+        <https://w3id.org/llm-persona/instance/persona_48/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_career_position/1b3bdecb62b4082a12da> a bio:Position ;
+    rdfs:label "archeologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_career_position/66c7cd0dbb200b22fe0f> a bio:Position ;
+    rdfs:label "student of economic history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_domain_understanding/2a93ce54a69006577c26> a llmp:DomainUnderstanding ;
+    rdfs:label "and popular culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_domain_understanding/99b42e7abd454674b65f> a llmp:DomainUnderstanding ;
+    rdfs:label "the use of the picayune in literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_domain_understanding/c8a0ece079ca2e75726c> a llmp:DomainUnderstanding ;
+    rdfs:label "the picayune and its role in the colonial and post-colonial periods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_domain_understanding/ce0e6c686a2fc28c4d81> a llmp:DomainUnderstanding ;
+    rdfs:label "currency and its historical significance in the Spanish colonies and the United States"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_domain_understanding/fdf4a28305b49028935e> a llmp:DomainUnderstanding ;
+    rdfs:label "music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_interest/27b8ef21c2c8002d0bf9> a llmp:PreferenceStatement ;
+    rdfs:label "particularly in the Spanish colonies and the United States"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_interest/2a93ce54a69006577c26> a llmp:PreferenceStatement ;
+    rdfs:label "and popular culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_interest/99b42e7abd454674b65f> a llmp:PreferenceStatement ;
+    rdfs:label "the use of the picayune in literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_interest/af3069afefe68b9fa42a> a llmp:PreferenceStatement ;
+    rdfs:label "the picayune"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_interest/caba4708578513775104> a llmp:PreferenceStatement ;
+    rdfs:label "the Spanish coin"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_interest/ee1f744bd68ce3e5f69c> a llmp:PreferenceStatement ;
+    rdfs:label "intricacies of currency and its historical significance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_interest/fb0a20f382992d5259b3> a llmp:PreferenceStatement ;
+    rdfs:label "and its role in the colonial and post-colonial periods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_interest/fdf4a28305b49028935e> a llmp:PreferenceStatement ;
+    rdfs:label "music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_occupation/1b3bdecb62b4082a12da> a schema:Occupation ;
+    rdfs:label "archeologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_occupation/66c7cd0dbb200b22fe0f> a schema:Occupation ;
+    rdfs:label "student of economic history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_48/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

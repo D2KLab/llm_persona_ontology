@@ -1,0 +1,8 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<https://w3id.org/llm-persona/instance/persona_108> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_108.txt> ;
+    llmp:hasDiscourseMode llmpv:proceduralDiscourse .
+

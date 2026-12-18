@@ -1,0 +1,65 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_227> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_227.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_227/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_227/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_227/has_domain_understanding/273b4e3bf0fd50cc763a> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_227/has_goal/9c3f255355f04c622150>,
+        <https://w3id.org/llm-persona/instance/persona_227/has_goal/c96cf25fbe38cfd2cbeb> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_227/has_interest/03932b453c4b78d57754>,
+        <https://w3id.org/llm-persona/instance/persona_227/has_interest/39ed3d9c7a3b105b53ab>,
+        <https://w3id.org/llm-persona/instance/persona_227/has_interest/91ea3767c2dd16549e24>,
+        <https://w3id.org/llm-persona/instance/persona_227/has_interest/b21f3c1225b58246d5ee>,
+        <https://w3id.org/llm-persona/instance/persona_227/has_interest/c5e255e2eb90dabbfb9b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_227/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_227/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_227/has_social_role/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_227/has_social_role/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_domain_understanding/273b4e3bf0fd50cc763a> a llmp:DomainUnderstanding ;
+    rdfs:label "oceanography and ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_goal/9c3f255355f04c622150> a llmp:Goal ;
+    rdfs:label "Developing comprehensive and integrated conservation and climate adaptation strategies for deep ocean biodiversity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_goal/c96cf25fbe38cfd2cbeb> a llmp:Goal ;
+    rdfs:label "Exploring how climate change is affecting biodiversity and ecosystem services in the deep ocean"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_interest/03932b453c4b78d57754> a llmp:PreferenceStatement ;
+    rdfs:label "particularly in the deep ocean"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_interest/39ed3d9c7a3b105b53ab> a llmp:PreferenceStatement ;
+    rdfs:label "developing comprehensive and integrated conservation and climate adaptation strategies for deep ocean biodiversity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_interest/91ea3767c2dd16549e24> a llmp:PreferenceStatement ;
+    rdfs:label "biodiversity and ecosystem services in the deep ocean"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_interest/b21f3c1225b58246d5ee> a llmp:PreferenceStatement ;
+    rdfs:label "impacts of climate change on ocean ecosystems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_interest/c5e255e2eb90dabbfb9b> a llmp:PreferenceStatement ;
+    rdfs:label "policy and management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_227/has_social_role/ceba8f1d272776d1bb22> a schema:Role ;
+    rdfs:label "scientist"@en .
+

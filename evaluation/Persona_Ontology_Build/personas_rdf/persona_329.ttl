@@ -1,0 +1,53 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_329> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_329.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_329/has_domain_understanding/6819fa92ba95c5bc2ac9>,
+        <https://w3id.org/llm-persona/instance/persona_329/has_domain_understanding/886231f3c920ffd2eddd>,
+        <https://w3id.org/llm-persona/instance/persona_329/has_domain_understanding/e5a70692bd17db1ad379> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_329/has_goal/1e21d6e0e5af6fd6a64b>,
+        <https://w3id.org/llm-persona/instance/persona_329/has_goal/3ff07fc6914f03ef2fa5>,
+        <https://w3id.org/llm-persona/instance/persona_329/has_goal/df61fb8409800a59558d>,
+        <https://w3id.org/llm-persona/instance/persona_329/has_goal/ed3eeeedfe6dd91abe1f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_329/has_interest/1304f270e263bb5c445a>,
+        <https://w3id.org/llm-persona/instance/persona_329/has_interest/18a33c88a6e36c10492f>,
+        <https://w3id.org/llm-persona/instance/persona_329/has_interest/6c0868e0ef3a0649e456>,
+        <https://w3id.org/llm-persona/instance/persona_329/has_interest/731cb1aaa86311d1cdf7> .
+
+<https://w3id.org/llm-persona/instance/persona_329/has_domain_understanding/6819fa92ba95c5bc2ac9> a llmp:DomainUnderstanding ;
+    rdfs:label "family studies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_329/has_domain_understanding/886231f3c920ffd2eddd> a llmp:DomainUnderstanding ;
+    rdfs:label "group theory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_329/has_domain_understanding/e5a70692bd17db1ad379> a llmp:DomainUnderstanding ;
+    rdfs:label "demographic analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_329/has_goal/1e21d6e0e5af6fd6a64b> a llmp:Goal ;
+    rdfs:label "understanding how household structures and relationships vary across different demographic groups"@en .
+
+<https://w3id.org/llm-persona/instance/persona_329/has_goal/3ff07fc6914f03ef2fa5> a llmp:Goal ;
+    rdfs:label "classification of household members"@en .
+
+<https://w3id.org/llm-persona/instance/persona_329/has_goal/df61fb8409800a59558d> a llmp:Goal ;
+    rdfs:label "exploring the implications of these relationships for social policy and welfare programs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_329/has_goal/ed3eeeedfe6dd91abe1f> a llmp:Goal ;
+    rdfs:label "understanding the relationships within group and family households"@en .
+
+<https://w3id.org/llm-persona/instance/persona_329/has_interest/1304f270e263bb5c445a> a llmp:PreferenceStatement ;
+    rdfs:label "group households"@en .
+
+<https://w3id.org/llm-persona/instance/persona_329/has_interest/18a33c88a6e36c10492f> a llmp:PreferenceStatement ;
+    rdfs:label "household structures and relationships variation across demographic groups"@en .
+
+<https://w3id.org/llm-persona/instance/persona_329/has_interest/6c0868e0ef3a0649e456> a llmp:PreferenceStatement ;
+    rdfs:label "social policy and welfare programs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_329/has_interest/731cb1aaa86311d1cdf7> a llmp:PreferenceStatement ;
+    rdfs:label "family households"@en .
+

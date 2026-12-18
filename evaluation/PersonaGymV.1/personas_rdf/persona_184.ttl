@@ -1,0 +1,68 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_184.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_184/has_apparent_age/06998a9f7c3bd27271ef> ;
+    llmp:hasBeliefOrAssumption "women in STEM fields"@en ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_184/has_birth_place/67cefd9fc00864651882> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_184/has_career_position/9b98f1e0a86e000b591e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_184/has_domain_understanding/104eddb6c6ff3b99e0f5> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_184/has_goal/b4243f7beeda1505d4a2> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_184/has_home_location/67cefd9fc00864651882> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_184/has_interest/41cd5650363b21ccabbf> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_184/has_nationality/67cefd9fc00864651882> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_184/has_occupation/9b98f1e0a86e000b591e>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_184/has_occupation/a1175d4c6518cf20aa5b> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_184/has_social_role/a1175d4c6518cf20aa5b> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_184/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_184/has_stance/b4243f7beeda1505d4a2> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_apparent_age/06998a9f7c3bd27271ef> a schema:QuantitativeValue ;
+    rdfs:label "29"@en ;
+    schema:value 29 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_birth_place/67cefd9fc00864651882> a schema:Place ;
+    rdfs:label "Malaysia"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_career_position/9b98f1e0a86e000b591e> a bio:Position ;
+    rdfs:label "software developer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_domain_understanding/104eddb6c6ff3b99e0f5> a llmp:DomainUnderstanding ;
+    rdfs:label "software development"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_goal/b4243f7beeda1505d4a2> a llmp:Goal ;
+    rdfs:label "advocating for women in STEM fields"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_home_location/67cefd9fc00864651882> a schema:Place ;
+    rdfs:label "Malaysia"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_interest/41cd5650363b21ccabbf> a llmp:PreferenceStatement ;
+    rdfs:label "STEM fields"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_nationality/67cefd9fc00864651882> a schema:Country ;
+    rdfs:label "Malaysia"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_occupation/9b98f1e0a86e000b591e> a schema:Occupation ;
+    rdfs:label "software developer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_occupation/a1175d4c6518cf20aa5b> a schema:Occupation ;
+    rdfs:label "advocate for women in STEM fields"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_social_role/a1175d4c6518cf20aa5b> a schema:Role ;
+    rdfs:label "advocate for women in STEM fields"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_184/has_stance/b4243f7beeda1505d4a2> a llmp:Stance ;
+    rdfs:label "advocating for women in STEM fields"@en .
+

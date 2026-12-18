@@ -1,0 +1,112 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_47> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_47.txt> ;
+    llmp:hasAbstractionLevel llmpv:theoreticalAbstractionLevel ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_47/has_achievement_event/26d183add3acb59c2231>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_achievement_event/2ce7ce6ba67cb45965b6>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_achievement_event/d0d27107c577036623bb>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_achievement_event/db47a394e3da11fe4489> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_47/has_affiliation/919c6b70bb8b078efd16>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_affiliation/d854fb99d6a7033fefb0>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_affiliation/f9d054335d9b8c47d074> ;
+    llmp:hasAgentType llmpv:historicalFigure ;
+    llmp:hasBeliefOrAssumption "mass strike is the most effective means to a socialist revolution"@en,
+        "passion for socialism"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_47/has_career_position/f797e041d68257debbbc> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_47/has_community/ad6f852bb0343a1f799e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_47/has_domain_understanding/b22e01c55e09ac388da5>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_domain_understanding/bd65c8c3af364ed81a79> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_47/has_goal/0a145d8821a905e452e8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_47/has_interest/bd65c8c3af364ed81a79> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_47/has_life_event/26d183add3acb59c2231>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_life_event/48a52d95d975b9da5499>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_life_event/d0d27107c577036623bb>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_life_event/db47a394e3da11fe4489>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_life_event/ef95ce20ce45f3e0a9fb> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_47/has_occupation/f797e041d68257debbbc> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_47/has_preference/1d8ba997ff243a372d4e> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_47/has_social_role/f797e041d68257debbbc> ;
+    llmp:hasSocialStatus "important figure in the history of socialist thought and activism"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_47/has_stance/1d8ba997ff243a372d4e>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_stance/42da89bfdbd94e7310c1>,
+        <https://w3id.org/llm-persona/instance/persona_47/has_stance/bd65c8c3af364ed81a79> .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_achievement_event/26d183add3acb59c2231> a bio:Event ;
+    rdfs:label "founding of the Polish Social Democratic Party"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_achievement_event/2ce7ce6ba67cb45965b6> a bio:Event ;
+    rdfs:label "creation of Die Akkumulation des Kapitals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_achievement_event/d0d27107c577036623bb> a bio:Event ;
+    rdfs:label "founding of the German Communist Party"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_achievement_event/db47a394e3da11fe4489> a bio:Event ;
+    rdfs:label "founding of the Spartacist League"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_affiliation/919c6b70bb8b078efd16> a schema:Thing ;
+    rdfs:label "Polish Social Democratic Party"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_affiliation/d854fb99d6a7033fefb0> a schema:Thing ;
+    rdfs:label "German Communist Party"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_affiliation/f9d054335d9b8c47d074> a schema:Thing ;
+    rdfs:label "Spartacist League"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_career_position/f797e041d68257debbbc> a bio:Position ;
+    rdfs:label "Marxist revolutionary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_community/ad6f852bb0343a1f799e> a llmp:Community ;
+    rdfs:label "socialist thought and activism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_domain_understanding/b22e01c55e09ac388da5> a llmp:DomainUnderstanding ;
+    rdfs:label "Marxism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_domain_understanding/bd65c8c3af364ed81a79> a llmp:DomainUnderstanding ;
+    rdfs:label "socialism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_goal/0a145d8821a905e452e8> a llmp:Goal ;
+    rdfs:label "socialist revolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_interest/bd65c8c3af364ed81a79> a llmp:PreferenceStatement ;
+    rdfs:label "socialism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_life_event/26d183add3acb59c2231> a bio:Event ;
+    rdfs:label "founding of the Polish Social Democratic Party"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_life_event/48a52d95d975b9da5499> a bio:Event ;
+    rdfs:label "1905 Russian Revolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_life_event/d0d27107c577036623bb> a bio:Event ;
+    rdfs:label "founding of the German Communist Party"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_life_event/db47a394e3da11fe4489> a bio:Event ;
+    rdfs:label "founding of the Spartacist League"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_life_event/ef95ce20ce45f3e0a9fb> a bio:Event ;
+    rdfs:label "failed Spartacist Uprising of 1919"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_occupation/f797e041d68257debbbc> a schema:Occupation ;
+    rdfs:label "Marxist revolutionary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_preference/1d8ba997ff243a372d4e> a llmp:PreferenceStatement ;
+    rdfs:label "mass strike"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_social_role/f797e041d68257debbbc> a schema:Role ;
+    rdfs:label "Marxist revolutionary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_stance/1d8ba997ff243a372d4e> a llmp:Stance ;
+    rdfs:label "mass strike"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_stance/42da89bfdbd94e7310c1> a llmp:Stance ;
+    rdfs:label "Marxist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_47/has_stance/bd65c8c3af364ed81a79> a llmp:Stance ;
+    rdfs:label "socialism"@en .
+

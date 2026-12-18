@@ -1,0 +1,114 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_379> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_379.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_379/has_affiliation/330f7046c0738218540b> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "resource efficiency and sustainability"@en,
+        "substituting non-renewable resources with sustainable renewable resources"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_379/has_career_position/98e38b35c1810afe6b84> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_379/has_community/330f7046c0738218540b> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_379/has_domain_understanding/0d62508edaf501c91231>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_domain_understanding/0f7b28e1b91446b8df5c>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_domain_understanding/75b81ac5b44c4d27045a>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_domain_understanding/deecde48314797865104> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_379/has_goal/173b7d4d44aa405e158e>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_goal/231f8f0910c20b1731c0>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_goal/3bda1238f50db5986f61>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_goal/64213d4211152e9be556>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_goal/d029b4586e5d36fbbab8>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_goal/ecc3711c365a1125c4b3> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_379/has_interest/225149c03c4a0593a219>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_interest/430cad9a50cc110a9999>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_interest/75b81ac5b44c4d27045a>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_interest/909c74dd0c848dfe274b>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_interest/ab426f8de638e256f83c>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_interest/bbf7183fe21d13092382>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_interest/be588a16c654d42444ef>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_interest/dfb4944c5b79514ba109>,
+        <https://w3id.org/llm-persona/instance/persona_379/has_interest/e5843b783c348616bdfd> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_379/has_occupation/98e38b35c1810afe6b84> ;
+    llmp:hasSocialStatus "leader"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_379/has_stance/ecc3711c365a1125c4b3> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_379/has_tenor/98e38b35c1810afe6b84> .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_affiliation/330f7046c0738218540b> a schema:Thing ;
+    rdfs:label "G7"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_career_position/98e38b35c1810afe6b84> a bio:Position ;
+    rdfs:label "G7 leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_community/330f7046c0738218540b> a llmp:Community ;
+    rdfs:label "G7"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_domain_understanding/0d62508edaf501c91231> a llmp:DomainUnderstanding ;
+    rdfs:label "resource efficiency and sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_domain_understanding/0f7b28e1b91446b8df5c> a llmp:DomainUnderstanding ;
+    rdfs:label "resource management and waste reduction"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_domain_understanding/75b81ac5b44c4d27045a> a llmp:DomainUnderstanding ;
+    rdfs:label "marine litter"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_domain_understanding/deecde48314797865104> a llmp:DomainUnderstanding ;
+    rdfs:label "automotive and construction industries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_goal/173b7d4d44aa405e158e> a llmp:Goal ;
+    rdfs:label "resource management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_goal/231f8f0910c20b1731c0> a llmp:Goal ;
+    rdfs:label "fostering innovation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_goal/3bda1238f50db5986f61> a llmp:Goal ;
+    rdfs:label "waste reduction"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_goal/64213d4211152e9be556> a llmp:Goal ;
+    rdfs:label "developing policy guidance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_goal/d029b4586e5d36fbbab8> a llmp:Goal ;
+    rdfs:label "supporting sustainable practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_goal/ecc3711c365a1125c4b3> a llmp:Goal ;
+    rdfs:label "promoting resource efficiency and sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_interest/225149c03c4a0593a219> a llmp:PreferenceStatement ;
+    rdfs:label "substituting non-renewable resources with sustainable renewable resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_interest/430cad9a50cc110a9999> a llmp:PreferenceStatement ;
+    rdfs:label "resource efficiency"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_interest/75b81ac5b44c4d27045a> a llmp:PreferenceStatement ;
+    rdfs:label "marine litter"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_interest/909c74dd0c848dfe274b> a llmp:PreferenceStatement ;
+    rdfs:label "sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_interest/ab426f8de638e256f83c> a llmp:PreferenceStatement ;
+    rdfs:label "sharing best practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_interest/bbf7183fe21d13092382> a llmp:PreferenceStatement ;
+    rdfs:label "exchanging concepts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_interest/be588a16c654d42444ef> a llmp:PreferenceStatement ;
+    rdfs:label "construction industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_interest/dfb4944c5b79514ba109> a llmp:PreferenceStatement ;
+    rdfs:label "automotive industry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_interest/e5843b783c348616bdfd> a llmp:PreferenceStatement ;
+    rdfs:label "establishing a G7 Alliance on Resource Efficiency"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_occupation/98e38b35c1810afe6b84> a schema:Occupation ;
+    rdfs:label "G7 leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_stance/ecc3711c365a1125c4b3> a llmp:Stance ;
+    rdfs:label "promoting resource efficiency and sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_379/has_tenor/98e38b35c1810afe6b84> a llmp:CommunicativeTenor ;
+    rdfs:label "G7 leader"@en .
+

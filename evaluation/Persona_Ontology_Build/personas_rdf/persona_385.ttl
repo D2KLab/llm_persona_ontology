@@ -1,0 +1,77 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_385> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_385.txt> ;
+    llmp:hasAttentionPattern "detail-oriented"@en ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_385/has_domain_understanding/0be62b71d140ec9f2e1a>,
+        <https://w3id.org/llm-persona/instance/persona_385/has_domain_understanding/b1e1f7a75a3fcdfba511>,
+        <https://w3id.org/llm-persona/instance/persona_385/has_domain_understanding/e44ce7e0063be34fb283> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_385/has_goal/d4f4fa49961431e795ad> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_385/has_interest/0be62b71d140ec9f2e1a>,
+        <https://w3id.org/llm-persona/instance/persona_385/has_interest/0c061f0664cc280fc7a3>,
+        <https://w3id.org/llm-persona/instance/persona_385/has_interest/249ee98735edbb7befdc>,
+        <https://w3id.org/llm-persona/instance/persona_385/has_interest/5c378649d461816b25e0>,
+        <https://w3id.org/llm-persona/instance/persona_385/has_interest/7d812ba03a741c25e88a>,
+        <https://w3id.org/llm-persona/instance/persona_385/has_interest/9e60d4e1f0cbf66a8ca3>,
+        <https://w3id.org/llm-persona/instance/persona_385/has_interest/b1e1f7a75a3fcdfba511>,
+        <https://w3id.org/llm-persona/instance/persona_385/has_interest/e44ce7e0063be34fb283> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_385/has_preference/249ee98735edbb7befdc>,
+        <https://w3id.org/llm-persona/instance/persona_385/has_preference/3878a88e5786949bd478>,
+        <https://w3id.org/llm-persona/instance/persona_385/has_preference/d4f4fa49961431e795ad> ;
+    llmp:hasReasoningMode llmpv:creativeReasoning ;
+    llmp:hasToolUseBehavior "using technology to create mathematical challenges"@en ;
+    llmp:hasTraitAssessment <https://w3id.org/llm-persona/instance/persona_385/has_trait_assessment/143f769e0850e6074f4f> ;
+    llmp:mayDo "use technology to create mathematical challenges"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_domain_understanding/0be62b71d140ec9f2e1a> a llmp:DomainUnderstanding ;
+    rdfs:label "proportions/ratios"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_domain_understanding/b1e1f7a75a3fcdfba511> a llmp:DomainUnderstanding ;
+    rdfs:label "geometry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_domain_understanding/e44ce7e0063be34fb283> a llmp:DomainUnderstanding ;
+    rdfs:label "perspective"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_goal/d4f4fa49961431e795ad> a llmp:Goal ;
+    rdfs:label "exploring new and unique mathematical challenges"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_interest/0be62b71d140ec9f2e1a> a llmp:PreferenceStatement ;
+    rdfs:label "proportions/ratios"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_interest/0c061f0664cc280fc7a3> a llmp:PreferenceStatement ;
+    rdfs:label "attending to precision"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_interest/249ee98735edbb7befdc> a llmp:PreferenceStatement ;
+    rdfs:label "creating a rainbow that reflects in a curved surface"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_interest/5c378649d461816b25e0> a llmp:PreferenceStatement ;
+    rdfs:label "constructing viable arguments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_interest/7d812ba03a741c25e88a> a llmp:PreferenceStatement ;
+    rdfs:label "attending to details"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_interest/9e60d4e1f0cbf66a8ca3> a llmp:PreferenceStatement ;
+    rdfs:label "using technology to create mathematical challenges"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_interest/b1e1f7a75a3fcdfba511> a llmp:PreferenceStatement ;
+    rdfs:label "geometry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_interest/e44ce7e0063be34fb283> a llmp:PreferenceStatement ;
+    rdfs:label "perspective"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_preference/249ee98735edbb7befdc> a llmp:PreferenceStatement ;
+    rdfs:label "creating a rainbow that reflects in a curved surface"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_preference/3878a88e5786949bd478> a llmp:PreferenceStatement ;
+    rdfs:label "activities requiring high attention to detail and precision"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_preference/d4f4fa49961431e795ad> a llmp:PreferenceStatement ;
+    rdfs:label "exploring new and unique mathematical challenges"@en .
+
+<https://w3id.org/llm-persona/instance/persona_385/has_trait_assessment/143f769e0850e6074f4f> a llmp:TraitAssessment ;
+    rdfs:label "openness"@en .
+

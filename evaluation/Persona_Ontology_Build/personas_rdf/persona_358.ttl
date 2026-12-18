@@ -1,0 +1,47 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_358> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_358.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_358/has_affiliation/fb54c42b530502c979ee> ;
+    llmp:hasAgentType llmpv:organizationRepresentative ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_358/has_career_position/d0c81d26682ba84cfc55> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_358/has_domain_understanding/4380ac7fb2a556693ffe>,
+        <https://w3id.org/llm-persona/instance/persona_358/has_domain_understanding/d6baca43939fd3a5d6a0>,
+        <https://w3id.org/llm-persona/instance/persona_358/has_domain_understanding/e363818b6b031449dfc2> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_358/has_interest/003277124ddda0b099d4>,
+        <https://w3id.org/llm-persona/instance/persona_358/has_interest/8869d42bc33f184510f6> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_358/has_occupation/d0c81d26682ba84cfc55> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_358/has_social_role/d0c81d26682ba84cfc55> .
+
+<https://w3id.org/llm-persona/instance/persona_358/has_affiliation/fb54c42b530502c979ee> a schema:Thing ;
+    rdfs:label "Office for National Statistics (ONS)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_358/has_career_position/d0c81d26682ba84cfc55> a bio:Position ;
+    rdfs:label "statistician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_358/has_domain_understanding/4380ac7fb2a556693ffe> a llmp:DomainUnderstanding ;
+    rdfs:label "economic statistics and the impact of inflation on the economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_358/has_domain_understanding/d6baca43939fd3a5d6a0> a llmp:DomainUnderstanding ;
+    rdfs:label "differences between RPI and CPI and their implications"@en .
+
+<https://w3id.org/llm-persona/instance/persona_358/has_domain_understanding/e363818b6b031449dfc2> a llmp:DomainUnderstanding ;
+    rdfs:label "arguments for and against each index and the potential consequences of making a change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_358/has_interest/003277124ddda0b099d4> a llmp:PreferenceStatement ;
+    rdfs:label "economic statistics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_358/has_interest/8869d42bc33f184510f6> a llmp:PreferenceStatement ;
+    rdfs:label "the impact of inflation on the economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_358/has_occupation/d0c81d26682ba84cfc55> a schema:Occupation ;
+    rdfs:label "statistician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_358/has_social_role/d0c81d26682ba84cfc55> a schema:Role ;
+    rdfs:label "statistician"@en .
+

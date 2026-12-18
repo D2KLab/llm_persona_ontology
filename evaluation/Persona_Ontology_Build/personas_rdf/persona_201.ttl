@@ -1,0 +1,73 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_201> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_201.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_201/has_career_position/334cbb8889cf89f1a740>,
+        <https://w3id.org/llm-persona/instance/persona_201/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasExpectation "guidance on how to prepare a sample"@en,
+        "how to change the magnification"@en,
+        "how to converge and diverge the beam"@en,
+        "how to insert the sample"@en,
+        "how to judge if an image is properly adjusted to take a photograph of the region of interest"@en,
+        "how to operate the controls to adjust focus and correct for stigmation"@en,
+        "how to use the apertures to enhance contrast"@en,
+        "understanding the machine's general parts"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_201/has_goal/e254dc3b768e5549dfc7> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_201/has_interest/e254dc3b768e5549dfc7> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_201/has_need/3f0b9c8eae496151c3fe>,
+        <https://w3id.org/llm-persona/instance/persona_201/has_need/5e10dfd15df10f5a9e53>,
+        <https://w3id.org/llm-persona/instance/persona_201/has_need/a06b86d247bc53b0bc76>,
+        <https://w3id.org/llm-persona/instance/persona_201/has_need/adea98c4a5b602fa5edb>,
+        <https://w3id.org/llm-persona/instance/persona_201/has_need/bedf53244549d8afe995>,
+        <https://w3id.org/llm-persona/instance/persona_201/has_need/dbba4e5d5e3bf1e80890> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_201/has_occupation/334cbb8889cf89f1a740>,
+        <https://w3id.org/llm-persona/instance/persona_201/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_201/has_social_role/334cbb8889cf89f1a740>,
+        <https://w3id.org/llm-persona/instance/persona_201/has_social_role/a5e436fba614b79fa50e> .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_career_position/334cbb8889cf89f1a740> a bio:Position ;
+    rdfs:label "technician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_goal/e254dc3b768e5549dfc7> a llmp:Goal ;
+    rdfs:label "using a TEM (Transmission Electron Microscope) for simple imaging purposes and basic image generation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_interest/e254dc3b768e5549dfc7> a llmp:PreferenceStatement ;
+    rdfs:label "using a TEM (Transmission Electron Microscope) for simple imaging purposes and basic image generation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_need/3f0b9c8eae496151c3fe> a llmp:Need ;
+    rdfs:label "machine parts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_need/5e10dfd15df10f5a9e53> a llmp:Need ;
+    rdfs:label "and image assessment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_need/a06b86d247bc53b0bc76> a llmp:Need ;
+    rdfs:label "aperture use"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_need/adea98c4a5b602fa5edb> a llmp:Need ;
+    rdfs:label "control operation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_need/bedf53244549d8afe995> a llmp:Need ;
+    rdfs:label "guidance on sample preparation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_need/dbba4e5d5e3bf1e80890> a llmp:Need ;
+    rdfs:label "sample insertion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_occupation/334cbb8889cf89f1a740> a schema:Occupation ;
+    rdfs:label "technician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_social_role/334cbb8889cf89f1a740> a schema:Role ;
+    rdfs:label "technician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_201/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+

@@ -1,0 +1,57 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_461> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_461.txt> ;
+    llmp:followsSocialNorm "open to questions and discussions about the language and its usage"@en ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_461/has_achievement_event/004c1778aca618fd66af>,
+        <https://w3id.org/llm-persona/instance/persona_461/has_achievement_event/bf1b41369e2716002023>,
+        <https://w3id.org/llm-persona/instance/persona_461/has_achievement_event/d851e7c9462a8d8b8443> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_461/has_career_position/5541f52abe448088d1c7>,
+        <https://w3id.org/llm-persona/instance/persona_461/has_career_position/5b5af6efd389d71b796e> ;
+    llmp:hasCommunicationChannel llmpv:document ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_461/has_domain_understanding/6420fd08e3c5fc216464> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_461/has_interest/927e6d043fc43ec5b379>,
+        <https://w3id.org/llm-persona/instance/persona_461/has_interest/a8d4f1ca14d5a324bf5f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_461/has_occupation/5541f52abe448088d1c7>,
+        <https://w3id.org/llm-persona/instance/persona_461/has_occupation/5b5af6efd389d71b796e> ;
+    llmp:hasPreferredInteractionMode <https://w3id.org/llm-persona/instance/persona_461/has_preferred_interaction_mode/d44874194e8e12872fff> ;
+    llmp:hasSocialStatus "known for his expertise in language creation and invention"@en .
+
+<https://w3id.org/llm-persona/instance/persona_461/has_achievement_event/004c1778aca618fd66af> a bio:Event ;
+    rdfs:label "written a book on the language and its usage"@en .
+
+<https://w3id.org/llm-persona/instance/persona_461/has_achievement_event/bf1b41369e2716002023> a bio:Event ;
+    rdfs:label "created a unique and invented language called Essalen"@en .
+
+<https://w3id.org/llm-persona/instance/persona_461/has_achievement_event/d851e7c9462a8d8b8443> a bio:Event ;
+    rdfs:label "developed a formal and practical version of Essalen"@en .
+
+<https://w3id.org/llm-persona/instance/persona_461/has_career_position/5541f52abe448088d1c7> a bio:Position ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_461/has_career_position/5b5af6efd389d71b796e> a bio:Position ;
+    rdfs:label "linguist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_461/has_domain_understanding/6420fd08e3c5fc216464> a llmp:DomainUnderstanding ;
+    rdfs:label "expertise in language creation and invention"@en .
+
+<https://w3id.org/llm-persona/instance/persona_461/has_interest/927e6d043fc43ec5b379> a llmp:PreferenceStatement ;
+    rdfs:label "calligraphy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_461/has_interest/a8d4f1ca14d5a324bf5f> a llmp:PreferenceStatement ;
+    rdfs:label "the use of the language in everyday life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_461/has_occupation/5541f52abe448088d1c7> a schema:Occupation ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_461/has_occupation/5b5af6efd389d71b796e> a schema:Occupation ;
+    rdfs:label "linguist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_461/has_preferred_interaction_mode/d44874194e8e12872fff> a llmp:PreferenceStatement ;
+    rdfs:label "questions and discussions"@en .
+

@@ -1,0 +1,29 @@
+hasAgentType: Audience segment persona
+hasCareerPosition:
+- mechanic
+- tire expert
+hasDomainUnderstanding: automotive tires and tire maintenance
+hasGoal:
+- learning about the latest tire technologies and their impact on driving safety and performance
+- upgrading tire setup for better driving experience and fuel efficiency
+hasInterest:
+- automotive tires
+- differences and advantages of radial tires compared to bias ply tires
+- driving performance
+- driving safety
+- fuel efficiency
+- latest tire technologies
+- tire maintenance
+hasOccupation:
+- mechanic
+- tire expert
+hasSocialRole:
+- consumer
+- mechanic
+- tire expert
+hasStance: interested in automotive tires and tire maintenance
+hasTenor:
+- consumer
+- mechanic
+- professional
+- tire expert

@@ -1,0 +1,78 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_343> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_343.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "reducing the high costs of mass-producing beneficial insects"@en,
+        "the environmental impact of classical insecticides"@en,
+        "the potential of biological control of insect pests"@en,
+        "understanding the genetic variability within populations of this pest"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_343/has_domain_understanding/2eeeba32c021b6157a0c>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_domain_understanding/3cc5b3a2f0a73708e1a0>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_domain_understanding/5e95e5726214c91241ed>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_domain_understanding/d28bb1aae7b7fe2ce543>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_domain_understanding/f490588944a08b96e73d> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_343/has_goal/30539119158dc45b260c>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_goal/cb9489a18e23816dd05f>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_goal/da5a5674777cfce3c800> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_343/has_interest/2eeeba32c021b6157a0c>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_interest/3cc5b3a2f0a73708e1a0>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_interest/99432c8b850cb6498cff>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_interest/d28bb1aae7b7fe2ce543>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_interest/fbc1b4ea9b19b893fb10>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_interest/fbcb685c6225ce6f0785> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_343/has_occupation/15806c42d89fd7bf9be9>,
+        <https://w3id.org/llm-persona/instance/persona_343/has_occupation/bb9203e4285c56d84d9f> .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_domain_understanding/2eeeba32c021b6157a0c> a llmp:DomainUnderstanding ;
+    rdfs:label "behavior and genetics of beneficial insects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_domain_understanding/3cc5b3a2f0a73708e1a0> a llmp:DomainUnderstanding ;
+    rdfs:label "biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_domain_understanding/5e95e5726214c91241ed> a llmp:DomainUnderstanding ;
+    rdfs:label "population genetics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_domain_understanding/d28bb1aae7b7fe2ce543> a llmp:DomainUnderstanding ;
+    rdfs:label "ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_domain_understanding/f490588944a08b96e73d> a llmp:DomainUnderstanding ;
+    rdfs:label "genetic analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_goal/30539119158dc45b260c> a llmp:Goal ;
+    rdfs:label "understanding the genetic variability within populations of Podisus maculiventris"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_goal/cb9489a18e23816dd05f> a llmp:Goal ;
+    rdfs:label "reducing pest populations through biological control"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_goal/da5a5674777cfce3c800> a llmp:Goal ;
+    rdfs:label "reducing the high costs of mass-producing beneficial insects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_interest/2eeeba32c021b6157a0c> a llmp:PreferenceStatement ;
+    rdfs:label "behavior and genetics of beneficial insects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_interest/3cc5b3a2f0a73708e1a0> a llmp:PreferenceStatement ;
+    rdfs:label "biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_interest/99432c8b850cb6498cff> a llmp:PreferenceStatement ;
+    rdfs:label "Podisus maculiventris"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_interest/d28bb1aae7b7fe2ce543> a llmp:PreferenceStatement ;
+    rdfs:label "ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_interest/fbc1b4ea9b19b893fb10> a llmp:PreferenceStatement ;
+    rdfs:label "environmental impact of classical insecticides"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_interest/fbcb685c6225ce6f0785> a llmp:PreferenceStatement ;
+    rdfs:label "potential of biological control of insect pests"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_occupation/15806c42d89fd7bf9be9> a schema:Occupation ;
+    rdfs:label "biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_343/has_occupation/bb9203e4285c56d84d9f> a schema:Occupation ;
+    rdfs:label "entomologist"@en .
+

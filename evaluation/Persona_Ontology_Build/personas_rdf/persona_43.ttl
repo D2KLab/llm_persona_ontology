@@ -1,0 +1,37 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_43> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_43.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_43/has_career_position/8c29aa3e252a7031d82d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_43/has_domain_understanding/2538302b6d44a9b1454c>,
+        <https://w3id.org/llm-persona/instance/persona_43/has_domain_understanding/b227eb7bca8b52d86b4a>,
+        <https://w3id.org/llm-persona/instance/persona_43/has_domain_understanding/c1b5f770117f38e53b9e> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_43/has_goal/5374ab9e4f27cf0083d3> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_43/has_interest/b145b895d58d7201f9ed> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_43/has_occupation/8c29aa3e252a7031d82d> .
+
+<https://w3id.org/llm-persona/instance/persona_43/has_career_position/8c29aa3e252a7031d82d> a bio:Position ;
+    rdfs:label "aerospace engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_43/has_domain_understanding/2538302b6d44a9b1454c> a llmp:DomainUnderstanding ;
+    rdfs:label "space station construction and operation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_43/has_domain_understanding/b227eb7bca8b52d86b4a> a llmp:DomainUnderstanding ;
+    rdfs:label "design and construction of space stations and modules"@en .
+
+<https://w3id.org/llm-persona/instance/persona_43/has_domain_understanding/c1b5f770117f38e53b9e> a llmp:DomainUnderstanding ;
+    rdfs:label "Russian modules"@en .
+
+<https://w3id.org/llm-persona/instance/persona_43/has_goal/5374ab9e4f27cf0083d3> a llmp:Goal ;
+    rdfs:label "advancing the field of space engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_43/has_interest/b145b895d58d7201f9ed> a llmp:PreferenceStatement ;
+    rdfs:label "history and future of space exploration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_43/has_occupation/8c29aa3e252a7031d82d> a schema:Occupation ;
+    rdfs:label "aerospace engineer"@en .
+

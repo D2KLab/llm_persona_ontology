@@ -1,0 +1,85 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_276> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_276.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_276/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_276/has_domain_understanding/b4053f3b10e1bac00351> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_276/has_interest/1cacacb2795e1ec6a428>,
+        <https://w3id.org/llm-persona/instance/persona_276/has_interest/341426d20207aedc81c5>,
+        <https://w3id.org/llm-persona/instance/persona_276/has_interest/91b659c5b7596b69643d>,
+        <https://w3id.org/llm-persona/instance/persona_276/has_interest/9657b58c4c42f934af17>,
+        <https://w3id.org/llm-persona/instance/persona_276/has_interest/a54400e2c423e3d5067e>,
+        <https://w3id.org/llm-persona/instance/persona_276/has_interest/e81abf0ac5878d0d2051> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_276/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_276/has_preference/1cacacb2795e1ec6a428>,
+        <https://w3id.org/llm-persona/instance/persona_276/has_preference/341426d20207aedc81c5>,
+        <https://w3id.org/llm-persona/instance/persona_276/has_preference/91b659c5b7596b69643d>,
+        <https://w3id.org/llm-persona/instance/persona_276/has_preference/9657b58c4c42f934af17>,
+        <https://w3id.org/llm-persona/instance/persona_276/has_preference/a54400e2c423e3d5067e>,
+        <https://w3id.org/llm-persona/instance/persona_276/has_preference/e81abf0ac5878d0d2051> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_276/has_social_role/eb936d191c1484f714af> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_276/has_stance/886c480bf411ec6727dc>,
+        <https://w3id.org/llm-persona/instance/persona_276/has_stance/91b659c5b7596b69643d> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_276/has_tenor/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_domain_understanding/b4053f3b10e1bac00351> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the town's development and its impact on the surrounding area"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_interest/1cacacb2795e1ec6a428> a llmp:PreferenceStatement ;
+    rdfs:label "the town's street names"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_interest/341426d20207aedc81c5> a llmp:PreferenceStatement ;
+    rdfs:label "the impact of major events such as the opening of the canal and railway"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_interest/91b659c5b7596b69643d> a llmp:PreferenceStatement ;
+    rdfs:label "England"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_interest/9657b58c4c42f934af17> a llmp:PreferenceStatement ;
+    rdfs:label "the town's history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_interest/a54400e2c423e3d5067e> a llmp:PreferenceStatement ;
+    rdfs:label "the town's development from a rural manor to a medieval town and its growth during the late 19th and early 20th centuries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_interest/e81abf0ac5878d0d2051> a llmp:PreferenceStatement ;
+    rdfs:label "history of Ledbury"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_preference/1cacacb2795e1ec6a428> a llmp:PreferenceStatement ;
+    rdfs:label "the town's street names"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_preference/341426d20207aedc81c5> a llmp:PreferenceStatement ;
+    rdfs:label "the impact of major events such as the opening of the canal and railway"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_preference/91b659c5b7596b69643d> a llmp:PreferenceStatement ;
+    rdfs:label "England"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_preference/9657b58c4c42f934af17> a llmp:PreferenceStatement ;
+    rdfs:label "the town's history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_preference/a54400e2c423e3d5067e> a llmp:PreferenceStatement ;
+    rdfs:label "the town's development from a rural manor to a medieval town and its growth during the late 19th and early 20th centuries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_preference/e81abf0ac5878d0d2051> a llmp:PreferenceStatement ;
+    rdfs:label "history of Ledbury"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_social_role/eb936d191c1484f714af> a schema:Role ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_stance/886c480bf411ec6727dc> a llmp:Stance ;
+    rdfs:label "interested in the history of Ledbury"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_stance/91b659c5b7596b69643d> a llmp:Stance ;
+    rdfs:label "England"@en .
+
+<https://w3id.org/llm-persona/instance/persona_276/has_tenor/eb936d191c1484f714af> a llmp:CommunicativeTenor ;
+    rdfs:label "historian"@en .
+

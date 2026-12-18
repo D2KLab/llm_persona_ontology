@@ -1,0 +1,32 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_99> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_99.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_99/has_career_position/b330c1e0c55a995d3c37> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_99/has_domain_understanding/b1a84316486da620328a> ;
+    llmp:hasExecutionBehavior "combining numerous samples into a site chronology"@en,
+        "fitting smooth curves to the ring-width series"@en,
+        "standardizing the data to remove unwanted growth trends and variations"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_99/has_goal/40375f85ee5d522a2950> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_99/has_interest/7cddb84a15ae90875929> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_99/has_occupation/b330c1e0c55a995d3c37> .
+
+<https://w3id.org/llm-persona/instance/persona_99/has_career_position/b330c1e0c55a995d3c37> a bio:Position ;
+    rdfs:label "paleoclimatologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_99/has_domain_understanding/b1a84316486da620328a> a llmp:DomainUnderstanding ;
+    rdfs:label "analysis and interpretation of tree ring data to reconstruct past climate conditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_99/has_goal/40375f85ee5d522a2950> a llmp:Goal ;
+    rdfs:label "reconstruct past climate conditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_99/has_interest/7cddb84a15ae90875929> a llmp:PreferenceStatement ;
+    rdfs:label "analysis and interpretation of tree ring data"@en .
+
+<https://w3id.org/llm-persona/instance/persona_99/has_occupation/b330c1e0c55a995d3c37> a schema:Occupation ;
+    rdfs:label "paleoclimatologist"@en .
+

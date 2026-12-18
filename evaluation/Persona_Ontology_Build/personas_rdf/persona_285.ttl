@@ -1,0 +1,92 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_285> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_285.txt> ;
+    llmp:hasBeliefOrAssumption "importance of renewable energy sources"@en,
+        "need to balance the use of natural resources with the protection of the environment"@en,
+        "potential conflicts that arise from the exploitation of rivers for energy production"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_285/has_career_position/2241020f4fedfb2d65e2>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_career_position/72d989801a86f6b81930> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_285/has_domain_understanding/3fa7cceeef0079b7d526>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_domain_understanding/d4e4294157c871f98f74>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_domain_understanding/d9bb98fa392dadc04ccb> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_285/has_goal/f92116e2408c981d8a17> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_285/has_interest/13fbf3c7b3289c8ba239>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_interest/3fa7cceeef0079b7d526>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_interest/4cb0c0a9e0eef77f5993>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_interest/d4e4294157c871f98f74> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_285/has_occupation/2241020f4fedfb2d65e2>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_occupation/72d989801a86f6b81930> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_285/has_social_role/2241020f4fedfb2d65e2>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_social_role/72d989801a86f6b81930> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_285/has_stance/2241020f4fedfb2d65e2>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_stance/23fa3b2cac970013c29e>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_stance/3bfdf8a37f4182eada0c>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_stance/59951142a49026751dc4>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_stance/72d989801a86f6b81930>,
+        <https://w3id.org/llm-persona/instance/persona_285/has_stance/cbb3d3d2d2c5c7f65383> .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_career_position/2241020f4fedfb2d65e2> a bio:Position ;
+    rdfs:label "conservationist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_career_position/72d989801a86f6b81930> a bio:Position ;
+    rdfs:label "environmentalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_domain_understanding/3fa7cceeef0079b7d526> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of hydroelectric dams on the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_domain_understanding/d4e4294157c871f98f74> a llmp:DomainUnderstanding ;
+    rdfs:label "sustainable use of natural resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_domain_understanding/d9bb98fa392dadc04ccb> a llmp:DomainUnderstanding ;
+    rdfs:label "Guri hydroelectric dam in Venezuela"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_goal/f92116e2408c981d8a17> a llmp:Goal ;
+    rdfs:label "balance the use of natural resources with the protection of the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_interest/13fbf3c7b3289c8ba239> a llmp:PreferenceStatement ;
+    rdfs:label "Guri in Venezuela"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_interest/3fa7cceeef0079b7d526> a llmp:PreferenceStatement ;
+    rdfs:label "impact of hydroelectric dams on the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_interest/4cb0c0a9e0eef77f5993> a llmp:PreferenceStatement ;
+    rdfs:label "renewable energy sources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_interest/d4e4294157c871f98f74> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable use of natural resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_occupation/2241020f4fedfb2d65e2> a schema:Occupation ;
+    rdfs:label "conservationist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_occupation/72d989801a86f6b81930> a schema:Occupation ;
+    rdfs:label "environmentalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_social_role/2241020f4fedfb2d65e2> a schema:Role ;
+    rdfs:label "conservationist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_social_role/72d989801a86f6b81930> a schema:Role ;
+    rdfs:label "environmentalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_stance/2241020f4fedfb2d65e2> a llmp:Stance ;
+    rdfs:label "conservationist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_stance/23fa3b2cac970013c29e> a llmp:Stance ;
+    rdfs:label "interested in the impact of hydroelectric dams on the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_stance/3bfdf8a37f4182eada0c> a llmp:Stance ;
+    rdfs:label "aware of the importance of renewable energy sources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_stance/59951142a49026751dc4> a llmp:Stance ;
+    rdfs:label "interested in the sustainable use of natural resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_stance/72d989801a86f6b81930> a llmp:Stance ;
+    rdfs:label "environmentalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_285/has_stance/cbb3d3d2d2c5c7f65383> a llmp:Stance ;
+    rdfs:label "aware of the need to balance the use of natural resources with the protection of the environment"@en .
+

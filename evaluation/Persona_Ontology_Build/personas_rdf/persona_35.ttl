@@ -1,0 +1,85 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_35> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_35.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "AI can be used for discrimination"@en,
+        "AI can be used for surveillance"@en,
+        "AI has potential to harm individuals"@en,
+        "lack of clear ethical guidelines for AI researchers"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_35/has_career_position/12b5659ed0b4f079467c>,
+        <https://w3id.org/llm-persona/instance/persona_35/has_career_position/eb70f7994ae43aab13b7> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_35/has_domain_understanding/aa7bbfca727aa773b690>,
+        <https://w3id.org/llm-persona/instance/persona_35/has_domain_understanding/e73f665df95eb2a29a55>,
+        <https://w3id.org/llm-persona/instance/persona_35/has_domain_understanding/e89ae39e2805c42ff86e> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_35/has_education_training_event/47316c0d31e1b2c5d1fc>,
+        <https://w3id.org/llm-persona/instance/persona_35/has_education_training_event/9afb8b9cf5a129b92735> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_35/has_interest/55e985cdeba1acf30fb5>,
+        <https://w3id.org/llm-persona/instance/persona_35/has_interest/e17ab61b0bd4ef2655b4>,
+        <https://w3id.org/llm-persona/instance/persona_35/has_interest/e73f665df95eb2a29a55>,
+        <https://w3id.org/llm-persona/instance/persona_35/has_interest/ff6e91d0083f08385e77> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_35/has_occupation/eb70f7994ae43aab13b7> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_35/has_social_role/12b5659ed0b4f079467c>,
+        <https://w3id.org/llm-persona/instance/persona_35/has_social_role/eb70f7994ae43aab13b7> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_35/has_stance/6d0573982b4ca402bb33>,
+        <https://w3id.org/llm-persona/instance/persona_35/has_stance/76bfd4fbed70fd0b8d6b>,
+        <https://w3id.org/llm-persona/instance/persona_35/has_stance/982d6117e40b734be137> ;
+    llmp:mayDo "have a background in psychology"@en,
+        "involved in ethical review processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_career_position/12b5659ed0b4f079467c> a bio:Position ;
+    rdfs:label "involved in ethical review processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_career_position/eb70f7994ae43aab13b7> a bio:Position ;
+    rdfs:label "social scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_domain_understanding/aa7bbfca727aa773b690> a llmp:DomainUnderstanding ;
+    rdfs:label "psychology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_domain_understanding/e73f665df95eb2a29a55> a llmp:DomainUnderstanding ;
+    rdfs:label "ethical implications of AI"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_domain_understanding/e89ae39e2805c42ff86e> a llmp:DomainUnderstanding ;
+    rdfs:label "data science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_education_training_event/47316c0d31e1b2c5d1fc> a bio:Event ;
+    rdfs:label "background in psychology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_education_training_event/9afb8b9cf5a129b92735> a bio:Event ;
+    rdfs:label "expertise in data science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_interest/55e985cdeba1acf30fb5> a llmp:PreferenceStatement ;
+    rdfs:label "AI discrimination"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_interest/e17ab61b0bd4ef2655b4> a llmp:PreferenceStatement ;
+    rdfs:label "AI surveillance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_interest/e73f665df95eb2a29a55> a llmp:PreferenceStatement ;
+    rdfs:label "ethical implications of AI"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_interest/ff6e91d0083f08385e77> a llmp:PreferenceStatement ;
+    rdfs:label "potential harm to vulnerable or marginalized individuals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_occupation/eb70f7994ae43aab13b7> a schema:Occupation ;
+    rdfs:label "social scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_social_role/12b5659ed0b4f079467c> a schema:Role ;
+    rdfs:label "involved in ethical review processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_social_role/eb70f7994ae43aab13b7> a schema:Role ;
+    rdfs:label "social scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_stance/6d0573982b4ca402bb33> a llmp:Stance ;
+    rdfs:label "concerned about the potential for AI to be used for surveillance or to discriminate against certain groups of people"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_stance/76bfd4fbed70fd0b8d6b> a llmp:Stance ;
+    rdfs:label "concerned about the lack of clear ethical guidelines for researchers using AI"@en .
+
+<https://w3id.org/llm-persona/instance/persona_35/has_stance/982d6117e40b734be137> a llmp:Stance ;
+    rdfs:label "interested in the ethical implications of AI and its potential to harm individuals"@en .
+

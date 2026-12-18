@@ -1,0 +1,55 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_199> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_199.txt> ;
+    llmp:hasBeliefOrAssumption "need for a flexible and secure alternative to NAT"@en ;
+    llmp:hasCognitiveFlexibility llmpv:flexibleCognitiveFlexibility ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_199/has_domain_understanding/9b0a453338ef19086399>,
+        <https://w3id.org/llm-persona/instance/persona_199/has_domain_understanding/e2afac46a5e98e252464> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_199/has_interest/45a807e3da417f394323>,
+        <https://w3id.org/llm-persona/instance/persona_199/has_interest/894df60e9cbb80ed722e> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_199/has_need/43b25be1f9d2e7be03a1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_199/has_occupation/d23b5ecfb9e7f5735e1e> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_199/has_preference/f6434642da61a66a2945> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_199/has_stance/19504b8ce14c31c114bb>,
+        <https://w3id.org/llm-persona/instance/persona_199/has_stance/27e4eac106a752e95190>,
+        <https://w3id.org/llm-persona/instance/persona_199/has_stance/6bdd768f57d2b751b918>,
+        <https://w3id.org/llm-persona/instance/persona_199/has_stance/896c451951f26a7bba1b> .
+
+<https://w3id.org/llm-persona/instance/persona_199/has_domain_understanding/9b0a453338ef19086399> a llmp:DomainUnderstanding ;
+    rdfs:label "IPv4 and IPv6"@en .
+
+<https://w3id.org/llm-persona/instance/persona_199/has_domain_understanding/e2afac46a5e98e252464> a llmp:DomainUnderstanding ;
+    rdfs:label "internet and networking field"@en .
+
+<https://w3id.org/llm-persona/instance/persona_199/has_interest/45a807e3da417f394323> a llmp:PreferenceStatement ;
+    rdfs:label "future of the internet"@en .
+
+<https://w3id.org/llm-persona/instance/persona_199/has_interest/894df60e9cbb80ed722e> a llmp:PreferenceStatement ;
+    rdfs:label "latest developments in the internet and networking field"@en .
+
+<https://w3id.org/llm-persona/instance/persona_199/has_need/43b25be1f9d2e7be03a1> a llmp:Need ;
+    rdfs:label "flexible and secure alternative to NAT"@en .
+
+<https://w3id.org/llm-persona/instance/persona_199/has_occupation/d23b5ecfb9e7f5735e1e> a schema:Occupation ;
+    rdfs:label "technology enthusiast"@en .
+
+<https://w3id.org/llm-persona/instance/persona_199/has_preference/f6434642da61a66a2945> a llmp:PreferenceStatement ;
+    rdfs:label "new technologies and services"@en .
+
+<https://w3id.org/llm-persona/instance/persona_199/has_stance/19504b8ce14c31c114bb> a llmp:Stance ;
+    rdfs:label "new technologies and services: open"@en .
+
+<https://w3id.org/llm-persona/instance/persona_199/has_stance/27e4eac106a752e95190> a llmp:Stance ;
+    rdfs:label "future of the internet: curious"@en .
+
+<https://w3id.org/llm-persona/instance/persona_199/has_stance/6bdd768f57d2b751b918> a llmp:Stance ;
+    rdfs:label "internet and networking: interested"@en .
+
+<https://w3id.org/llm-persona/instance/persona_199/has_stance/896c451951f26a7bba1b> a llmp:Stance ;
+    rdfs:label "NAT: aware"@en .
+

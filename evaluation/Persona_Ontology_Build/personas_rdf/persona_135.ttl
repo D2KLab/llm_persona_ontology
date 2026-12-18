@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_135> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_135.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_135/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_135/has_domain_understanding/12145a7e727d02f82dc2>,
+        <https://w3id.org/llm-persona/instance/persona_135/has_domain_understanding/89f021d8eee918526d97>,
+        <https://w3id.org/llm-persona/instance/persona_135/has_domain_understanding/b90f802c9447d2771bed>,
+        <https://w3id.org/llm-persona/instance/persona_135/has_domain_understanding/eb4d6107e84db8ee58f0> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_135/has_goal/a140f7567c5060dca876>,
+        <https://w3id.org/llm-persona/instance/persona_135/has_goal/ec9d9df5c4beb894ed63> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_135/has_interest/89f021d8eee918526d97>,
+        <https://w3id.org/llm-persona/instance/persona_135/has_interest/94f2175964dc28fb0c22>,
+        <https://w3id.org/llm-persona/instance/persona_135/has_interest/e8db22e8a9de2db4c762>,
+        <https://w3id.org/llm-persona/instance/persona_135/has_interest/eb4d6107e84db8ee58f0> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_135/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_domain_understanding/12145a7e727d02f82dc2> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of external debt on Malawi's economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_domain_understanding/89f021d8eee918526d97> a llmp:DomainUnderstanding ;
+    rdfs:label "causes and effects of external debt accumulation in developing countries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_domain_understanding/b90f802c9447d2771bed> a llmp:DomainUnderstanding ;
+    rdfs:label "history of economic policies in Malawi"@en .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_domain_understanding/eb4d6107e84db8ee58f0> a llmp:DomainUnderstanding ;
+    rdfs:label "economic history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_goal/a140f7567c5060dca876> a llmp:Goal ;
+    rdfs:label "as well as the economic and political factors that contributed to the growth of external debt in Malawi"@en .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_goal/ec9d9df5c4beb894ed63> a llmp:Goal ;
+    rdfs:label "understanding the policies and actions of governments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_interest/89f021d8eee918526d97> a llmp:PreferenceStatement ;
+    rdfs:label "causes and effects of external debt accumulation in developing countries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_interest/94f2175964dc28fb0c22> a llmp:PreferenceStatement ;
+    rdfs:label "policies and actions of governments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_interest/e8db22e8a9de2db4c762> a llmp:PreferenceStatement ;
+    rdfs:label "economic and political factors that contributed to the growth of external debt in Malawi"@en .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_interest/eb4d6107e84db8ee58f0> a llmp:PreferenceStatement ;
+    rdfs:label "economic history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_135/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

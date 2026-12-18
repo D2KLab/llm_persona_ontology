@@ -1,0 +1,92 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_1> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_1.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_1/has_career_position/9b98f1e0a86e000b591e> ;
+    llmp:hasExpectation "accurate and reliable data transmission"@en,
+        "compatible with other network protocols"@en,
+        "easy integration into existing systems"@en,
+        "easy to use"@en,
+        "minimal technical knowledge"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_1/has_goal/826eb03a7a07578acc86>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_goal/88f1f353e4c1d8cfa9d8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_1/has_interest/58942589d7326771253f>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_interest/af68d02a30026df3f0a5>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_interest/c07d7b1d4e00d2f36ce2>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_interest/d399e384af93272c2b27> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_1/has_need/1b47e19b45181e2cde9d>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_need/2badf7a6e1a2431f1493>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_need/373dd5b9274f92f6fd6f>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_need/493cc2c03ee17cef3d3f>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_need/50986154439bda66b25d>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_need/aca0e12f738f46093bd2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_1/has_occupation/9b98f1e0a86e000b591e> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_1/has_preference/373dd5b9274f92f6fd6f>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_preference/3ca7078870bc2d34826c>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_preference/7b66a88bdfeb026b3a22>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_preference/a3770a657ecb36248f75>,
+        <https://w3id.org/llm-persona/instance/persona_1/has_preference/aca0e12f738f46093bd2> ;
+    llmp:usesDecisionCriterion llmpv:accuracyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_career_position/9b98f1e0a86e000b591e> a bio:Position ;
+    rdfs:label "software developer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_goal/826eb03a7a07578acc86> a llmp:Goal ;
+    rdfs:label "developing a stable and efficient software stack for an embedded system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_goal/88f1f353e4c1d8cfa9d8> a llmp:Goal ;
+    rdfs:label "simplify the integration of GPRS technology into their embedded system designs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_interest/58942589d7326771253f> a llmp:PreferenceStatement ;
+    rdfs:label "GPRS technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_interest/af68d02a30026df3f0a5> a llmp:PreferenceStatement ;
+    rdfs:label "embedded system designs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_interest/c07d7b1d4e00d2f36ce2> a llmp:PreferenceStatement ;
+    rdfs:label "products compatible with other network protocols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_interest/d399e384af93272c2b27> a llmp:PreferenceStatement ;
+    rdfs:label "developing a stable and efficient software stack"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_need/1b47e19b45181e2cde9d> a llmp:Need ;
+    rdfs:label "easy integration into existing systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_need/2badf7a6e1a2431f1493> a llmp:Need ;
+    rdfs:label "compatibility with other network protocols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_need/373dd5b9274f92f6fd6f> a llmp:Need ;
+    rdfs:label "minimal requirements for technical knowledge"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_need/493cc2c03ee17cef3d3f> a llmp:Need ;
+    rdfs:label "simplify the integration of GPRS technology into embedded system designs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_need/50986154439bda66b25d> a llmp:Need ;
+    rdfs:label "easy to use product"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_need/aca0e12f738f46093bd2> a llmp:Need ;
+    rdfs:label "accurate and reliable data transmission"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_occupation/9b98f1e0a86e000b591e> a schema:Occupation ;
+    rdfs:label "software developer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_preference/373dd5b9274f92f6fd6f> a llmp:PreferenceStatement ;
+    rdfs:label "minimal requirements for technical knowledge"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_preference/3ca7078870bc2d34826c> a llmp:PreferenceStatement ;
+    rdfs:label "easy to use"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_preference/7b66a88bdfeb026b3a22> a llmp:PreferenceStatement ;
+    rdfs:label "easily integrated into existing systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_preference/a3770a657ecb36248f75> a llmp:PreferenceStatement ;
+    rdfs:label "compatible with other network protocols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_1/has_preference/aca0e12f738f46093bd2> a llmp:PreferenceStatement ;
+    rdfs:label "accurate and reliable data transmission"@en .
+

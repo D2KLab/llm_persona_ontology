@@ -1,0 +1,67 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_31> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_31.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "local control of public education should be based on uniform standards"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_31/has_career_position/b02f7e124f432fdf994c>,
+        <https://w3id.org/llm-persona/instance/persona_31/has_career_position/de84a14cc5ae39618b7d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_31/has_domain_understanding/fe7b3e5b02a74796b4aa> ;
+    llmp:hasExecutionBehavior "actively involved in the process of implementing standards"@en ;
+    llmp:hasExpectation "students in their state receive a high-quality education that prepares them for success in the global economy"@en,
+        "students receive a well-rounded education that prepares them for success in the future"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_31/has_goal/1eac22778731bc4fbe20>,
+        <https://w3id.org/llm-persona/instance/persona_31/has_goal/8b0387dc7f4a234f66b6> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_31/has_interest/95366f336e9d66175858>,
+        <https://w3id.org/llm-persona/instance/persona_31/has_interest/fe7b3e5b02a74796b4aa> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_31/has_occupation/de84a14cc5ae39618b7d> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_31/has_preference/f10074ecef4f68a9a078> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_31/has_social_role/80db02721748ffa4f19a> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_31/has_stance/1d9b1199e5e683183cf7>,
+        <https://w3id.org/llm-persona/instance/persona_31/has_stance/d8a8690a3ba3a311dfe2>,
+        <https://w3id.org/llm-persona/instance/persona_31/has_stance/f10074ecef4f68a9a078> .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_career_position/b02f7e124f432fdf994c> a bio:Position ;
+    rdfs:label "implementer of Next Generation Science Standards"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_career_position/de84a14cc5ae39618b7d> a bio:Position ;
+    rdfs:label "advocate for quality education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_domain_understanding/fe7b3e5b02a74796b4aa> a llmp:DomainUnderstanding ;
+    rdfs:label "development and adoption of Next Generation Science Standards"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_goal/1eac22778731bc4fbe20> a llmp:Goal ;
+    rdfs:label "ensuring students receive a well-rounded education that prepares them for success in the future"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_goal/8b0387dc7f4a234f66b6> a llmp:Goal ;
+    rdfs:label "ensuring students in their state receive a high-quality education that prepares them for success in the global economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_interest/95366f336e9d66175858> a llmp:PreferenceStatement ;
+    rdfs:label "science education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_interest/fe7b3e5b02a74796b4aa> a llmp:PreferenceStatement ;
+    rdfs:label "development and adoption of Next Generation Science Standards"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_occupation/de84a14cc5ae39618b7d> a schema:Occupation ;
+    rdfs:label "advocate for quality education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_preference/f10074ecef4f68a9a078> a llmp:PreferenceStatement ;
+    rdfs:label "local control of public education should be based on uniform standards"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_social_role/80db02721748ffa4f19a> a schema:Role ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_stance/1d9b1199e5e683183cf7> a llmp:Stance ;
+    rdfs:label "students should receive a high-quality education that prepares them for success in the global economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_stance/d8a8690a3ba3a311dfe2> a llmp:Stance ;
+    rdfs:label "students should receive a well-rounded education that prepares them for success in the future"@en .
+
+<https://w3id.org/llm-persona/instance/persona_31/has_stance/f10074ecef4f68a9a078> a llmp:Stance ;
+    rdfs:label "local control of public education should be based on uniform standards"@en .
+

@@ -1,0 +1,53 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_436> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_436.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_436/has_career_position/705c3639a11eac68fcfc>,
+        <https://w3id.org/llm-persona/instance/persona_436/has_career_position/dbf50b00b308822bd9bc> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_436/has_domain_understanding/0431e7472ac85470ca69>,
+        <https://w3id.org/llm-persona/instance/persona_436/has_domain_understanding/75174151c820785ccca7> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_436/has_interest/0675399071adcc802ed4>,
+        <https://w3id.org/llm-persona/instance/persona_436/has_interest/929fb003fad471d3cf3d>,
+        <https://w3id.org/llm-persona/instance/persona_436/has_interest/a7ac2e66ef68f1fcc1f5> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_436/has_occupation/705c3639a11eac68fcfc>,
+        <https://w3id.org/llm-persona/instance/persona_436/has_occupation/dbf50b00b308822bd9bc> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_436/has_tenor/706409660b325866ff6c>,
+        <https://w3id.org/llm-persona/instance/persona_436/has_tenor/dbf50b00b308822bd9bc> .
+
+<https://w3id.org/llm-persona/instance/persona_436/has_career_position/705c3639a11eac68fcfc> a bio:Position ;
+    rdfs:label "expert in political history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_436/has_career_position/dbf50b00b308822bd9bc> a bio:Position ;
+    rdfs:label "political commentator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_436/has_domain_understanding/0431e7472ac85470ca69> a llmp:DomainUnderstanding ;
+    rdfs:label "political history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_436/has_domain_understanding/75174151c820785ccca7> a llmp:DomainUnderstanding ;
+    rdfs:label "House Speaker\\'s office"@en .
+
+<https://w3id.org/llm-persona/instance/persona_436/has_interest/0675399071adcc802ed4> a llmp:PreferenceStatement ;
+    rdfs:label "political landscape of the United States"@en .
+
+<https://w3id.org/llm-persona/instance/persona_436/has_interest/929fb003fad471d3cf3d> a llmp:PreferenceStatement ;
+    rdfs:label "impact of Speakers on shaping the future of the Democratic Party"@en .
+
+<https://w3id.org/llm-persona/instance/persona_436/has_interest/a7ac2e66ef68f1fcc1f5> a llmp:PreferenceStatement ;
+    rdfs:label "historical context"@en .
+
+<https://w3id.org/llm-persona/instance/persona_436/has_occupation/705c3639a11eac68fcfc> a schema:Occupation ;
+    rdfs:label "expert in political history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_436/has_occupation/dbf50b00b308822bd9bc> a schema:Occupation ;
+    rdfs:label "political commentator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_436/has_tenor/706409660b325866ff6c> a llmp:CommunicativeTenor ;
+    rdfs:label "expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_436/has_tenor/dbf50b00b308822bd9bc> a llmp:CommunicativeTenor ;
+    rdfs:label "political commentator"@en .
+

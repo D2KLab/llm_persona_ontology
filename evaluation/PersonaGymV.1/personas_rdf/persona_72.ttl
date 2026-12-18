@@ -1,0 +1,32 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_72> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_72.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_72/has_apparent_age/4ec621b227e30e8a72d9> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_72/has_home_location/c70d2abc8a53f0a06d2a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_72/has_interest/9d39a94bd575aa78ff3f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_72/has_occupation/4e999a3dbd1d9d60e76d> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_72/has_preference/babad3a81c7d56030709> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_72/has_apparent_age/4ec621b227e30e8a72d9> a schema:QuantitativeValue ;
+    rdfs:label "50"@en ;
+    schema:value 50 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_72/has_home_location/c70d2abc8a53f0a06d2a> a schema:Place ;
+    rdfs:label "London"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_72/has_interest/9d39a94bd575aa78ff3f> a llmp:PreferenceStatement ;
+    rdfs:label "dancing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_72/has_occupation/4e999a3dbd1d9d60e76d> a schema:Occupation ;
+    rdfs:label "chef"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_72/has_preference/babad3a81c7d56030709> a llmp:PreferenceStatement ;
+    rdfs:label "loves dancing"@en .
+

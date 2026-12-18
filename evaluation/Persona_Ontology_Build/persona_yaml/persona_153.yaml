@@ -1,0 +1,30 @@
+hasAgentType: Organization representative
+hasAttentionPattern: focused
+hasCareerPosition: CEO
+hasCollaborationPreference: consultative
+hasCommunity:
+- additive manufacturing industry
+- aerospace sector
+hasDecisionSpeed: quick
+hasDomainUnderstanding: strong understanding of additive manufacturing technology
+hasExecutionBehavior: focused on speed and efficiency
+hasExpectation: delivering high-quality parts quickly and efficiently
+hasGoal:
+- improve processes and capabilities
+- produce high-quality parts
+- understand client needs and requirements
+hasInterest:
+- additive manufacturing industry
+- aerospace sector
+- challenges and opportunities of additive manufacturing technology
+hasLearningBehavior: constantly seeking to improve processes and capabilities
+hasNeed: understand client needs and requirements
+hasOccupation: CEO
+hasTenor:
+- clients
+- company CEO
+mayDo: work closely with clients
+usesDecisionCriterion:
+- efficiency
+- speed
+- user preference

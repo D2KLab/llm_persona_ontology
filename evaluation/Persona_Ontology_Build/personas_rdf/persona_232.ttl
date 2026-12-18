@@ -1,0 +1,42 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_232> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_232.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_232/has_domain_understanding/56b909b854b229eb1805>,
+        <https://w3id.org/llm-persona/instance/persona_232/has_domain_understanding/d29a7238965ccc189b02>,
+        <https://w3id.org/llm-persona/instance/persona_232/has_domain_understanding/dced98022c3609359cd9> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_232/has_goal/4f5c9f33d92a17690393>,
+        <https://w3id.org/llm-persona/instance/persona_232/has_goal/d57427403f4124c62d05> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_232/has_interest/3494a973ef348426741b>,
+        <https://w3id.org/llm-persona/instance/persona_232/has_interest/6343c7b4f058c5c54525>,
+        <https://w3id.org/llm-persona/instance/persona_232/has_interest/ffd3e782c5c8902d343e> ;
+    llmp:hasReasoningMode llmpv:experienceBasedReasoning .
+
+<https://w3id.org/llm-persona/instance/persona_232/has_domain_understanding/56b909b854b229eb1805> a llmp:DomainUnderstanding ;
+    rdfs:label "government"@en .
+
+<https://w3id.org/llm-persona/instance/persona_232/has_domain_understanding/d29a7238965ccc189b02> a llmp:DomainUnderstanding ;
+    rdfs:label "and common people"@en .
+
+<https://w3id.org/llm-persona/instance/persona_232/has_domain_understanding/dced98022c3609359cd9> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of the impact of economic depressions on the economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_232/has_goal/4f5c9f33d92a17690393> a llmp:Goal ;
+    rdfs:label "learning from past experiences to prepare for future challenges"@en .
+
+<https://w3id.org/llm-persona/instance/persona_232/has_goal/d57427403f4124c62d05> a llmp:Goal ;
+    rdfs:label "improving economic conditions in the long term"@en .
+
+<https://w3id.org/llm-persona/instance/persona_232/has_interest/3494a973ef348426741b> a llmp:PreferenceStatement ;
+    rdfs:label "ways in which these events can lead to changes in society and government"@en .
+
+<https://w3id.org/llm-persona/instance/persona_232/has_interest/6343c7b4f058c5c54525> a llmp:PreferenceStatement ;
+    rdfs:label "history and effects of economic depressions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_232/has_interest/ffd3e782c5c8902d343e> a llmp:PreferenceStatement ;
+    rdfs:label "particularly those that have occurred in the United States"@en .
+

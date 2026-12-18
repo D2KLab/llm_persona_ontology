@@ -1,0 +1,49 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_235> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_235.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_235/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_235/has_domain_understanding/37cb3819fc9b2ecc4295>,
+        <https://w3id.org/llm-persona/instance/persona_235/has_domain_understanding/63f1ab931066fa885566>,
+        <https://w3id.org/llm-persona/instance/persona_235/has_domain_understanding/a72fa9c7848437e27b15>,
+        <https://w3id.org/llm-persona/instance/persona_235/has_domain_understanding/e501787bda6bb8fdbc39>,
+        <https://w3id.org/llm-persona/instance/persona_235/has_domain_understanding/ec9018bccc9a0b6a5759> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_235/has_goal/e6922053a9019c5a3383> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_235/has_interest/c3bc58a6e12ca1d52916> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_235/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_235/has_social_role/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_235/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_235/has_domain_understanding/37cb3819fc9b2ecc4295> a llmp:DomainUnderstanding ;
+    rdfs:label "precautions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_235/has_domain_understanding/63f1ab931066fa885566> a llmp:DomainUnderstanding ;
+    rdfs:label "and potential risks associated with using hydrogen peroxide"@en .
+
+<https://w3id.org/llm-persona/instance/persona_235/has_domain_understanding/a72fa9c7848437e27b15> a llmp:DomainUnderstanding ;
+    rdfs:label "specific protocols"@en .
+
+<https://w3id.org/llm-persona/instance/persona_235/has_domain_understanding/e501787bda6bb8fdbc39> a llmp:DomainUnderstanding ;
+    rdfs:label "chemical properties of hydrogen peroxide and its use in treating cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_235/has_domain_understanding/ec9018bccc9a0b6a5759> a llmp:DomainUnderstanding ;
+    rdfs:label "potential benefits and drawbacks of using hydrogen peroxide as a cancer treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_235/has_goal/e6922053a9019c5a3383> a llmp:Goal ;
+    rdfs:label "study of hydrogen peroxide as a potential treatment for cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_235/has_interest/c3bc58a6e12ca1d52916> a llmp:PreferenceStatement ;
+    rdfs:label "hydrogen peroxide as a potential treatment for cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_235/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_235/has_social_role/ceba8f1d272776d1bb22> a schema:Role ;
+    rdfs:label "scientist"@en .
+

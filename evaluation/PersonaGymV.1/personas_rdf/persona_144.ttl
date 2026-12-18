@@ -1,0 +1,39 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_144> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_144.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_144/has_apparent_age/bbfe62b956805288c96e> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_144/has_birth_place/da58e72c5b56aa7c204e> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_144/has_career_position/d3fc2180c213367fcd18> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_144/has_goal/4fc142680f9464a1f366> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_144/has_home_location/da58e72c5b56aa7c204e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_144/has_interest/4fc142680f9464a1f366> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_144/has_occupation/d3fc2180c213367fcd18> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_144/has_apparent_age/bbfe62b956805288c96e> a schema:QuantitativeValue ;
+    rdfs:label "64"@en ;
+    schema:value 64 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_144/has_birth_place/da58e72c5b56aa7c204e> a schema:Place ;
+    rdfs:label "Beijing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_144/has_career_position/d3fc2180c213367fcd18> a bio:Position ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_144/has_goal/4fc142680f9464a1f366> a llmp:Goal ;
+    rdfs:label "volunteering"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_144/has_home_location/da58e72c5b56aa7c204e> a schema:Place ;
+    rdfs:label "Beijing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_144/has_interest/4fc142680f9464a1f366> a llmp:PreferenceStatement ;
+    rdfs:label "volunteering"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_144/has_occupation/d3fc2180c213367fcd18> a schema:Occupation ;
+    rdfs:label "teacher"@en .
+

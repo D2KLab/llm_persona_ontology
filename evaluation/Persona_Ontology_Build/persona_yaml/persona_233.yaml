@@ -1,0 +1,22 @@
+hasAgentType: Natural person
+hasAttentionPattern: detail-oriented
+hasBeliefOrAssumption:
+- importance of proper fuse usage
+- potential consequences of using overrated or incorrectly marked fuses
+hasCareerPosition: marine surveyor
+hasDetailOrientation: detail-oriented
+hasDomainUnderstanding:
+- marine electrical systems
+- overcurrent devices and fuse usage
+hasExpectation: prevent electrical fires from occurring aboard boats
+hasGoal: prevent electrical fires from occurring aboard boats
+hasInterest:
+- fuse usage
+- marine electrical systems
+- overcurrent devices
+hasOccupation: marine surveyor
+hasReasoningDepth: deep
+hasSocialRole: marine surveyor
+hasStance: prevent electrical fires
+hasTenor: marine surveyor
+hasVocabularyRegister: technical

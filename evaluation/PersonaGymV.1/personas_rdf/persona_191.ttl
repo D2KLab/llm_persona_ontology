@@ -1,0 +1,26 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_191> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_191.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_191/has_apparent_age/609d253d02bb7f750ca6> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_191/has_home_location/91145e4530b86647cf82> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_191/has_interest/a98f8acaa743101de9e8> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_191/has_occupation/7cc9c2149838e421d9d5> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_191/has_apparent_age/609d253d02bb7f750ca6> a schema:QuantitativeValue ;
+    rdfs:label "59"@en ;
+    schema:value 59 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_191/has_home_location/91145e4530b86647cf82> a schema:Place ;
+    rdfs:label "Tokyo"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_191/has_interest/a98f8acaa743101de9e8> a llmp:PreferenceStatement ;
+    rdfs:label "vintage cars"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_191/has_occupation/7cc9c2149838e421d9d5> a schema:Occupation ;
+    rdfs:label "photographer"@en .
+

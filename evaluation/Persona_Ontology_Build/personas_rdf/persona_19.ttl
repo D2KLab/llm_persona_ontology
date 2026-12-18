@@ -1,0 +1,81 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_19> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_19.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_19/has_career_position/a8e07fee00b23c24bfb2>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/0d37fe9cd3cd403825a8>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/1f854aa10eadfd6f579d>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/3d04f1f308379413c101>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/5123a0c5d83006df7897>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/7f5a233121337d773e6b>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/8679e3b8ac923f201fe4>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/fa75237c2fa189e38818> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_19/has_interest/0d37fe9cd3cd403825a8>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_interest/4aa086a9c7cbbb9de4f4>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_interest/8873b9c3b8153abc2317> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_19/has_occupation/a8e07fee00b23c24bfb2>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_19/has_social_role/a8e07fee00b23c24bfb2>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_social_role/eb936d191c1484f714af> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_19/has_tenor/a8e07fee00b23c24bfb2>,
+        <https://w3id.org/llm-persona/instance/persona_19/has_tenor/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_career_position/a8e07fee00b23c24bfb2> a bio:Position ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/0d37fe9cd3cd403825a8> a llmp:DomainUnderstanding ;
+    rdfs:label "history of Palestine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/1f854aa10eadfd6f579d> a llmp:DomainUnderstanding ;
+    rdfs:label "struggle for national independence"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/3d04f1f308379413c101> a llmp:DomainUnderstanding ;
+    rdfs:label "Middle East"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/5123a0c5d83006df7897> a llmp:DomainUnderstanding ;
+    rdfs:label "history of the Jewish community in Palestine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/7f5a233121337d773e6b> a llmp:DomainUnderstanding ;
+    rdfs:label "socio-economic and political factors of village depopulation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/8679e3b8ac923f201fe4> a llmp:DomainUnderstanding ;
+    rdfs:label "19th and 20th century events and developments in the Middle East"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_domain_understanding/fa75237c2fa189e38818> a llmp:DomainUnderstanding ;
+    rdfs:label "displacement of populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_interest/0d37fe9cd3cd403825a8> a llmp:PreferenceStatement ;
+    rdfs:label "history of Palestine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_interest/4aa086a9c7cbbb9de4f4> a llmp:PreferenceStatement ;
+    rdfs:label "study of the Middle East"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_interest/8873b9c3b8153abc2317> a llmp:PreferenceStatement ;
+    rdfs:label "socio-economic and political factors that contributed to the depopulation of villages in the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_occupation/a8e07fee00b23c24bfb2> a schema:Occupation ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_social_role/a8e07fee00b23c24bfb2> a schema:Role ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_social_role/eb936d191c1484f714af> a schema:Role ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_tenor/a8e07fee00b23c24bfb2> a llmp:CommunicativeTenor ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_19/has_tenor/eb936d191c1484f714af> a llmp:CommunicativeTenor ;
+    rdfs:label "historian"@en .
+

@@ -1,0 +1,35 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_155> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_155.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_155/has_apparent_age/d509ce63dfefa7da4008> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_155/has_home_location/b8c3e5de9ae1f3bb7a8b> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_155/has_nationality/b8c3e5de9ae1f3bb7a8b> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_155/has_social_role/7febe33f30ed4774f6db> ;
+    llmp:hasSocialStatus "divorced"@en ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_155/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_155/has_apparent_age/d509ce63dfefa7da4008> a schema:QuantitativeValue ;
+    rdfs:label "46"@en ;
+    schema:value 46 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_155/has_home_location/b8c3e5de9ae1f3bb7a8b> a schema:Place ;
+    rdfs:label "Spain"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_155/has_nationality/b8c3e5de9ae1f3bb7a8b> a schema:Country ;
+    rdfs:label "Spain"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_155/has_social_role/7febe33f30ed4774f6db> a schema:Role ;
+    rdfs:label "mother"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_155/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

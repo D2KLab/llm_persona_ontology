@@ -1,0 +1,40 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_146> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_146.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_146/has_apparent_age/772b814564dc952353b8> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_146/has_birth_place/542fae80622159f5d5ac> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_146/has_home_location/542fae80622159f5d5ac> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_146/has_interest/e58cca37384d9a9c5d08> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_146/has_occupation/fa6b199d988b6d3c2816> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_146/has_preference/e58cca37384d9a9c5d08> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_146/has_social_role/fa6b199d988b6d3c2816> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_146/has_apparent_age/772b814564dc952353b8> a schema:QuantitativeValue ;
+    rdfs:label "34"@en ;
+    schema:value 34 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_146/has_birth_place/542fae80622159f5d5ac> a schema:Place ;
+    rdfs:label "Toronto"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_146/has_home_location/542fae80622159f5d5ac> a schema:Place ;
+    rdfs:label "Toronto"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_146/has_interest/e58cca37384d9a9c5d08> a llmp:PreferenceStatement ;
+    rdfs:label "hiking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_146/has_occupation/fa6b199d988b6d3c2816> a schema:Occupation ;
+    rdfs:label "artist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_146/has_preference/e58cca37384d9a9c5d08> a llmp:PreferenceStatement ;
+    rdfs:label "hiking"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_146/has_social_role/fa6b199d988b6d3c2816> a schema:Role ;
+    rdfs:label "artist"@en .
+

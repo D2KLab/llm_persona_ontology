@@ -1,0 +1,57 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_182> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_182.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_182/has_career_position/91f85cb764b4f5517d96> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_182/has_domain_understanding/43e4b12d65c0ddd896c2>,
+        <https://w3id.org/llm-persona/instance/persona_182/has_domain_understanding/573c42909464c931470d>,
+        <https://w3id.org/llm-persona/instance/persona_182/has_domain_understanding/76a2226292dbd5a60bca>,
+        <https://w3id.org/llm-persona/instance/persona_182/has_domain_understanding/96626dd7765149e68777>,
+        <https://w3id.org/llm-persona/instance/persona_182/has_domain_understanding/ae8a9378853f8ed9e00f> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_182/has_goal/488c7de90391523df58d>,
+        <https://w3id.org/llm-persona/instance/persona_182/has_goal/5f4549f9b9411fd9fb12> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_182/has_interest/76a2226292dbd5a60bca>,
+        <https://w3id.org/llm-persona/instance/persona_182/has_interest/96626dd7765149e68777> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_182/has_occupation/91f85cb764b4f5517d96> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_182/has_stance/ea7b24a0bc84d4a4eba5> .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_career_position/91f85cb764b4f5517d96> a bio:Position ;
+    rdfs:label "pediatrician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_domain_understanding/43e4b12d65c0ddd896c2> a llmp:DomainUnderstanding ;
+    rdfs:label "diagnostic procedures and treatment options"@en .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_domain_understanding/573c42909464c931470d> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of osteoporosis on children's health and growth"@en .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_domain_understanding/76a2226292dbd5a60bca> a llmp:DomainUnderstanding ;
+    rdfs:label "idiopathic juvenile osteoporosis (IJO)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_domain_understanding/96626dd7765149e68777> a llmp:DomainUnderstanding ;
+    rdfs:label "osteogenesis imperfecta (OI)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_domain_understanding/ae8a9378853f8ed9e00f> a llmp:DomainUnderstanding ;
+    rdfs:label "diagnosis and management of osteoporosis in children"@en .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_goal/488c7de90391523df58d> a llmp:Goal ;
+    rdfs:label "prevent complications"@en .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_goal/5f4549f9b9411fd9fb12> a llmp:Goal ;
+    rdfs:label "improve quality of life for children with osteoporosis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_interest/76a2226292dbd5a60bca> a llmp:PreferenceStatement ;
+    rdfs:label "idiopathic juvenile osteoporosis (IJO)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_interest/96626dd7765149e68777> a llmp:PreferenceStatement ;
+    rdfs:label "osteogenesis imperfecta (OI)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_occupation/91f85cb764b4f5517d96> a schema:Occupation ;
+    rdfs:label "pediatrician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_182/has_stance/ea7b24a0bc84d4a4eba5> a llmp:Stance ;
+    rdfs:label "early diagnosis and treatment to prevent complications and improve quality of life for children with osteoporosis"@en .
+

@@ -1,0 +1,69 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_41> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_41.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_41/has_career_position/40026d527d293d5961ca>,
+        <https://w3id.org/llm-persona/instance/persona_41/has_career_position/7e6c779e88ca6c81e3c6> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_41/has_domain_understanding/0bf095f026bba5952d38>,
+        <https://w3id.org/llm-persona/instance/persona_41/has_domain_understanding/576cd6746119907f4d6c>,
+        <https://w3id.org/llm-persona/instance/persona_41/has_domain_understanding/c59ca8f5426312a90c7d> ;
+    llmp:hasErrorHandlingBehavior "troubleshoot and resolve issues related to process management"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_41/has_goal/0c21e6b5c285a714f3ef> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_41/has_interest/329d15e810e37636edfe>,
+        <https://w3id.org/llm-persona/instance/persona_41/has_interest/576cd6746119907f4d6c>,
+        <https://w3id.org/llm-persona/instance/persona_41/has_interest/c59ca8f5426312a90c7d> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_41/has_need/0c21e6b5c285a714f3ef> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_41/has_occupation/40026d527d293d5961ca>,
+        <https://w3id.org/llm-persona/instance/persona_41/has_occupation/7e6c779e88ca6c81e3c6> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_41/has_social_role/40026d527d293d5961ca>,
+        <https://w3id.org/llm-persona/instance/persona_41/has_social_role/7e6c779e88ca6c81e3c6> ;
+    llmp:hasToolUseBehavior "shell commands"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_career_position/40026d527d293d5961ca> a bio:Position ;
+    rdfs:label "system administrator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_career_position/7e6c779e88ca6c81e3c6> a bio:Position ;
+    rdfs:label "developer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_domain_understanding/0bf095f026bba5952d38> a llmp:DomainUnderstanding ;
+    rdfs:label "process management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_domain_understanding/576cd6746119907f4d6c> a llmp:DomainUnderstanding ;
+    rdfs:label "shell scripting"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_domain_understanding/c59ca8f5426312a90c7d> a llmp:DomainUnderstanding ;
+    rdfs:label "operating systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_goal/0c21e6b5c285a714f3ef> a llmp:Goal ;
+    rdfs:label "manage and control processes on a Unix-based system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_interest/329d15e810e37636edfe> a llmp:PreferenceStatement ;
+    rdfs:label "sending signals to processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_interest/576cd6746119907f4d6c> a llmp:PreferenceStatement ;
+    rdfs:label "shell scripting"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_interest/c59ca8f5426312a90c7d> a llmp:PreferenceStatement ;
+    rdfs:label "operating systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_need/0c21e6b5c285a714f3ef> a llmp:Need ;
+    rdfs:label "manage and control processes on a Unix-based system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_occupation/40026d527d293d5961ca> a schema:Occupation ;
+    rdfs:label "system administrator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_occupation/7e6c779e88ca6c81e3c6> a schema:Occupation ;
+    rdfs:label "developer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_social_role/40026d527d293d5961ca> a schema:Role ;
+    rdfs:label "system administrator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_41/has_social_role/7e6c779e88ca6c81e3c6> a schema:Role ;
+    rdfs:label "developer"@en .
+

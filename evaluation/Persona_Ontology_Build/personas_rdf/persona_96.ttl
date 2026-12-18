@@ -1,0 +1,69 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_96> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_96.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_96/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasCognitiveFlexibility llmpv:flexibleCognitiveFlexibility ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_96/has_domain_understanding/4f0dffc759d44a84a1d4>,
+        <https://w3id.org/llm-persona/instance/persona_96/has_domain_understanding/71a6c88f5e294bdc72c4>,
+        <https://w3id.org/llm-persona/instance/persona_96/has_domain_understanding/d77bedac31578e7efe48> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_96/has_goal/b0ba9ff6dd08a2797dbb> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_96/has_interest/6bd6cc0c5a315082b74f>,
+        <https://w3id.org/llm-persona/instance/persona_96/has_interest/71a6c88f5e294bdc72c4>,
+        <https://w3id.org/llm-persona/instance/persona_96/has_interest/d77bedac31578e7efe48> ;
+    llmp:hasLearningBehavior "eager to learn more about the potential of stem cells"@en ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_96/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_96/has_stance/1b1289a4fabd09204be6>,
+        <https://w3id.org/llm-persona/instance/persona_96/has_stance/520c39cb33df0e9726b5>,
+        <https://w3id.org/llm-persona/instance/persona_96/has_stance/f6259b2f01355059636a> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_96/has_tenor/ceba8f1d272776d1bb22> ;
+    llmp:hasTraitAssessment <https://w3id.org/llm-persona/instance/persona_96/has_trait_assessment/143f769e0850e6074f4f> ;
+    llmp:usesDecisionCriterion llmpv:ethicalCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_domain_understanding/4f0dffc759d44a84a1d4> a llmp:DomainUnderstanding ;
+    rdfs:label "latest research developments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_domain_understanding/71a6c88f5e294bdc72c4> a llmp:DomainUnderstanding ;
+    rdfs:label "stem cell research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_domain_understanding/d77bedac31578e7efe48> a llmp:DomainUnderstanding ;
+    rdfs:label "medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_goal/b0ba9ff6dd08a2797dbb> a llmp:Goal ;
+    rdfs:label "transform medicine through the potential of stem cells"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_interest/6bd6cc0c5a315082b74f> a llmp:PreferenceStatement ;
+    rdfs:label "practical applications of stem cell research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_interest/71a6c88f5e294bdc72c4> a llmp:PreferenceStatement ;
+    rdfs:label "stem cell research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_interest/d77bedac31578e7efe48> a llmp:PreferenceStatement ;
+    rdfs:label "medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_stance/1b1289a4fabd09204be6> a llmp:Stance ;
+    rdfs:label "open-minded"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_stance/520c39cb33df0e9726b5> a llmp:Stance ;
+    rdfs:label "aware of the ethical and moral considerations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_stance/f6259b2f01355059636a> a llmp:Stance ;
+    rdfs:label "willing to consider alternative methods and technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_tenor/ceba8f1d272776d1bb22> a llmp:CommunicativeTenor ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_96/has_trait_assessment/143f769e0850e6074f4f> a llmp:TraitAssessment ;
+    rdfs:label "openness"@en .
+

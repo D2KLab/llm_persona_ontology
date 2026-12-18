@@ -1,0 +1,45 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_254> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_254.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_254/has_domain_understanding/0b3f976adfa645fbc253>,
+        <https://w3id.org/llm-persona/instance/persona_254/has_domain_understanding/4b64e241b2bfd1780b78>,
+        <https://w3id.org/llm-persona/instance/persona_254/has_domain_understanding/f9b17dab05856fa2c88a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_254/has_interest/957bd9df22c36b3a81ee>,
+        <https://w3id.org/llm-persona/instance/persona_254/has_interest/9801e28b3ae413f4ef3b>,
+        <https://w3id.org/llm-persona/instance/persona_254/has_interest/dc0c1a8ec3feb1bd730a>,
+        <https://w3id.org/llm-persona/instance/persona_254/has_interest/eaf8757206f6323ed3a1>,
+        <https://w3id.org/llm-persona/instance/persona_254/has_interest/eb23122a9ceb033a533b>,
+        <https://w3id.org/llm-persona/instance/persona_254/has_interest/f9b17dab05856fa2c88a> .
+
+<https://w3id.org/llm-persona/instance/persona_254/has_domain_understanding/0b3f976adfa645fbc253> a llmp:DomainUnderstanding ;
+    rdfs:label "satellite deployment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_254/has_domain_understanding/4b64e241b2bfd1780b78> a llmp:DomainUnderstanding ;
+    rdfs:label "satellite tracking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_254/has_domain_understanding/f9b17dab05856fa2c88a> a llmp:DomainUnderstanding ;
+    rdfs:label "space technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_254/has_interest/957bd9df22c36b3a81ee> a llmp:PreferenceStatement ;
+    rdfs:label "potential impact of space debris on space exploration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_254/has_interest/9801e28b3ae413f4ef3b> a llmp:PreferenceStatement ;
+    rdfs:label "space exploration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_254/has_interest/dc0c1a8ec3feb1bd730a> a llmp:PreferenceStatement ;
+    rdfs:label "tracking and identifying objects in low-earth orbit"@en .
+
+<https://w3id.org/llm-persona/instance/persona_254/has_interest/eaf8757206f6323ed3a1> a llmp:PreferenceStatement ;
+    rdfs:label "collaboration between SpaceX and LeoLabs to track Starlink satellites"@en .
+
+<https://w3id.org/llm-persona/instance/persona_254/has_interest/eb23122a9ceb033a533b> a llmp:PreferenceStatement ;
+    rdfs:label "SpaceX and its projects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_254/has_interest/f9b17dab05856fa2c88a> a llmp:PreferenceStatement ;
+    rdfs:label "space technology"@en .
+

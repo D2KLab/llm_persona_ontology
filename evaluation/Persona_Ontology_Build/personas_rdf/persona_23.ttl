@@ -1,0 +1,78 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_23> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_23.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_23/has_achievement_event/225c64bc227d9386aa99> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "developing new clean energy solutions to meet California's climate goals"@en,
+        "importance of balancing energy supply and demand"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_23/has_career_position/9616b9929b2581ce156a> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_23/has_domain_understanding/3c397f525005a048494d>,
+        <https://w3id.org/llm-persona/instance/persona_23/has_domain_understanding/c029912a5abd7a04f725>,
+        <https://w3id.org/llm-persona/instance/persona_23/has_domain_understanding/d63b04a906b1724bbfac> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_23/has_goal/b0378e13b3406599f3d0> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_23/has_home_location/965e753a8d47f7b02e63> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_23/has_interest/9d8b18730e3cff624800>,
+        <https://w3id.org/llm-persona/instance/persona_23/has_interest/a9803bbe3ba95987bab1>,
+        <https://w3id.org/llm-persona/instance/persona_23/has_interest/bc859f13c8997bdc5eec> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_23/has_occupation/9616b9929b2581ce156a> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_23/has_preference/431563f15d1911ac36de> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_23/has_social_role/5bb7023f8ba7dc729f6a> ;
+    llmp:hasSocialStatus "state legislator"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_23/has_stance/431563f15d1911ac36de>,
+        <https://w3id.org/llm-persona/instance/persona_23/has_stance/969b934dfef91dd08044>,
+        <https://w3id.org/llm-persona/instance/persona_23/has_stance/e7671ec0eb52938df983> .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_achievement_event/225c64bc227d9386aa99> a bio:Event ;
+    rdfs:label "introduced legislation to address the energy storage crisis in California"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_career_position/9616b9929b2581ce156a> a bio:Position ;
+    rdfs:label "state legislator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_domain_understanding/3c397f525005a048494d> a llmp:DomainUnderstanding ;
+    rdfs:label "balancing energy supply and demand across a massive grid"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_domain_understanding/c029912a5abd7a04f725> a llmp:DomainUnderstanding ;
+    rdfs:label "CPUC process"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_domain_understanding/d63b04a906b1724bbfac> a llmp:DomainUnderstanding ;
+    rdfs:label "future of energy storage in California"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_goal/b0378e13b3406599f3d0> a llmp:Goal ;
+    rdfs:label "developing new clean energy solutions to meet California's climate goals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_home_location/965e753a8d47f7b02e63> a schema:Place ;
+    rdfs:label "California"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_interest/9d8b18730e3cff624800> a llmp:PreferenceStatement ;
+    rdfs:label "climate change"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_interest/a9803bbe3ba95987bab1> a llmp:PreferenceStatement ;
+    rdfs:label "renewable energy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_interest/bc859f13c8997bdc5eec> a llmp:PreferenceStatement ;
+    rdfs:label "energy storage"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_occupation/9616b9929b2581ce156a> a schema:Occupation ;
+    rdfs:label "state legislator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_preference/431563f15d1911ac36de> a llmp:PreferenceStatement ;
+    rdfs:label "passionate about climate change and renewable energy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_social_role/5bb7023f8ba7dc729f6a> a schema:Role ;
+    rdfs:label "legislator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_stance/431563f15d1911ac36de> a llmp:Stance ;
+    rdfs:label "passionate about climate change and renewable energy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_stance/969b934dfef91dd08044> a llmp:Stance ;
+    rdfs:label "clear vision for the future of energy storage in California"@en .
+
+<https://w3id.org/llm-persona/instance/persona_23/has_stance/e7671ec0eb52938df983> a llmp:Stance ;
+    rdfs:label "committed to developing new clean energy solutions"@en .
+

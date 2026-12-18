@@ -1,0 +1,75 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_417> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_417.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_417/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/133ec186a121dcb31315>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/3c0d0980d5ef62e6e889>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/88380d156939a6df112e>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/b9d176c3f09a79b491e9>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/c158577c3a13db4edb64>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/c72b6b8337e8fb96a5ae>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/c962841427f479bf670b>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/f5b8774fcfceac3698c4> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_417/has_interest/3c0d0980d5ef62e6e889>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_interest/88380d156939a6df112e>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_interest/b9d176c3f09a79b491e9>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_interest/c158577c3a13db4edb64>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_interest/c962841427f479bf670b>,
+        <https://w3id.org/llm-persona/instance/persona_417/has_interest/f5b8774fcfceac3698c4> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_417/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/133ec186a121dcb31315> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of the railroad on the area's economy and culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/3c0d0980d5ef62e6e889> a llmp:DomainUnderstanding ;
+    rdfs:label "exploration and discovery of the Black Hills"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/88380d156939a6df112e> a llmp:DomainUnderstanding ;
+    rdfs:label "role of gold mining in the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/b9d176c3f09a79b491e9> a llmp:DomainUnderstanding ;
+    rdfs:label "Historical Land Mark Council"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/c158577c3a13db4edb64> a llmp:DomainUnderstanding ;
+    rdfs:label "early history of the area"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/c72b6b8337e8fb96a5ae> a llmp:DomainUnderstanding ;
+    rdfs:label "construction of the Clarke's Bridge"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/c962841427f479bf670b> a llmp:DomainUnderstanding ;
+    rdfs:label "development of the Sidney Chamber of Commerce"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_domain_understanding/f5b8774fcfceac3698c4> a llmp:DomainUnderstanding ;
+    rdfs:label "role of the Union Pacific Railroad in the transportation of goods and people to and from the Black Hills"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_interest/3c0d0980d5ef62e6e889> a llmp:PreferenceStatement ;
+    rdfs:label "exploration and discovery of the Black Hills"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_interest/88380d156939a6df112e> a llmp:PreferenceStatement ;
+    rdfs:label "role of gold mining in the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_interest/b9d176c3f09a79b491e9> a llmp:PreferenceStatement ;
+    rdfs:label "Historical Land Mark Council"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_interest/c158577c3a13db4edb64> a llmp:PreferenceStatement ;
+    rdfs:label "early history of the area"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_interest/c962841427f479bf670b> a llmp:PreferenceStatement ;
+    rdfs:label "development of the Sidney Chamber of Commerce"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_interest/f5b8774fcfceac3698c4> a llmp:PreferenceStatement ;
+    rdfs:label "role of the Union Pacific Railroad in the transportation of goods and people to and from the Black Hills"@en .
+
+<https://w3id.org/llm-persona/instance/persona_417/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

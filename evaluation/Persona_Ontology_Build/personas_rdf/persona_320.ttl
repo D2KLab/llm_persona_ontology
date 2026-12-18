@@ -1,0 +1,105 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_320> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_320.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_320/has_career_position/5541f52abe448088d1c7>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_career_position/6bf8a18febf5c4115758>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_career_position/706409660b325866ff6c>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_career_position/a8e07fee00b23c24bfb2> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_320/has_community/011bab207024aba2e7e1>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_community/46a440c89dd7ff8f7d85> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_320/has_domain_understanding/3140753fc6e72c1aa6fb>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_domain_understanding/5f5f5cfd64ed68e5df0b>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_domain_understanding/c2830b23ae24354b433f> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_320/has_interest/3140753fc6e72c1aa6fb>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_interest/6e799ab9394508225a55>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_interest/7746e9c9d16ced98330e>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_interest/d163b73e866eb73f5d74>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_interest/eb94336a6c2436695c72> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_320/has_occupation/5541f52abe448088d1c7>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_occupation/6bf8a18febf5c4115758>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_occupation/706409660b325866ff6c>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_occupation/a8e07fee00b23c24bfb2> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_320/has_social_role/5541f52abe448088d1c7>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_social_role/6bf8a18febf5c4115758>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_social_role/706409660b325866ff6c>,
+        <https://w3id.org/llm-persona/instance/persona_320/has_social_role/a8e07fee00b23c24bfb2> ;
+    llmp:hasSocialStatus "expert"@en,
+        "skilled writer"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_320/has_stance/6340c1d625517fc5bc9b> .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_career_position/5541f52abe448088d1c7> a bio:Position ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_career_position/6bf8a18febf5c4115758> a bio:Position ;
+    rdfs:label "mystic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_career_position/706409660b325866ff6c> a bio:Position ;
+    rdfs:label "expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_career_position/a8e07fee00b23c24bfb2> a bio:Position ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_community/011bab207024aba2e7e1> a llmp:Community ;
+    rdfs:label "Islamic tradition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_community/46a440c89dd7ff8f7d85> a llmp:Community ;
+    rdfs:label "Eastern Sufism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_domain_understanding/3140753fc6e72c1aa6fb> a llmp:DomainUnderstanding ;
+    rdfs:label "mystical literature of Eastern Sufism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_domain_understanding/5f5f5cfd64ed68e5df0b> a llmp:DomainUnderstanding ;
+    rdfs:label "spiritual path and its significance in the Islamic tradition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_domain_understanding/c2830b23ae24354b433f> a llmp:DomainUnderstanding ;
+    rdfs:label "Islamic esotericism (Ibn 'Arabi)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_interest/3140753fc6e72c1aa6fb> a llmp:PreferenceStatement ;
+    rdfs:label "mystical literature of Eastern Sufism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_interest/6e799ab9394508225a55> a llmp:PreferenceStatement ;
+    rdfs:label "works of Ibn 'Arabi"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_interest/7746e9c9d16ced98330e> a llmp:PreferenceStatement ;
+    rdfs:label "Islamic esotericism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_interest/d163b73e866eb73f5d74> a llmp:PreferenceStatement ;
+    rdfs:label "the spiritual path and its significance in the Islamic tradition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_interest/eb94336a6c2436695c72> a llmp:PreferenceStatement ;
+    rdfs:label "the spiritual quest"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_occupation/5541f52abe448088d1c7> a schema:Occupation ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_occupation/6bf8a18febf5c4115758> a schema:Occupation ;
+    rdfs:label "mystic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_occupation/706409660b325866ff6c> a schema:Occupation ;
+    rdfs:label "expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_occupation/a8e07fee00b23c24bfb2> a schema:Occupation ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_social_role/5541f52abe448088d1c7> a schema:Role ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_social_role/6bf8a18febf5c4115758> a schema:Role ;
+    rdfs:label "mystic"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_social_role/706409660b325866ff6c> a schema:Role ;
+    rdfs:label "expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_social_role/a8e07fee00b23c24bfb2> a schema:Role ;
+    rdfs:label "scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_320/has_stance/6340c1d625517fc5bc9b> a llmp:Stance ;
+    rdfs:label "unique perspective on the spiritual quest"@en .
+

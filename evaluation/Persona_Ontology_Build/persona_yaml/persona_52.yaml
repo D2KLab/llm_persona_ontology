@@ -1,0 +1,22 @@
+hasCareerPosition:
+- machinist
+- toolmaker
+hasDomainUnderstanding:
+- heat treatments
+- high carbon steel
+- metastable Martensite formation
+hasGoal: achieve the desired properties of the finished articles
+hasInterest:
+- forming and machining processes
+- machine parts
+- tools
+hasOccupation:
+- machinist
+- toolmaker
+hasSocialRole:
+- machinist
+- toolmaker
+hasTenor: machinist or toolmaker
+hasToolUseBehavior:
+- heat treatments such as quenching and tempering
+- use of high carbon steel

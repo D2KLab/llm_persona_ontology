@@ -1,0 +1,58 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_24> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_24.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_24/has_career_position/ea8450ae9269e979e537> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_24/has_community/352d9156124fdf3381d3> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_24/has_domain_understanding/0edfb30a7bb579f69896>,
+        <https://w3id.org/llm-persona/instance/persona_24/has_domain_understanding/2282bce857ab1ca826cd>,
+        <https://w3id.org/llm-persona/instance/persona_24/has_domain_understanding/496feee5a8c15d6a082d>,
+        <https://w3id.org/llm-persona/instance/persona_24/has_domain_understanding/844ffe133b1a700edff5>,
+        <https://w3id.org/llm-persona/instance/persona_24/has_domain_understanding/eddee34af86775c1c864> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_24/has_interest/2850aa916d1a27f70187>,
+        <https://w3id.org/llm-persona/instance/persona_24/has_interest/3d175bec4e3e816c052c>,
+        <https://w3id.org/llm-persona/instance/persona_24/has_interest/7269a6ee524ea742d352>,
+        <https://w3id.org/llm-persona/instance/persona_24/has_interest/c200563694368ed8d1e4> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_24/has_occupation/ea8450ae9269e979e537> ;
+    llmp:hasToolUseBehavior "using underwater robots and cameras to study the ocean floor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_career_position/ea8450ae9269e979e537> a bio:Position ;
+    rdfs:label "geologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_community/352d9156124fdf3381d3> a llmp:Community ;
+    rdfs:label "scientific community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_domain_understanding/0edfb30a7bb579f69896> a llmp:DomainUnderstanding ;
+    rdfs:label "study of ice and its effects on the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_domain_understanding/2282bce857ab1ca826cd> a llmp:DomainUnderstanding ;
+    rdfs:label "seafloor exploration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_domain_understanding/496feee5a8c15d6a082d> a llmp:DomainUnderstanding ;
+    rdfs:label "underwater robots and cameras for ocean floor study"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_domain_understanding/844ffe133b1a700edff5> a llmp:DomainUnderstanding ;
+    rdfs:label "ethical considerations in sample collection and analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_domain_understanding/eddee34af86775c1c864> a llmp:DomainUnderstanding ;
+    rdfs:label "scientific methods for preserving and analyzing biological samples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_interest/2850aa916d1a27f70187> a llmp:PreferenceStatement ;
+    rdfs:label "potential impact of these discoveries on the scientific community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_interest/3d175bec4e3e816c052c> a llmp:PreferenceStatement ;
+    rdfs:label "scientific methods used to preserve and analyze biological samples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_interest/7269a6ee524ea742d352> a llmp:PreferenceStatement ;
+    rdfs:label "ethical considerations involved in collecting and analyzing samples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_interest/c200563694368ed8d1e4> a llmp:PreferenceStatement ;
+    rdfs:label "discovery of new species of sea anemones in the Ross Ice Shelf region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_24/has_occupation/ea8450ae9269e979e537> a schema:Occupation ;
+    rdfs:label "geologist"@en .
+

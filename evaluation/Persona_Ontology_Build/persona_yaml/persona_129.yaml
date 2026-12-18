@@ -1,0 +1,28 @@
+hasAchievementEvent:
+- and advanced burn therapy
+- built the first mouse model to study human genetic diseases affecting the skin
+- cancer
+- provided insight into genetic disorders
+- ulcers
+hasAffiliation: lab in Manhattan
+hasAgentType: Natural person
+hasCareerPosition:
+- biologist
+- expert in skin biology
+hasDomainUnderstanding:
+- morphogenesis
+- skin biology
+hasGender: woman
+hasGoal: study human genetic diseases affecting the skin
+hasHomeLocation: Manhattan
+hasInterest:
+- advanced burn therapy
+- cancer
+- genetic disorders
+- how skin and hair emerge from the same 'progenitor' stem cell
+- morphogenesis
+- skin biology
+- ulcers
+hasOccupation: biologist
+hasSocialRole: expert
+hasSocialStatus: expert

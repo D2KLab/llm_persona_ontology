@@ -1,0 +1,42 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_5> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_5.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_5/has_career_position/b7ea215d6433c153453c> ;
+    llmp:hasComparisonStyle "comparing results from different wordlists"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_5/has_domain_understanding/0f5b18af2bc517bc6080>,
+        <https://w3id.org/llm-persona/instance/persona_5/has_domain_understanding/8ddcf62def9a811aeef4>,
+        <https://w3id.org/llm-persona/instance/persona_5/has_domain_understanding/b86cb017db80cc3d3701> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_5/has_home_location/8e098f3694b8c01180d9> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_5/has_interest/88cd371d29396328c6fb> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_5/has_occupation/b7ea215d6433c153453c> ;
+    llmp:hasReasoningMode llmpv:analyticalReasoning .
+
+<https://w3id.org/llm-persona/instance/persona_5/has_career_position/b7ea215d6433c153453c> a bio:Position ;
+    rdfs:label "speech audiologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_5/has_domain_understanding/0f5b18af2bc517bc6080> a llmp:DomainUnderstanding ;
+    rdfs:label "audiometric testing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_5/has_domain_understanding/8ddcf62def9a811aeef4> a llmp:DomainUnderstanding ;
+    rdfs:label "speech recognition thresholds in adult ESL speakers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_5/has_domain_understanding/b86cb017db80cc3d3701> a llmp:DomainUnderstanding ;
+    rdfs:label "statistical analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_5/has_home_location/8e098f3694b8c01180d9> a schema:Place ;
+    rdfs:label "South Africa"@en .
+
+<https://w3id.org/llm-persona/instance/persona_5/has_interest/88cd371d29396328c6fb> a llmp:PreferenceStatement ;
+    rdfs:label "spondaic words"@en .
+
+<https://w3id.org/llm-persona/instance/persona_5/has_occupation/b7ea215d6433c153453c> a schema:Occupation ;
+    rdfs:label "speech audiologist"@en .
+

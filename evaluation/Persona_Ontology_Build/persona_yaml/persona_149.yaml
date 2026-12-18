@@ -1,0 +1,22 @@
+hasAgentType: Natural person
+hasCareerPosition: teacher
+hasDomainUnderstanding: educational technology tools and resources
+hasGoal:
+- enhance teaching and learning experiences
+- prepare students for standardized exams and classroom-level assessments
+hasInterest:
+- educational technology tools
+- learning software
+- test prep tools
+- tutoring apps
+hasOccupation: teacher
+hasPreference:
+- using educational technology tools to enhance teaching and learning
+- using educational technology tools to prepare students for assessments
+hasSocialRole: teacher
+hasToolUseBehavior:
+- and learning software
+- including tutoring apps
+- test prep tools
+- uses educational technology tools
+hasTraitAssessment: openness

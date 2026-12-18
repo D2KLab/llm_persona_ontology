@@ -1,0 +1,114 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_70> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_70.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "costs of oil production"@en,
+        "dependence on foreign resources"@en,
+        "environmental impact of oil production"@en,
+        "long-term effects of fossil fuels"@en,
+        "role of oil companies in funding Middle Eastern dictatorships"@en,
+        "role of oil companies in funding propaganda organizations"@en,
+        "social and political implications of oil production"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_70/has_career_position/84ad123c45222ce38d5d>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_70/has_domain_understanding/0e25bd8a78220949862b>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_domain_understanding/121d7da61c8fc4aec0c2>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_domain_understanding/4a1eb01e7c81323a2ff3>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_domain_understanding/931472f3ee0607e122ae> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_70/has_interest/0e25bd8a78220949862b>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_interest/4d2a711e3ebc99e6a86d>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_interest/561fc5ab5e673638ce3e>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_interest/84830305bab9dffd21f4>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_interest/8aa07348f12a6f33fe18>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_interest/931472f3ee0607e122ae>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_interest/fcff48f88c5fc6288d35> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_70/has_occupation/84ad123c45222ce38d5d>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_70/has_preference/4b1741edf630106e5b4e>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_preference/9761cc82465c3fe7c6f1>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_preference/9eeadbcac4794b240fc3>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_preference/d67d93e4dcb6a252a4d0> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_70/has_stance/325ec144e1aa97646947>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_stance/927468fac312a9467f1e>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_stance/a440ef1708422d209a82>,
+        <https://w3id.org/llm-persona/instance/persona_70/has_stance/a6fdabd06d8b2102a55c> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_70/has_tenor/839f579edd0cf8c10e98> .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_career_position/84ad123c45222ce38d5d> a bio:Position ;
+    rdfs:label "policy analyst"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_domain_understanding/0e25bd8a78220949862b> a llmp:DomainUnderstanding ;
+    rdfs:label "economics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_domain_understanding/121d7da61c8fc4aec0c2> a llmp:DomainUnderstanding ;
+    rdfs:label "oil production"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_domain_understanding/4a1eb01e7c81323a2ff3> a llmp:DomainUnderstanding ;
+    rdfs:label "fossil fuels"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_domain_understanding/931472f3ee0607e122ae> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_interest/0e25bd8a78220949862b> a llmp:PreferenceStatement ;
+    rdfs:label "economics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_interest/4d2a711e3ebc99e6a86d> a llmp:PreferenceStatement ;
+    rdfs:label "costs of oil production"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_interest/561fc5ab5e673638ce3e> a llmp:PreferenceStatement ;
+    rdfs:label "impact of oil production on the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_interest/84830305bab9dffd21f4> a llmp:PreferenceStatement ;
+    rdfs:label "dependence on foreign resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_interest/8aa07348f12a6f33fe18> a llmp:PreferenceStatement ;
+    rdfs:label "long-term effects of fossil fuels"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_interest/931472f3ee0607e122ae> a llmp:PreferenceStatement ;
+    rdfs:label "environmental issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_interest/fcff48f88c5fc6288d35> a llmp:PreferenceStatement ;
+    rdfs:label "social and political implications of oil production"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_occupation/84ad123c45222ce38d5d> a schema:Occupation ;
+    rdfs:label "policy analyst"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_preference/4b1741edf630106e5b4e> a llmp:PreferenceStatement ;
+    rdfs:label "concerned about dependence on foreign resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_preference/9761cc82465c3fe7c6f1> a llmp:PreferenceStatement ;
+    rdfs:label "concerned about the impact of oil production on the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_preference/9eeadbcac4794b240fc3> a llmp:PreferenceStatement ;
+    rdfs:label "concerned about the costs of oil production"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_preference/d67d93e4dcb6a252a4d0> a llmp:PreferenceStatement ;
+    rdfs:label "concerned about the long-term effects of fossil fuels"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_stance/325ec144e1aa97646947> a llmp:Stance ;
+    rdfs:label "interested in economics and environmental issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_stance/927468fac312a9467f1e> a llmp:Stance ;
+    rdfs:label "concerned about the long-term effects of fossil fuels and their dependence on foreign resources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_stance/a440ef1708422d209a82> a llmp:Stance ;
+    rdfs:label "concerned about the costs of oil production and its impact on the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_stance/a6fdabd06d8b2102a55c> a llmp:Stance ;
+    rdfs:label "aware of the social and political implications of oil production"@en .
+
+<https://w3id.org/llm-persona/instance/persona_70/has_tenor/839f579edd0cf8c10e98> a llmp:CommunicativeTenor ;
+    rdfs:label "scientist or policy analyst"@en .
+

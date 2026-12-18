@@ -1,0 +1,86 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_177> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_177.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/02c76175091843cda0f2>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/15a827500f6d68731583>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/1f2c929dee55fa28cb5e>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/296f9acd127e442bbab2>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/552d3bb5f14aa108b744>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/76fbcef47827b4cb8751>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/a02c7c60d5cbc957370e>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/b1e910baa4ea5e22f292> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_177/has_goal/3e539416e95eaef118a8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_177/has_interest/0b0018e6849f975b925c>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_interest/15a827500f6d68731583>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_interest/1f2c929dee55fa28cb5e>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_interest/296f9acd127e442bbab2>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_interest/552d3bb5f14aa108b744>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_interest/76fbcef47827b4cb8751> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_177/has_preference/3e539416e95eaef118a8> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_177/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_177/has_stance/183d00041625bbdc5ba3>,
+        <https://w3id.org/llm-persona/instance/persona_177/has_stance/632934f475b6911f8a65> .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/02c76175091843cda0f2> a llmp:DomainUnderstanding ;
+    rdfs:label "sight-reading music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/15a827500f6d68731583> a llmp:DomainUnderstanding ;
+    rdfs:label "shape notes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/1f2c929dee55fa28cb5e> a llmp:DomainUnderstanding ;
+    rdfs:label "historical context of the music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/296f9acd127e442bbab2> a llmp:DomainUnderstanding ;
+    rdfs:label "evolution of the notation system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/552d3bb5f14aa108b744> a llmp:DomainUnderstanding ;
+    rdfs:label "Sacred Harp hymnal"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/76fbcef47827b4cb8751> a llmp:DomainUnderstanding ;
+    rdfs:label "performance traditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/a02c7c60d5cbc957370e> a llmp:DomainUnderstanding ;
+    rdfs:label "impact of Sacred Harp on American religious music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_domain_understanding/b1e910baa4ea5e22f292> a llmp:DomainUnderstanding ;
+    rdfs:label "notation system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_goal/3e539416e95eaef118a8> a llmp:Goal ;
+    rdfs:label "preserving and promoting traditional music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_interest/0b0018e6849f975b925c> a llmp:PreferenceStatement ;
+    rdfs:label "impact of the Sacred Harp on American religious music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_interest/15a827500f6d68731583> a llmp:PreferenceStatement ;
+    rdfs:label "shape notes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_interest/1f2c929dee55fa28cb5e> a llmp:PreferenceStatement ;
+    rdfs:label "historical context of the music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_interest/296f9acd127e442bbab2> a llmp:PreferenceStatement ;
+    rdfs:label "evolution of the notation system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_interest/552d3bb5f14aa108b744> a llmp:PreferenceStatement ;
+    rdfs:label "Sacred Harp hymnal"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_interest/76fbcef47827b4cb8751> a llmp:PreferenceStatement ;
+    rdfs:label "performance traditions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_preference/3e539416e95eaef118a8> a llmp:PreferenceStatement ;
+    rdfs:label "preserving and promoting traditional music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_stance/183d00041625bbdc5ba3> a llmp:Stance ;
+    rdfs:label "passion for preserving and promoting traditional music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_177/has_stance/632934f475b6911f8a65> a llmp:Stance ;
+    rdfs:label "strong interest in the impact of the Sacred Harp on American religious music"@en .
+

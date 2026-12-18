@@ -1,0 +1,89 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_288> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_288.txt> ;
+    llmp:hasAbstractionLevel llmpv:mixedAbstractionLevel ;
+    llmp:hasDetailOrientation llmpv:balancedDetail ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_288/has_domain_understanding/0965613727ebb1e33b7c>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_domain_understanding/373b5876017c4c9f039a>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_domain_understanding/a6cd5c8f4f3f5d766ec1>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_domain_understanding/cc4ed196457e58edc912>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_domain_understanding/d28bb1aae7b7fe2ce543> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_288/has_goal/c6752fd4aea3cd8f9d05>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_goal/dbdd87e15b6a7fb749a6>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_goal/e4b6ea610730175f8e31> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_288/has_interest/0965613727ebb1e33b7c>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_interest/6c621e5719572f007eb4>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_interest/72c3a1718fad0fa5971c> ;
+    llmp:hasLearningBehavior "passionate about learning about the intricate details and unique characteristics of creatures"@en ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_288/has_occupation/025b3c080ebe4cc1aeef>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_occupation/c8a5ea54387e2863993c> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_288/has_preference/d8870da265dcc234f18e>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_preference/e684db42bcf5a2a544b1> ;
+    llmp:hasRiskAttitude llmpv:riskSeeking ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_288/has_stance/13505964aa4aae8fb56b>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_stance/64c53769dce4e10a9f3a>,
+        <https://w3id.org/llm-persona/instance/persona_288/has_stance/df174fb5373c7881a338> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_288/has_tenor/c5dea9dfcc792a9dabdb> .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_domain_understanding/0965613727ebb1e33b7c> a llmp:DomainUnderstanding ;
+    rdfs:label "marine life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_domain_understanding/373b5876017c4c9f039a> a llmp:DomainUnderstanding ;
+    rdfs:label "sea anemones"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_domain_understanding/a6cd5c8f4f3f5d766ec1> a llmp:DomainUnderstanding ;
+    rdfs:label "clownfish"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_domain_understanding/cc4ed196457e58edc912> a llmp:DomainUnderstanding ;
+    rdfs:label "evolutionary biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_domain_understanding/d28bb1aae7b7fe2ce543> a llmp:DomainUnderstanding ;
+    rdfs:label "ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_goal/c6752fd4aea3cd8f9d05> a llmp:Goal ;
+    rdfs:label "habitat"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_goal/dbdd87e15b6a7fb749a6> a llmp:Goal ;
+    rdfs:label "explore and discover new information and insights about marine life behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_goal/e4b6ea610730175f8e31> a llmp:Goal ;
+    rdfs:label "and interactions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_interest/0965613727ebb1e33b7c> a llmp:PreferenceStatement ;
+    rdfs:label "marine life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_interest/6c621e5719572f007eb4> a llmp:PreferenceStatement ;
+    rdfs:label "broader ecological and evolutionary contexts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_interest/72c3a1718fad0fa5971c> a llmp:PreferenceStatement ;
+    rdfs:label "clownfish and their symbiotic relationships with sea anemones"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_occupation/025b3c080ebe4cc1aeef> a schema:Occupation ;
+    rdfs:label "zoologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_occupation/c8a5ea54387e2863993c> a schema:Occupation ;
+    rdfs:label "naturalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_preference/d8870da265dcc234f18e> a llmp:PreferenceStatement ;
+    rdfs:label "inspired by the beauty and complexity of interactions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_preference/e684db42bcf5a2a544b1> a llmp:PreferenceStatement ;
+    rdfs:label "fascinated by marine life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_stance/13505964aa4aae8fb56b> a llmp:Stance ;
+    rdfs:label "deeply interested in the broader ecological and evolutionary contexts in which these species live and interact"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_stance/64c53769dce4e10a9f3a> a llmp:Stance ;
+    rdfs:label "fascinated by the diverse and fascinating world of marine life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_stance/df174fb5373c7881a338> a llmp:Stance ;
+    rdfs:label "particularly clownfish and their fascinating symbiotic relationships with sea anemones"@en .
+
+<https://w3id.org/llm-persona/instance/persona_288/has_tenor/c5dea9dfcc792a9dabdb> a llmp:CommunicativeTenor ;
+    rdfs:label "zoologist and naturalist"@en .
+

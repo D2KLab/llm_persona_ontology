@@ -1,0 +1,83 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_14> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_14.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_14/has_career_position/877fa28d609c326ce541> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_14/has_interest/3ba403cdef59c4e8f755>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_interest/72527a250c81f9e44a28>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_interest/821cc7f29d9aeeed060f>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_interest/afcddd5e635939d8dfb5>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_interest/c8905d21e913fc1b4de2>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_interest/cbcc0bac1f925df24365>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_interest/cdd045107527a60fcf58>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_interest/e85b82c63b3571623423> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_14/has_occupation/877fa28d609c326ce541> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_14/has_preference/3ba403cdef59c4e8f755>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_preference/72527a250c81f9e44a28>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_preference/821cc7f29d9aeeed060f>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_preference/afcddd5e635939d8dfb5>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_preference/c8905d21e913fc1b4de2>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_preference/cbcc0bac1f925df24365>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_preference/cdd045107527a60fcf58>,
+        <https://w3id.org/llm-persona/instance/persona_14/has_preference/e85b82c63b3571623423> .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_career_position/877fa28d609c326ce541> a bio:Position ;
+    rdfs:label "medical student"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_interest/3ba403cdef59c4e8f755> a llmp:PreferenceStatement ;
+    rdfs:label "growth"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_interest/72527a250c81f9e44a28> a llmp:PreferenceStatement ;
+    rdfs:label "male reproductive system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_interest/821cc7f29d9aeeed060f> a llmp:PreferenceStatement ;
+    rdfs:label "anatomy and physiology of the human body"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_interest/afcddd5e635939d8dfb5> a llmp:PreferenceStatement ;
+    rdfs:label "role of the penis in sexual intercourse and other forms of sexual activity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_interest/c8905d21e913fc1b4de2> a llmp:PreferenceStatement ;
+    rdfs:label "and function of the penis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_interest/cbcc0bac1f925df24365> a llmp:PreferenceStatement ;
+    rdfs:label "how the penis differs from other mammals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_interest/cdd045107527a60fcf58> a llmp:PreferenceStatement ;
+    rdfs:label "development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_interest/e85b82c63b3571623423> a llmp:PreferenceStatement ;
+    rdfs:label "structure and function of the urinary tract"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_occupation/877fa28d609c326ce541> a schema:Occupation ;
+    rdfs:label "medical student"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_preference/3ba403cdef59c4e8f755> a llmp:PreferenceStatement ;
+    rdfs:label "growth"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_preference/72527a250c81f9e44a28> a llmp:PreferenceStatement ;
+    rdfs:label "male reproductive system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_preference/821cc7f29d9aeeed060f> a llmp:PreferenceStatement ;
+    rdfs:label "anatomy and physiology of the human body"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_preference/afcddd5e635939d8dfb5> a llmp:PreferenceStatement ;
+    rdfs:label "role of the penis in sexual intercourse and other forms of sexual activity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_preference/c8905d21e913fc1b4de2> a llmp:PreferenceStatement ;
+    rdfs:label "and function of the penis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_preference/cbcc0bac1f925df24365> a llmp:PreferenceStatement ;
+    rdfs:label "how the penis differs from other mammals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_preference/cdd045107527a60fcf58> a llmp:PreferenceStatement ;
+    rdfs:label "development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_14/has_preference/e85b82c63b3571623423> a llmp:PreferenceStatement ;
+    rdfs:label "structure and function of the urinary tract"@en .
+

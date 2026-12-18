@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_391> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_391.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_391/has_achievement_event/cdba98bd63916689738e>,
+        <https://w3id.org/llm-persona/instance/persona_391/has_achievement_event/f9bf6c293530accee735> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_391/has_affiliation/a1e77aad37068d4849c1> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_391/has_domain_understanding/05652496136dd55d689a>,
+        <https://w3id.org/llm-persona/instance/persona_391/has_domain_understanding/68a7c23814de35565a64>,
+        <https://w3id.org/llm-persona/instance/persona_391/has_domain_understanding/90ec54af3210071ddb50>,
+        <https://w3id.org/llm-persona/instance/persona_391/has_domain_understanding/95c5335e745b121f7e73>,
+        <https://w3id.org/llm-persona/instance/persona_391/has_domain_understanding/c734c43a0359909bda5e> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_391/has_interest/95c5335e745b121f7e73>,
+        <https://w3id.org/llm-persona/instance/persona_391/has_interest/c734c43a0359909bda5e>,
+        <https://w3id.org/llm-persona/instance/persona_391/has_interest/d0b2ff5f5fa840dcfd43> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_391/has_occupation/e3bcc663e9c203e395f5> .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_achievement_event/cdba98bd63916689738e> a bio:Event ;
+    rdfs:label "published several papers on tiger study"@en .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_achievement_event/f9bf6c293530accee735> a bio:Event ;
+    rdfs:label "conducted extensive research on the genetic diversity of tigers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_affiliation/a1e77aad37068d4849c1> a schema:Thing ;
+    rdfs:label "Global Tiger Recovery Program"@en .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_domain_understanding/05652496136dd55d689a> a llmp:DomainUnderstanding ;
+    rdfs:label "tiger genetic diversity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_domain_understanding/68a7c23814de35565a64> a llmp:DomainUnderstanding ;
+    rdfs:label "tiger population size and distribution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_domain_understanding/90ec54af3210071ddb50> a llmp:DomainUnderstanding ;
+    rdfs:label "threats facing tigers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_domain_understanding/95c5335e745b121f7e73> a llmp:DomainUnderstanding ;
+    rdfs:label "tiger range and distribution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_domain_understanding/c734c43a0359909bda5e> a llmp:DomainUnderstanding ;
+    rdfs:label "tiger conservation efforts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_interest/95c5335e745b121f7e73> a llmp:PreferenceStatement ;
+    rdfs:label "tiger range and distribution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_interest/c734c43a0359909bda5e> a llmp:PreferenceStatement ;
+    rdfs:label "tiger conservation efforts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_interest/d0b2ff5f5fa840dcfd43> a llmp:PreferenceStatement ;
+    rdfs:label "study of tigers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_391/has_occupation/e3bcc663e9c203e395f5> a schema:Occupation ;
+    rdfs:label "conservation biologist"@en .
+

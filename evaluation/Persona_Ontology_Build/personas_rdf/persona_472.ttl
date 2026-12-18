@@ -1,0 +1,57 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_472> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_472.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_472/has_career_position/42adc3fab4f6304cd032> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_472/has_domain_understanding/292fa9a8e197189adc3a>,
+        <https://w3id.org/llm-persona/instance/persona_472/has_domain_understanding/507e25353be6c7b9a81b>,
+        <https://w3id.org/llm-persona/instance/persona_472/has_domain_understanding/c700d0e04a8472fd2bb9> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_472/has_goal/15fc02a34a16fd5eb0a3> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_472/has_interest/37b6f732211cf44b8eb1>,
+        <https://w3id.org/llm-persona/instance/persona_472/has_interest/8345f5953df4d894395e>,
+        <https://w3id.org/llm-persona/instance/persona_472/has_interest/8e9c19edd107925476f0>,
+        <https://w3id.org/llm-persona/instance/persona_472/has_interest/c700d0e04a8472fd2bb9> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_472/has_occupation/42adc3fab4f6304cd032> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_472/has_social_role/42adc3fab4f6304cd032> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_472/has_tenor/42adc3fab4f6304cd032> .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_career_position/42adc3fab4f6304cd032> a bio:Position ;
+    rdfs:label "professional engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_domain_understanding/292fa9a8e197189adc3a> a llmp:DomainUnderstanding ;
+    rdfs:label "electromagnetic fluids)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_domain_understanding/507e25353be6c7b9a81b> a llmp:DomainUnderstanding ;
+    rdfs:label "fluid mechanics (functional fluids"@en .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_domain_understanding/c700d0e04a8472fd2bb9> a llmp:DomainUnderstanding ;
+    rdfs:label "multi-phase flows"@en .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_goal/15fc02a34a16fd5eb0a3> a llmp:Goal ;
+    rdfs:label "solve complex engineering problems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_interest/37b6f732211cf44b8eb1> a llmp:PreferenceStatement ;
+    rdfs:label "electromagnetic fluids"@en .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_interest/8345f5953df4d894395e> a llmp:PreferenceStatement ;
+    rdfs:label "fluid mechanics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_interest/8e9c19edd107925476f0> a llmp:PreferenceStatement ;
+    rdfs:label "functional fluids"@en .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_interest/c700d0e04a8472fd2bb9> a llmp:PreferenceStatement ;
+    rdfs:label "multi-phase flows"@en .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_occupation/42adc3fab4f6304cd032> a schema:Occupation ;
+    rdfs:label "professional engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_social_role/42adc3fab4f6304cd032> a schema:Role ;
+    rdfs:label "professional engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_472/has_tenor/42adc3fab4f6304cd032> a llmp:CommunicativeTenor ;
+    rdfs:label "professional engineer"@en .
+

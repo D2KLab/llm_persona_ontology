@@ -1,0 +1,34 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_66> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_66.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_66/has_apparent_age/21f101951d583e2d2fb9> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_66/has_birth_place/91145e4530b86647cf82> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_66/has_home_location/91145e4530b86647cf82> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_66/has_interest/cb64c6fbe804f3bf0b3b>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_66/has_interest/fdf4a28305b49028935e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_66/has_occupation/1c10f127445d6991c549> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_66/has_apparent_age/21f101951d583e2d2fb9> a schema:QuantitativeValue ;
+    rdfs:label "26"@en ;
+    schema:value 26 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_66/has_birth_place/91145e4530b86647cf82> a schema:Place ;
+    rdfs:label "Tokyo"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_66/has_home_location/91145e4530b86647cf82> a schema:Place ;
+    rdfs:label "Tokyo"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_66/has_interest/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_66/has_interest/fdf4a28305b49028935e> a llmp:PreferenceStatement ;
+    rdfs:label "music"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_66/has_occupation/1c10f127445d6991c549> a schema:Occupation ;
+    rdfs:label "musician"@en .
+

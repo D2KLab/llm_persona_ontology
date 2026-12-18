@@ -1,0 +1,81 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_394> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_394.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_394/has_achievement_event/32c0fe7e22508c23f30c>,
+        <https://w3id.org/llm-persona/instance/persona_394/has_achievement_event/a4da952ce0299b0f9ce5>,
+        <https://w3id.org/llm-persona/instance/persona_394/has_achievement_event/b6c71ea62a8f412afa2b> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "potential long-term effects of air pollution on the health of future generations"@en,
+        "promoting public awareness and advocating for the protection of the environment"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_394/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_394/has_domain_understanding/a75ccc3aba20692c4e4b> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_394/has_goal/3008b7013ee0eb5b650c>,
+        <https://w3id.org/llm-persona/instance/persona_394/has_goal/4283461734362b3f2635>,
+        <https://w3id.org/llm-persona/instance/persona_394/has_goal/56749e2a17b7b12282ce> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_394/has_interest/6b6d43687f2be9184049>,
+        <https://w3id.org/llm-persona/instance/persona_394/has_interest/a14e4a3f9eefa496a8bc>,
+        <https://w3id.org/llm-persona/instance/persona_394/has_interest/a75ccc3aba20692c4e4b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_394/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_394/has_social_role/80db02721748ffa4f19a>,
+        <https://w3id.org/llm-persona/instance/persona_394/has_social_role/a5e436fba614b79fa50e> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_394/has_stance/3008b7013ee0eb5b650c>,
+        <https://w3id.org/llm-persona/instance/persona_394/has_stance/883d300274c3f798f87c> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_394/has_tenor/a5e436fba614b79fa50e> .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_achievement_event/32c0fe7e22508c23f30c> a bio:Event ;
+    rdfs:label "published findings in peer-reviewed journals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_achievement_event/a4da952ce0299b0f9ce5> a bio:Event ;
+    rdfs:label "analyzed data"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_achievement_event/b6c71ea62a8f412afa2b> a bio:Event ;
+    rdfs:label "conducted research on the effects of air pollution on pregnant women and children"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_domain_understanding/a75ccc3aba20692c4e4b> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental health sciences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_goal/3008b7013ee0eb5b650c> a llmp:Goal ;
+    rdfs:label "advocating for the protection of the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_goal/4283461734362b3f2635> a llmp:Goal ;
+    rdfs:label "promoting public awareness"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_goal/56749e2a17b7b12282ce> a llmp:Goal ;
+    rdfs:label "reducing exposure to harmful pollutants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_interest/6b6d43687f2be9184049> a llmp:PreferenceStatement ;
+    rdfs:label "effects of air pollution on pregnant women and their children"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_interest/a14e4a3f9eefa496a8bc> a llmp:PreferenceStatement ;
+    rdfs:label "attention-deficit/hyperactivity disorder (ADHD)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_interest/a75ccc3aba20692c4e4b> a llmp:PreferenceStatement ;
+    rdfs:label "environmental health sciences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_social_role/80db02721748ffa4f19a> a schema:Role ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_stance/3008b7013ee0eb5b650c> a llmp:Stance ;
+    rdfs:label "advocating for the protection of the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_stance/883d300274c3f798f87c> a llmp:Stance ;
+    rdfs:label "advocate for policies and measures that can reduce exposure to harmful pollutants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_394/has_tenor/a5e436fba614b79fa50e> a llmp:CommunicativeTenor ;
+    rdfs:label "researcher"@en .
+

@@ -1,0 +1,30 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_91> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_91.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_91/has_apparent_age/b16781f85251cf7a5bab> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_91/has_home_location/c70d2abc8a53f0a06d2a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_91/has_interest/28c7a9f03aa6cfb0a17f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_91/has_occupation/5541f52abe448088d1c7> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_91/has_preference/28c7a9f03aa6cfb0a17f> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_91/has_apparent_age/b16781f85251cf7a5bab> a schema:QuantitativeValue ;
+    rdfs:label "22"@en ;
+    schema:value 22 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_91/has_home_location/c70d2abc8a53f0a06d2a> a schema:Place ;
+    rdfs:label "London"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_91/has_interest/28c7a9f03aa6cfb0a17f> a llmp:PreferenceStatement ;
+    rdfs:label "painting"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_91/has_occupation/5541f52abe448088d1c7> a schema:Occupation ;
+    rdfs:label "writer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_91/has_preference/28c7a9f03aa6cfb0a17f> a llmp:PreferenceStatement ;
+    rdfs:label "painting"@en .
+

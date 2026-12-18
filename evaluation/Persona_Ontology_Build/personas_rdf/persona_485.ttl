@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_485> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_485.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_485/has_career_position/d3ceffc7e256bc87dffb> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_485/has_domain_understanding/46cb4b51f732fadc027f>,
+        <https://w3id.org/llm-persona/instance/persona_485/has_domain_understanding/e9348acd61f6e666977f> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_485/has_goal/ddec412e6666f4aadc32> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_485/has_interest/281fe7dd147b5d2b5462>,
+        <https://w3id.org/llm-persona/instance/persona_485/has_interest/4821d99e6555e29534eb>,
+        <https://w3id.org/llm-persona/instance/persona_485/has_interest/5c683767eb459fb732e2>,
+        <https://w3id.org/llm-persona/instance/persona_485/has_interest/7847e87b5c8afce2dcdf>,
+        <https://w3id.org/llm-persona/instance/persona_485/has_interest/81a7f15aaed0ab208d54>,
+        <https://w3id.org/llm-persona/instance/persona_485/has_interest/a9f1fe165b5443197fac>,
+        <https://w3id.org/llm-persona/instance/persona_485/has_interest/c6752fd4aea3cd8f9d05>,
+        <https://w3id.org/llm-persona/instance/persona_485/has_interest/e3e7d3b58414410f3ab2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_485/has_occupation/d3ceffc7e256bc87dffb> .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_career_position/d3ceffc7e256bc87dffb> a bio:Position ;
+    rdfs:label "wildlife conservationist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_domain_understanding/46cb4b51f732fadc027f> a llmp:DomainUnderstanding ;
+    rdfs:label "and their role in the ecosystem"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_domain_understanding/e9348acd61f6e666977f> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the ecology and behavior of Amur leopards"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_goal/ddec412e6666f4aadc32> a llmp:Goal ;
+    rdfs:label "increase Amur leopard population size and survival rates"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_interest/281fe7dd147b5d2b5462> a llmp:PreferenceStatement ;
+    rdfs:label "management of protected areas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_interest/4821d99e6555e29534eb> a llmp:PreferenceStatement ;
+    rdfs:label "Amur leopard population in Russia and China"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_interest/5c683767eb459fb732e2> a llmp:PreferenceStatement ;
+    rdfs:label "reproductive biology of Amur leopards"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_interest/7847e87b5c8afce2dcdf> a llmp:PreferenceStatement ;
+    rdfs:label "impact of human activities on the leopard population"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_interest/81a7f15aaed0ab208d54> a llmp:PreferenceStatement ;
+    rdfs:label "use of technology for conservation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_interest/a9f1fe165b5443197fac> a llmp:PreferenceStatement ;
+    rdfs:label "and conservation efforts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_interest/c6752fd4aea3cd8f9d05> a llmp:PreferenceStatement ;
+    rdfs:label "habitat"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_interest/e3e7d3b58414410f3ab2> a llmp:PreferenceStatement ;
+    rdfs:label "behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_485/has_occupation/d3ceffc7e256bc87dffb> a schema:Occupation ;
+    rdfs:label "wildlife conservationist"@en .
+

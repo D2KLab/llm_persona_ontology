@@ -1,0 +1,78 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_314> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_314.txt> ;
+    llmp:hasBeliefOrAssumption "financial responsibility of companies in the case of faulty devices"@en,
+        "importance of premarket clinical studies in identifying potential problems"@en,
+        "lack of transparency and variable standards in the current regulatory system"@en,
+        "potential for patients to act as guinea pigs"@en,
+        "power that companies have in deciding the fate of their devices"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_314/has_career_position/45d2fa1cbd6804d2faf4> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_314/has_domain_understanding/135f096973d790c2f9eb>,
+        <https://w3id.org/llm-persona/instance/persona_314/has_domain_understanding/5120617149292e65fbff>,
+        <https://w3id.org/llm-persona/instance/persona_314/has_domain_understanding/84955acf6df225c28e11> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_314/has_goal/8cdfddf8a892d360c736> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_314/has_interest/017a8228c9ced552203d>,
+        <https://w3id.org/llm-persona/instance/persona_314/has_interest/0ba04a68f1218687e6b9>,
+        <https://w3id.org/llm-persona/instance/persona_314/has_interest/28d134f4bf812837f46c>,
+        <https://w3id.org/llm-persona/instance/persona_314/has_interest/955176200141c9b04a1c>,
+        <https://w3id.org/llm-persona/instance/persona_314/has_interest/b921450f07e649f5b0f0> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_314/has_occupation/45d2fa1cbd6804d2faf4> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_314/has_social_role/45d2fa1cbd6804d2faf4> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_314/has_stance/017a8228c9ced552203d>,
+        <https://w3id.org/llm-persona/instance/persona_314/has_stance/28d134f4bf812837f46c>,
+        <https://w3id.org/llm-persona/instance/persona_314/has_stance/b921450f07e649f5b0f0>,
+        <https://w3id.org/llm-persona/instance/persona_314/has_stance/f8452aebf3fff2f7e74c> .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_career_position/45d2fa1cbd6804d2faf4> a bio:Position ;
+    rdfs:label "medical journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_domain_understanding/135f096973d790c2f9eb> a llmp:DomainUnderstanding ;
+    rdfs:label "medical device regulatory system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_domain_understanding/5120617149292e65fbff> a llmp:DomainUnderstanding ;
+    rdfs:label "medical devices and their safety"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_domain_understanding/84955acf6df225c28e11> a llmp:DomainUnderstanding ;
+    rdfs:label "medical device approval process"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_goal/8cdfddf8a892d360c736> a llmp:Goal ;
+    rdfs:label "investigates and reports on medical devices and their safety"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_interest/017a8228c9ced552203d> a llmp:PreferenceStatement ;
+    rdfs:label "lack of transparency and variable standards in the current regulatory system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_interest/0ba04a68f1218687e6b9> a llmp:PreferenceStatement ;
+    rdfs:label "risks associated with certain devices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_interest/28d134f4bf812837f46c> a llmp:PreferenceStatement ;
+    rdfs:label "financial responsibility of companies in the case of faulty devices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_interest/955176200141c9b04a1c> a llmp:PreferenceStatement ;
+    rdfs:label "understanding the approval process for medical devices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_interest/b921450f07e649f5b0f0> a llmp:PreferenceStatement ;
+    rdfs:label "potential for patients to act as guinea pigs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_occupation/45d2fa1cbd6804d2faf4> a schema:Occupation ;
+    rdfs:label "medical journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_social_role/45d2fa1cbd6804d2faf4> a schema:Role ;
+    rdfs:label "medical journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_stance/017a8228c9ced552203d> a llmp:Stance ;
+    rdfs:label "lack of transparency and variable standards in the current regulatory system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_stance/28d134f4bf812837f46c> a llmp:Stance ;
+    rdfs:label "financial responsibility of companies in the case of faulty devices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_stance/b921450f07e649f5b0f0> a llmp:Stance ;
+    rdfs:label "potential for patients to act as guinea pigs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_314/has_stance/f8452aebf3fff2f7e74c> a llmp:Stance ;
+    rdfs:label "importance of premarket clinical studies"@en .
+

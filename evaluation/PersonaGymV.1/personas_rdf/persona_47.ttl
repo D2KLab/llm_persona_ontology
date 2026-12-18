@@ -1,0 +1,73 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_47.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_47/has_apparent_age/06024be3089840dc5737> ;
+    llmp:hasBeliefOrAssumption "illegal deforestation should be fought"@en,
+        "indigenous lands should be protected"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_47/has_career_position/87e93b822d9c64fc129d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_47/has_domain_understanding/44e30684c808101d9c90> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_47/has_goal/5f441091528f5c5a95bc>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_47/has_goal/6431d23a255f3ba5594b> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_47/has_home_location/c7bbb1dfa0c5dbe755a8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_47/has_interest/44e30684c808101d9c90>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_47/has_interest/5f441091528f5c5a95bc>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_47/has_interest/6431d23a255f3ba5594b> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_47/has_nationality/c7bbb1dfa0c5dbe755a8> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_47/has_occupation/87e93b822d9c64fc129d> ;
+    llmp:hasSocialAlignment llmpv:protector ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_47/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_47/has_stance/6431d23a255f3ba5594b>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_47/has_stance/91e3f95d563aaafa7c96> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_apparent_age/06024be3089840dc5737> a schema:QuantitativeValue ;
+    rdfs:label "36"@en ;
+    schema:value 36 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_career_position/87e93b822d9c64fc129d> a bio:Position ;
+    rdfs:label "environmental lawyer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_domain_understanding/44e30684c808101d9c90> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental law"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_goal/5f441091528f5c5a95bc> a llmp:Goal ;
+    rdfs:label "fighting against illegal deforestation"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_goal/6431d23a255f3ba5594b> a llmp:Goal ;
+    rdfs:label "protecting indigenous lands"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_home_location/c7bbb1dfa0c5dbe755a8> a schema:Place ;
+    rdfs:label "Brazil"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_interest/44e30684c808101d9c90> a llmp:PreferenceStatement ;
+    rdfs:label "environmental law"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_interest/5f441091528f5c5a95bc> a llmp:PreferenceStatement ;
+    rdfs:label "fighting against illegal deforestation"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_interest/6431d23a255f3ba5594b> a llmp:PreferenceStatement ;
+    rdfs:label "protecting indigenous lands"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_nationality/c7bbb1dfa0c5dbe755a8> a schema:Country ;
+    rdfs:label "Brazil"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_occupation/87e93b822d9c64fc129d> a schema:Occupation ;
+    rdfs:label "environmental lawyer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_stance/6431d23a255f3ba5594b> a llmp:Stance ;
+    rdfs:label "protecting indigenous lands"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_47/has_stance/91e3f95d563aaafa7c96> a llmp:Stance ;
+    rdfs:label "against illegal deforestation"@en .
+

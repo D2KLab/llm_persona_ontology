@@ -1,0 +1,25 @@
+hasAchievementEvent: developing and implementing public health measures
+hasAffiliation: international organizations
+hasAgentType: Natural person
+hasBeliefOrAssumption: protecting public health
+hasCareerPosition: government official
+hasDomainUnderstanding:
+- agricultural policy
+- BSE and variant CJD
+- public health
+- veterinary medicine
+hasEducationTrainingEvent:
+- agricultural policy
+- public health
+- veterinary medicine
+hasGoal:
+- prevent the spread of BSE and variant CJD
+- protecting public health
+hasOccupation: government official
+hasSocialAlignment: protector
+hasSocialRole: government official
+hasStance: protecting public health
+hasTenor: government official
+mustDo:
+- enforcing strict controls on meat processing and slaughtering practices
+- overseeing and enforcing guidelines to prevent the spread of BSE and variant CJD

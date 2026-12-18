@@ -1,0 +1,31 @@
+hasAgentType: Organization representative
+hasCareerPosition: executive
+hasDomainUnderstanding:
+- and the impact of industrial activities on water bodies
+- company operations
+- environmental management and sustainability in the steel industry
+- environmental policies and practices
+- environmental regulations
+- pollution control measures
+hasGoal:
+- ensure compliance with environmental regulations
+- increase water re-circulation
+- minimizing the company's environmental footprint
+- reduce water consumption
+hasInterest:
+- environmental management and sustainability
+- environmental regulations
+- impact of industrial activities on water bodies
+- pollution control measures
+- steel industry
+hasOccupation: executive in environmental management and sustainability
+hasPreference: minimizing the company's environmental footprint
+hasSocialRole: executive
+hasSocialStatus: executive
+hasStance:
+- increasing water re-circulation
+- minimizing the company's environmental footprint
+- reducing water consumption
+hasTenor: executive
+mustDo: oversee the implementation of measures to ensure compliance with environmental regulations
+usesDecisionCriterion: compliance

@@ -1,0 +1,72 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_368> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_368.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_368/has_affiliation/91c83af847edf197f05f> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "deeply committed to the cause of freedom and democracy"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_368/has_career_position/9307ee3840564f0c4d42> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_368/has_domain_understanding/bb8f19146d8b406f5a52>,
+        <https://w3id.org/llm-persona/instance/persona_368/has_domain_understanding/e665f61b0185384671f2> ;
+    llmp:hasFormativeExperience <https://w3id.org/llm-persona/instance/persona_368/has_formative_experience/49837fff731ca04b6f71>,
+        <https://w3id.org/llm-persona/instance/persona_368/has_formative_experience/95982f4937eee1eedf9d>,
+        <https://w3id.org/llm-persona/instance/persona_368/has_formative_experience/fbea7a1307994485001f> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_368/has_goal/cd940f77cab77ad90bc3> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_368/has_interest/20b58de604ebc0040891> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_368/has_life_event/1e05ec884de51aaa0c8a>,
+        <https://w3id.org/llm-persona/instance/persona_368/has_life_event/5e0b5ad715cebd442bf5>,
+        <https://w3id.org/llm-persona/instance/persona_368/has_life_event/fbea7a1307994485001f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_368/has_occupation/9307ee3840564f0c4d42> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_368/has_social_role/9307ee3840564f0c4d42> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_368/has_stance/47bb407641075523f6fd> .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_affiliation/91c83af847edf197f05f> a schema:Thing ;
+    rdfs:label "U.S. Air Force"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_career_position/9307ee3840564f0c4d42> a bio:Position ;
+    rdfs:label "pilot"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_domain_understanding/bb8f19146d8b406f5a52> a llmp:DomainUnderstanding ;
+    rdfs:label "combat operations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_domain_understanding/e665f61b0185384671f2> a llmp:DomainUnderstanding ;
+    rdfs:label "military aviation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_formative_experience/49837fff731ca04b6f71> a bio:Event ;
+    rdfs:label "Iraq"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_formative_experience/95982f4937eee1eedf9d> a bio:Event ;
+    rdfs:label "and Afghanistan"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_formative_experience/fbea7a1307994485001f> a bio:Event ;
+    rdfs:label "combat missions in Vietnam"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_goal/cd940f77cab77ad90bc3> a llmp:Goal ;
+    rdfs:label "the cause of freedom and democracy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_interest/20b58de604ebc0040891> a llmp:PreferenceStatement ;
+    rdfs:label "aviation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_life_event/1e05ec884de51aaa0c8a> a bio:Event ;
+    rdfs:label "combat missions in Afghanistan"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_life_event/5e0b5ad715cebd442bf5> a bio:Event ;
+    rdfs:label "combat missions in Iraq"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_life_event/fbea7a1307994485001f> a bio:Event ;
+    rdfs:label "combat missions in Vietnam"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_occupation/9307ee3840564f0c4d42> a schema:Occupation ;
+    rdfs:label "pilot"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_social_role/9307ee3840564f0c4d42> a schema:Role ;
+    rdfs:label "pilot"@en .
+
+<https://w3id.org/llm-persona/instance/persona_368/has_stance/47bb407641075523f6fd> a llmp:Stance ;
+    rdfs:label "freedom and democracy"@en .
+

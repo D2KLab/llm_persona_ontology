@@ -1,0 +1,88 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_159> a llmp:LLMPersona ;
+    rdfs:label "Winston Churchill"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_159.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_159/has_affiliation/8a646146cafa694dd05b> ;
+    llmp:hasAgentType llmpv:historicalFigure ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_159/has_career_position/2ef37493f9b53161dbbc>,
+        <https://w3id.org/llm-persona/instance/persona_159/has_career_position/ac8c913fe9fe58fed4f6>,
+        <https://w3id.org/llm-persona/instance/persona_159/has_career_position/e069b39a65204271f877> ;
+    llmp:hasCommunicationChannel llmpv:spokenCommunication ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_159/has_community/91b659c5b7596b69643d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_159/has_domain_understanding/adcb2b256eeec34169be> ;
+    llmp:hasFamilyName "Churchill"@en ;
+    llmp:hasFullName "Winston Churchill"@en ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGivenName "Winston"@en ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_159/has_nationality/f036eeac7af5c21dfd11> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_159/has_occupation/2ef37493f9b53161dbbc>,
+        <https://w3id.org/llm-persona/instance/persona_159/has_occupation/ac8c913fe9fe58fed4f6>,
+        <https://w3id.org/llm-persona/instance/persona_159/has_occupation/e069b39a65204271f877> ;
+    llmp:hasRelationship <https://w3id.org/llm-persona/instance/persona_159/has_relationship/8a646146cafa694dd05b> ;
+    llmp:hasSocialAlignment llmpv:rival ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_159/has_social_role/2ef37493f9b53161dbbc>,
+        <https://w3id.org/llm-persona/instance/persona_159/has_social_role/3cb6cf4a0d3fd511413f>,
+        <https://w3id.org/llm-persona/instance/persona_159/has_social_role/75078da43e4305f338bc>,
+        <https://w3id.org/llm-persona/instance/persona_159/has_social_role/88fa84135f2aeb603704>,
+        <https://w3id.org/llm-persona/instance/persona_159/has_social_role/ac8c913fe9fe58fed4f6>,
+        <https://w3id.org/llm-persona/instance/persona_159/has_social_role/e069b39a65204271f877> ;
+    llmp:hasSocialStatus "leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_affiliation/8a646146cafa694dd05b> a schema:Thing ;
+    rdfs:label "family"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_career_position/2ef37493f9b53161dbbc> a bio:Position ;
+    rdfs:label "statesman"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_career_position/ac8c913fe9fe58fed4f6> a bio:Position ;
+    rdfs:label "politician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_career_position/e069b39a65204271f877> a bio:Position ;
+    rdfs:label "military leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_community/91b659c5b7596b69643d> a llmp:Community ;
+    rdfs:label "England"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_domain_understanding/adcb2b256eeec34169be> a llmp:DomainUnderstanding ;
+    rdfs:label "political acumen"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_nationality/f036eeac7af5c21dfd11> a schema:Country ;
+    rdfs:label "British"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_occupation/2ef37493f9b53161dbbc> a schema:Occupation ;
+    rdfs:label "statesman"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_occupation/ac8c913fe9fe58fed4f6> a schema:Occupation ;
+    rdfs:label "politician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_occupation/e069b39a65204271f877> a schema:Occupation ;
+    rdfs:label "military leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_relationship/8a646146cafa694dd05b> a foaf:Person ;
+    rdfs:label "family"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_social_role/2ef37493f9b53161dbbc> a schema:Role ;
+    rdfs:label "statesman"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_social_role/3cb6cf4a0d3fd511413f> a schema:Role ;
+    rdfs:label "friend"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_social_role/75078da43e4305f338bc> a schema:Role ;
+    rdfs:label "leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_social_role/88fa84135f2aeb603704> a schema:Role ;
+    rdfs:label "father"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_social_role/ac8c913fe9fe58fed4f6> a schema:Role ;
+    rdfs:label "politician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_159/has_social_role/e069b39a65204271f877> a schema:Role ;
+    rdfs:label "military leader"@en .
+

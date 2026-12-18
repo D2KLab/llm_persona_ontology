@@ -1,0 +1,53 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_80> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_80.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_80/has_apparent_age/8a0a5cc048b623e4a327> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_80/has_birth_place/6e36e9be37fd72568e93> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_80/has_career_position/1c10f127445d6991c549> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_80/has_domain_understanding/1c10f127445d6991c549>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_80/has_domain_understanding/81bf6597e63dd0b63319> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_80/has_home_location/6e36e9be37fd72568e93> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_80/has_interest/cb64c6fbe804f3bf0b3b>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_80/has_interest/fdf4a28305b49028935e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_80/has_occupation/1c10f127445d6991c549> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_80/has_preference/cb64c6fbe804f3bf0b3b> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_80/has_apparent_age/8a0a5cc048b623e4a327> a schema:QuantitativeValue ;
+    rdfs:label "37"@en ;
+    schema:value 37 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_80/has_birth_place/6e36e9be37fd72568e93> a schema:Place ;
+    rdfs:label "Paris"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_80/has_career_position/1c10f127445d6991c549> a bio:Position ;
+    rdfs:label "musician"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_80/has_domain_understanding/1c10f127445d6991c549> a llmp:DomainUnderstanding ;
+    rdfs:label "musician"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_80/has_domain_understanding/81bf6597e63dd0b63319> a llmp:DomainUnderstanding ;
+    rdfs:label "avid reader"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_80/has_home_location/6e36e9be37fd72568e93> a schema:Place ;
+    rdfs:label "Paris"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_80/has_interest/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_80/has_interest/fdf4a28305b49028935e> a llmp:PreferenceStatement ;
+    rdfs:label "music"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_80/has_occupation/1c10f127445d6991c549> a schema:Occupation ;
+    rdfs:label "musician"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_80/has_preference/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+

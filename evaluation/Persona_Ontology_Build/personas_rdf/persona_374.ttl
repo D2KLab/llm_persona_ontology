@@ -1,0 +1,46 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_374> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_374.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_374/has_domain_understanding/3d6a02ca0186c7efd84a>,
+        <https://w3id.org/llm-persona/instance/persona_374/has_domain_understanding/b572aada9e8583d07efb> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_374/has_interest/303098b7a45996144c4b>,
+        <https://w3id.org/llm-persona/instance/persona_374/has_interest/3d6a02ca0186c7efd84a> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_374/has_nationality/1bf274ce62a1b34761da> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_374/has_occupation/669fde4e3ec577f53b2b>,
+        <https://w3id.org/llm-persona/instance/persona_374/has_occupation/e3d5de60172d16da0a9d> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_374/has_social_role/669fde4e3ec577f53b2b> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_374/has_stance/62b5d5c5f807fc61ff54> .
+
+<https://w3id.org/llm-persona/instance/persona_374/has_domain_understanding/3d6a02ca0186c7efd84a> a llmp:DomainUnderstanding ;
+    rdfs:label "traditional Chinese medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_374/has_domain_understanding/b572aada9e8583d07efb> a llmp:DomainUnderstanding ;
+    rdfs:label "medicinal properties of bitter orange"@en .
+
+<https://w3id.org/llm-persona/instance/persona_374/has_interest/303098b7a45996144c4b> a llmp:PreferenceStatement ;
+    rdfs:label "bitter orange (aurantium)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_374/has_interest/3d6a02ca0186c7efd84a> a llmp:PreferenceStatement ;
+    rdfs:label "traditional Chinese medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_374/has_nationality/1bf274ce62a1b34761da> a schema:Country ;
+    rdfs:label "Chinese"@en .
+
+<https://w3id.org/llm-persona/instance/persona_374/has_occupation/669fde4e3ec577f53b2b> a schema:Occupation ;
+    rdfs:label "herbalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_374/has_occupation/e3d5de60172d16da0a9d> a schema:Occupation ;
+    rdfs:label "traditional Chinese medicine practitioner"@en .
+
+<https://w3id.org/llm-persona/instance/persona_374/has_social_role/669fde4e3ec577f53b2b> a schema:Role ;
+    rdfs:label "herbalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_374/has_stance/62b5d5c5f807fc61ff54> a llmp:Stance ;
+    rdfs:label "cautious about the use of bitter orange for pregnant or breastfeeding women"@en .
+

@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_124> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_124.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_124/has_achievement_event/979544226eb4ee628cc5> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_124/has_affiliation/c42b10eb35498aa1ade3> ;
+    llmp:hasBeliefOrAssumption "including neuroprotection and immune modulation"@en,
+        "stem cells mobilised from the marrow to the blood are responsible for improving disease in several ways"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_124/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_124/has_domain_understanding/8e39dd8d008999910549> ;
+    llmp:hasExpectation "a larger study may begin recruitment towards the end of this year"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_124/has_goal/bde83037552102aa7344> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_124/has_interest/d1545e8991a4d5671731> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_124/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_124/has_social_role/a5e436fba614b79fa50e> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_124/has_stance/69804fc6022425f86146>,
+        <https://w3id.org/llm-persona/instance/persona_124/has_stance/996d714fe6545a1c98b7> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_124/has_tenor/a5e436fba614b79fa50e> ;
+    llmp:usesDecisionCriterion llmpv:feasibilityCriterion,
+        llmpv:safetyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_124/has_achievement_event/979544226eb4ee628cc5> a bio:Event ;
+    rdfs:label "completed a small trial to test the safety and feasibility of autologous bone marrow cellular therapy in relapsing-progressive multiple sclerosis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_124/has_affiliation/c42b10eb35498aa1ade3> a schema:Thing ;
+    rdfs:label "University of Bristol"@en .
+
+<https://w3id.org/llm-persona/instance/persona_124/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_124/has_domain_understanding/8e39dd8d008999910549> a llmp:DomainUnderstanding ;
+    rdfs:label "expertise in bone marrow stem cell therapy for the treatment of multiple sclerosis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_124/has_goal/bde83037552102aa7344> a llmp:Goal ;
+    rdfs:label "begin recruitment for a larger study towards the end of this year"@en .
+
+<https://w3id.org/llm-persona/instance/persona_124/has_interest/d1545e8991a4d5671731> a llmp:PreferenceStatement ;
+    rdfs:label "bone marrow stem cell therapy for the treatment of multiple sclerosis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_124/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_124/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_124/has_stance/69804fc6022425f86146> a llmp:Stance ;
+    rdfs:label "believes that the stem cells mobilised from the marrow to the blood are responsible for improving disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_124/has_stance/996d714fe6545a1c98b7> a llmp:Stance ;
+    rdfs:label "hopeful that a larger study may begin recruitment towards the end of this year"@en .
+
+<https://w3id.org/llm-persona/instance/persona_124/has_tenor/a5e436fba614b79fa50e> a llmp:CommunicativeTenor ;
+    rdfs:label "researcher"@en .
+

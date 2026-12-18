@@ -1,0 +1,14 @@
+hasCareerPosition: software developer
+hasDomainUnderstanding:
+- multidevice and multiplatform computations
+- NVIDIA's CUDA and OpenCL frameworks
+- OpenCL programming
+- vector expression templates
+- VexCL library
+- VexCL's JIT code generation facility
+hasGoal: reduce the amount of boilerplate code needed for developing OpenCL applications
+hasInterest:
+- multidevice and multiplatform computations
+- vector expression templates for OpenCL programming
+- VexCL library
+hasOccupation: software developer

@@ -1,0 +1,76 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_475> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_475.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_475/has_career_position/409593a4fc9e106857a2> ;
+    llmp:hasCognitiveFlexibility llmpv:flexibleCognitiveFlexibility ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_475/has_domain_understanding/562292cd1a1565bbe10a>,
+        <https://w3id.org/llm-persona/instance/persona_475/has_domain_understanding/afb9881bf94be48ad529>,
+        <https://w3id.org/llm-persona/instance/persona_475/has_domain_understanding/c57925f332e6425f34b2> ;
+    llmp:hasExpectation "ways to encourage clients to make financial decisions that are in their best interest"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_475/has_goal/0bf6d40403a0d66d27ed> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_475/has_interest/0a77735fdc607e86922f>,
+        <https://w3id.org/llm-persona/instance/persona_475/has_interest/0c64962da20fc110d16e>,
+        <https://w3id.org/llm-persona/instance/persona_475/has_interest/9529299889ec699481a0>,
+        <https://w3id.org/llm-persona/instance/persona_475/has_interest/afb9881bf94be48ad529> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_475/has_occupation/409593a4fc9e106857a2> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_475/has_preference/73b1796a47ffc96e0c9c> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_475/has_social_role/409593a4fc9e106857a2> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_475/has_stance/69c5eecf47b1bc06aac4>,
+        <https://w3id.org/llm-persona/instance/persona_475/has_stance/c36ac66ad2c4c7f099ab>,
+        <https://w3id.org/llm-persona/instance/persona_475/has_stance/e739018d0bdc4abe2598> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_475/has_tenor/409593a4fc9e106857a2> .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_career_position/409593a4fc9e106857a2> a bio:Position ;
+    rdfs:label "financial advisor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_domain_understanding/562292cd1a1565bbe10a> a llmp:DomainUnderstanding ;
+    rdfs:label "Dr. Richard H. Thaler's work"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_domain_understanding/afb9881bf94be48ad529> a llmp:DomainUnderstanding ;
+    rdfs:label "integration of the emotional aspect of money behavior into financial planning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_domain_understanding/c57925f332e6425f34b2> a llmp:DomainUnderstanding ;
+    rdfs:label "human behavior and financial decision-making"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_goal/0bf6d40403a0d66d27ed> a llmp:Goal ;
+    rdfs:label "encourage clients to make financial decisions in their best interest"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_interest/0a77735fdc607e86922f> a llmp:PreferenceStatement ;
+    rdfs:label "new economic models that account for emotions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_interest/0c64962da20fc110d16e> a llmp:PreferenceStatement ;
+    rdfs:label "financial decision-making"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_interest/9529299889ec699481a0> a llmp:PreferenceStatement ;
+    rdfs:label "understanding human behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_interest/afb9881bf94be48ad529> a llmp:PreferenceStatement ;
+    rdfs:label "integration of the emotional aspect of money behavior into financial planning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_occupation/409593a4fc9e106857a2> a schema:Occupation ;
+    rdfs:label "financial advisor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_preference/73b1796a47ffc96e0c9c> a llmp:PreferenceStatement ;
+    rdfs:label "open to new economic models"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_social_role/409593a4fc9e106857a2> a schema:Role ;
+    rdfs:label "financial advisor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_stance/69c5eecf47b1bc06aac4> a llmp:Stance ;
+    rdfs:label "open to new economic models that take into account the emotions that shape people's money decisions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_stance/c36ac66ad2c4c7f099ab> a llmp:Stance ;
+    rdfs:label "interested in understanding human behavior and financial decision-making"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_stance/e739018d0bdc4abe2598> a llmp:Stance ;
+    rdfs:label "interested in the integration of the emotional aspect of money behavior into the practice of financial planning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_475/has_tenor/409593a4fc9e106857a2> a llmp:CommunicativeTenor ;
+    rdfs:label "financial advisor"@en .
+

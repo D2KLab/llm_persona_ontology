@@ -1,0 +1,61 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_270> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_270.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_270/has_affiliation/21e83b9941a1496e09b9>,
+        <https://w3id.org/llm-persona/instance/persona_270/has_affiliation/73d5cd3f6d11dffa61e7> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "addressing the education needs of children and youth in crisis-affected areas is important"@en,
+        "improving access to education for marginalized and vulnerable populations is important"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_270/has_career_position/17a3c67a9da2580ab950> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_270/has_domain_understanding/19a2cc19664340aca731>,
+        <https://w3id.org/llm-persona/instance/persona_270/has_domain_understanding/662e575f68867de4564a> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_270/has_goal/53b4fd5c735cc7f846ca>,
+        <https://w3id.org/llm-persona/instance/persona_270/has_goal/c8f6ecdc75662fffe0f8> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_270/has_interest/53b4fd5c735cc7f846ca>,
+        <https://w3id.org/llm-persona/instance/persona_270/has_interest/542cd5f7ab755c0a7dbf>,
+        <https://w3id.org/llm-persona/instance/persona_270/has_interest/6539ba1edd35874334e0> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_270/has_occupation/17a3c67a9da2580ab950> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_270/has_stance/53b4fd5c735cc7f846ca> .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_affiliation/21e83b9941a1496e09b9> a schema:Thing ;
+    rdfs:label "international organizations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_affiliation/73d5cd3f6d11dffa61e7> a schema:Thing ;
+    rdfs:label "local communities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_career_position/17a3c67a9da2580ab950> a bio:Position ;
+    rdfs:label "global education specialist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_domain_understanding/19a2cc19664340aca731> a llmp:DomainUnderstanding ;
+    rdfs:label "developing and implementing educational programs in emergency settings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_domain_understanding/662e575f68867de4564a> a llmp:DomainUnderstanding ;
+    rdfs:label "challenges faced by children and youth denied education opportunities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_goal/53b4fd5c735cc7f846ca> a llmp:Goal ;
+    rdfs:label "improving access to education for marginalized and vulnerable populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_goal/c8f6ecdc75662fffe0f8> a llmp:Goal ;
+    rdfs:label "addressing the education needs of children and youth in crisis-affected areas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_interest/53b4fd5c735cc7f846ca> a llmp:PreferenceStatement ;
+    rdfs:label "improving access to education for marginalized and vulnerable populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_interest/542cd5f7ab755c0a7dbf> a llmp:PreferenceStatement ;
+    rdfs:label "exploring best practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_interest/6539ba1edd35874334e0> a llmp:PreferenceStatement ;
+    rdfs:label "developing new approaches to address the education needs of children and youth in crisis-affected areas"@en .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_occupation/17a3c67a9da2580ab950> a schema:Occupation ;
+    rdfs:label "global education specialist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_270/has_stance/53b4fd5c735cc7f846ca> a llmp:Stance ;
+    rdfs:label "improving access to education for marginalized and vulnerable populations"@en .
+

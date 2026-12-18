@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_203> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_203.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_203/has_career_position/ec038325c71e98057ba4> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/08c0ba98e63b3a10360e>,
+        <https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/091ff73019502fa7a3e7>,
+        <https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/4618ece9b20773abfb41>,
+        <https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/a1e50b176acc4505c6ea>,
+        <https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/d331fbcddaa73061be74>,
+        <https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/d6cbe75325077ad71313>,
+        <https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/e7565a59ed02ac07cdb8> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_203/has_interest/092033938ca2debb340b>,
+        <https://w3id.org/llm-persona/instance/persona_203/has_interest/494345903b257cd39719> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_203/has_occupation/7e0a0313deab5c1416b0>,
+        <https://w3id.org/llm-persona/instance/persona_203/has_occupation/ec038325c71e98057ba4> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_203/has_preference/494345903b257cd39719> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_203/has_social_role/d3fc2180c213367fcd18> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_203/has_stance/85216c8234314c45b911> .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_career_position/ec038325c71e98057ba4> a bio:Position ;
+    rdfs:label "English language teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/08c0ba98e63b3a10360e> a llmp:DomainUnderstanding ;
+    rdfs:label "well-versed in grammatical structures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/091ff73019502fa7a3e7> a llmp:DomainUnderstanding ;
+    rdfs:label "culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/4618ece9b20773abfb41> a llmp:DomainUnderstanding ;
+    rdfs:label "expertise in language learning and teaching methods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/a1e50b176acc4505c6ea> a llmp:DomainUnderstanding ;
+    rdfs:label "strong grasp of cultural nuances"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/d331fbcddaa73061be74> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of language history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/d6cbe75325077ad71313> a llmp:DomainUnderstanding ;
+    rdfs:label "and vocabulary"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_domain_understanding/e7565a59ed02ac07cdb8> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about linguistic influence and impact on modern English"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_interest/092033938ca2debb340b> a llmp:PreferenceStatement ;
+    rdfs:label "French"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_interest/494345903b257cd39719> a llmp:PreferenceStatement ;
+    rdfs:label "language acquisition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_occupation/7e0a0313deab5c1416b0> a schema:Occupation ;
+    rdfs:label "foreign language teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_occupation/ec038325c71e98057ba4> a schema:Occupation ;
+    rdfs:label "English language teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_preference/494345903b257cd39719> a llmp:PreferenceStatement ;
+    rdfs:label "language acquisition"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_social_role/d3fc2180c213367fcd18> a schema:Role ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_203/has_stance/85216c8234314c45b911> a llmp:Stance ;
+    rdfs:label "passionate about language acquisition"@en .
+

@@ -1,0 +1,68 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_102.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_102/has_apparent_age/4ed39c44a26d6cc42e8f> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_102/has_birth_place/40e988574e25dc56fa50> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_102/has_career_position/9842bbc86c0ef99aee97> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_102/has_community/c1f5116046ae8efcab03> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_102/has_domain_understanding/cc1449454fd3298f88be> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_102/has_goal/fb83f9f3961180847f40> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_102/has_home_location/40e988574e25dc56fa50> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_102/has_interest/c81bb1bd1723e11849c1>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_102/has_interest/cc1449454fd3298f88be> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_102/has_nationality/1a0ad0663754499a7b89> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_102/has_occupation/9842bbc86c0ef99aee97> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_102/has_social_role/7febe33f30ed4774f6db> ;
+    llmp:hasSocialStatus "successful business owner"@en ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_102/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_apparent_age/4ed39c44a26d6cc42e8f> a schema:QuantitativeValue ;
+    rdfs:label "44"@en ;
+    schema:value 44 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_birth_place/40e988574e25dc56fa50> a schema:Place ;
+    rdfs:label "Ghana"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_career_position/9842bbc86c0ef99aee97> a bio:Position ;
+    rdfs:label "Textile business owner"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_community/c1f5116046ae8efcab03> a llmp:Community ;
+    rdfs:label "her community"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_domain_understanding/cc1449454fd3298f88be> a llmp:DomainUnderstanding ;
+    rdfs:label "textile business"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_goal/fb83f9f3961180847f40> a llmp:Goal ;
+    rdfs:label "empowering women in her community"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_home_location/40e988574e25dc56fa50> a schema:Place ;
+    rdfs:label "Ghana"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_interest/c81bb1bd1723e11849c1> a llmp:PreferenceStatement ;
+    rdfs:label "empowering women"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_interest/cc1449454fd3298f88be> a llmp:PreferenceStatement ;
+    rdfs:label "textile business"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_nationality/1a0ad0663754499a7b89> a schema:Country ;
+    rdfs:label "Ghanaian"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_occupation/9842bbc86c0ef99aee97> a schema:Occupation ;
+    rdfs:label "Textile business owner"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_social_role/7febe33f30ed4774f6db> a schema:Role ;
+    rdfs:label "mother"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_102/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

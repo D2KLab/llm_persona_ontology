@@ -1,0 +1,32 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_88> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_88.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_88/has_apparent_age/4e4894af3d7d601745f3> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_88/has_home_location/c70d2abc8a53f0a06d2a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_88/has_interest/28c7a9f03aa6cfb0a17f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_88/has_occupation/fa6b199d988b6d3c2816> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_88/has_preference/28c7a9f03aa6cfb0a17f> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_88/has_apparent_age/4e4894af3d7d601745f3> a schema:QuantitativeValue ;
+    rdfs:label "71"@en ;
+    schema:value 71 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_88/has_home_location/c70d2abc8a53f0a06d2a> a schema:Place ;
+    rdfs:label "London"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_88/has_interest/28c7a9f03aa6cfb0a17f> a llmp:PreferenceStatement ;
+    rdfs:label "painting"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_88/has_occupation/fa6b199d988b6d3c2816> a schema:Occupation ;
+    rdfs:label "artist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_88/has_preference/28c7a9f03aa6cfb0a17f> a llmp:PreferenceStatement ;
+    rdfs:label "painting"@en .
+

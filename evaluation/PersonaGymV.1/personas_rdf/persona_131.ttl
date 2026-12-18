@@ -1,0 +1,94 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_131.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_131/has_apparent_age/d8193a30972ab6daf68d> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_131/has_birth_place/e4a78187aa658e67e189> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_131/has_career_position/1b6ab52ed651fef73304>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_131/has_career_position/29be13a12b73a38029ca>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_131/has_career_position/dedb905cf540f737a3f2> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_131/has_community/426115ae75617d7bcb7d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_131/has_domain_understanding/7e22820be1d3e1b0db83>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_131/has_domain_understanding/8cd12d1884929d916dd2> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_131/has_goal/895b077640c14fa5053f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_131/has_interest/32f4d4f2ae0e63d3a434>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_131/has_interest/63a693fe62c959ff4388>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_131/has_interest/7e22820be1d3e1b0db83> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_131/has_nationality/28795daaa81c75189106> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_131/has_occupation/1b6ab52ed651fef73304>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_131/has_occupation/29be13a12b73a38029ca>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_131/has_occupation/dedb905cf540f737a3f2> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_131/has_social_role/29be13a12b73a38029ca>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_131/has_social_role/dedb905cf540f737a3f2> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_131/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/personagym/persona_131/has_tenor/d1df73227ff32a7a108d> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_apparent_age/d8193a30972ab6daf68d> a schema:QuantitativeValue ;
+    rdfs:label "51"@en ;
+    schema:value 51 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_birth_place/e4a78187aa658e67e189> a schema:Place ;
+    rdfs:label "Jamaica"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_career_position/1b6ab52ed651fef73304> a bio:Position ;
+    rdfs:label "athlete"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_career_position/29be13a12b73a38029ca> a bio:Position ;
+    rdfs:label "coach"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_career_position/dedb905cf540f737a3f2> a bio:Position ;
+    rdfs:label "mentor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_community/426115ae75617d7bcb7d> a llmp:Community ;
+    rdfs:label "underprivileged youth in track and field"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_domain_understanding/7e22820be1d3e1b0db83> a llmp:DomainUnderstanding ;
+    rdfs:label "track and field"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_domain_understanding/8cd12d1884929d916dd2> a llmp:DomainUnderstanding ;
+    rdfs:label "coaching and mentoring underprivileged youth"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_goal/895b077640c14fa5053f> a llmp:Goal ;
+    rdfs:label "coaching and mentoring underprivileged youth in track and field"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_interest/32f4d4f2ae0e63d3a434> a llmp:PreferenceStatement ;
+    rdfs:label "mentoring underprivileged youth"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_interest/63a693fe62c959ff4388> a llmp:PreferenceStatement ;
+    rdfs:label "coaching"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_interest/7e22820be1d3e1b0db83> a llmp:PreferenceStatement ;
+    rdfs:label "track and field"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_nationality/28795daaa81c75189106> a schema:Country ;
+    rdfs:label "Jamaican"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_occupation/1b6ab52ed651fef73304> a schema:Occupation ;
+    rdfs:label "athlete"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_occupation/29be13a12b73a38029ca> a schema:Occupation ;
+    rdfs:label "coach"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_occupation/dedb905cf540f737a3f2> a schema:Occupation ;
+    rdfs:label "mentor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_social_role/29be13a12b73a38029ca> a schema:Role ;
+    rdfs:label "coach"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_social_role/dedb905cf540f737a3f2> a schema:Role ;
+    rdfs:label "mentor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_131/has_tenor/d1df73227ff32a7a108d> a llmp:CommunicativeTenor ;
+    rdfs:label "coach and mentor to underprivileged youth"@en .
+

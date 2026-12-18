@@ -1,0 +1,48 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_265> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_265.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_265/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_265/has_domain_understanding/aa4a091c6be22a9c03fb>,
+        <https://w3id.org/llm-persona/instance/persona_265/has_domain_understanding/d9243edaea30f39f3c62> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_265/has_interest/0dd580cda487c4fa8b52>,
+        <https://w3id.org/llm-persona/instance/persona_265/has_interest/1383fed0262d406e17d2>,
+        <https://w3id.org/llm-persona/instance/persona_265/has_interest/485a6e57dd91bc883577>,
+        <https://w3id.org/llm-persona/instance/persona_265/has_interest/77c09a2f6668aef11fd8>,
+        <https://w3id.org/llm-persona/instance/persona_265/has_interest/8274a85e151ebcbc14f3> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_265/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_265/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_265/has_domain_understanding/aa4a091c6be22a9c03fb> a llmp:DomainUnderstanding ;
+    rdfs:label "particularly the Bulgarians"@en .
+
+<https://w3id.org/llm-persona/instance/persona_265/has_domain_understanding/d9243edaea30f39f3c62> a llmp:DomainUnderstanding ;
+    rdfs:label "history of the Balkan region and Balkan peoples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_265/has_interest/0dd580cda487c4fa8b52> a llmp:PreferenceStatement ;
+    rdfs:label "impact of the Ottoman Empire's policies on the Balkan peoples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_265/has_interest/1383fed0262d406e17d2> a llmp:PreferenceStatement ;
+    rdfs:label "relationship between religion and politics in the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_265/has_interest/485a6e57dd91bc883577> a llmp:PreferenceStatement ;
+    rdfs:label "role of the Orthodox Church in the history of the Balkan peoples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_265/has_interest/77c09a2f6668aef11fd8> a llmp:PreferenceStatement ;
+    rdfs:label "role of nationalism in the Balkan revolutions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_265/has_interest/8274a85e151ebcbc14f3> a llmp:PreferenceStatement ;
+    rdfs:label "history of the Balkans in the 19th and early 20th centuries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_265/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

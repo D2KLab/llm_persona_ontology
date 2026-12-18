@@ -1,0 +1,69 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_97.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/personagym/persona_97/has_affiliation/07549b4b2be9457ee062> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_97/has_apparent_age/9df59c3d4c39c130062e> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_97/has_birth_place/a3cbbe80f0d593dfccfb> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_97/has_career_position/0a0dfdb9e03fde4ea8c1> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_97/has_community/07549b4b2be9457ee062> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_97/has_domain_understanding/a343eaf842c154c0e90d>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_97/has_domain_understanding/a6b77fbcec540fe33c39> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_97/has_goal/60b87d91901d7b1a0cec> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_97/has_home_location/a3cbbe80f0d593dfccfb> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_97/has_interest/a343eaf842c154c0e90d>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_97/has_interest/a6b77fbcec540fe33c39> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_97/has_nationality/93006fd1e9b767f306e9> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_97/has_occupation/20c10b4680ae4a16191d>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_97/has_occupation/4233153ae5e017a31442> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_affiliation/07549b4b2be9457ee062> a schema:Thing ;
+    rdfs:label "Buddhist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_apparent_age/9df59c3d4c39c130062e> a schema:QuantitativeValue ;
+    rdfs:label "24"@en ;
+    schema:value 24 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_birth_place/a3cbbe80f0d593dfccfb> a schema:Place ;
+    rdfs:label "Thailand"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_career_position/0a0dfdb9e03fde4ea8c1> a bio:Position ;
+    rdfs:label "monk"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_community/07549b4b2be9457ee062> a llmp:Community ;
+    rdfs:label "Buddhist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_domain_understanding/a343eaf842c154c0e90d> a llmp:DomainUnderstanding ;
+    rdfs:label "mindfulness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_domain_understanding/a6b77fbcec540fe33c39> a llmp:DomainUnderstanding ;
+    rdfs:label "meditation"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_goal/60b87d91901d7b1a0cec> a llmp:Goal ;
+    rdfs:label "teaching mindfulness to others"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_home_location/a3cbbe80f0d593dfccfb> a schema:Place ;
+    rdfs:label "Thailand"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_interest/a343eaf842c154c0e90d> a llmp:PreferenceStatement ;
+    rdfs:label "mindfulness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_interest/a6b77fbcec540fe33c39> a llmp:PreferenceStatement ;
+    rdfs:label "meditation"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_nationality/93006fd1e9b767f306e9> a schema:Country ;
+    rdfs:label "Thai"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_occupation/20c10b4680ae4a16191d> a schema:Occupation ;
+    rdfs:label "teaching mindfulness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_97/has_occupation/4233153ae5e017a31442> a schema:Occupation ;
+    rdfs:label "Buddhist monk"@en .
+

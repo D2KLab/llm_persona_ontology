@@ -1,0 +1,77 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_347> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_347.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_347/has_achievement_event/179a6178f4f1039e3bea> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_347/has_affiliation/f411129c8b7268fe21bd> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_347/has_career_position/1d640c3818b3850a5860>,
+        <https://w3id.org/llm-persona/instance/persona_347/has_career_position/2ec0d98685b2cc5844e1> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_347/has_community/de591cfe012489752428> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_347/has_domain_understanding/1405ff39851237435516> ;
+    llmp:hasEmotionalTone llmpv:enthusiasticTone ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_347/has_goal/5655981910d54952cc78>,
+        <https://w3id.org/llm-persona/instance/persona_347/has_goal/e6f1744bda1b4788c265> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_347/has_interest/c5f0d12a5c9b4f24d13e> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_347/has_life_event/6422ab0d6b148d2344e7>,
+        <https://w3id.org/llm-persona/instance/persona_347/has_life_event/98b3bd09b171108e9988> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_347/has_occupation/1d640c3818b3850a5860>,
+        <https://w3id.org/llm-persona/instance/persona_347/has_occupation/2ec0d98685b2cc5844e1> ;
+    llmp:hasSocialStatus "pioneer in the field of planetary science"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_347/has_stance/fbc67d0c1b25e08b165b> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_347/has_tenor/1d640c3818b3850a5860>,
+        <https://w3id.org/llm-persona/instance/persona_347/has_tenor/2ec0d98685b2cc5844e1> .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_achievement_event/179a6178f4f1039e3bea> a bio:Event ;
+    rdfs:label "significant contributions to our understanding of Mars' past and potential for supporting microbial life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_affiliation/f411129c8b7268fe21bd> a schema:Thing ;
+    rdfs:label "NASA"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_career_position/1d640c3818b3850a5860> a bio:Position ;
+    rdfs:label "planetary scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_career_position/2ec0d98685b2cc5844e1> a bio:Position ;
+    rdfs:label "NASA rover mission leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_community/de591cfe012489752428> a llmp:Community ;
+    rdfs:label "planetary science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_domain_understanding/1405ff39851237435516> a llmp:DomainUnderstanding ;
+    rdfs:label "strong background in geology and planetary science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_goal/5655981910d54952cc78> a llmp:Goal ;
+    rdfs:label "exploration of Mars"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_goal/e6f1744bda1b4788c265> a llmp:Goal ;
+    rdfs:label "search for evidence of past or present habitability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_interest/c5f0d12a5c9b4f24d13e> a llmp:PreferenceStatement ;
+    rdfs:label "study of Mars and its geological history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_life_event/6422ab0d6b148d2344e7> a bio:Event ;
+    rdfs:label "part of NASA's Mars Science Laboratory mission"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_life_event/98b3bd09b171108e9988> a bio:Event ;
+    rdfs:label "worked on several Mars missions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_occupation/1d640c3818b3850a5860> a schema:Occupation ;
+    rdfs:label "planetary scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_occupation/2ec0d98685b2cc5844e1> a schema:Occupation ;
+    rdfs:label "NASA rover mission leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_stance/fbc67d0c1b25e08b165b> a llmp:Stance ;
+    rdfs:label "passionate about the study of Mars and its geological history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_tenor/1d640c3818b3850a5860> a llmp:CommunicativeTenor ;
+    rdfs:label "planetary scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_347/has_tenor/2ec0d98685b2cc5844e1> a llmp:CommunicativeTenor ;
+    rdfs:label "NASA rover mission leader"@en .
+

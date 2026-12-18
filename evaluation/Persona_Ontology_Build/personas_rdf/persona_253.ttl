@@ -1,0 +1,41 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_253> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_253.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_253/has_career_position/ec7375bf9ecd808bb0b8> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_253/has_domain_understanding/00e6b85a5d0d285ab8e7>,
+        <https://w3id.org/llm-persona/instance/persona_253/has_domain_understanding/78d8929482f3f5dc1fc7> ;
+    llmp:hasExecutionBehavior "analysis and visualization of genome sequences"@en,
+        "identify and annotate genes and regulatory elements"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_253/has_goal/4911d5b0dd60d6f40e4f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_253/has_interest/fa443d6e4394755deb6f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_253/has_occupation/ec7375bf9ecd808bb0b8> ;
+    llmp:hasToolUseBehavior "GeneMark"@en,
+        "and Geneious to identify and annotate genes and regulatory elements"@en,
+        "use BLAST"@en,
+        "use visualization tools to represent complex genetic information in a user-friendly and informative manner"@en .
+
+<https://w3id.org/llm-persona/instance/persona_253/has_career_position/ec7375bf9ecd808bb0b8> a bio:Position ;
+    rdfs:label "bioinformatician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_253/has_domain_understanding/00e6b85a5d0d285ab8e7> a llmp:DomainUnderstanding ;
+    rdfs:label "particularly those of plant species"@en .
+
+<https://w3id.org/llm-persona/instance/persona_253/has_domain_understanding/78d8929482f3f5dc1fc7> a llmp:DomainUnderstanding ;
+    rdfs:label "analysis and visualization of genome sequences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_253/has_goal/4911d5b0dd60d6f40e4f> a llmp:Goal ;
+    rdfs:label "identify and annotate genes and regulatory elements in plant genomes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_253/has_interest/fa443d6e4394755deb6f> a llmp:PreferenceStatement ;
+    rdfs:label "plant genome sequences"@en .
+
+<https://w3id.org/llm-persona/instance/persona_253/has_occupation/ec7375bf9ecd808bb0b8> a schema:Occupation ;
+    rdfs:label "bioinformatician"@en .
+

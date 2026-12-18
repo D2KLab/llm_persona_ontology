@@ -1,0 +1,50 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_395> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_395.txt> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_395/has_domain_understanding/d1c44d258422b96e35ef> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_395/has_interest/017edf17311f36c7d2b3>,
+        <https://w3id.org/llm-persona/instance/persona_395/has_interest/05ddc68cc9a77122a541>,
+        <https://w3id.org/llm-persona/instance/persona_395/has_interest/076bb662f1a06ee251e6>,
+        <https://w3id.org/llm-persona/instance/persona_395/has_interest/085a53322f9b6e0e8f05>,
+        <https://w3id.org/llm-persona/instance/persona_395/has_interest/4a5921db6d07d5fbcf3e>,
+        <https://w3id.org/llm-persona/instance/persona_395/has_interest/60f1d2e3e652ce2ccbeb>,
+        <https://w3id.org/llm-persona/instance/persona_395/has_interest/b504688cddd97ec4efab>,
+        <https://w3id.org/llm-persona/instance/persona_395/has_interest/f91db896c54f96f2b90e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_395/has_occupation/173814fddf1ab64271fc> .
+
+<https://w3id.org/llm-persona/instance/persona_395/has_domain_understanding/d1c44d258422b96e35ef> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental history of the United States' vanishing wilderness (early 1800s)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_395/has_interest/017edf17311f36c7d2b3> a llmp:PreferenceStatement ;
+    rdfs:label "impact of the natural environment on American culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_395/has_interest/05ddc68cc9a77122a541> a llmp:PreferenceStatement ;
+    rdfs:label "Francis Parkman"@en .
+
+<https://w3id.org/llm-persona/instance/persona_395/has_interest/076bb662f1a06ee251e6> a llmp:PreferenceStatement ;
+    rdfs:label "United States' 'vanishing wilderness' (early 1800s)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_395/has_interest/085a53322f9b6e0e8f05> a llmp:PreferenceStatement ;
+    rdfs:label "impact of their environmental writings on modern environmental thought"@en .
+
+<https://w3id.org/llm-persona/instance/persona_395/has_interest/4a5921db6d07d5fbcf3e> a llmp:PreferenceStatement ;
+    rdfs:label "and Washington Irving"@en .
+
+<https://w3id.org/llm-persona/instance/persona_395/has_interest/60f1d2e3e652ce2ccbeb> a llmp:PreferenceStatement ;
+    rdfs:label "role of literary vehicles in communicating about the environment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_395/has_interest/b504688cddd97ec4efab> a llmp:PreferenceStatement ;
+    rdfs:label "influence of New England and New York intellectuals on environmental thought"@en .
+
+<https://w3id.org/llm-persona/instance/persona_395/has_interest/f91db896c54f96f2b90e> a llmp:PreferenceStatement ;
+    rdfs:label "works of Thomas Cole"@en .
+
+<https://w3id.org/llm-persona/instance/persona_395/has_occupation/173814fddf1ab64271fc> a schema:Occupation ;
+    rdfs:label "environmental historian"@en .
+

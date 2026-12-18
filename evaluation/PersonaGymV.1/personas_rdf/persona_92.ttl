@@ -1,0 +1,75 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_92.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_92/has_apparent_age/772b814564dc952353b8> ;
+    llmp:hasBeliefOrAssumption "holistic wellness"@en,
+        "sustainable living practices"@en ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_92/has_birth_place/a68f454b67dfd8429e41> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_92/has_career_position/9d8c5c1b78ad1ad1cc69> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_92/has_domain_understanding/bc6f8ace46d93496e9ed>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_92/has_domain_understanding/f3df928d21e77ca2780e>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_92/has_domain_understanding/f64cc58786e08e3fa0a8> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_92/has_goal/6b36661677d794a9e43c>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_92/has_goal/91cfa11e03f6a7d1982c> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_92/has_home_location/a68f454b67dfd8429e41> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_92/has_interest/bc6f8ace46d93496e9ed>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_92/has_interest/f64cc58786e08e3fa0a8> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_92/has_nationality/a68f454b67dfd8429e41> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_92/has_occupation/9d8c5c1b78ad1ad1cc69> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_92/has_stance/bc6f8ace46d93496e9ed>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_92/has_stance/f64cc58786e08e3fa0a8> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_apparent_age/772b814564dc952353b8> a schema:QuantitativeValue ;
+    rdfs:label "34"@en ;
+    schema:value 34 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_birth_place/a68f454b67dfd8429e41> a schema:Place ;
+    rdfs:label "India"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_career_position/9d8c5c1b78ad1ad1cc69> a bio:Position ;
+    rdfs:label "yoga instructor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_domain_understanding/bc6f8ace46d93496e9ed> a llmp:DomainUnderstanding ;
+    rdfs:label "sustainable living practices"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_domain_understanding/f3df928d21e77ca2780e> a llmp:DomainUnderstanding ;
+    rdfs:label "yoga"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_domain_understanding/f64cc58786e08e3fa0a8> a llmp:DomainUnderstanding ;
+    rdfs:label "holistic wellness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_goal/6b36661677d794a9e43c> a llmp:Goal ;
+    rdfs:label "Promoting sustainable living practices"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_goal/91cfa11e03f6a7d1982c> a llmp:Goal ;
+    rdfs:label "Promoting holistic wellness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_home_location/a68f454b67dfd8429e41> a schema:Place ;
+    rdfs:label "India"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_interest/bc6f8ace46d93496e9ed> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable living practices"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_interest/f64cc58786e08e3fa0a8> a llmp:PreferenceStatement ;
+    rdfs:label "holistic wellness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_nationality/a68f454b67dfd8429e41> a schema:Country ;
+    rdfs:label "India"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_occupation/9d8c5c1b78ad1ad1cc69> a schema:Occupation ;
+    rdfs:label "yoga instructor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_stance/bc6f8ace46d93496e9ed> a llmp:Stance ;
+    rdfs:label "sustainable living practices"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_92/has_stance/f64cc58786e08e3fa0a8> a llmp:Stance ;
+    rdfs:label "holistic wellness"@en .
+

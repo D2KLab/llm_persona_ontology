@@ -1,0 +1,35 @@
+followsSocialNorm:
+- maintaining compliance through documentation
+- preventing contamination
+hasBeliefOrAssumption:
+- and effectiveness of medications
+- documentation for maintaining compliance
+- potency
+- preventing contamination
+- purity
+hasCareerPosition: pharmacist
+hasDomainUnderstanding:
+- compounding habits and practices
+- compounding medications
+- medication formulation
+- US Pharmacopeia (USP) guidelines
+hasEducationTrainingEvent:
+- familiarity with US Pharmacopeia (USP) guidelines
+- training in good compounding habits and practices
+hasGoal:
+- and effective
+- ensuring medications are pure
+- ensuring patient safety
+- maintaining compliance
+- potent
+hasHomeLocation: community or hospital pharmacy
+hasOccupation: pharmacist
+mustDo:
+- and effective
+- compounding medications
+- ensuring medications are pure
+- ensuring patient safety
+- potent
+usesDecisionCriterion:
+- compliance
+- safety

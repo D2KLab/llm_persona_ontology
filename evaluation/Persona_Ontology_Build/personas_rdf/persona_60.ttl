@@ -1,0 +1,66 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_60> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_60.txt> ;
+    llmp:hasBeliefOrAssumption "short circuit power is a small but significant component of the total dynamic power dissipated in the circuit"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_60/has_career_position/38ed7aa068769dd4ac1d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_60/has_domain_understanding/63fab936267435f7e584>,
+        <https://w3id.org/llm-persona/instance/persona_60/has_domain_understanding/c78692c337901f4c71d1>,
+        <https://w3id.org/llm-persona/instance/persona_60/has_domain_understanding/f0e9dbb9f9af7b06eec0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_60/has_interest/0fb1a044907210179591>,
+        <https://w3id.org/llm-persona/instance/persona_60/has_interest/1ce50d70c684666ca332>,
+        <https://w3id.org/llm-persona/instance/persona_60/has_interest/313e6b2698d9ea110cfc>,
+        <https://w3id.org/llm-persona/instance/persona_60/has_interest/86086d74fc83944493be>,
+        <https://w3id.org/llm-persona/instance/persona_60/has_interest/8742416903f4a8eff55b>,
+        <https://w3id.org/llm-persona/instance/persona_60/has_interest/c78692c337901f4c71d1>,
+        <https://w3id.org/llm-persona/instance/persona_60/has_interest/f53ae7904070fc6f998b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_60/has_occupation/38ed7aa068769dd4ac1d> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_60/has_preference/c78692c337901f4c71d1> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_60/has_social_role/38ed7aa068769dd4ac1d> .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_career_position/38ed7aa068769dd4ac1d> a bio:Position ;
+    rdfs:label "power engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_domain_understanding/63fab936267435f7e584> a llmp:DomainUnderstanding ;
+    rdfs:label "power dissipation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_domain_understanding/c78692c337901f4c71d1> a llmp:DomainUnderstanding ;
+    rdfs:label "short circuit power"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_domain_understanding/f0e9dbb9f9af7b06eec0> a llmp:DomainUnderstanding ;
+    rdfs:label "dynamics of electronic circuits"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_interest/0fb1a044907210179591> a llmp:PreferenceStatement ;
+    rdfs:label "and input slew)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_interest/1ce50d70c684666ca332> a llmp:PreferenceStatement ;
+    rdfs:label "supply voltage"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_interest/313e6b2698d9ea110cfc> a llmp:PreferenceStatement ;
+    rdfs:label "output slew"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_interest/86086d74fc83944493be> a llmp:PreferenceStatement ;
+    rdfs:label "dynamics of electronic circuits and how they dissipate power"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_interest/8742416903f4a8eff55b> a llmp:PreferenceStatement ;
+    rdfs:label "specific formulas and equations used to calculate the short circuit power and how it relates to other aspects of circuit design and analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_interest/c78692c337901f4c71d1> a llmp:PreferenceStatement ;
+    rdfs:label "short circuit power"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_interest/f53ae7904070fc6f998b> a llmp:PreferenceStatement ;
+    rdfs:label "factors that affect the short circuit power (switching frequency"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_occupation/38ed7aa068769dd4ac1d> a schema:Occupation ;
+    rdfs:label "power engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_preference/c78692c337901f4c71d1> a llmp:PreferenceStatement ;
+    rdfs:label "short circuit power"@en .
+
+<https://w3id.org/llm-persona/instance/persona_60/has_social_role/38ed7aa068769dd4ac1d> a schema:Role ;
+    rdfs:label "power engineer"@en .
+

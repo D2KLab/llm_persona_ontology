@@ -1,0 +1,77 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_280> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_280.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_280/has_domain_understanding/27a9ff2e03d0de09f48f>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_domain_understanding/38f7f50e476527465831>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_domain_understanding/6ad8623e7e6b7bd054f6>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_domain_understanding/a294e6833918a7a640c4>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_domain_understanding/c2b904c32dba86ae41e9> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_280/has_interest/126cb30ff98f5086450c>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_interest/2a37bf7d74048631b0c5>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_interest/2fa37aff65ee92b2c0bf>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_interest/4889b977da3adfa7eb47>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_interest/6ad8623e7e6b7bd054f6>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_interest/c2b904c32dba86ae41e9>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_interest/c62e7246a1b646cba8e0> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_280/has_preference/126cb30ff98f5086450c>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_preference/6ad8623e7e6b7bd054f6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_280/has_stance/81f5c3c6259b59af229e>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_stance/b309e3ebe861be025f51>,
+        <https://w3id.org/llm-persona/instance/persona_280/has_stance/d5920fa4c75ae35ac9f8> .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_domain_understanding/27a9ff2e03d0de09f48f> a llmp:DomainUnderstanding ;
+    rdfs:label "religious diversity in US society"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_domain_understanding/38f7f50e476527465831> a llmp:DomainUnderstanding ;
+    rdfs:label "US educational system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_domain_understanding/6ad8623e7e6b7bd054f6> a llmp:DomainUnderstanding ;
+    rdfs:label "separation of church and state"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_domain_understanding/a294e6833918a7a640c4> a llmp:DomainUnderstanding ;
+    rdfs:label "University of Virginia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_domain_understanding/c2b904c32dba86ae41e9> a llmp:DomainUnderstanding ;
+    rdfs:label "history of the United States"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_interest/126cb30ff98f5086450c> a llmp:PreferenceStatement ;
+    rdfs:label "University of Virginia and its religiously diverse faculty"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_interest/2a37bf7d74048631b0c5> a llmp:PreferenceStatement ;
+    rdfs:label "impact of religious institutions on public life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_interest/2fa37aff65ee92b2c0bf> a llmp:PreferenceStatement ;
+    rdfs:label "educational system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_interest/4889b977da3adfa7eb47> a llmp:PreferenceStatement ;
+    rdfs:label "evolution towards a more religiously diverse society"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_interest/6ad8623e7e6b7bd054f6> a llmp:PreferenceStatement ;
+    rdfs:label "separation of church and state"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_interest/c2b904c32dba86ae41e9> a llmp:PreferenceStatement ;
+    rdfs:label "history of the United States"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_interest/c62e7246a1b646cba8e0> a llmp:PreferenceStatement ;
+    rdfs:label "American history and politics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_preference/126cb30ff98f5086450c> a llmp:PreferenceStatement ;
+    rdfs:label "University of Virginia and its religiously diverse faculty"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_preference/6ad8623e7e6b7bd054f6> a llmp:PreferenceStatement ;
+    rdfs:label "separation of church and state"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_stance/81f5c3c6259b59af229e> a llmp:Stance ;
+    rdfs:label "interested in the impact of religious institutions on public life"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_stance/b309e3ebe861be025f51> a llmp:Stance ;
+    rdfs:label "fascinated by the University of Virginia's religiously diverse faculty"@en .
+
+<https://w3id.org/llm-persona/instance/persona_280/has_stance/d5920fa4c75ae35ac9f8> a llmp:Stance ;
+    rdfs:label "interested in the separation of church and state"@en .
+

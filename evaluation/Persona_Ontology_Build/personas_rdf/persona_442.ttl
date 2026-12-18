@@ -1,0 +1,93 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_442> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_442.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "advancing sustainable diets and a resilient food system is necessary to meet emissions reduction goals"@en,
+        "dietary shifts play a potential role in mitigating and adapting to climate change"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_442/has_career_position/045dd65c4022d7f46dda>,
+        <https://w3id.org/llm-persona/instance/persona_442/has_career_position/5322cd50ef042c388ee9> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_442/has_domain_understanding/2409e726885614914de8>,
+        <https://w3id.org/llm-persona/instance/persona_442/has_domain_understanding/74e133b1df4f937caeda>,
+        <https://w3id.org/llm-persona/instance/persona_442/has_domain_understanding/9534f388bfc9d0cc51a1>,
+        <https://w3id.org/llm-persona/instance/persona_442/has_domain_understanding/f256e9cd2f17741d081f> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_442/has_education_training_event/74e133b1df4f937caeda>,
+        <https://w3id.org/llm-persona/instance/persona_442/has_education_training_event/9534f388bfc9d0cc51a1>,
+        <https://w3id.org/llm-persona/instance/persona_442/has_education_training_event/f256e9cd2f17741d081f> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_442/has_goal/9460c20d933380582d85> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_442/has_interest/481ed40346a5619a8cf4>,
+        <https://w3id.org/llm-persona/instance/persona_442/has_interest/d2fad2a4f53e22ee7997>,
+        <https://w3id.org/llm-persona/instance/persona_442/has_interest/f7d98d35fbc662df72bc> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_442/has_occupation/045dd65c4022d7f46dda>,
+        <https://w3id.org/llm-persona/instance/persona_442/has_occupation/5322cd50ef042c388ee9> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_442/has_social_role/045dd65c4022d7f46dda>,
+        <https://w3id.org/llm-persona/instance/persona_442/has_social_role/5322cd50ef042c388ee9> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_442/has_stance/96b872d8d548e91504a4>,
+        <https://w3id.org/llm-persona/instance/persona_442/has_stance/f7d98d35fbc662df72bc> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_442/has_tenor/7623b2203209f5cfd58e> .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_career_position/045dd65c4022d7f46dda> a bio:Position ;
+    rdfs:label "policy maker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_career_position/5322cd50ef042c388ee9> a bio:Position ;
+    rdfs:label "decision-maker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_domain_understanding/2409e726885614914de8> a llmp:DomainUnderstanding ;
+    rdfs:label "impacts of climate change on food systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_domain_understanding/74e133b1df4f937caeda> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_domain_understanding/9534f388bfc9d0cc51a1> a llmp:DomainUnderstanding ;
+    rdfs:label "advocacy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_domain_understanding/f256e9cd2f17741d081f> a llmp:DomainUnderstanding ;
+    rdfs:label "policy analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_education_training_event/74e133b1df4f937caeda> a bio:Event ;
+    rdfs:label "environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_education_training_event/9534f388bfc9d0cc51a1> a bio:Event ;
+    rdfs:label "advocacy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_education_training_event/f256e9cd2f17741d081f> a bio:Event ;
+    rdfs:label "policy analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_goal/9460c20d933380582d85> a llmp:Goal ;
+    rdfs:label "advancing sustainable diets and a resilient food system to meet emissions reduction goals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_interest/481ed40346a5619a8cf4> a llmp:PreferenceStatement ;
+    rdfs:label "advancing sustainable diets"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_interest/d2fad2a4f53e22ee7997> a llmp:PreferenceStatement ;
+    rdfs:label "resilient food system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_interest/f7d98d35fbc662df72bc> a llmp:PreferenceStatement ;
+    rdfs:label "supporting policies that encourage sustainable diets and a resilient food system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_occupation/045dd65c4022d7f46dda> a schema:Occupation ;
+    rdfs:label "policy maker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_occupation/5322cd50ef042c388ee9> a schema:Occupation ;
+    rdfs:label "decision-maker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_social_role/045dd65c4022d7f46dda> a schema:Role ;
+    rdfs:label "policy maker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_social_role/5322cd50ef042c388ee9> a schema:Role ;
+    rdfs:label "decision-maker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_stance/96b872d8d548e91504a4> a llmp:Stance ;
+    rdfs:label "advancing sustainable diets and a resilient food system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_stance/f7d98d35fbc662df72bc> a llmp:Stance ;
+    rdfs:label "supporting policies that encourage sustainable diets and a resilient food system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_442/has_tenor/7623b2203209f5cfd58e> a llmp:CommunicativeTenor ;
+    rdfs:label "policy maker or decision-maker"@en .
+

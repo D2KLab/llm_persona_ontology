@@ -1,0 +1,57 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_122> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_122.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_122/has_career_position/9b98f1e0a86e000b591e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/1012074c46d9e386235b>,
+        <https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/2dbcf878619a22862b1c>,
+        <https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/4c17671410372b4fcd82>,
+        <https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/5600fbf3853f24a84901>,
+        <https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/7611b661fbca71711e67>,
+        <https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/abc232af16c0a99c7ba6> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_122/has_goal/fc1e5bd02f994abac388> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_122/has_interest/2dbcf878619a22862b1c>,
+        <https://w3id.org/llm-persona/instance/persona_122/has_interest/5600fbf3853f24a84901>,
+        <https://w3id.org/llm-persona/instance/persona_122/has_interest/a45458d071317f99f5a5> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_122/has_occupation/9b98f1e0a86e000b591e> .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_career_position/9b98f1e0a86e000b591e> a bio:Position ;
+    rdfs:label "software developer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/1012074c46d9e386235b> a llmp:DomainUnderstanding ;
+    rdfs:label "NVIDIA's CUDA and OpenCL frameworks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/2dbcf878619a22862b1c> a llmp:DomainUnderstanding ;
+    rdfs:label "multidevice and multiplatform computations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/4c17671410372b4fcd82> a llmp:DomainUnderstanding ;
+    rdfs:label "vector expression templates"@en .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/5600fbf3853f24a84901> a llmp:DomainUnderstanding ;
+    rdfs:label "VexCL library"@en .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/7611b661fbca71711e67> a llmp:DomainUnderstanding ;
+    rdfs:label "VexCL's JIT code generation facility"@en .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_domain_understanding/abc232af16c0a99c7ba6> a llmp:DomainUnderstanding ;
+    rdfs:label "OpenCL programming"@en .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_goal/fc1e5bd02f994abac388> a llmp:Goal ;
+    rdfs:label "reduce the amount of boilerplate code needed for developing OpenCL applications"@en .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_interest/2dbcf878619a22862b1c> a llmp:PreferenceStatement ;
+    rdfs:label "multidevice and multiplatform computations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_interest/5600fbf3853f24a84901> a llmp:PreferenceStatement ;
+    rdfs:label "VexCL library"@en .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_interest/a45458d071317f99f5a5> a llmp:PreferenceStatement ;
+    rdfs:label "vector expression templates for OpenCL programming"@en .
+
+<https://w3id.org/llm-persona/instance/persona_122/has_occupation/9b98f1e0a86e000b591e> a schema:Occupation ;
+    rdfs:label "software developer"@en .
+

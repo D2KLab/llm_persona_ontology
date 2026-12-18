@@ -1,0 +1,67 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_345> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_345.txt> ;
+    llmp:hasBeliefOrAssumption "importance of avoiding extraneous viruses"@en,
+        "importance of the relationship between poliovirus vaccines and simian viruses"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_345/has_career_position/7b9ba169d3376f9adc23>,
+        <https://w3id.org/llm-persona/instance/persona_345/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_345/has_domain_understanding/000c24ca95fcb96b1c46>,
+        <https://w3id.org/llm-persona/instance/persona_345/has_domain_understanding/1f2bc98e6d8bc58dee0b>,
+        <https://w3id.org/llm-persona/instance/persona_345/has_domain_understanding/a444986c7ffcebf8f97d> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_345/has_goal/50812d3b33cc0b23b277>,
+        <https://w3id.org/llm-persona/instance/persona_345/has_goal/c049f55fe520e0c4e84d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_345/has_interest/290c38a005d454da567d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_345/has_occupation/7b9ba169d3376f9adc23>,
+        <https://w3id.org/llm-persona/instance/persona_345/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_345/has_preference/c049f55fe520e0c4e84d> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_345/has_social_role/7b9ba169d3376f9adc23>,
+        <https://w3id.org/llm-persona/instance/persona_345/has_social_role/ceba8f1d272776d1bb22> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_345/has_tenor/512821cd3d7a78d8aa87> .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_career_position/7b9ba169d3376f9adc23> a bio:Position ;
+    rdfs:label "pharmaceutical company executive"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_domain_understanding/000c24ca95fcb96b1c46> a llmp:DomainUnderstanding ;
+    rdfs:label "growing and propagating viruses in cell cultures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_domain_understanding/1f2bc98e6d8bc58dee0b> a llmp:DomainUnderstanding ;
+    rdfs:label "risks and challenges of using monkey kidney cells as a growth medium"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_domain_understanding/a444986c7ffcebf8f97d> a llmp:DomainUnderstanding ;
+    rdfs:label "polio vaccine development and production"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_goal/50812d3b33cc0b23b277> a llmp:Goal ;
+    rdfs:label "eliminate or detect contaminants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_goal/c049f55fe520e0c4e84d> a llmp:Goal ;
+    rdfs:label "avoiding extraneous viruses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_interest/290c38a005d454da567d> a llmp:PreferenceStatement ;
+    rdfs:label "the relationship between poliovirus vaccines and the simian viruses present in the cells used for production"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_occupation/7b9ba169d3376f9adc23> a schema:Occupation ;
+    rdfs:label "pharmaceutical company executive"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_preference/c049f55fe520e0c4e84d> a llmp:PreferenceStatement ;
+    rdfs:label "avoiding extraneous viruses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_social_role/7b9ba169d3376f9adc23> a schema:Role ;
+    rdfs:label "pharmaceutical company executive"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_social_role/ceba8f1d272776d1bb22> a schema:Role ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_345/has_tenor/512821cd3d7a78d8aa87> a llmp:CommunicativeTenor ;
+    rdfs:label "scientist or pharmaceutical company executive"@en .
+

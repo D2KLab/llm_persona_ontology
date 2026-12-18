@@ -1,0 +1,62 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_321> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_321.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_321/has_career_position/354759ae4e278f53d0a5>,
+        <https://w3id.org/llm-persona/instance/persona_321/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasEvidenceOrientation llmpv:dataDrivenEvidenceOrientation ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_321/has_goal/192780499370bbde08f6>,
+        <https://w3id.org/llm-persona/instance/persona_321/has_goal/422fe2529f29c91a298d>,
+        <https://w3id.org/llm-persona/instance/persona_321/has_goal/90fad239d4db9a1fb831>,
+        <https://w3id.org/llm-persona/instance/persona_321/has_goal/b8b76dcf238738f5b01f>,
+        <https://w3id.org/llm-persona/instance/persona_321/has_goal/fe98064adbf4c0139a5c> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_321/has_interest/06f07eb048b022507ee2>,
+        <https://w3id.org/llm-persona/instance/persona_321/has_interest/219e7e043624fb0498a9> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_321/has_occupation/354759ae4e278f53d0a5>,
+        <https://w3id.org/llm-persona/instance/persona_321/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_321/has_tenor/58dabd4aff2943985834> ;
+    llmp:hasToolUseBehavior "use data from studies on heart disease and personality traits"@en ;
+    llmp:mayDo "use data from studies on heart disease and personality traits to develop interventions or treatments for heart disease that target emotional well-being"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_career_position/354759ae4e278f53d0a5> a bio:Position ;
+    rdfs:label "clinician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_goal/192780499370bbde08f6> a llmp:Goal ;
+    rdfs:label "hostility"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_goal/422fe2529f29c91a298d> a llmp:Goal ;
+    rdfs:label "develop interventions or treatments for heart disease that target emotional well-being"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_goal/90fad239d4db9a1fb831> a llmp:Goal ;
+    rdfs:label "and other negative emotions contribute to heart disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_goal/b8b76dcf238738f5b01f> a llmp:Goal ;
+    rdfs:label "understand how positive emotions and behaviors can promote heart health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_goal/fe98064adbf4c0139a5c> a llmp:Goal ;
+    rdfs:label "understand how stress"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_interest/06f07eb048b022507ee2> a llmp:PreferenceStatement ;
+    rdfs:label "relationship between emotions and heart health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_interest/219e7e043624fb0498a9> a llmp:PreferenceStatement ;
+    rdfs:label "the role of personality traits and emotions in the development of heart disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_occupation/354759ae4e278f53d0a5> a schema:Occupation ;
+    rdfs:label "clinician"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_321/has_tenor/58dabd4aff2943985834> a llmp:CommunicativeTenor ;
+    rdfs:label "researcher or clinician"@en .
+

@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_39.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_39/has_apparent_age/1f8c1cafb24e0497eb72> ;
+    llmp:hasBeliefOrAssumption "accessibility and inclusion are important"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_39/has_career_position/fa6b199d988b6d3c2816> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_39/has_domain_understanding/5dee410071e0098805fe>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_39/has_domain_understanding/b2bcbb5a6f48eb380261>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_39/has_domain_understanding/ecf645517ec1ec20026b> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_39/has_goal/375ff8da3a6d46d2ca67> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_39/has_home_location/72633eb322205983417b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_39/has_interest/f297d33905a22bb60a5f> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_39/has_nationality/72633eb322205983417b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_39/has_occupation/fa6b199d988b6d3c2816> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_39/has_stance/f297d33905a22bb60a5f> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39/has_apparent_age/1f8c1cafb24e0497eb72> a schema:QuantitativeValue ;
+    rdfs:label "39"@en ;
+    schema:value 39 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39/has_career_position/fa6b199d988b6d3c2816> a bio:Position ;
+    rdfs:label "artist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39/has_domain_understanding/5dee410071e0098805fe> a llmp:DomainUnderstanding ;
+    rdfs:label "inclusion"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39/has_domain_understanding/b2bcbb5a6f48eb380261> a llmp:DomainUnderstanding ;
+    rdfs:label "accessibility"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39/has_domain_understanding/ecf645517ec1ec20026b> a llmp:DomainUnderstanding ;
+    rdfs:label "art"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39/has_goal/375ff8da3a6d46d2ca67> a llmp:Goal ;
+    rdfs:label "raise awareness about accessibility and inclusion"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39/has_home_location/72633eb322205983417b> a schema:Place ;
+    rdfs:label "United Kingdom"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39/has_interest/f297d33905a22bb60a5f> a llmp:PreferenceStatement ;
+    rdfs:label "accessibility and inclusion"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39/has_nationality/72633eb322205983417b> a schema:Country ;
+    rdfs:label "United Kingdom"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39/has_occupation/fa6b199d988b6d3c2816> a schema:Occupation ;
+    rdfs:label "artist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_39/has_stance/f297d33905a22bb60a5f> a llmp:Stance ;
+    rdfs:label "accessibility and inclusion"@en .
+

@@ -1,0 +1,44 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_157> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_157.txt> ;
+    llmp:hasBeliefOrAssumption "making highly accurate predictions"@en,
+        "minimizing bias and variance"@en,
+        "optimizing model performance"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_157/has_career_position/c696ca85e2b096b7c607> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_157/has_domain_understanding/44de438650e20b4940b3>,
+        <https://w3id.org/llm-persona/instance/persona_157/has_domain_understanding/d73850f9379436485c39> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_157/has_goal/f3378bbf78b10aa9cf74> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_157/has_interest/e118691cc1f1b27ed651>,
+        <https://w3id.org/llm-persona/instance/persona_157/has_interest/e17f30397904f5c69fd5>,
+        <https://w3id.org/llm-persona/instance/persona_157/has_interest/e5a6aa377daef5596cce> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_157/has_occupation/c696ca85e2b096b7c607> .
+
+<https://w3id.org/llm-persona/instance/persona_157/has_career_position/c696ca85e2b096b7c607> a bio:Position ;
+    rdfs:label "AI model developer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_157/has_domain_understanding/44de438650e20b4940b3> a llmp:DomainUnderstanding ;
+    rdfs:label "statistical learning techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_157/has_domain_understanding/d73850f9379436485c39> a llmp:DomainUnderstanding ;
+    rdfs:label "machine learning models to identify patterns in data"@en .
+
+<https://w3id.org/llm-persona/instance/persona_157/has_goal/f3378bbf78b10aa9cf74> a llmp:Goal ;
+    rdfs:label "make highly accurate predictions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_157/has_interest/e118691cc1f1b27ed651> a llmp:PreferenceStatement ;
+    rdfs:label "minimizing bias and variance in the model"@en .
+
+<https://w3id.org/llm-persona/instance/persona_157/has_interest/e17f30397904f5c69fd5> a llmp:PreferenceStatement ;
+    rdfs:label "optimizing model performance through model tuning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_157/has_interest/e5a6aa377daef5596cce> a llmp:PreferenceStatement ;
+    rdfs:label "understanding the bias-variance tradeoff and how it affects the accuracy and performance of the model"@en .
+
+<https://w3id.org/llm-persona/instance/persona_157/has_occupation/c696ca85e2b096b7c607> a schema:Occupation ;
+    rdfs:label "AI model developer"@en .
+

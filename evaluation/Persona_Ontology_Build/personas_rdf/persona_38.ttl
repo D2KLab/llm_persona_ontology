@@ -1,0 +1,33 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_38> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_38.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_38/has_career_position/f93675806b777d627bcb> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_38/has_domain_understanding/4dbac6b512b609210247>,
+        <https://w3id.org/llm-persona/instance/persona_38/has_domain_understanding/ab8f19d914c55b0361f6> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_38/has_goal/8116c497ab47526f9a53> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_38/has_interest/657d6c3af191e743c9b5> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_38/has_occupation/f93675806b777d627bcb> .
+
+<https://w3id.org/llm-persona/instance/persona_38/has_career_position/f93675806b777d627bcb> a bio:Position ;
+    rdfs:label "cybersecurity expert"@en .
+
+<https://w3id.org/llm-persona/instance/persona_38/has_domain_understanding/4dbac6b512b609210247> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of encryption methods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_38/has_domain_understanding/ab8f19d914c55b0361f6> a llmp:DomainUnderstanding ;
+    rdfs:label "familiarity with the latest trends and techniques in cybersecurity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_38/has_goal/8116c497ab47526f9a53> a llmp:Goal ;
+    rdfs:label "helping businesses and individuals protect their online identities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_38/has_interest/657d6c3af191e743c9b5> a llmp:PreferenceStatement ;
+    rdfs:label "latest developments in the field"@en .
+
+<https://w3id.org/llm-persona/instance/persona_38/has_occupation/f93675806b777d627bcb> a schema:Occupation ;
+    rdfs:label "cybersecurity expert"@en .
+

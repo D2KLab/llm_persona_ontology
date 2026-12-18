@@ -1,0 +1,80 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_54> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_54.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_54/has_career_position/7c0d608362aca6447164> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/00361b42cdd4035fe019>,
+        <https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/5fb36518bcd88dd03c37>,
+        <https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/832d9a6526af2a82cd3b>,
+        <https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/8ec8ec252e140e7813c9>,
+        <https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/a978b8fcc6c9db068f82>,
+        <https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/c34379d0d80fa94b9b2e> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_54/has_goal/308dca4596161414a7e6>,
+        <https://w3id.org/llm-persona/instance/persona_54/has_goal/c61a4dac8fde46cc06c2> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_54/has_interest/264f6055a9c93b59da37>,
+        <https://w3id.org/llm-persona/instance/persona_54/has_interest/46f91bd2ef2ff555ba02>,
+        <https://w3id.org/llm-persona/instance/persona_54/has_interest/86eb6fdc0948618cc48a>,
+        <https://w3id.org/llm-persona/instance/persona_54/has_interest/c34379d0d80fa94b9b2e>,
+        <https://w3id.org/llm-persona/instance/persona_54/has_interest/cc7d4d8a022a509a89a4>,
+        <https://w3id.org/llm-persona/instance/persona_54/has_interest/d5d86f2b8f6907e93036> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_54/has_occupation/7c0d608362aca6447164> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_54/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_career_position/7c0d608362aca6447164> a bio:Position ;
+    rdfs:label "microbiologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/00361b42cdd4035fe019> a llmp:DomainUnderstanding ;
+    rdfs:label "microaerophilic aquatic environments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/5fb36518bcd88dd03c37> a llmp:DomainUnderstanding ;
+    rdfs:label "genetics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/832d9a6526af2a82cd3b> a llmp:DomainUnderstanding ;
+    rdfs:label "magnetosomes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/8ec8ec252e140e7813c9> a llmp:DomainUnderstanding ;
+    rdfs:label "biochemistry"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/a978b8fcc6c9db068f82> a llmp:DomainUnderstanding ;
+    rdfs:label "molecular biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_domain_understanding/c34379d0d80fa94b9b2e> a llmp:DomainUnderstanding ;
+    rdfs:label "bacterial physiology and behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_goal/308dca4596161414a7e6> a llmp:Goal ;
+    rdfs:label "exploring the potential applications of this knowledge in biotechnology and environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_goal/c61a4dac8fde46cc06c2> a llmp:Goal ;
+    rdfs:label "understanding the mechanisms by which bacteria orient themselves in magnetic fields and how they adapt their behavior in response to changing oxygen levels"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_interest/264f6055a9c93b59da37> a llmp:PreferenceStatement ;
+    rdfs:label "microorganisms with magnetic properties"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_interest/46f91bd2ef2ff555ba02> a llmp:PreferenceStatement ;
+    rdfs:label "magnetosomes and their role in microaerophilic aquatic environments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_interest/86eb6fdc0948618cc48a> a llmp:PreferenceStatement ;
+    rdfs:label "mechanisms by which bacteria orient themselves in magnetic fields"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_interest/c34379d0d80fa94b9b2e> a llmp:PreferenceStatement ;
+    rdfs:label "bacterial physiology and behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_interest/cc7d4d8a022a509a89a4> a llmp:PreferenceStatement ;
+    rdfs:label "potential applications of this knowledge in biotechnology and environmental science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_interest/d5d86f2b8f6907e93036> a llmp:PreferenceStatement ;
+    rdfs:label "how bacteria adapt their behavior in response to changing oxygen levels"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_occupation/7c0d608362aca6447164> a schema:Occupation ;
+    rdfs:label "microbiologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_54/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_423> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_423.txt> ;
+    llmp:hasBeliefOrAssumption "education is a lifelong journey"@en,
+        "education nurtures qualities and skills for personal growth and development"@en,
+        "education transforms lives and creates a better future"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_423/has_career_position/55b015ebca85ac79204c> ;
+    llmp:hasEmotionalTone llmpv:enthusiasticTone ;
+    llmp:hasExpectation "accessible and inclusive education"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_423/has_goal/15240c2b516ee9cc8a34>,
+        <https://w3id.org/llm-persona/instance/persona_423/has_goal/312bcbd563b827907d87>,
+        <https://w3id.org/llm-persona/instance/persona_423/has_goal/4ca3b6ac091a7dd577ab>,
+        <https://w3id.org/llm-persona/instance/persona_423/has_goal/7993bcd67fc763c105d1> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_423/has_interest/1a03bd576653b947667b>,
+        <https://w3id.org/llm-persona/instance/persona_423/has_interest/4407e1d2ed75376ee5e9> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_423/has_occupation/55b015ebca85ac79204c> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_423/has_preference/6bcc866374251098d524> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_423/has_stance/4bc911f3e6d42f5fbc81>,
+        <https://w3id.org/llm-persona/instance/persona_423/has_stance/fca3abec4772b7bf49cb> .
+
+<https://w3id.org/llm-persona/instance/persona_423/has_career_position/55b015ebca85ac79204c> a bio:Position ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_423/has_goal/15240c2b516ee9cc8a34> a llmp:Goal ;
+    rdfs:label "create a better future"@en .
+
+<https://w3id.org/llm-persona/instance/persona_423/has_goal/312bcbd563b827907d87> a llmp:Goal ;
+    rdfs:label "transform lives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_423/has_goal/4ca3b6ac091a7dd577ab> a llmp:Goal ;
+    rdfs:label "nurturing personal growth and development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_423/has_goal/7993bcd67fc763c105d1> a llmp:Goal ;
+    rdfs:label "make education more accessible and inclusive"@en .
+
+<https://w3id.org/llm-persona/instance/persona_423/has_interest/1a03bd576653b947667b> a llmp:PreferenceStatement ;
+    rdfs:label "education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_423/has_interest/4407e1d2ed75376ee5e9> a llmp:PreferenceStatement ;
+    rdfs:label "lifelong learning"@en .
+
+<https://w3id.org/llm-persona/instance/persona_423/has_occupation/55b015ebca85ac79204c> a schema:Occupation ;
+    rdfs:label "educator"@en .
+
+<https://w3id.org/llm-persona/instance/persona_423/has_preference/6bcc866374251098d524> a llmp:PreferenceStatement ;
+    rdfs:label "the power of education to transform lives"@en .
+
+<https://w3id.org/llm-persona/instance/persona_423/has_stance/4bc911f3e6d42f5fbc81> a llmp:Stance ;
+    rdfs:label "lifelong learning is a journey that should never end"@en .
+
+<https://w3id.org/llm-persona/instance/persona_423/has_stance/fca3abec4772b7bf49cb> a llmp:Stance ;
+    rdfs:label "education transforms lives and creates a better future"@en .
+

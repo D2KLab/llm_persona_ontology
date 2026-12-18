@@ -1,0 +1,72 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_281> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_281.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_281/has_career_position/4d2ee5697a1df9e2306a>,
+        <https://w3id.org/llm-persona/instance/persona_281/has_career_position/d442f8999cbdde16bc52> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/1d25d699b638c1f707b1>,
+        <https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/5d9b1c13fb12da1932c6>,
+        <https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/6f533b76e9eb8df2e45a>,
+        <https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/af0fe72cdd726ba479d4>,
+        <https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/bc6502f163d967b2919a>,
+        <https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/cc5861aaf69c6f1a1c79> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_281/has_interest/56a986fc66e39fba4496>,
+        <https://w3id.org/llm-persona/instance/persona_281/has_interest/5d9b1c13fb12da1932c6>,
+        <https://w3id.org/llm-persona/instance/persona_281/has_interest/9afb4ad2f7f9f65b1f9a>,
+        <https://w3id.org/llm-persona/instance/persona_281/has_interest/d5c4bd9e0616e58a50cf>,
+        <https://w3id.org/llm-persona/instance/persona_281/has_interest/f1d5343e639adb02b7f9>,
+        <https://w3id.org/llm-persona/instance/persona_281/has_interest/f536144756dc55762e10> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_281/has_occupation/d442f8999cbdde16bc52> .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_career_position/4d2ee5697a1df9e2306a> a bio:Position ;
+    rdfs:label "specialist in literary theory and criticism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_career_position/d442f8999cbdde16bc52> a bio:Position ;
+    rdfs:label "literature professor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/1d25d699b638c1f707b1> a llmp:DomainUnderstanding ;
+    rdfs:label "literary theory and criticism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/5d9b1c13fb12da1932c6> a llmp:DomainUnderstanding ;
+    rdfs:label "poetics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/6f533b76e9eb8df2e45a> a llmp:DomainUnderstanding ;
+    rdfs:label "T. S. Eliot"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/af0fe72cdd726ba479d4> a llmp:DomainUnderstanding ;
+    rdfs:label "cultural theory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/bc6502f163d967b2919a> a llmp:DomainUnderstanding ;
+    rdfs:label "aesthetics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_domain_understanding/cc5861aaf69c6f1a1c79> a llmp:DomainUnderstanding ;
+    rdfs:label "modernist movement"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_interest/56a986fc66e39fba4496> a llmp:PreferenceStatement ;
+    rdfs:label "intersection of Eliot's work with the ideas of aesthetics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_interest/5d9b1c13fb12da1932c6> a llmp:PreferenceStatement ;
+    rdfs:label "poetics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_interest/9afb4ad2f7f9f65b1f9a> a llmp:PreferenceStatement ;
+    rdfs:label "analysis of Eliot's use of emotion and feeling in his writing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_interest/d5c4bd9e0616e58a50cf> a llmp:PreferenceStatement ;
+    rdfs:label "impact of Eliot's works on contemporary literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_interest/f1d5343e639adb02b7f9> a llmp:PreferenceStatement ;
+    rdfs:label "comparison of Eliot's literary style with that of other modernist writers"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_interest/f536144756dc55762e10> a llmp:PreferenceStatement ;
+    rdfs:label "and cultural theory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_281/has_occupation/d442f8999cbdde16bc52> a schema:Occupation ;
+    rdfs:label "literature professor"@en .
+

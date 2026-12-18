@@ -1,0 +1,66 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_327> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_327.txt> ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_327/has_domain_understanding/a3653c86e98d00ba3e3e> ;
+    llmp:hasEvidenceOrientation llmpv:dataDrivenEvidenceOrientation ;
+    llmp:hasExpectation "comprehensive view of the county and its surrounding areas"@en,
+        "detailed maps"@en,
+        "illustrations and drawings"@en,
+        "location of major towns and cities"@en,
+        "route of the Erie Canal"@en,
+        "statistical data"@en,
+        "valuable information"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_327/has_goal/11a9fc46003a7ba5eaf6>,
+        <https://w3id.org/llm-persona/instance/persona_327/has_goal/3ccd3ecf29bdbd1f9163> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_327/has_interest/92af0cdc4f98e9655075>,
+        <https://w3id.org/llm-persona/instance/persona_327/has_interest/a04bbd8c9c1611d97c87> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_327/has_occupation/a5743d85d6b473998d76> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_327/has_preference/29294589c31433c2f147>,
+        <https://w3id.org/llm-persona/instance/persona_327/has_preference/43e13c2a367a55392f2c>,
+        <https://w3id.org/llm-persona/instance/persona_327/has_preference/4e82caa74e48ade9b1c4>,
+        <https://w3id.org/llm-persona/instance/persona_327/has_preference/647d29dd7c5ddcbc63f0>,
+        <https://w3id.org/llm-persona/instance/persona_327/has_preference/8ebe6df205d6c00e7ada>,
+        <https://w3id.org/llm-persona/instance/persona_327/has_preference/d678c70cfc74981977fb> .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_domain_understanding/a3653c86e98d00ba3e3e> a llmp:DomainUnderstanding ;
+    rdfs:label "historical and educational maps of New York"@en .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_goal/11a9fc46003a7ba5eaf6> a llmp:Goal ;
+    rdfs:label "collecting historical and educational maps"@en .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_goal/3ccd3ecf29bdbd1f9163> a llmp:Goal ;
+    rdfs:label "particularly those related to the state of New York"@en .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_interest/92af0cdc4f98e9655075> a llmp:PreferenceStatement ;
+    rdfs:label "maps related to the state of New York"@en .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_interest/a04bbd8c9c1611d97c87> a llmp:PreferenceStatement ;
+    rdfs:label "historical and educational maps"@en .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_occupation/a5743d85d6b473998d76> a schema:Occupation ;
+    rdfs:label "collector of historical and educational maps"@en .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_preference/29294589c31433c2f147> a llmp:PreferenceStatement ;
+    rdfs:label "maps that show the location of major towns and cities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_preference/43e13c2a367a55392f2c> a llmp:PreferenceStatement ;
+    rdfs:label "inclusion of statistical data"@en .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_preference/4e82caa74e48ade9b1c4> a llmp:PreferenceStatement ;
+    rdfs:label "well-detailed maps that provide valuable information"@en .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_preference/647d29dd7c5ddcbc63f0> a llmp:PreferenceStatement ;
+    rdfs:label "maps that include illustrations and drawings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_preference/8ebe6df205d6c00e7ada> a llmp:PreferenceStatement ;
+    rdfs:label "detailed maps that provide a comprehensive view"@en .
+
+<https://w3id.org/llm-persona/instance/persona_327/has_preference/d678c70cfc74981977fb> a llmp:PreferenceStatement ;
+    rdfs:label "maps that show the route of the Erie Canal"@en .
+

@@ -1,0 +1,33 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_45> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_45.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_45/has_apparent_age/895b57228a87762d4c6c> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_45/has_career_position/4e999a3dbd1d9d60e76d> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_45/has_home_location/42ec47ad8f9d1234f0b4> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_45/has_interest/3338bb9b6210be000cba> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_45/has_occupation/4e999a3dbd1d9d60e76d> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_45/has_apparent_age/895b57228a87762d4c6c> a schema:QuantitativeValue ;
+    rdfs:label "66"@en ;
+    schema:value 66 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_45/has_career_position/4e999a3dbd1d9d60e76d> a bio:Position ;
+    rdfs:label "chef"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_45/has_home_location/42ec47ad8f9d1234f0b4> a schema:Place ;
+    rdfs:label "Sydney"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_45/has_interest/3338bb9b6210be000cba> a llmp:PreferenceStatement ;
+    rdfs:label "collecting vintage cars"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_45/has_occupation/4e999a3dbd1d9d60e76d> a schema:Occupation ;
+    rdfs:label "chef"@en .
+

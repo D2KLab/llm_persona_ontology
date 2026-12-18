@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_8> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_8.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_8/has_career_position/2430438ac1716fb89bdf> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_8/has_interest/0fc927d536e392e2fca8>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/0fd5bd7ce072fb515ab1>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/2e567b289220524096e3>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/2e653ebd52e2a4753f8c>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/3408300e7e4097850b6c>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/52f31c50f0a14a071364>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/b881c21ff945cdc6db80>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/bea2a6ae2cdbe041786c>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/cf359f26dd6246a74758>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/d6e34954debd6aa9f494>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/f1951c2b530e11d47e0d>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/f2a2496731b8ea4bef07>,
+        <https://w3id.org/llm-persona/instance/persona_8/has_interest/fe065a5a42febcf04540> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_8/has_occupation/2430438ac1716fb89bdf> .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_career_position/2430438ac1716fb89bdf> a bio:Position ;
+    rdfs:label "Historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/0fc927d536e392e2fca8> a llmp:PreferenceStatement ;
+    rdfs:label "study of usages of classical Arabic words with the z-r-q root in the Qur'an"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/0fd5bd7ce072fb515ab1> a llmp:PreferenceStatement ;
+    rdfs:label "hadith"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/2e567b289220524096e3> a llmp:PreferenceStatement ;
+    rdfs:label "lives of medieval servants in York's recreated medieval townhouse"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/2e653ebd52e2a4753f8c> a llmp:PreferenceStatement ;
+    rdfs:label "early medical treatises"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/3408300e7e4097850b6c> a llmp:PreferenceStatement ;
+    rdfs:label "and words of adab"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/52f31c50f0a14a071364> a llmp:PreferenceStatement ;
+    rdfs:label "history of medieval crafts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/b881c21ff945cdc6db80> a llmp:PreferenceStatement ;
+    rdfs:label "justice"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/bea2a6ae2cdbe041786c> a llmp:PreferenceStatement ;
+    rdfs:label "the cloth trade in England"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/cf359f26dd6246a74758> a llmp:PreferenceStatement ;
+    rdfs:label "how measurement influenced business"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/d6e34954debd6aa9f494> a llmp:PreferenceStatement ;
+    rdfs:label "history of measurement in the medieval period"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/f1951c2b530e11d47e0d> a llmp:PreferenceStatement ;
+    rdfs:label "and devotion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/f2a2496731b8ea4bef07> a llmp:PreferenceStatement ;
+    rdfs:label "Qur'anic commentaries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_interest/fe065a5a42febcf04540> a llmp:PreferenceStatement ;
+    rdfs:label "history of hair and grooming in the Middle Ages"@en .
+
+<https://w3id.org/llm-persona/instance/persona_8/has_occupation/2430438ac1716fb89bdf> a schema:Occupation ;
+    rdfs:label "Historian"@en .
+

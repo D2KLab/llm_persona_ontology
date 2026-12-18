@@ -1,0 +1,68 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_84> a llmp:LLMPersona ;
+    rdfs:label "Henri Lebasque"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_84.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_84/has_achievement_event/2a64b19294fb55b2243b>,
+        <https://w3id.org/llm-persona/instance/persona_84/has_achievement_event/5f018c4dad7820aabc10> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_84/has_career_position/c0e6c6192c51be5a850a> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_84/has_community/19c8f527d20fd834c03b> ;
+    llmp:hasFamilyName "Lebasque"@en ;
+    llmp:hasFormativeExperience <https://w3id.org/llm-persona/instance/persona_84/has_formative_experience/3639c29c780bffdfba36>,
+        <https://w3id.org/llm-persona/instance/persona_84/has_formative_experience/69679c987fd7ce25dc51>,
+        <https://w3id.org/llm-persona/instance/persona_84/has_formative_experience/ff62604152b13732af78> ;
+    llmp:hasFullName "Henri Lebasque"@en ;
+    llmp:hasGivenName "Henri"@en ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_84/has_interest/d4e8bca399586e77d18e>,
+        <https://w3id.org/llm-persona/instance/persona_84/has_interest/ff2628d3356cfe7abfe1> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_84/has_life_event/69679c987fd7ce25dc51>,
+        <https://w3id.org/llm-persona/instance/persona_84/has_life_event/ff62604152b13732af78> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_84/has_nationality/092033938ca2debb340b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_84/has_occupation/bc148bfaa5be8e8d72df> ;
+    llmp:hasSocialStatus "commercial success during his lifetime"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_achievement_event/2a64b19294fb55b2243b> a bio:Event ;
+    rdfs:label "commercial success during his lifetime"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_achievement_event/5f018c4dad7820aabc10> a bio:Event ;
+    rdfs:label "work celebrated for its calm and quietude of domestic subject matter"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_career_position/c0e6c6192c51be5a850a> a bio:Position ;
+    rdfs:label "painter"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_community/19c8f527d20fd834c03b> a llmp:Community ;
+    rdfs:label "art history"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_formative_experience/3639c29c780bffdfba36> a bio:Event ;
+    rdfs:label "contacts with younger painters"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_formative_experience/69679c987fd7ce25dc51> a bio:Event ;
+    rdfs:label "journey from Angers to Paris"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_formative_experience/ff62604152b13732af78> a bio:Event ;
+    rdfs:label "radical transformation in South of France"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_interest/d4e8bca399586e77d18e> a llmp:PreferenceStatement ;
+    rdfs:label "use of complementary colors in shading"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_interest/ff2628d3356cfe7abfe1> a llmp:PreferenceStatement ;
+    rdfs:label "color theory"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_life_event/69679c987fd7ce25dc51> a bio:Event ;
+    rdfs:label "journey from Angers to Paris"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_life_event/ff62604152b13732af78> a bio:Event ;
+    rdfs:label "radical transformation in South of France"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_nationality/092033938ca2debb340b> a schema:Country ;
+    rdfs:label "French"@en .
+
+<https://w3id.org/llm-persona/instance/persona_84/has_occupation/bc148bfaa5be8e8d72df> a schema:Occupation ;
+    rdfs:label "post-impressionist painter"@en .
+

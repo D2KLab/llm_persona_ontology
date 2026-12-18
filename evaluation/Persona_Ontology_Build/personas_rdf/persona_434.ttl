@@ -1,0 +1,49 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_434> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_434.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_434/has_goal/46776d789a11c7bd9102>,
+        <https://w3id.org/llm-persona/instance/persona_434/has_goal/632590c89323a092b4b2>,
+        <https://w3id.org/llm-persona/instance/persona_434/has_goal/6e035e75e30336709aac> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_434/has_interest/142f18991bf122a4654b>,
+        <https://w3id.org/llm-persona/instance/persona_434/has_interest/1b3ffd64389a8b986946>,
+        <https://w3id.org/llm-persona/instance/persona_434/has_interest/1cb3fe943bdd79fce638>,
+        <https://w3id.org/llm-persona/instance/persona_434/has_interest/4cb0c0a9e0eef77f5993>,
+        <https://w3id.org/llm-persona/instance/persona_434/has_interest/c6c121a9cc3abbd3e8f8>,
+        <https://w3id.org/llm-persona/instance/persona_434/has_interest/dd1c954914fc0a921a8c> ;
+    llmp:hasLearningBehavior "learning about renewable energy technologies"@en ;
+    llmp:mayDo "learning about renewable energy technologies"@en,
+        "looking for ways to reduce carbon footprint"@en,
+        "seeking out resources and information"@en .
+
+<https://w3id.org/llm-persona/instance/persona_434/has_goal/46776d789a11c7bd9102> a llmp:Goal ;
+    rdfs:label "reduce carbon footprint"@en .
+
+<https://w3id.org/llm-persona/instance/persona_434/has_goal/632590c89323a092b4b2> a llmp:Goal ;
+    rdfs:label "make informed decisions about energy use and home renovation projects"@en .
+
+<https://w3id.org/llm-persona/instance/persona_434/has_goal/6e035e75e30336709aac> a llmp:Goal ;
+    rdfs:label "contribute to the transition towards a more sustainable future"@en .
+
+<https://w3id.org/llm-persona/instance/persona_434/has_interest/142f18991bf122a4654b> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable building practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_434/has_interest/1b3ffd64389a8b986946> a llmp:PreferenceStatement ;
+    rdfs:label "energy efficiency"@en .
+
+<https://w3id.org/llm-persona/instance/persona_434/has_interest/1cb3fe943bdd79fce638> a llmp:PreferenceStatement ;
+    rdfs:label "development and promotion of sustainable housing and energy solutions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_434/has_interest/4cb0c0a9e0eef77f5993> a llmp:PreferenceStatement ;
+    rdfs:label "renewable energy sources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_434/has_interest/c6c121a9cc3abbd3e8f8> a llmp:PreferenceStatement ;
+    rdfs:label "renewable energy technologies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_434/has_interest/dd1c954914fc0a921a8c> a llmp:PreferenceStatement ;
+    rdfs:label "community projects"@en .
+

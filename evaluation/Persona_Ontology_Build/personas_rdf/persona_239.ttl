@@ -1,0 +1,64 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_239> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_239.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_239/has_career_position/a1812ea64b3861f85240> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/046b914372a015ee3b86>,
+        <https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/19ee855e5b9b7d4759fb>,
+        <https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/242ff45298ff1240a53f>,
+        <https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/3217fe3853432eac0593>,
+        <https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/97bc653ea98ec37e6d27>,
+        <https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/b3d793e9f51f51dd4482> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_239/has_interest/046b914372a015ee3b86>,
+        <https://w3id.org/llm-persona/instance/persona_239/has_interest/19ee855e5b9b7d4759fb>,
+        <https://w3id.org/llm-persona/instance/persona_239/has_interest/242ff45298ff1240a53f>,
+        <https://w3id.org/llm-persona/instance/persona_239/has_interest/43efa0b906f7edc0237c>,
+        <https://w3id.org/llm-persona/instance/persona_239/has_interest/cecf588a6810eeb9b880> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_239/has_occupation/a1812ea64b3861f85240> .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_career_position/a1812ea64b3861f85240> a bio:Position ;
+    rdfs:label "Georgian literature scholar"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/046b914372a015ee3b86> a llmp:DomainUnderstanding ;
+    rdfs:label "national consciousness"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/19ee855e5b9b7d4759fb> a llmp:DomainUnderstanding ;
+    rdfs:label "and culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/242ff45298ff1240a53f> a llmp:DomainUnderstanding ;
+    rdfs:label "medieval European literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/3217fe3853432eac0593> a llmp:DomainUnderstanding ;
+    rdfs:label "Rustaveli's philosophy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/97bc653ea98ec37e6d27> a llmp:DomainUnderstanding ;
+    rdfs:label "Georgian theatre's role in social thought"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_domain_understanding/b3d793e9f51f51dd4482> a llmp:DomainUnderstanding ;
+    rdfs:label "theatre's reconstruction and restoration efforts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_interest/046b914372a015ee3b86> a llmp:PreferenceStatement ;
+    rdfs:label "national consciousness"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_interest/19ee855e5b9b7d4759fb> a llmp:PreferenceStatement ;
+    rdfs:label "and culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_interest/242ff45298ff1240a53f> a llmp:PreferenceStatement ;
+    rdfs:label "medieval European literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_interest/43efa0b906f7edc0237c> a llmp:PreferenceStatement ;
+    rdfs:label "theatre's role as a home of Georgian social thought"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_interest/cecf588a6810eeb9b880> a llmp:PreferenceStatement ;
+    rdfs:label "the works of Rustaveli"@en .
+
+<https://w3id.org/llm-persona/instance/persona_239/has_occupation/a1812ea64b3861f85240> a schema:Occupation ;
+    rdfs:label "Georgian literature scholar"@en .
+

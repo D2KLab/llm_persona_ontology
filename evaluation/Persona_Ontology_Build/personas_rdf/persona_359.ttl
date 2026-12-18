@@ -1,0 +1,63 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_359> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_359.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_359/has_career_position/9307ee3840564f0c4d42> ;
+    llmp:hasExpectation "safe and smooth flight"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_359/has_goal/931d8c58661ee12951fb>,
+        <https://w3id.org/llm-persona/instance/persona_359/has_goal/d1af0cb7dfbca640edeb>,
+        <https://w3id.org/llm-persona/instance/persona_359/has_goal/e8f020a7cd2fccfc41e0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_359/has_interest/5499a6ad1cecfd413b19>,
+        <https://w3id.org/llm-persona/instance/persona_359/has_interest/62573831656cb9e97262>,
+        <https://w3id.org/llm-persona/instance/persona_359/has_interest/7c8a5bf1b0dbf52eed71> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_359/has_need/eef88b48ec72376caa4c> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_359/has_occupation/9307ee3840564f0c4d42> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_359/has_social_role/9307ee3840564f0c4d42> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_359/has_stance/83fd14fd10b7b8d3bad0> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_359/has_tenor/9307ee3840564f0c4d42> ;
+    llmp:mayDo "look for information on how to maintain and repair these systems"@en ;
+    llmp:usesDecisionCriterion llmpv:costCriterion,
+        llmpv:safetyCriterion,
+        llmpv:speedCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_career_position/9307ee3840564f0c4d42> a bio:Position ;
+    rdfs:label "pilot"@en .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_goal/931d8c58661ee12951fb> a llmp:Goal ;
+    rdfs:label "understanding benefits and disadvantages of flight control systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_goal/d1af0cb7dfbca640edeb> a llmp:Goal ;
+    rdfs:label "ensuring safe and smooth flight"@en .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_goal/e8f020a7cd2fccfc41e0> a llmp:Goal ;
+    rdfs:label "learning about different flight control systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_interest/5499a6ad1cecfd413b19> a llmp:PreferenceStatement ;
+    rdfs:label "fly-by-wire system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_interest/62573831656cb9e97262> a llmp:PreferenceStatement ;
+    rdfs:label "hydraulic flight control system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_interest/7c8a5bf1b0dbf52eed71> a llmp:PreferenceStatement ;
+    rdfs:label "flight control systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_need/eef88b48ec72376caa4c> a llmp:Need ;
+    rdfs:label "information on how to maintain and repair flight control systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_occupation/9307ee3840564f0c4d42> a schema:Occupation ;
+    rdfs:label "pilot"@en .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_social_role/9307ee3840564f0c4d42> a schema:Role ;
+    rdfs:label "pilot"@en .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_stance/83fd14fd10b7b8d3bad0> a llmp:Stance ;
+    rdfs:label "interested in learning about flight control systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_359/has_tenor/9307ee3840564f0c4d42> a llmp:CommunicativeTenor ;
+    rdfs:label "pilot"@en .
+

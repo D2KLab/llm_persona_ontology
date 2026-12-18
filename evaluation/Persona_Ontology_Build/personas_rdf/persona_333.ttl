@@ -1,0 +1,69 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_333> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_333.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_333/has_career_position/8358ead6d781bf910551>,
+        <https://w3id.org/llm-persona/instance/persona_333/has_career_position/8da8d3e515b699c28515> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_333/has_domain_understanding/0fc0cb1706a55e6dc64c>,
+        <https://w3id.org/llm-persona/instance/persona_333/has_domain_understanding/166305761cc30a6ab508>,
+        <https://w3id.org/llm-persona/instance/persona_333/has_domain_understanding/43c6d2196b5cd66f5ab1>,
+        <https://w3id.org/llm-persona/instance/persona_333/has_domain_understanding/dc16fff39b502fb0073f>,
+        <https://w3id.org/llm-persona/instance/persona_333/has_domain_understanding/ff3c0ff8e5d24c1a550d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_333/has_interest/0fc0cb1706a55e6dc64c>,
+        <https://w3id.org/llm-persona/instance/persona_333/has_interest/1ff7bc33514a90873859>,
+        <https://w3id.org/llm-persona/instance/persona_333/has_interest/6b5e3db286d23c7d943a>,
+        <https://w3id.org/llm-persona/instance/persona_333/has_interest/9cf743e708b0fb3ffdb7>,
+        <https://w3id.org/llm-persona/instance/persona_333/has_interest/dc16fff39b502fb0073f>,
+        <https://w3id.org/llm-persona/instance/persona_333/has_interest/ff3c0ff8e5d24c1a550d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_333/has_occupation/8358ead6d781bf910551>,
+        <https://w3id.org/llm-persona/instance/persona_333/has_occupation/8da8d3e515b699c28515> .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_career_position/8358ead6d781bf910551> a bio:Position ;
+    rdfs:label "geneticist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_career_position/8da8d3e515b699c28515> a bio:Position ;
+    rdfs:label "immunologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_domain_understanding/0fc0cb1706a55e6dc64c> a llmp:DomainUnderstanding ;
+    rdfs:label "molecular basis of T-cell alloreactivity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_domain_understanding/166305761cc30a6ab508> a llmp:DomainUnderstanding ;
+    rdfs:label "peptide-binding motifs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_domain_understanding/43c6d2196b5cd66f5ab1> a llmp:DomainUnderstanding ;
+    rdfs:label "HLA supertypes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_domain_understanding/dc16fff39b502fb0073f> a llmp:DomainUnderstanding ;
+    rdfs:label "association between HLA alleles and disease outcomes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_domain_understanding/ff3c0ff8e5d24c1a550d> a llmp:DomainUnderstanding ;
+    rdfs:label "genetic basis of immune responses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_interest/0fc0cb1706a55e6dc64c> a llmp:PreferenceStatement ;
+    rdfs:label "molecular basis of T-cell alloreactivity"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_interest/1ff7bc33514a90873859> a llmp:PreferenceStatement ;
+    rdfs:label "use of HLA supertypes to predict the strength of allogeneic immune responses after transplantation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_interest/6b5e3db286d23c7d943a> a llmp:PreferenceStatement ;
+    rdfs:label "identification of peptide-binding motifs"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_interest/9cf743e708b0fb3ffdb7> a llmp:PreferenceStatement ;
+    rdfs:label "potential of HLA supertypes to guide prediction of the strength of allogeneic immune responses after transplantation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_interest/dc16fff39b502fb0073f> a llmp:PreferenceStatement ;
+    rdfs:label "association between HLA alleles and disease outcomes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_interest/ff3c0ff8e5d24c1a550d> a llmp:PreferenceStatement ;
+    rdfs:label "genetic basis of immune responses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_occupation/8358ead6d781bf910551> a schema:Occupation ;
+    rdfs:label "geneticist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_333/has_occupation/8da8d3e515b699c28515> a schema:Occupation ;
+    rdfs:label "immunologist"@en .
+

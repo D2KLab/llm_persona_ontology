@@ -1,0 +1,20 @@
+hasCareerPosition: pilot
+hasExpectation: safe and smooth flight
+hasGoal:
+- ensuring safe and smooth flight
+- learning about different flight control systems
+- understanding benefits and disadvantages of flight control systems
+hasInterest:
+- flight control systems
+- fly-by-wire system
+- hydraulic flight control system
+hasNeed: information on how to maintain and repair flight control systems
+hasOccupation: pilot
+hasSocialRole: pilot
+hasStance: interested in learning about flight control systems
+hasTenor: pilot
+mayDo: look for information on how to maintain and repair these systems
+usesDecisionCriterion:
+- cost
+- safety
+- speed

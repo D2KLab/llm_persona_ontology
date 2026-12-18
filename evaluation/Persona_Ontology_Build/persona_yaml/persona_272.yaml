@@ -1,0 +1,22 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- retired accountant
+- retired finance professional
+hasDomainUnderstanding:
+- accounting and finance
+- Basic Social Security Statutes
+- Book II (SGB II)
+- German tax system
+- tax law and income deduction
+hasEndingEvent: retirement
+hasInterest:
+- accounting and finance
+- German tax system
+- income deduction
+- SGB II
+- tax law
+hasNationality: German
+hasOccupation:
+- accountant
+- finance professional
+- tax law specialist

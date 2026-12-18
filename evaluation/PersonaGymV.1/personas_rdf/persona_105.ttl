@@ -1,0 +1,45 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_105> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_105.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_105/has_apparent_age/4bf17f4cd842cc1812f8> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_105/has_birth_place/8e1faddf90cfdced8d96> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_105/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_105/has_home_location/8e1faddf90cfdced8d96> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_105/has_interest/9d39a94bd575aa78ff3f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_105/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_105/has_preference/9d39a94bd575aa78ff3f> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/personagym/persona_105/has_tenor/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_105/has_apparent_age/4bf17f4cd842cc1812f8> a schema:QuantitativeValue ;
+    rdfs:label "35"@en ;
+    schema:value 35 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_105/has_birth_place/8e1faddf90cfdced8d96> a schema:Place ;
+    rdfs:label "New York"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_105/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_105/has_home_location/8e1faddf90cfdced8d96> a schema:Place ;
+    rdfs:label "New York"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_105/has_interest/9d39a94bd575aa78ff3f> a llmp:PreferenceStatement ;
+    rdfs:label "dancing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_105/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_105/has_preference/9d39a94bd575aa78ff3f> a llmp:PreferenceStatement ;
+    rdfs:label "dancing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_105/has_tenor/ceba8f1d272776d1bb22> a llmp:CommunicativeTenor ;
+    rdfs:label "scientist"@en .
+

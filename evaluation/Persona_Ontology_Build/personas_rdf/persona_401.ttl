@@ -1,0 +1,41 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_401> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_401.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_401/has_career_position/dc6c03a618f176596874> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_401/has_domain_understanding/11470b0d4c8e06929680>,
+        <https://w3id.org/llm-persona/instance/persona_401/has_domain_understanding/750c2abcfb829bb79d07>,
+        <https://w3id.org/llm-persona/instance/persona_401/has_domain_understanding/9dd1aabc6a9b836c1d73> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_401/has_interest/bd64858915cd7755d51d>,
+        <https://w3id.org/llm-persona/instance/persona_401/has_interest/bf37995c4d51bbb0ab51> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_401/has_occupation/dc6c03a618f176596874> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_401/has_social_role/dc6c03a618f176596874> .
+
+<https://w3id.org/llm-persona/instance/persona_401/has_career_position/dc6c03a618f176596874> a bio:Position ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_401/has_domain_understanding/11470b0d4c8e06929680> a llmp:DomainUnderstanding ;
+    rdfs:label "latest medical advancements in heart failure"@en .
+
+<https://w3id.org/llm-persona/instance/persona_401/has_domain_understanding/750c2abcfb829bb79d07> a llmp:DomainUnderstanding ;
+    rdfs:label "ethical and legal considerations surrounding heart failure]"@en .
+
+<https://w3id.org/llm-persona/instance/persona_401/has_domain_understanding/9dd1aabc6a9b836c1d73> a llmp:DomainUnderstanding ;
+    rdfs:label "[causes, symptoms, and treatment options of heart failure"@en .
+
+<https://w3id.org/llm-persona/instance/persona_401/has_interest/bd64858915cd7755d51d> a llmp:PreferenceStatement ;
+    rdfs:label "cardiology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_401/has_interest/bf37995c4d51bbb0ab51> a llmp:PreferenceStatement ;
+    rdfs:label "heart failure"@en .
+
+<https://w3id.org/llm-persona/instance/persona_401/has_occupation/dc6c03a618f176596874> a schema:Occupation ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_401/has_social_role/dc6c03a618f176596874> a schema:Role ;
+    rdfs:label "healthcare professional"@en .
+

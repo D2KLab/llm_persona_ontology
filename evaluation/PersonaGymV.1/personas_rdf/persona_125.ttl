@@ -1,0 +1,68 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_125.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_125/has_apparent_age/ddc0ed4c28f12534d057> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_125/has_career_position/5b878c9d738a214f8d1b>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_125/has_career_position/dedb905cf540f737a3f2> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_125/has_domain_understanding/2e1897079bb8355dd428>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_125/has_domain_understanding/3f76b82253ea6670ed40> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_125/has_home_location/8e098f3694b8c01180d9> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_125/has_interest/2e1897079bb8355dd428>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_125/has_interest/3f76b82253ea6670ed40> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_125/has_nationality/7fcb7dd7fbb9d558c6ae> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_125/has_occupation/5b878c9d738a214f8d1b> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_125/has_social_role/7febe33f30ed4774f6db>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_125/has_social_role/dedb905cf540f737a3f2> ;
+    llmp:hasSocialStatus "successful"@en ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_125/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_apparent_age/ddc0ed4c28f12534d057> a schema:QuantitativeValue ;
+    rdfs:label "52"@en ;
+    schema:value 52 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_career_position/5b878c9d738a214f8d1b> a bio:Position ;
+    rdfs:label "IT consulting business owner"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_career_position/dedb905cf540f737a3f2> a bio:Position ;
+    rdfs:label "mentor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_domain_understanding/2e1897079bb8355dd428> a llmp:DomainUnderstanding ;
+    rdfs:label "mentoring young professionals"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_domain_understanding/3f76b82253ea6670ed40> a llmp:DomainUnderstanding ;
+    rdfs:label "IT consulting"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_home_location/8e098f3694b8c01180d9> a schema:Place ;
+    rdfs:label "South Africa"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_interest/2e1897079bb8355dd428> a llmp:PreferenceStatement ;
+    rdfs:label "mentoring young professionals"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_interest/3f76b82253ea6670ed40> a llmp:PreferenceStatement ;
+    rdfs:label "IT consulting"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_nationality/7fcb7dd7fbb9d558c6ae> a schema:Country ;
+    rdfs:label "South African"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_occupation/5b878c9d738a214f8d1b> a schema:Occupation ;
+    rdfs:label "IT consulting business owner"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_social_role/7febe33f30ed4774f6db> a schema:Role ;
+    rdfs:label "mother"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_social_role/dedb905cf540f737a3f2> a schema:Role ;
+    rdfs:label "mentor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_125/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

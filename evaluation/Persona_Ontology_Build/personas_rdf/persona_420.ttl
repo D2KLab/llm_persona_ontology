@@ -1,0 +1,84 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_420> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_420.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_420/has_achievement_event/965782a50cb775835aaa> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_420/has_affiliation/f26ff33cc893175c8c4e> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "circular economy"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_420/has_career_position/f49e30f307d007f0a523> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_420/has_community/f3b32318fd60282e987f> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_420/has_domain_understanding/4c0c78b2035867a43be2>,
+        <https://w3id.org/llm-persona/instance/persona_420/has_domain_understanding/55cb3729d2723f2f4ee0>,
+        <https://w3id.org/llm-persona/instance/persona_420/has_domain_understanding/6a4c0f24f4417f69d2ce>,
+        <https://w3id.org/llm-persona/instance/persona_420/has_domain_understanding/7c6db36ff3c036dcfc9c>,
+        <https://w3id.org/llm-persona/instance/persona_420/has_domain_understanding/931472f3ee0607e122ae> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_420/has_goal/3bd501207a54a2bd83bc>,
+        <https://w3id.org/llm-persona/instance/persona_420/has_goal/97cbbdcd7b5b29260f0b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_420/has_interest/4c0c78b2035867a43be2>,
+        <https://w3id.org/llm-persona/instance/persona_420/has_interest/55cb3729d2723f2f4ee0>,
+        <https://w3id.org/llm-persona/instance/persona_420/has_interest/6a4c0f24f4417f69d2ce>,
+        <https://w3id.org/llm-persona/instance/persona_420/has_interest/7c6db36ff3c036dcfc9c>,
+        <https://w3id.org/llm-persona/instance/persona_420/has_interest/931472f3ee0607e122ae> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_420/has_occupation/f49e30f307d007f0a523> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_420/has_social_role/f49e30f307d007f0a523> .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_achievement_event/965782a50cb775835aaa> a bio:Event ;
+    rdfs:label "developed technologies for the downsizing and processing of giant OTR tires"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_affiliation/f26ff33cc893175c8c4e> a schema:Thing ;
+    rdfs:label "Salvadori"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_career_position/f49e30f307d007f0a523> a bio:Position ;
+    rdfs:label "technology entrepreneur"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_community/f3b32318fd60282e987f> a llmp:Community ;
+    rdfs:label "mining tires sector"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_domain_understanding/4c0c78b2035867a43be2> a llmp:DomainUnderstanding ;
+    rdfs:label "tire recycling"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_domain_understanding/55cb3729d2723f2f4ee0> a llmp:DomainUnderstanding ;
+    rdfs:label "mining"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_domain_understanding/6a4c0f24f4417f69d2ce> a llmp:DomainUnderstanding ;
+    rdfs:label "waste management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_domain_understanding/7c6db36ff3c036dcfc9c> a llmp:DomainUnderstanding ;
+    rdfs:label "recycling"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_domain_understanding/931472f3ee0607e122ae> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_goal/3bd501207a54a2bd83bc> a llmp:Goal ;
+    rdfs:label "promoting the circular economy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_goal/97cbbdcd7b5b29260f0b> a llmp:Goal ;
+    rdfs:label "reducing environmental impact"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_interest/4c0c78b2035867a43be2> a llmp:PreferenceStatement ;
+    rdfs:label "tire recycling"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_interest/55cb3729d2723f2f4ee0> a llmp:PreferenceStatement ;
+    rdfs:label "mining"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_interest/6a4c0f24f4417f69d2ce> a llmp:PreferenceStatement ;
+    rdfs:label "waste management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_interest/7c6db36ff3c036dcfc9c> a llmp:PreferenceStatement ;
+    rdfs:label "recycling"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_interest/931472f3ee0607e122ae> a llmp:PreferenceStatement ;
+    rdfs:label "environmental issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_occupation/f49e30f307d007f0a523> a schema:Occupation ;
+    rdfs:label "technology entrepreneur"@en .
+
+<https://w3id.org/llm-persona/instance/persona_420/has_social_role/f49e30f307d007f0a523> a schema:Role ;
+    rdfs:label "technology entrepreneur"@en .
+

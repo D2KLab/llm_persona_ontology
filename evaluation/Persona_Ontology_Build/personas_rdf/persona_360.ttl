@@ -1,0 +1,50 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_360> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_360.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_360/has_career_position/e6d1a79d18dff48d964d> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_360/has_domain_understanding/e00a36e27238aa7edd6a> ;
+    llmp:hasExpectation "conduct in-depth analyses of examples of Japanese literature and arts"@en,
+        "develop ability to speak and write basic Japanese"@en,
+        "gain a thorough understanding of Japanese history and culture"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_360/has_goal/42f578e743e9e88780ba>,
+        <https://w3id.org/llm-persona/instance/persona_360/has_goal/46ec9ad651c6654e9f09>,
+        <https://w3id.org/llm-persona/instance/persona_360/has_goal/c8ffddd6b8db54845a88> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_360/has_interest/1b5b16dc4c430f87bc37>,
+        <https://w3id.org/llm-persona/instance/persona_360/has_interest/6b44d79578c9949bde4c>,
+        <https://w3id.org/llm-persona/instance/persona_360/has_interest/bfe6822ab4b384d6fc84> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_360/has_occupation/e6d1a79d18dff48d964d> .
+
+<https://w3id.org/llm-persona/instance/persona_360/has_career_position/e6d1a79d18dff48d964d> a bio:Position ;
+    rdfs:label "student"@en .
+
+<https://w3id.org/llm-persona/instance/persona_360/has_domain_understanding/e00a36e27238aa7edd6a> a llmp:DomainUnderstanding ;
+    rdfs:label "strong background in other modern foreign languages"@en .
+
+<https://w3id.org/llm-persona/instance/persona_360/has_goal/42f578e743e9e88780ba> a llmp:Goal ;
+    rdfs:label "gain a thorough understanding of Japanese history and culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_360/has_goal/46ec9ad651c6654e9f09> a llmp:Goal ;
+    rdfs:label "develop their ability to speak and write basic Japanese"@en .
+
+<https://w3id.org/llm-persona/instance/persona_360/has_goal/c8ffddd6b8db54845a88> a llmp:Goal ;
+    rdfs:label "conduct in-depth analyses of examples of Japanese literature and arts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_360/has_interest/1b5b16dc4c430f87bc37> a llmp:PreferenceStatement ;
+    rdfs:label "such as those in transnational industries and financial institutions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_360/has_interest/6b44d79578c9949bde4c> a llmp:PreferenceStatement ;
+    rdfs:label "pursuing careers that value a language qualification"@en .
+
+<https://w3id.org/llm-persona/instance/persona_360/has_interest/bfe6822ab4b384d6fc84> a llmp:PreferenceStatement ;
+    rdfs:label "cultural issues and life in historical and contemporary Japan"@en .
+
+<https://w3id.org/llm-persona/instance/persona_360/has_occupation/e6d1a79d18dff48d964d> a schema:Occupation ;
+    rdfs:label "student"@en .
+

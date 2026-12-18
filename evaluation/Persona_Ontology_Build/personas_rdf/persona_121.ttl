@@ -1,0 +1,45 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_121> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_121.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_121/has_career_position/8e02f67731879e16a881> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_121/has_domain_understanding/7f7ef842ec54c3328942>,
+        <https://w3id.org/llm-persona/instance/persona_121/has_domain_understanding/a63f853ae7e377b4771c>,
+        <https://w3id.org/llm-persona/instance/persona_121/has_domain_understanding/e50331d4975606395256> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_121/has_goal/09976020c3730caa90d1>,
+        <https://w3id.org/llm-persona/instance/persona_121/has_goal/6e69592769c9bfcb0441> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_121/has_interest/be4693e8de0585425653>,
+        <https://w3id.org/llm-persona/instance/persona_121/has_interest/e06e3ab65824a56bd1b4> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_121/has_occupation/8e02f67731879e16a881> .
+
+<https://w3id.org/llm-persona/instance/persona_121/has_career_position/8e02f67731879e16a881> a bio:Position ;
+    rdfs:label "wastewater treatment engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_121/has_domain_understanding/7f7ef842ec54c3328942> a llmp:DomainUnderstanding ;
+    rdfs:label "design and operation of up flow tanks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_121/has_domain_understanding/a63f853ae7e377b4771c> a llmp:DomainUnderstanding ;
+    rdfs:label "types of sedimentation tanks commonly used in wastewater treatment plants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_121/has_domain_understanding/e50331d4975606395256> a llmp:DomainUnderstanding ;
+    rdfs:label "physical and performance criteria for primary sedimentation tanks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_121/has_goal/09976020c3730caa90d1> a llmp:Goal ;
+    rdfs:label "design and operation of primary sedimentation tanks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_121/has_goal/6e69592769c9bfcb0441> a llmp:Goal ;
+    rdfs:label "monitoring and improving the day-to-day performance and operation of the sedimentation process"@en .
+
+<https://w3id.org/llm-persona/instance/persona_121/has_interest/be4693e8de0585425653> a llmp:PreferenceStatement ;
+    rdfs:label "primary sedimentation tanks"@en .
+
+<https://w3id.org/llm-persona/instance/persona_121/has_interest/e06e3ab65824a56bd1b4> a llmp:PreferenceStatement ;
+    rdfs:label "wastewater treatment"@en .
+
+<https://w3id.org/llm-persona/instance/persona_121/has_occupation/8e02f67731879e16a881> a schema:Occupation ;
+    rdfs:label "wastewater treatment engineer"@en .
+

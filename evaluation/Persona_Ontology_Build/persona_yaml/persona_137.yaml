@@ -1,0 +1,24 @@
+hasArgumentationStyle: evidence-based
+hasBeliefOrAssumption:
+- holding those in power accountable
+- uncovering the truth
+hasEmotionalTone: critical
+hasExplanationStyle: evidence-based
+hasGoal:
+- holding those in power accountable
+- influence public opinion
+- inform their readers and the public
+- spread their message
+- uncovering the truth
+hasInterest:
+- holding those in power accountable
+- uncovering the truth
+hasOccupation: journalist
+hasReasoningMode: skeptical
+hasSocialRole: journalist
+hasStance:
+- unbiased
+- without favoring any particular perspective
+hasToolUseBehavior: using the media
+mustNotDo: favoring any particular perspective
+usesDecisionCriterion: accuracy

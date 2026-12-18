@@ -1,0 +1,46 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_171> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_171.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_171/has_apparent_age/d9013b3ac73b75f46511> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_171/has_goal/7a801e152e32e910f82c> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_171/has_home_location/fd69e60b1fc1719546c9> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_171/has_interest/a5741d4aad6db50fc69a> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_171/has_nationality/6b3db7423d1b9eed0006> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_171/has_social_role/03a48a70fc37006cc7d8>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_171/has_social_role/e31e1f443ba5da4f9525> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_171/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_171/has_apparent_age/d9013b3ac73b75f46511> a schema:QuantitativeValue ;
+    rdfs:label "49"@en ;
+    schema:value 49 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_171/has_goal/7a801e152e32e910f82c> a llmp:Goal ;
+    rdfs:label "pursuing his passion for surfing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_171/has_home_location/fd69e60b1fc1719546c9> a schema:Place ;
+    rdfs:label "Australia"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_171/has_interest/a5741d4aad6db50fc69a> a llmp:PreferenceStatement ;
+    rdfs:label "surfing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_171/has_nationality/6b3db7423d1b9eed0006> a schema:Country ;
+    rdfs:label "Australian"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_171/has_social_role/03a48a70fc37006cc7d8> a schema:Role ;
+    rdfs:label "single father"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_171/has_social_role/e31e1f443ba5da4f9525> a schema:Role ;
+    rdfs:label "parent"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_171/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

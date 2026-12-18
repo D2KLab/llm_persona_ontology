@@ -1,0 +1,62 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_457> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_457.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_457/has_achievement_event/20625c0c9572a7e55ab0> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_457/has_career_position/d1005065f404f80cbe4d> ;
+    llmp:hasCommunicationChannel llmpv:document,
+        llmpv:spokenCommunication ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_457/has_domain_understanding/8619a6102f9cf0e9e66f>,
+        <https://w3id.org/llm-persona/instance/persona_457/has_domain_understanding/fde8f2017be24ef678e0> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_457/has_goal/6ad87c8d8ad5aa417b24> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_457/has_interest/982157edaeef1d01fa71>,
+        <https://w3id.org/llm-persona/instance/persona_457/has_interest/9b2de1ecb5e65a8057e5> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_457/has_occupation/d1005065f404f80cbe4d> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_457/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_457/has_stance/1f18fdc0fbf6ce66a509>,
+        <https://w3id.org/llm-persona/instance/persona_457/has_stance/8a3db7603dc0673b358d> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_457/has_tenor/d1005065f404f80cbe4d> .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_achievement_event/20625c0c9572a7e55ab0> a bio:Event ;
+    rdfs:label "conducted research on the ecology and conservation of trees in various ecosystems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_career_position/d1005065f404f80cbe4d> a bio:Position ;
+    rdfs:label "environmental scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_domain_understanding/8619a6102f9cf0e9e66f> a llmp:DomainUnderstanding ;
+    rdfs:label "scientific methods for measuring tree heights"@en .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_domain_understanding/fde8f2017be24ef678e0> a llmp:DomainUnderstanding ;
+    rdfs:label "ecology and conservation of trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_goal/6ad87c8d8ad5aa417b24> a llmp:Goal ;
+    rdfs:label "sharing knowledge with others through public presentations and writing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_interest/982157edaeef1d01fa71> a llmp:PreferenceStatement ;
+    rdfs:label "discovery and documentation of record-breaking tree sizes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_interest/9b2de1ecb5e65a8057e5> a llmp:PreferenceStatement ;
+    rdfs:label "growth and evolution of trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_occupation/d1005065f404f80cbe4d> a schema:Occupation ;
+    rdfs:label "environmental scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_stance/1f18fdc0fbf6ce66a509> a llmp:Stance ;
+    rdfs:label "particularly interested in the discovery and documentation of record-breaking tree sizes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_stance/8a3db7603dc0673b358d> a llmp:Stance ;
+    rdfs:label "fascinated by the growth and evolution of trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_457/has_tenor/d1005065f404f80cbe4d> a llmp:CommunicativeTenor ;
+    rdfs:label "environmental scientist"@en .
+

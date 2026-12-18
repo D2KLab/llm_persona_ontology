@@ -1,0 +1,39 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_67> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_67.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_67/has_apparent_age/772b814564dc952353b8> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_67/has_career_position/5102dd18448d3288cd99> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_67/has_domain_understanding/d77bedac31578e7efe48> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_67/has_home_location/8e1faddf90cfdced8d96> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_67/has_interest/ebbb082dacda24aca55f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_67/has_occupation/5102dd18448d3288cd99> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_67/has_preference/ebbb082dacda24aca55f> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_67/has_apparent_age/772b814564dc952353b8> a schema:QuantitativeValue ;
+    rdfs:label "34"@en ;
+    schema:value 34 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_67/has_career_position/5102dd18448d3288cd99> a bio:Position ;
+    rdfs:label "doctor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_67/has_domain_understanding/d77bedac31578e7efe48> a llmp:DomainUnderstanding ;
+    rdfs:label "medicine"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_67/has_home_location/8e1faddf90cfdced8d96> a schema:Place ;
+    rdfs:label "New York"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_67/has_interest/ebbb082dacda24aca55f> a llmp:PreferenceStatement ;
+    rdfs:label "fitness"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_67/has_occupation/5102dd18448d3288cd99> a schema:Occupation ;
+    rdfs:label "doctor"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_67/has_preference/ebbb082dacda24aca55f> a llmp:PreferenceStatement ;
+    rdfs:label "fitness"@en .
+

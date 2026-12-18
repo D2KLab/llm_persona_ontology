@@ -1,0 +1,82 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_416> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_416.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_416/has_domain_understanding/2b496b35eeba73de1216>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_domain_understanding/437cc50b4841060adeaa>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_domain_understanding/cce7d140d96e315592bf> ;
+    llmp:hasExpectation "a way to visualize and understand the forces involved in subduction zones and the principles of faulting"@en,
+        "and energy storage"@en,
+        "friction"@en,
+        "learning how to predict and prepare for earthquakes"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_416/has_goal/343d0d87130aaed32e3f>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_goal/3b097229036dd036aa04>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_goal/5e93612c27ae54b11aac>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_goal/895640ab7b0975dab22e>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_goal/d4eafbfd4b5a0257a374>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_goal/e501a6ad98c6ee3dbe87> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_416/has_interest/053003c441241965ed55>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_interest/226e791f09e08663dc3c>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_interest/3cf7268c94e3274ffb81>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_interest/6a974d8318ac87d5a2c4>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_interest/95e7b05a76d3cc249acf>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_interest/a82f351e5575e025410f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_416/has_occupation/b1ae1df6d4c0ebcc27ef>,
+        <https://w3id.org/llm-persona/instance/persona_416/has_occupation/ea8450ae9269e979e537> .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_domain_understanding/2b496b35eeba73de1216> a llmp:DomainUnderstanding ;
+    rdfs:label "geology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_domain_understanding/437cc50b4841060adeaa> a llmp:DomainUnderstanding ;
+    rdfs:label "seismology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_domain_understanding/cce7d140d96e315592bf> a llmp:DomainUnderstanding ;
+    rdfs:label "or physics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_goal/343d0d87130aaed32e3f> a llmp:Goal ;
+    rdfs:label "understand the principles of faulting"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_goal/3b097229036dd036aa04> a llmp:Goal ;
+    rdfs:label "learn how to predict the occurrence of earthquakes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_goal/5e93612c27ae54b11aac> a llmp:Goal ;
+    rdfs:label "and energy storage"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_goal/895640ab7b0975dab22e> a llmp:Goal ;
+    rdfs:label "visualize and understand the forces involved in subduction zones"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_goal/d4eafbfd4b5a0257a374> a llmp:Goal ;
+    rdfs:label "learn how to prepare for earthquakes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_goal/e501a6ad98c6ee3dbe87> a llmp:Goal ;
+    rdfs:label "friction"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_interest/053003c441241965ed55> a llmp:PreferenceStatement ;
+    rdfs:label "understanding the forces behind earthquakes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_interest/226e791f09e08663dc3c> a llmp:PreferenceStatement ;
+    rdfs:label "learning how to predict the occurrence of earthquakes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_interest/3cf7268c94e3274ffb81> a llmp:PreferenceStatement ;
+    rdfs:label "principles involved in subduction zones"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_interest/6a974d8318ac87d5a2c4> a llmp:PreferenceStatement ;
+    rdfs:label "dynamics of tectonic plate movement"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_interest/95e7b05a76d3cc249acf> a llmp:PreferenceStatement ;
+    rdfs:label "mechanics of earthquakes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_interest/a82f351e5575e025410f> a llmp:PreferenceStatement ;
+    rdfs:label "learning how to prepare for them"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_occupation/b1ae1df6d4c0ebcc27ef> a schema:Occupation ;
+    rdfs:label "seismologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_416/has_occupation/ea8450ae9269e979e537> a schema:Occupation ;
+    rdfs:label "geologist"@en .
+

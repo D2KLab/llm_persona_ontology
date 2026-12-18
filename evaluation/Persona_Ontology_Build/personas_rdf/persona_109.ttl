@@ -1,0 +1,74 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_109> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_109.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_109/has_achievement_event/78034596aa35040cf9fd>,
+        <https://w3id.org/llm-persona/instance/persona_109/has_achievement_event/8b238fb8b775aae886e0> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_109/has_affiliation/0d7f0796eace17a11f98> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_109/has_career_position/7dec124955cf3a57f0ac> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_109/has_community/c07cee0cc39ccb1795fe> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_109/has_domain_understanding/677885d91788c4b89fe2>,
+        <https://w3id.org/llm-persona/instance/persona_109/has_domain_understanding/d671e33668b77ff51c48> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_109/has_goal/f3d1cdb147e7ff9ac81f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_109/has_interest/140afecee0156616f218>,
+        <https://w3id.org/llm-persona/instance/persona_109/has_interest/d671e33668b77ff51c48> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/persona_109/has_nationality/ebd398400e9e011e9260> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_109/has_occupation/94b0d6102606ba23bbd5> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_109/has_social_role/35b2896d036ebd5b3a98>,
+        <https://w3id.org/llm-persona/instance/persona_109/has_social_role/dedb905cf540f737a3f2> ;
+    llmp:hasSocialStatus "highly regarded within their academic community"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_109/has_stance/f3d1cdb147e7ff9ac81f> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_109/has_tenor/7dec124955cf3a57f0ac> .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_achievement_event/78034596aa35040cf9fd> a bio:Event ;
+    rdfs:label "awarded several prestigious teaching and research grants"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_achievement_event/8b238fb8b775aae886e0> a bio:Event ;
+    rdfs:label "published numerous articles in leading academic journals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_affiliation/0d7f0796eace17a11f98> a schema:Thing ;
+    rdfs:label "various professional organizations and committees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_career_position/7dec124955cf3a57f0ac> a bio:Position ;
+    rdfs:label "full professor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_community/c07cee0cc39ccb1795fe> a llmp:Community ;
+    rdfs:label "academic community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_domain_understanding/677885d91788c4b89fe2> a llmp:DomainUnderstanding ;
+    rdfs:label "business administration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_domain_understanding/d671e33668b77ff51c48> a llmp:DomainUnderstanding ;
+    rdfs:label "strategic management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_goal/f3d1cdb147e7ff9ac81f> a llmp:Goal ;
+    rdfs:label "mentoring and guiding the next generation of business leaders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_interest/140afecee0156616f218> a llmp:PreferenceStatement ;
+    rdfs:label "teaching and research"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_interest/d671e33668b77ff51c48> a llmp:PreferenceStatement ;
+    rdfs:label "strategic management"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_nationality/ebd398400e9e011e9260> a schema:Country ;
+    rdfs:label "American"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_occupation/94b0d6102606ba23bbd5> a schema:Occupation ;
+    rdfs:label "professor in the field of business administration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_social_role/35b2896d036ebd5b3a98> a schema:Role ;
+    rdfs:label "guide"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_social_role/dedb905cf540f737a3f2> a schema:Role ;
+    rdfs:label "mentor"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_stance/f3d1cdb147e7ff9ac81f> a llmp:Stance ;
+    rdfs:label "mentoring and guiding the next generation of business leaders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_109/has_tenor/7dec124955cf3a57f0ac> a llmp:CommunicativeTenor ;
+    rdfs:label "full professor"@en .
+

@@ -1,0 +1,111 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_419> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_419.txt> ;
+    llmp:hasBeliefOrAssumption "preventing overgrazing and displacement of wild bison from their natural habitat"@en,
+        "protection and preservation of wild species"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_419/has_career_position/a062caa59a3a6cbd824a>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_career_position/e3bcc663e9c203e395f5> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_419/has_domain_understanding/3cc5b3a2f0a73708e1a0>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_domain_understanding/4f3e9942b016d4e4ef80>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_domain_understanding/8543a17c967760e5a0e4>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_domain_understanding/8fe67eec9a5ac0a6e0aa>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_domain_understanding/d28bb1aae7b7fe2ce543> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_419/has_goal/0ae87a1cd99c78fb0d16>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_goal/40b124f4bb184ae34e26>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_goal/99fabedb3503eae4759c>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_goal/dd3db7b90fe4c72ade11> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_419/has_interest/3cc5b3a2f0a73708e1a0>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_interest/4f3e9942b016d4e4ef80>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_interest/8fe67eec9a5ac0a6e0aa>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_interest/95e4af0aa66c99ce5c7b>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_interest/d28bb1aae7b7fe2ce543>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_interest/d3e4ca61ffc6f126ba93> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_419/has_occupation/a062caa59a3a6cbd824a>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_occupation/e3bcc663e9c203e395f5> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_419/has_social_role/a062caa59a3a6cbd824a>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_social_role/e3bcc663e9c203e395f5> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_419/has_stance/1f64271cbf4147d3da11>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_stance/46f3f7f0e0b17015e5b9>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_stance/6d5e612f25430d4297fc>,
+        <https://w3id.org/llm-persona/instance/persona_419/has_stance/dd3db7b90fe4c72ade11> .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_career_position/a062caa59a3a6cbd824a> a bio:Position ;
+    rdfs:label "wildlife advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_career_position/e3bcc663e9c203e395f5> a bio:Position ;
+    rdfs:label "conservation biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_domain_understanding/3cc5b3a2f0a73708e1a0> a llmp:DomainUnderstanding ;
+    rdfs:label "biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_domain_understanding/4f3e9942b016d4e4ef80> a llmp:DomainUnderstanding ;
+    rdfs:label "coexistence of bison and cattle"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_domain_understanding/8543a17c967760e5a0e4> a llmp:DomainUnderstanding ;
+    rdfs:label "threats to wild bison populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_domain_understanding/8fe67eec9a5ac0a6e0aa> a llmp:DomainUnderstanding ;
+    rdfs:label "and management of wild bison"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_domain_understanding/d28bb1aae7b7fe2ce543> a llmp:DomainUnderstanding ;
+    rdfs:label "ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_goal/0ae87a1cd99c78fb0d16> a llmp:Goal ;
+    rdfs:label "finding solutions to bison and cattle coexistence issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_goal/40b124f4bb184ae34e26> a llmp:Goal ;
+    rdfs:label "preventing overgrazing and displacement of bison from natural habitat"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_goal/99fabedb3503eae4759c> a llmp:Goal ;
+    rdfs:label "protecting and conserving wild bison populations from threats like disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_goal/dd3db7b90fe4c72ade11> a llmp:Goal ;
+    rdfs:label "protection and preservation of wild species"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_interest/3cc5b3a2f0a73708e1a0> a llmp:PreferenceStatement ;
+    rdfs:label "biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_interest/4f3e9942b016d4e4ef80> a llmp:PreferenceStatement ;
+    rdfs:label "coexistence of bison and cattle"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_interest/8fe67eec9a5ac0a6e0aa> a llmp:PreferenceStatement ;
+    rdfs:label "and management of wild bison"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_interest/95e4af0aa66c99ce5c7b> a llmp:PreferenceStatement ;
+    rdfs:label "bison"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_interest/d28bb1aae7b7fe2ce543> a llmp:PreferenceStatement ;
+    rdfs:label "ecology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_interest/d3e4ca61ffc6f126ba93> a llmp:PreferenceStatement ;
+    rdfs:label "wild species"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_occupation/a062caa59a3a6cbd824a> a schema:Occupation ;
+    rdfs:label "wildlife advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_occupation/e3bcc663e9c203e395f5> a schema:Occupation ;
+    rdfs:label "conservation biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_social_role/a062caa59a3a6cbd824a> a schema:Role ;
+    rdfs:label "wildlife advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_social_role/e3bcc663e9c203e395f5> a schema:Role ;
+    rdfs:label "conservation biologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_stance/1f64271cbf4147d3da11> a llmp:Stance ;
+    rdfs:label "advocating for measures to protect and conserve these species"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_stance/46f3f7f0e0b17015e5b9> a llmp:Stance ;
+    rdfs:label "particularly bison"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_stance/6d5e612f25430d4297fc> a llmp:Stance ;
+    rdfs:label "preventing their overgrazing and displacement from their natural habitat"@en .
+
+<https://w3id.org/llm-persona/instance/persona_419/has_stance/dd3db7b90fe4c72ade11> a llmp:Stance ;
+    rdfs:label "protection and preservation of wild species"@en .
+

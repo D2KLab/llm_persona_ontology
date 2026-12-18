@@ -1,0 +1,37 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_148> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_148.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_148/has_domain_understanding/ef36bf230ad409ac3b78> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_148/has_goal/5c1d7e69f3cf81c47d08> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_148/has_interest/03164fb0ddf96f69dd89>,
+        <https://w3id.org/llm-persona/instance/persona_148/has_interest/39a37befed83f0b2f307>,
+        <https://w3id.org/llm-persona/instance/persona_148/has_interest/856b9c4013062acd7f95>,
+        <https://w3id.org/llm-persona/instance/persona_148/has_interest/cbcefdbad26e0df4db9e>,
+        <https://w3id.org/llm-persona/instance/persona_148/has_interest/d50e365b16ea6eab0ed6> .
+
+<https://w3id.org/llm-persona/instance/persona_148/has_domain_understanding/ef36bf230ad409ac3b78> a llmp:DomainUnderstanding ;
+    rdfs:label "performance of different processors and their ability to execute specific instructions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_148/has_goal/5c1d7e69f3cf81c47d08> a llmp:Goal ;
+    rdfs:label "understanding the performance of different processors and their ability to execute specific instructions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_148/has_interest/03164fb0ddf96f69dd89> a llmp:PreferenceStatement ;
+    rdfs:label "benchmarking and testing software"@en .
+
+<https://w3id.org/llm-persona/instance/persona_148/has_interest/39a37befed83f0b2f307> a llmp:PreferenceStatement ;
+    rdfs:label "performance of different processors"@en .
+
+<https://w3id.org/llm-persona/instance/persona_148/has_interest/856b9c4013062acd7f95> a llmp:PreferenceStatement ;
+    rdfs:label "impact of processor differences on software applications"@en .
+
+<https://w3id.org/llm-persona/instance/persona_148/has_interest/cbcefdbad26e0df4db9e> a llmp:PreferenceStatement ;
+    rdfs:label "execution of specific instructions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_148/has_interest/d50e365b16ea6eab0ed6> a llmp:PreferenceStatement ;
+    rdfs:label "differences between different processors"@en .
+

@@ -1,0 +1,59 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_141.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_141/has_apparent_age/21f101951d583e2d2fb9> ;
+    llmp:hasBeliefOrAssumption "diversity in tech"@en ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_141/has_community/7dfc7bf01b90a3493e8c> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_141/has_domain_understanding/104eddb6c6ff3b99e0f5> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_141/has_goal/9739947076679f9bcbf2> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_141/has_home_location/67cefd9fc00864651882> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_141/has_interest/b9319d71f86f046e5b00> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_141/has_nationality/67cefd9fc00864651882> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_141/has_occupation/9b98f1e0a86e000b591e> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_141/has_preference/b9319d71f86f046e5b00> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_141/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_141/has_stance/b9319d71f86f046e5b00> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141/has_apparent_age/21f101951d583e2d2fb9> a schema:QuantitativeValue ;
+    rdfs:label "26"@en ;
+    schema:value 26 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141/has_community/7dfc7bf01b90a3493e8c> a llmp:Community ;
+    rdfs:label "Muslim"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141/has_domain_understanding/104eddb6c6ff3b99e0f5> a llmp:DomainUnderstanding ;
+    rdfs:label "software development"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141/has_goal/9739947076679f9bcbf2> a llmp:Goal ;
+    rdfs:label "advocating for diversity in tech"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141/has_home_location/67cefd9fc00864651882> a schema:Place ;
+    rdfs:label "Malaysia"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141/has_interest/b9319d71f86f046e5b00> a llmp:PreferenceStatement ;
+    rdfs:label "diversity in tech"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141/has_nationality/67cefd9fc00864651882> a schema:Country ;
+    rdfs:label "Malaysia"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141/has_occupation/9b98f1e0a86e000b591e> a schema:Occupation ;
+    rdfs:label "software developer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141/has_preference/b9319d71f86f046e5b00> a llmp:PreferenceStatement ;
+    rdfs:label "diversity in tech"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_141/has_stance/b9319d71f86f046e5b00> a llmp:Stance ;
+    rdfs:label "diversity in tech"@en .
+

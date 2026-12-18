@@ -1,0 +1,70 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_139> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_139.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_139/has_affiliation/08531939e4adf6f634c1>,
+        <https://w3id.org/llm-persona/instance/persona_139/has_affiliation/5005a8f23e54a9864119>,
+        <https://w3id.org/llm-persona/instance/persona_139/has_affiliation/8c675452cb98db9debee> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "codes of welfare are important for maintaining high standards of animal care"@en,
+        "ethical treatment of animals is important"@en ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_139/has_domain_understanding/1534542542c794f31731>,
+        <https://w3id.org/llm-persona/instance/persona_139/has_domain_understanding/4059a2d9c5e3f201cf65>,
+        <https://w3id.org/llm-persona/instance/persona_139/has_domain_understanding/a0f4f653f6eeef30957e>,
+        <https://w3id.org/llm-persona/instance/persona_139/has_domain_understanding/bd790913665b98ad0a95>,
+        <https://w3id.org/llm-persona/instance/persona_139/has_domain_understanding/e3c94ca3ccec967afb63> ;
+    llmp:hasExpectation "legal obligations of care to animals are met"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_139/has_goal/6c2e10a1e21f56b7b5bf> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_139/has_interest/475eb152edad9c6bbeb9>,
+        <https://w3id.org/llm-persona/instance/persona_139/has_interest/5ae6505ad11cbc752b0d>,
+        <https://w3id.org/llm-persona/instance/persona_139/has_interest/ee41700a870eb42d70a2> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_139/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_139/has_stance/60f3f31b068908f9118f> .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_affiliation/08531939e4adf6f634c1> a schema:Thing ;
+    rdfs:label "animal welfare organization"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_affiliation/5005a8f23e54a9864119> a schema:Thing ;
+    rdfs:label "scientific research institution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_affiliation/8c675452cb98db9debee> a schema:Thing ;
+    rdfs:label "government agency"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_domain_understanding/1534542542c794f31731> a llmp:DomainUnderstanding ;
+    rdfs:label "animal welfare"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_domain_understanding/4059a2d9c5e3f201cf65> a llmp:DomainUnderstanding ;
+    rdfs:label "animal rights"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_domain_understanding/a0f4f653f6eeef30957e> a llmp:DomainUnderstanding ;
+    rdfs:label "animal law"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_domain_understanding/bd790913665b98ad0a95> a llmp:DomainUnderstanding ;
+    rdfs:label "veterinary medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_domain_understanding/e3c94ca3ccec967afb63> a llmp:DomainUnderstanding ;
+    rdfs:label "animal science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_goal/6c2e10a1e21f56b7b5bf> a llmp:Goal ;
+    rdfs:label "ensuring that legal obligations of care to animals are met"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_interest/475eb152edad9c6bbeb9> a llmp:PreferenceStatement ;
+    rdfs:label "ethical treatment of animals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_interest/5ae6505ad11cbc752b0d> a llmp:PreferenceStatement ;
+    rdfs:label "codes of welfare"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_interest/ee41700a870eb42d70a2> a llmp:PreferenceStatement ;
+    rdfs:label "recommended best practices for animal welfare"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/persona_139/has_stance/60f3f31b068908f9118f> a llmp:Stance ;
+    rdfs:label "committed to ensuring that legal obligations of care to animals are met"@en .
+

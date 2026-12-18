@@ -1,0 +1,68 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_315> a llmp:LLMPersona ;
+    rdfs:label "Sternglass"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_315.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_315/has_achievement_event/2ff63c976d84f1cacdf3>,
+        <https://w3id.org/llm-persona/instance/persona_315/has_achievement_event/80d5864471712d0e0141>,
+        <https://w3id.org/llm-persona/instance/persona_315/has_achievement_event/b077792c4547a5efb760> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_315/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_315/has_career_position/ea4ad02e43afd2208054> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_315/has_domain_understanding/1efee8ebf001b025d9e8>,
+        <https://w3id.org/llm-persona/instance/persona_315/has_domain_understanding/29d36f7010ba4bc192c1>,
+        <https://w3id.org/llm-persona/instance/persona_315/has_domain_understanding/8eb36c37040e72dd4e7f>,
+        <https://w3id.org/llm-persona/instance/persona_315/has_domain_understanding/ba422497e88ca8bedef8>,
+        <https://w3id.org/llm-persona/instance/persona_315/has_domain_understanding/c9cc3755e360be59da0b> ;
+    llmp:hasFamilyName "Sternglass"@en ;
+    llmp:hasFullName "Sternglass"@en ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_315/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_315/has_occupation/ea4ad02e43afd2208054> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_315/has_social_role/07ac402f124f7258c517> ;
+    llmp:hasSocialStatus "pioneer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_achievement_event/2ff63c976d84f1cacdf3> a bio:Event ;
+    rdfs:label "pioneering work in digital X-rays"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_achievement_event/80d5864471712d0e0141> a bio:Event ;
+    rdfs:label "pioneering work in television camera tubes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_achievement_event/b077792c4547a5efb760> a bio:Event ;
+    rdfs:label "capturing moving images of the first moon walk"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_career_position/ea4ad02e43afd2208054> a bio:Position ;
+    rdfs:label "physicist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_domain_understanding/1efee8ebf001b025d9e8> a llmp:DomainUnderstanding ;
+    rdfs:label "television camera tubes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_domain_understanding/29d36f7010ba4bc192c1> a llmp:DomainUnderstanding ;
+    rdfs:label "medical imaging"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_domain_understanding/8eb36c37040e72dd4e7f> a llmp:DomainUnderstanding ;
+    rdfs:label "digital X-rays"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_domain_understanding/ba422497e88ca8bedef8> a llmp:DomainUnderstanding ;
+    rdfs:label "physics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_domain_understanding/c9cc3755e360be59da0b> a llmp:DomainUnderstanding ;
+    rdfs:label "television"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_occupation/ea4ad02e43afd2208054> a schema:Occupation ;
+    rdfs:label "physicist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_315/has_social_role/07ac402f124f7258c517> a schema:Role ;
+    rdfs:label "pioneer"@en .
+

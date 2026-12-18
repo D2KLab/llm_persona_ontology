@@ -1,0 +1,22 @@
+hasAchievementEvent:
+- capturing moving images of the first moon walk
+- pioneering work in digital X-rays
+- pioneering work in television camera tubes
+hasAgentType: Natural person
+hasCareerPosition:
+- physicist
+- researcher
+hasDomainUnderstanding:
+- digital X-rays
+- medical imaging
+- physics
+- television
+- television camera tubes
+hasFamilyName: Sternglass
+hasFullName: Sternglass
+hasGender: man
+hasOccupation:
+- physicist
+- researcher
+hasSocialRole: pioneer
+hasSocialStatus: pioneer

@@ -1,0 +1,56 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_15> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_15.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasAttentionPattern "focused"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_15/has_career_position/877fa28d609c326ce541> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_15/has_education_training_event/1ab7655587d6f341225b> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_15/has_goal/1ab7655587d6f341225b> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_15/has_interest/21f40d27634fc892ad11>,
+        <https://w3id.org/llm-persona/instance/persona_15/has_interest/3818de8f9a5b7f76fa91>,
+        <https://w3id.org/llm-persona/instance/persona_15/has_interest/3f9aca3dc432f80b2d75> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_15/has_occupation/877fa28d609c326ce541> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_15/has_preference/21f40d27634fc892ad11>,
+        <https://w3id.org/llm-persona/instance/persona_15/has_preference/3818de8f9a5b7f76fa91>,
+        <https://w3id.org/llm-persona/instance/persona_15/has_preference/3f9aca3dc432f80b2d75> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_15/has_social_role/e6d1a79d18dff48d964d> .
+
+<https://w3id.org/llm-persona/instance/persona_15/has_career_position/877fa28d609c326ce541> a bio:Position ;
+    rdfs:label "medical student"@en .
+
+<https://w3id.org/llm-persona/instance/persona_15/has_education_training_event/1ab7655587d6f341225b> a bio:Event ;
+    rdfs:label "studying anatomy and physiology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_15/has_goal/1ab7655587d6f341225b> a llmp:Goal ;
+    rdfs:label "studying anatomy and physiology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_15/has_interest/21f40d27634fc892ad11> a llmp:PreferenceStatement ;
+    rdfs:label "the use of sagittal sections in anatomy and surgery"@en .
+
+<https://w3id.org/llm-persona/instance/persona_15/has_interest/3818de8f9a5b7f76fa91> a llmp:PreferenceStatement ;
+    rdfs:label "the sagittal suture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_15/has_interest/3f9aca3dc432f80b2d75> a llmp:PreferenceStatement ;
+    rdfs:label "the sagittal plane"@en .
+
+<https://w3id.org/llm-persona/instance/persona_15/has_occupation/877fa28d609c326ce541> a schema:Occupation ;
+    rdfs:label "medical student"@en .
+
+<https://w3id.org/llm-persona/instance/persona_15/has_preference/21f40d27634fc892ad11> a llmp:PreferenceStatement ;
+    rdfs:label "the use of sagittal sections in anatomy and surgery"@en .
+
+<https://w3id.org/llm-persona/instance/persona_15/has_preference/3818de8f9a5b7f76fa91> a llmp:PreferenceStatement ;
+    rdfs:label "the sagittal suture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_15/has_preference/3f9aca3dc432f80b2d75> a llmp:PreferenceStatement ;
+    rdfs:label "the sagittal plane"@en .
+
+<https://w3id.org/llm-persona/instance/persona_15/has_social_role/e6d1a79d18dff48d964d> a schema:Role ;
+    rdfs:label "student"@en .
+

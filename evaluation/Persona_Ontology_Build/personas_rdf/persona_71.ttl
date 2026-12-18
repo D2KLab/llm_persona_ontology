@@ -1,0 +1,71 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_71> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_71.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_71/has_domain_understanding/201f3c313a11fe63c3de>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_domain_understanding/66ed15f804ba5df2446e>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_domain_understanding/7e4cc46758d90c8f03f8>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_domain_understanding/bb07eabb467871a93eff> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_71/has_interest/0039b975f7fe6994a5c3>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_interest/0489caf27e1a884ca1c9>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_interest/36f507e83284109620a9>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_interest/63eccfde5d61b7715e9a>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_interest/8faba49f064029d359ba>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_interest/c4580c258755e5f832f8>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_interest/d45932a419c71acb19ff>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_interest/eed09b218a2075e220e2> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_71/has_preference/0fcdec1620f138530d04>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_preference/af8511088add1b4831c3>,
+        <https://w3id.org/llm-persona/instance/persona_71/has_preference/eed09b218a2075e220e2> ;
+    llmp:hasReasoningDepth llmpv:deepReasoning ;
+    llmp:hasReasoningMode llmpv:analyticalReasoning .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_domain_understanding/201f3c313a11fe63c3de> a llmp:DomainUnderstanding ;
+    rdfs:label "and musical techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_domain_understanding/66ed15f804ba5df2446e> a llmp:DomainUnderstanding ;
+    rdfs:label "Mozart's compositions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_domain_understanding/7e4cc46758d90c8f03f8> a llmp:DomainUnderstanding ;
+    rdfs:label "Haydn's quartets and their influence on Mozart"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_domain_understanding/bb07eabb467871a93eff> a llmp:DomainUnderstanding ;
+    rdfs:label "style"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_interest/0039b975f7fe6994a5c3> a llmp:PreferenceStatement ;
+    rdfs:label "classical music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_interest/0489caf27e1a884ca1c9> a llmp:PreferenceStatement ;
+    rdfs:label "String Quartet in C"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_interest/36f507e83284109620a9> a llmp:PreferenceStatement ;
+    rdfs:label "development of chamber music"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_interest/63eccfde5d61b7715e9a> a llmp:PreferenceStatement ;
+    rdfs:label "historical context of Mozart's compositions"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_interest/8faba49f064029d359ba> a llmp:PreferenceStatement ;
+    rdfs:label "Haydn's quartets"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_interest/c4580c258755e5f832f8> a llmp:PreferenceStatement ;
+    rdfs:label "works of Wolfgang Amadeus Mozart"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_interest/d45932a419c71acb19ff> a llmp:PreferenceStatement ;
+    rdfs:label "influence of Haydn's quartet writing on Mozart's own"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_interest/eed09b218a2075e220e2> a llmp:PreferenceStatement ;
+    rdfs:label "K.465 'Dissonant"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_preference/0fcdec1620f138530d04> a llmp:PreferenceStatement ;
+    rdfs:label "listening to and analyzing the works of Wolfgang Amadeus Mozart"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_preference/af8511088add1b4831c3> a llmp:PreferenceStatement ;
+    rdfs:label "the String Quartet in C"@en .
+
+<https://w3id.org/llm-persona/instance/persona_71/has_preference/eed09b218a2075e220e2> a llmp:PreferenceStatement ;
+    rdfs:label "K.465 'Dissonant"@en .
+

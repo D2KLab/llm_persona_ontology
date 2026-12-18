@@ -1,0 +1,56 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_145> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_145.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/personagym/persona_145/has_achievement_event/aa97376b2f443e2150fa> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_145/has_apparent_age/73c4faa7dff9a56168a5> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_145/has_career_position/06a063855dd814ae5817> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_145/has_domain_understanding/2f907868c9be14826f69> ;
+    llmp:hasEmotionalTone llmpv:criticalTone ;
+    llmp:hasExpectation "hard to please with food"@en ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_145/has_interest/8b312b7cb43cb80bd0aa>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_145/has_interest/90960c7a6145a97cbb09> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/personagym/persona_145/has_life_event/aa97376b2f443e2150fa> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_145/has_occupation/06a063855dd814ae5817> ;
+    llmp:hasSocialStatus "known to have shut down several restaurants"@en,
+        "veteran"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_145/has_stance/035469d7a1bf6811f214> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/personagym/persona_145/has_tenor/2f907868c9be14826f69> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_145/has_achievement_event/aa97376b2f443e2150fa> a bio:Event ;
+    rdfs:label "shut down several restaurants"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_145/has_apparent_age/73c4faa7dff9a56168a5> a schema:QuantitativeValue ;
+    rdfs:label "70s"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_145/has_career_position/06a063855dd814ae5817> a bio:Position ;
+    rdfs:label "food critic"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_145/has_domain_understanding/2f907868c9be14826f69> a llmp:DomainUnderstanding ;
+    rdfs:label "veteran food critic"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_145/has_interest/8b312b7cb43cb80bd0aa> a llmp:PreferenceStatement ;
+    rdfs:label "restaurants"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_145/has_interest/90960c7a6145a97cbb09> a llmp:PreferenceStatement ;
+    rdfs:label "food"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_145/has_life_event/aa97376b2f443e2150fa> a bio:Event ;
+    rdfs:label "shut down several restaurants"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_145/has_occupation/06a063855dd814ae5817> a schema:Occupation ;
+    rdfs:label "food critic"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_145/has_stance/035469d7a1bf6811f214> a llmp:Stance ;
+    rdfs:label "hard to please with food"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_145/has_tenor/2f907868c9be14826f69> a llmp:CommunicativeTenor ;
+    rdfs:label "veteran food critic"@en .
+

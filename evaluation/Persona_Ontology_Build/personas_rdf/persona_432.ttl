@@ -1,0 +1,62 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_432> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_432.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_432/has_career_position/8d293c66b64b15d9f0f0>,
+        <https://w3id.org/llm-persona/instance/persona_432/has_career_position/e5bec63243674380b7cf> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_432/has_domain_understanding/1e3ce7aa16c3fd1a7a5c>,
+        <https://w3id.org/llm-persona/instance/persona_432/has_domain_understanding/5c666cc873c18cce750a>,
+        <https://w3id.org/llm-persona/instance/persona_432/has_domain_understanding/abeddbc60c46016638dd> ;
+    llmp:hasExpectation "information and resources to improve tree health and survival"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_432/has_goal/58476c81c52ed0fb1ed8>,
+        <https://w3id.org/llm-persona/instance/persona_432/has_goal/851800a50cd6949a2138> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_432/has_interest/1e3ce7aa16c3fd1a7a5c>,
+        <https://w3id.org/llm-persona/instance/persona_432/has_interest/7a9ac4cf6a34d942b41e>,
+        <https://w3id.org/llm-persona/instance/persona_432/has_interest/c78d625669962602d595> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_432/has_need/f0e0d9fd9ec6b0a9ba0c> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_432/has_occupation/8d293c66b64b15d9f0f0>,
+        <https://w3id.org/llm-persona/instance/persona_432/has_occupation/e5bec63243674380b7cf> .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_career_position/8d293c66b64b15d9f0f0> a bio:Position ;
+    rdfs:label "professional horticulturist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_career_position/e5bec63243674380b7cf> a bio:Position ;
+    rdfs:label "tree care specialist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_domain_understanding/1e3ce7aa16c3fd1a7a5c> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of fungi and bacteria on tree health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_domain_understanding/5c666cc873c18cce750a> a llmp:DomainUnderstanding ;
+    rdfs:label "pruning and caring for winter-damaged trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_domain_understanding/abeddbc60c46016638dd> a llmp:DomainUnderstanding ;
+    rdfs:label "salvaging and regrowing damaged trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_goal/58476c81c52ed0fb1ed8> a llmp:Goal ;
+    rdfs:label "salvaging and regrowing trees that have sustained significant damage"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_goal/851800a50cd6949a2138> a llmp:Goal ;
+    rdfs:label "improving the health and survival of their own trees or those in their community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_interest/1e3ce7aa16c3fd1a7a5c> a llmp:PreferenceStatement ;
+    rdfs:label "effects of fungi and bacteria on tree health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_interest/7a9ac4cf6a34d942b41e> a llmp:PreferenceStatement ;
+    rdfs:label "how to prevent further injury"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_interest/c78d625669962602d595> a llmp:PreferenceStatement ;
+    rdfs:label "pruning and caring for trees"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_need/f0e0d9fd9ec6b0a9ba0c> a llmp:Need ;
+    rdfs:label "information and resources to help them improve the health and survival of their own trees or those in their community"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_occupation/8d293c66b64b15d9f0f0> a schema:Occupation ;
+    rdfs:label "professional horticulturist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_432/has_occupation/e5bec63243674380b7cf> a schema:Occupation ;
+    rdfs:label "tree care specialist"@en .
+

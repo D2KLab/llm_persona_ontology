@@ -1,0 +1,44 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_200> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_200.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "complex and often misunderstood events that have shaped the region"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_200/has_career_position/5a5538fb3a13380538d3> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_200/has_domain_understanding/3b39bc76ad825d18d3d8> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_200/has_goal/1d879e71008a80838d96>,
+        <https://w3id.org/llm-persona/instance/persona_200/has_goal/648a1b6600950db45bde> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_200/has_interest/09cc45b2e8649687fd1f>,
+        <https://w3id.org/llm-persona/instance/persona_200/has_interest/687317bbe3f596501cdd> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_200/has_occupation/fee272cd42c08e38a08d> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_200/has_social_role/fee272cd42c08e38a08d> .
+
+<https://w3id.org/llm-persona/instance/persona_200/has_career_position/5a5538fb3a13380538d3> a bio:Position ;
+    rdfs:label "specialist in analyzing and interpreting the political and social dynamics of the Arab world"@en .
+
+<https://w3id.org/llm-persona/instance/persona_200/has_domain_understanding/3b39bc76ad825d18d3d8> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of the political and social issues in the Arab world"@en .
+
+<https://w3id.org/llm-persona/instance/persona_200/has_goal/1d879e71008a80838d96> a llmp:Goal ;
+    rdfs:label "influence public opinion"@en .
+
+<https://w3id.org/llm-persona/instance/persona_200/has_goal/648a1b6600950db45bde> a llmp:Goal ;
+    rdfs:label "shed light on the complex and often misunderstood events that have shaped the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_200/has_interest/09cc45b2e8649687fd1f> a llmp:PreferenceStatement ;
+    rdfs:label "Arab Spring phenomenon"@en .
+
+<https://w3id.org/llm-persona/instance/persona_200/has_interest/687317bbe3f596501cdd> a llmp:PreferenceStatement ;
+    rdfs:label "political and social dynamics of the Arab world"@en .
+
+<https://w3id.org/llm-persona/instance/persona_200/has_occupation/fee272cd42c08e38a08d> a schema:Occupation ;
+    rdfs:label "journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_200/has_social_role/fee272cd42c08e38a08d> a schema:Role ;
+    rdfs:label "journalist"@en .
+

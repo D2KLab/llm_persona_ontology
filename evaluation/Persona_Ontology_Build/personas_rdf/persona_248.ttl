@@ -1,0 +1,64 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_248> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_248.txt> ;
+    llmp:hasCognitiveFlexibility llmpv:flexibleCognitiveFlexibility ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_248/has_domain_understanding/7b15777344d9046a6a85>,
+        <https://w3id.org/llm-persona/instance/persona_248/has_domain_understanding/8b48aae8c5d452f3299b>,
+        <https://w3id.org/llm-persona/instance/persona_248/has_domain_understanding/f51bfb678101e2942c01> ;
+    llmp:hasErrorHandlingBehavior "research and troubleshoot issues"@en ;
+    llmp:hasExecutionBehavior "experimenting with different growing techniques"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_248/has_goal/74e8c172f42e4078491a>,
+        <https://w3id.org/llm-persona/instance/persona_248/has_goal/7d3ba486943f3fb86e89> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_248/has_home_location/9dc7f8c96bd369fc97d0> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_248/has_interest/0fd00fcb77da5f61737d>,
+        <https://w3id.org/llm-persona/instance/persona_248/has_interest/7b15777344d9046a6a85>,
+        <https://w3id.org/llm-persona/instance/persona_248/has_interest/7d3ba486943f3fb86e89> ;
+    llmp:hasLearningBehavior "interested in learning more about history and biology"@en,
+        "willing to research and troubleshoot"@en ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_248/has_occupation/0c4aa145fb71cc55b635> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_248/has_preference/f812149c870ec25234f0> ;
+    llmp:hasReasoningMode llmpv:analyticalReasoning ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_248/has_social_role/0c4aa145fb71cc55b635> .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_domain_understanding/7b15777344d9046a6a85> a llmp:DomainUnderstanding ;
+    rdfs:label "history and biology of sago palms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_domain_understanding/8b48aae8c5d452f3299b> a llmp:DomainUnderstanding ;
+    rdfs:label "specific growing requirements of sago palms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_domain_understanding/f51bfb678101e2942c01> a llmp:DomainUnderstanding ;
+    rdfs:label "various pests and diseases that can affect sago palms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_goal/74e8c172f42e4078491a> a llmp:Goal ;
+    rdfs:label "improving the health and appearance of sago palms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_goal/7d3ba486943f3fb86e89> a llmp:Goal ;
+    rdfs:label "growing and maintaining sago palms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_home_location/9dc7f8c96bd369fc97d0> a schema:Place ;
+    rdfs:label "home or garden"@en .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_interest/0fd00fcb77da5f61737d> a llmp:PreferenceStatement ;
+    rdfs:label "pests and diseases of sago palms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_interest/7b15777344d9046a6a85> a llmp:PreferenceStatement ;
+    rdfs:label "history and biology of sago palms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_interest/7d3ba486943f3fb86e89> a llmp:PreferenceStatement ;
+    rdfs:label "growing and maintaining sago palms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_occupation/0c4aa145fb71cc55b635> a schema:Occupation ;
+    rdfs:label "gardening enthusiast"@en .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_preference/f812149c870ec25234f0> a llmp:PreferenceStatement ;
+    rdfs:label "experimenting with different growing techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_248/has_social_role/0c4aa145fb71cc55b635> a schema:Role ;
+    rdfs:label "gardening enthusiast"@en .
+

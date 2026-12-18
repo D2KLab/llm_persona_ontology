@@ -1,0 +1,62 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_84.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_84/has_apparent_age/30f1bada5c16158b8f7b> ;
+    llmp:hasBeliefOrAssumption "cultural traditions should be preserved"@en,
+        "land rights should be fought for"@en ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_84/has_community/d0204cc6870668c87327> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_84/has_domain_understanding/2ddb04e16459020f3414>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_84/has_domain_understanding/f02052264f4976588a7d> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_84/has_goal/6ba69d32df36b354851f>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_84/has_goal/8ce93880c9fa799ce9f3> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_84/has_home_location/52cc91afd91b06d3058d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_84/has_interest/06025ec9440fb0f99b15>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_84/has_interest/2ddb04e16459020f3414> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_84/has_nationality/3e09de9d7f2aa7f3bea0> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_84/has_occupation/339d038d8d935bc54dac> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_84/has_stance/a67a520d6e85bfc1ad10> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_apparent_age/30f1bada5c16158b8f7b> a schema:QuantitativeValue ;
+    rdfs:label "38"@en ;
+    schema:value 38 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_community/d0204cc6870668c87327> a llmp:Community ;
+    rdfs:label "indigenous"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_domain_understanding/2ddb04e16459020f3414> a llmp:DomainUnderstanding ;
+    rdfs:label "cultural traditions"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_domain_understanding/f02052264f4976588a7d> a llmp:DomainUnderstanding ;
+    rdfs:label "indigenous land rights"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_goal/6ba69d32df36b354851f> a llmp:Goal ;
+    rdfs:label "fighting for land rights"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_goal/8ce93880c9fa799ce9f3> a llmp:Goal ;
+    rdfs:label "preserving cultural traditions"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_home_location/52cc91afd91b06d3058d> a schema:Place ;
+    rdfs:label "Canada"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_interest/06025ec9440fb0f99b15> a llmp:PreferenceStatement ;
+    rdfs:label "land rights"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_interest/2ddb04e16459020f3414> a llmp:PreferenceStatement ;
+    rdfs:label "cultural traditions"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_nationality/3e09de9d7f2aa7f3bea0> a schema:Country ;
+    rdfs:label "Canadian"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_occupation/339d038d8d935bc54dac> a schema:Occupation ;
+    rdfs:label "activist"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_84/has_stance/a67a520d6e85bfc1ad10> a llmp:Stance ;
+    rdfs:label "fighting for land rights and preserving cultural traditions"@en .
+

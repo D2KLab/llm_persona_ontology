@@ -1,0 +1,56 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_250> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_250.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_250/has_career_position/f8b5566479a02dfe19b0> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_250/has_domain_understanding/a1a520a2733733530663> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_250/has_goal/5bfdef8fdac6b0f6586a>,
+        <https://w3id.org/llm-persona/instance/persona_250/has_goal/ee12c3bea870fac33357> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_250/has_interest/03d7a8786ab2c9199fa5>,
+        <https://w3id.org/llm-persona/instance/persona_250/has_interest/27c9f8f1977d4e2a50da> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_250/has_occupation/f8b5566479a02dfe19b0> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_250/has_social_role/35b2896d036ebd5b3a98>,
+        <https://w3id.org/llm-persona/instance/persona_250/has_social_role/f8b5566479a02dfe19b0> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_250/has_stance/4de3eb54334687226cf8> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_250/has_tenor/f8b5566479a02dfe19b0> ;
+    llmp:hasToolUseBehavior "uses the LEED System"@en ;
+    llmp:hasVocabularyRegister llmpv:professionalRegister .
+
+<https://w3id.org/llm-persona/instance/persona_250/has_career_position/f8b5566479a02dfe19b0> a bio:Position ;
+    rdfs:label "sustainability professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_250/has_domain_understanding/a1a520a2733733530663> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable about the LEED System"@en .
+
+<https://w3id.org/llm-persona/instance/persona_250/has_goal/5bfdef8fdac6b0f6586a> a llmp:Goal ;
+    rdfs:label "promoting sustainable building practices within their organization"@en .
+
+<https://w3id.org/llm-persona/instance/persona_250/has_goal/ee12c3bea870fac33357> a llmp:Goal ;
+    rdfs:label "guiding the entire company towards building green"@en .
+
+<https://w3id.org/llm-persona/instance/persona_250/has_interest/03d7a8786ab2c9199fa5> a llmp:PreferenceStatement ;
+    rdfs:label "LEED certification"@en .
+
+<https://w3id.org/llm-persona/instance/persona_250/has_interest/27c9f8f1977d4e2a50da> a llmp:PreferenceStatement ;
+    rdfs:label "green buildings and their benefits"@en .
+
+<https://w3id.org/llm-persona/instance/persona_250/has_occupation/f8b5566479a02dfe19b0> a schema:Occupation ;
+    rdfs:label "sustainability professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_250/has_social_role/35b2896d036ebd5b3a98> a schema:Role ;
+    rdfs:label "guide"@en .
+
+<https://w3id.org/llm-persona/instance/persona_250/has_social_role/f8b5566479a02dfe19b0> a schema:Role ;
+    rdfs:label "sustainability professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_250/has_stance/4de3eb54334687226cf8> a llmp:Stance ;
+    rdfs:label "dedicated to responsible and sustainable building practices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_250/has_tenor/f8b5566479a02dfe19b0> a llmp:CommunicativeTenor ;
+    rdfs:label "sustainability professional"@en .
+

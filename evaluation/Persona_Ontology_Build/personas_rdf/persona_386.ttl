@@ -1,0 +1,56 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_386> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_386.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_386/has_career_position/6b14bf659f70fb8c3e4e>,
+        <https://w3id.org/llm-persona/instance/persona_386/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_386/has_domain_understanding/6072660bcf1c79f57f36> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_386/has_goal/095db3fbc2461b237deb>,
+        <https://w3id.org/llm-persona/instance/persona_386/has_goal/269c9a3d4edf648bf7bf>,
+        <https://w3id.org/llm-persona/instance/persona_386/has_goal/cf3cc86c7297bdb6b008> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_386/has_interest/6072660bcf1c79f57f36>,
+        <https://w3id.org/llm-persona/instance/persona_386/has_interest/b61bc12d6c60696f70d7>,
+        <https://w3id.org/llm-persona/instance/persona_386/has_interest/bd8aa4e483270ac67541> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_386/has_occupation/6b14bf659f70fb8c3e4e>,
+        <https://w3id.org/llm-persona/instance/persona_386/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:mayDo "learn about innovative technologies and methods being developed to mitigate the impact of wind turbines on wildlife"@en .
+
+<https://w3id.org/llm-persona/instance/persona_386/has_career_position/6b14bf659f70fb8c3e4e> a bio:Position ;
+    rdfs:label "conservation scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_386/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_386/has_domain_understanding/6072660bcf1c79f57f36> a llmp:DomainUnderstanding ;
+    rdfs:label "wind energy and its impact on wildlife"@en .
+
+<https://w3id.org/llm-persona/instance/persona_386/has_goal/095db3fbc2461b237deb> a llmp:Goal ;
+    rdfs:label "discuss findings with other experts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_386/has_goal/269c9a3d4edf648bf7bf> a llmp:Goal ;
+    rdfs:label "present latest research on wind energy and wildlife impact"@en .
+
+<https://w3id.org/llm-persona/instance/persona_386/has_goal/cf3cc86c7297bdb6b008> a llmp:Goal ;
+    rdfs:label "network with industry professionals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_386/has_interest/6072660bcf1c79f57f36> a llmp:PreferenceStatement ;
+    rdfs:label "wind energy and its impact on wildlife"@en .
+
+<https://w3id.org/llm-persona/instance/persona_386/has_interest/b61bc12d6c60696f70d7> a llmp:PreferenceStatement ;
+    rdfs:label "innovative technologies and methods being developed to mitigate the impact of wind turbines on wildlife"@en .
+
+<https://w3id.org/llm-persona/instance/persona_386/has_interest/bd8aa4e483270ac67541> a llmp:PreferenceStatement ;
+    rdfs:label "particularly bats and eagles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_386/has_occupation/6b14bf659f70fb8c3e4e> a schema:Occupation ;
+    rdfs:label "conservation scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_386/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+

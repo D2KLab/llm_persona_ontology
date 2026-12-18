@@ -1,0 +1,86 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_247> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_247.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "passionate about understanding and implementing sustainable solutions in the built environment"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_247/has_career_position/6b14bf659f70fb8c3e4e>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_career_position/de10874b8e939b0f67d4>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_career_position/df229e387e543686375b> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_247/has_domain_understanding/11a3ce39cfe90617155b>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_domain_understanding/5c8807c003bef1bf8c54>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_domain_understanding/82e304d34a2fb9a643f7>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_domain_understanding/97420ca7febf140bc5bb>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_domain_understanding/df2a12104ca5179a8030> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_247/has_goal/9701cb77e925411d929d> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_247/has_interest/11a3ce39cfe90617155b>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_interest/512f64b92a26c998abf2>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_interest/5c8807c003bef1bf8c54>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_interest/97420ca7febf140bc5bb>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_interest/ecdbd3d3b7c88200422e> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_247/has_occupation/6b14bf659f70fb8c3e4e>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_occupation/de10874b8e939b0f67d4>,
+        <https://w3id.org/llm-persona/instance/persona_247/has_occupation/df229e387e543686375b> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_247/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:mayDo "engage with the community and policymakers to promote sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_career_position/6b14bf659f70fb8c3e4e> a bio:Position ;
+    rdfs:label "conservation scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_career_position/de10874b8e939b0f67d4> a bio:Position ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_career_position/df229e387e543686375b> a bio:Position ;
+    rdfs:label "architect"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_domain_understanding/11a3ce39cfe90617155b> a llmp:DomainUnderstanding ;
+    rdfs:label "the role of cultural institutions in addressing energy consumption issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_domain_understanding/5c8807c003bef1bf8c54> a llmp:DomainUnderstanding ;
+    rdfs:label "sustainable climate control strategies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_domain_understanding/82e304d34a2fb9a643f7> a llmp:DomainUnderstanding ;
+    rdfs:label "history and architecture of historic buildings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_domain_understanding/97420ca7febf140bc5bb> a llmp:DomainUnderstanding ;
+    rdfs:label "conservation of cultural heritage"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_domain_understanding/df2a12104ca5179a8030> a llmp:DomainUnderstanding ;
+    rdfs:label "managing indoor climates in historic buildings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_goal/9701cb77e925411d929d> a llmp:Goal ;
+    rdfs:label "promote sustainability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_interest/11a3ce39cfe90617155b> a llmp:PreferenceStatement ;
+    rdfs:label "the role of cultural institutions in addressing energy consumption issues"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_interest/512f64b92a26c998abf2> a llmp:PreferenceStatement ;
+    rdfs:label "the role of historic buildings in managing indoor climates"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_interest/5c8807c003bef1bf8c54> a llmp:PreferenceStatement ;
+    rdfs:label "sustainable climate control strategies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_interest/97420ca7febf140bc5bb> a llmp:PreferenceStatement ;
+    rdfs:label "conservation of cultural heritage"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_interest/ecdbd3d3b7c88200422e> a llmp:PreferenceStatement ;
+    rdfs:label "the history and architecture of historic buildings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_occupation/6b14bf659f70fb8c3e4e> a schema:Occupation ;
+    rdfs:label "conservation scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_occupation/de10874b8e939b0f67d4> a schema:Occupation ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_occupation/df229e387e543686375b> a schema:Occupation ;
+    rdfs:label "architect"@en .
+
+<https://w3id.org/llm-persona/instance/persona_247/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

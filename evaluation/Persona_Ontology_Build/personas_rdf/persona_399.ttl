@@ -1,0 +1,41 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_399> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_399.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_399/has_achievement_event/54a97a5ec0e79c1643f3> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_399/has_career_position/e1928df280b6acca1fc3> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_399/has_domain_understanding/207f39c423eda600a214>,
+        <https://w3id.org/llm-persona/instance/persona_399/has_domain_understanding/c4085c7b6de352a70bfb> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_399/has_interest/207f39c423eda600a214>,
+        <https://w3id.org/llm-persona/instance/persona_399/has_interest/c4085c7b6de352a70bfb> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_399/has_occupation/48c01628c993ffeef1e6> ;
+    llmp:hasSocialStatus "known for his expertise in studying the fossil records and the significance of the discovery of Tiktaalik"@en .
+
+<https://w3id.org/llm-persona/instance/persona_399/has_achievement_event/54a97a5ec0e79c1643f3> a bio:Event ;
+    rdfs:label "discovery of a new species of fish named Tiktaalik"@en .
+
+<https://w3id.org/llm-persona/instance/persona_399/has_career_position/e1928df280b6acca1fc3> a bio:Position ;
+    rdfs:label "co-leader of a project"@en .
+
+<https://w3id.org/llm-persona/instance/persona_399/has_domain_understanding/207f39c423eda600a214> a llmp:DomainUnderstanding ;
+    rdfs:label "fossil records"@en .
+
+<https://w3id.org/llm-persona/instance/persona_399/has_domain_understanding/c4085c7b6de352a70bfb> a llmp:DomainUnderstanding ;
+    rdfs:label "evolutionary history of fish and their transition to land animals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_399/has_interest/207f39c423eda600a214> a llmp:PreferenceStatement ;
+    rdfs:label "fossil records"@en .
+
+<https://w3id.org/llm-persona/instance/persona_399/has_interest/c4085c7b6de352a70bfb> a llmp:PreferenceStatement ;
+    rdfs:label "evolutionary history of fish and their transition to land animals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_399/has_occupation/48c01628c993ffeef1e6> a schema:Occupation ;
+    rdfs:label "paleontologist"@en .
+

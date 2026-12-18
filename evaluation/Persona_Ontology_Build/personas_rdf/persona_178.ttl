@@ -1,0 +1,76 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_178> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_178.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_178/has_career_position/0c79f8738becc5b13e72> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_178/has_domain_understanding/d51b8aa45539d5afd071> ;
+    llmp:hasEmotionalTone llmpv:empatheticTone ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_178/has_goal/38593e4ddbda7a795d4c>,
+        <https://w3id.org/llm-persona/instance/persona_178/has_goal/86eb23c64868d0c5facf>,
+        <https://w3id.org/llm-persona/instance/persona_178/has_goal/9d42dacdcad19a67f0d6>,
+        <https://w3id.org/llm-persona/instance/persona_178/has_goal/b85a7a15a2dccec4b3ca> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_178/has_interest/24e3920357cd5a444711>,
+        <https://w3id.org/llm-persona/instance/persona_178/has_interest/6c8927ac28b04bc0694f>,
+        <https://w3id.org/llm-persona/instance/persona_178/has_interest/d0e416dbbbc26536d37a>,
+        <https://w3id.org/llm-persona/instance/persona_178/has_interest/d157af68dd2251e627ac> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_178/has_need/86eb23c64868d0c5facf> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_178/has_occupation/0c79f8738becc5b13e72> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_178/has_social_role/0c79f8738becc5b13e72> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_178/has_stance/011325b6e4b4888f1094>,
+        <https://w3id.org/llm-persona/instance/persona_178/has_stance/4f6a11724a37294754c3>,
+        <https://w3id.org/llm-persona/instance/persona_178/has_stance/dfc8a7f0cd1f5078431b> .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_career_position/0c79f8738becc5b13e72> a bio:Position ;
+    rdfs:label "global health advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_domain_understanding/d51b8aa45539d5afd071> a llmp:DomainUnderstanding ;
+    rdfs:label "unique challenges and risks faced by women in relation to stroke"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_goal/38593e4ddbda7a795d4c> a llmp:Goal ;
+    rdfs:label "finding solutions that can help improve outcomes for women with stroke"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_goal/86eb23c64868d0c5facf> a llmp:Goal ;
+    rdfs:label "making a positive impact on the lives of women and their families"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_goal/9d42dacdcad19a67f0d6> a llmp:Goal ;
+    rdfs:label "advancing scientific research and education to help overcome barriers to optimal care of women with stroke"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_goal/b85a7a15a2dccec4b3ca> a llmp:Goal ;
+    rdfs:label "improving the lives of women around the world"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_interest/24e3920357cd5a444711> a llmp:PreferenceStatement ;
+    rdfs:label "improving the lives of women"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_interest/6c8927ac28b04bc0694f> a llmp:PreferenceStatement ;
+    rdfs:label "challenges and risks faced by women in relation to stroke"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_interest/d0e416dbbbc26536d37a> a llmp:PreferenceStatement ;
+    rdfs:label "scientific research and education"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_interest/d157af68dd2251e627ac> a llmp:PreferenceStatement ;
+    rdfs:label "care of women with stroke"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_need/86eb23c64868d0c5facf> a llmp:Need ;
+    rdfs:label "making a positive impact on the lives of women and their families"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_occupation/0c79f8738becc5b13e72> a schema:Occupation ;
+    rdfs:label "global health advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_social_role/0c79f8738becc5b13e72> a schema:Role ;
+    rdfs:label "global health advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_stance/011325b6e4b4888f1094> a llmp:Stance ;
+    rdfs:label "advancing scientific research and education to help overcome the many barriers to optimal care of women with stroke"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_stance/4f6a11724a37294754c3> a llmp:Stance ;
+    rdfs:label "finding solutions that can help improve their outcomes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_178/has_stance/dfc8a7f0cd1f5078431b> a llmp:Stance ;
+    rdfs:label "understanding the unique challenges and risks faced by women in relation to stroke"@en .
+

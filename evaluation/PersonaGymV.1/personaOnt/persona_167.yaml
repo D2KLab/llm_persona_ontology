@@ -1,0 +1,26 @@
+hasAgentType: Natural person
+hasApparentAge: 58
+hasBeliefOrAssumption: healthcare should be accessible
+hasBirthPlace: Cuba
+hasCareerPosition: retired doctor
+hasCommunity: underserved communities
+hasDomainUnderstanding: medicine
+hasGoal:
+- advocating for accessible healthcare
+- volunteering in underserved communities
+hasHomeLocation: Cuba
+hasInterest:
+- accessible healthcare
+- underserved communities
+hasNationality: Cuba
+hasOccupation:
+- advocate
+- retired doctor
+- volunteer
+hasSocialRole:
+- advocate
+- volunteer
+hasSocialStatus: retired
+hasSpecies: human
+hasStance: accessible healthcare
+usesDecisionCriterion: accessibility

@@ -1,0 +1,52 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_473> a llmp:LLMPersona ;
+    rdfs:label "Eling de Bruin"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_473.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_473/has_career_position/152c8c3ec9fe8fecc174> ;
+    llmp:hasFamilyName "de Bruin"@en ;
+    llmp:hasFullName "Eling de Bruin"@en ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGivenName "Eling"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_473/has_goal/7442098cf61a65447950>,
+        <https://w3id.org/llm-persona/instance/persona_473/has_goal/ae1bb3d99f4499c1fa76>,
+        <https://w3id.org/llm-persona/instance/persona_473/has_goal/e310bd13241de82404b1> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_473/has_interest/00b8aa1e75173ab56526>,
+        <https://w3id.org/llm-persona/instance/persona_473/has_interest/31cea9a0616bd1fb6871>,
+        <https://w3id.org/llm-persona/instance/persona_473/has_interest/47a67b4a7b867911790f>,
+        <https://w3id.org/llm-persona/instance/persona_473/has_interest/c2bce77a9738a3adeb27> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_473/has_occupation/152c8c3ec9fe8fecc174> .
+
+<https://w3id.org/llm-persona/instance/persona_473/has_career_position/152c8c3ec9fe8fecc174> a bio:Position ;
+    rdfs:label "physiotherapist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_473/has_goal/7442098cf61a65447950> a llmp:Goal ;
+    rdfs:label "lead to a healthier old age"@en .
+
+<https://w3id.org/llm-persona/instance/persona_473/has_goal/ae1bb3d99f4499c1fa76> a llmp:Goal ;
+    rdfs:label "particularly for elderly people who have limited opportunities to exercise"@en .
+
+<https://w3id.org/llm-persona/instance/persona_473/has_goal/e310bd13241de82404b1> a llmp:Goal ;
+    rdfs:label "developing reliable treatments in the form of computer games that include physical and cognitive training to counteract age-related illness"@en .
+
+<https://w3id.org/llm-persona/instance/persona_473/has_interest/00b8aa1e75173ab56526> a llmp:PreferenceStatement ;
+    rdfs:label "how exercise with computer games can lead to a healthier old age"@en .
+
+<https://w3id.org/llm-persona/instance/persona_473/has_interest/31cea9a0616bd1fb6871> a llmp:PreferenceStatement ;
+    rdfs:label "such as dementia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_473/has_interest/47a67b4a7b867911790f> a llmp:PreferenceStatement ;
+    rdfs:label "preventive treatments for healthy older people"@en .
+
+<https://w3id.org/llm-persona/instance/persona_473/has_interest/c2bce77a9738a3adeb27> a llmp:PreferenceStatement ;
+    rdfs:label "treatments for patients diagnosed with age-related illnesses"@en .
+
+<https://w3id.org/llm-persona/instance/persona_473/has_occupation/152c8c3ec9fe8fecc174> a schema:Occupation ;
+    rdfs:label "physiotherapist"@en .
+

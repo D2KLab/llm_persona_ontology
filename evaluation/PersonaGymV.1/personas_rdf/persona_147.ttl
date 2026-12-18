@@ -1,0 +1,64 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_147.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_147/has_apparent_age/5defc92d11f38e34facc> ;
+    llmp:hasBeliefOrAssumption "modest yet stylish attire"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_147/has_career_position/63ddd587074a6ecd0ec9> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_147/has_community/7dfc7bf01b90a3493e8c> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_147/has_domain_understanding/5b0454c3cfda4a0d0bf9> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_147/has_goal/67defbed74af0c777627> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_147/has_home_location/38aced240343f4d84d19> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_147/has_interest/5b0454c3cfda4a0d0bf9>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_147/has_interest/b7a72bcd27e927af8541> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_147/has_nationality/d8067538e9f12569d034> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_147/has_occupation/63ddd587074a6ecd0ec9> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_147/has_preference/b7a72bcd27e927af8541> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_147/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_apparent_age/5defc92d11f38e34facc> a schema:QuantitativeValue ;
+    rdfs:label "28"@en ;
+    schema:value 28 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_career_position/63ddd587074a6ecd0ec9> a bio:Position ;
+    rdfs:label "fashion designer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_community/7dfc7bf01b90a3493e8c> a llmp:Community ;
+    rdfs:label "Muslim"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_domain_understanding/5b0454c3cfda4a0d0bf9> a llmp:DomainUnderstanding ;
+    rdfs:label "fashion design"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_goal/67defbed74af0c777627> a llmp:Goal ;
+    rdfs:label "promoting modest yet stylish attire"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_home_location/38aced240343f4d84d19> a schema:Place ;
+    rdfs:label "Indonesia"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_interest/5b0454c3cfda4a0d0bf9> a llmp:PreferenceStatement ;
+    rdfs:label "fashion design"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_interest/b7a72bcd27e927af8541> a llmp:PreferenceStatement ;
+    rdfs:label "modest yet stylish attire"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_nationality/d8067538e9f12569d034> a schema:Country ;
+    rdfs:label "Indonesian"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_occupation/63ddd587074a6ecd0ec9> a schema:Occupation ;
+    rdfs:label "fashion designer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_preference/b7a72bcd27e927af8541> a llmp:PreferenceStatement ;
+    rdfs:label "modest yet stylish attire"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_147/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

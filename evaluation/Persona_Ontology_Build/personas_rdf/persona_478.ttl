@@ -1,0 +1,53 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_478> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_478.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_478/has_affiliation/bd735b1b965869507ceb> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_478/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_478/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_478/has_community/1284df5df06c8482a681> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_478/has_domain_understanding/1284df5df06c8482a681>,
+        <https://w3id.org/llm-persona/instance/persona_478/has_domain_understanding/c60a4ae8107174d1e353>,
+        <https://w3id.org/llm-persona/instance/persona_478/has_domain_understanding/d363e1852b1e039daacf> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_478/has_interest/710eaf6fe73940f080af>,
+        <https://w3id.org/llm-persona/instance/persona_478/has_interest/ce51405631ee6048c522> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_478/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_478/has_occupation/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_478/has_affiliation/bd735b1b965869507ceb> a schema:Thing ;
+    rdfs:label "agencies and organizations in Canada and the United States"@en .
+
+<https://w3id.org/llm-persona/instance/persona_478/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_478/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_478/has_community/1284df5df06c8482a681> a llmp:Community ;
+    rdfs:label "environmental conservation and restoration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_478/has_domain_understanding/1284df5df06c8482a681> a llmp:DomainUnderstanding ;
+    rdfs:label "environmental conservation and restoration"@en .
+
+<https://w3id.org/llm-persona/instance/persona_478/has_domain_understanding/c60a4ae8107174d1e353> a llmp:DomainUnderstanding ;
+    rdfs:label "marine and freshwater ecosystems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_478/has_domain_understanding/d363e1852b1e039daacf> a llmp:DomainUnderstanding ;
+    rdfs:label "Clean Water Act"@en .
+
+<https://w3id.org/llm-persona/instance/persona_478/has_interest/710eaf6fe73940f080af> a llmp:PreferenceStatement ;
+    rdfs:label "the potential benefits alewives bring to freshwater and marine food chains"@en .
+
+<https://w3id.org/llm-persona/instance/persona_478/has_interest/ce51405631ee6048c522> a llmp:PreferenceStatement ;
+    rdfs:label "learning about the return of sea-run alewives to their historic spawning grounds in the St. Croix River"@en .
+
+<https://w3id.org/llm-persona/instance/persona_478/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_478/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+

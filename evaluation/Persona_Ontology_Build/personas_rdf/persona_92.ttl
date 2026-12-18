@@ -1,0 +1,81 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_92> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_92.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_92/has_affiliation/d4985328b32f31f2d70d> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_92/has_career_position/1d640c3818b3850a5860>,
+        <https://w3id.org/llm-persona/instance/persona_92/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_92/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_92/has_domain_understanding/2198abdbf46f7142b903>,
+        <https://w3id.org/llm-persona/instance/persona_92/has_domain_understanding/ea76330dacedbd2bc8a8> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_92/has_goal/0c7c7ffd6afb8fbb99cf> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_92/has_interest/0c7c7ffd6afb8fbb99cf>,
+        <https://w3id.org/llm-persona/instance/persona_92/has_interest/434d9b6f45b8fb929a82>,
+        <https://w3id.org/llm-persona/instance/persona_92/has_interest/c76b6be0482cf810b295>,
+        <https://w3id.org/llm-persona/instance/persona_92/has_interest/f3d8dbd7f2f6651a0e77> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_92/has_occupation/1d640c3818b3850a5860>,
+        <https://w3id.org/llm-persona/instance/persona_92/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_92/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_92/has_social_role/1d640c3818b3850a5860>,
+        <https://w3id.org/llm-persona/instance/persona_92/has_social_role/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_92/has_social_role/ceba8f1d272776d1bb22> ;
+    llmp:hasToolUseBehavior "analyzing and interpreting data collected by the spacecraft"@en,
+        "using mission instruments and techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_affiliation/d4985328b32f31f2d70d> a schema:Thing ;
+    rdfs:label "MESSENGER mission team"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_career_position/1d640c3818b3850a5860> a bio:Position ;
+    rdfs:label "planetary scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_domain_understanding/2198abdbf46f7142b903> a llmp:DomainUnderstanding ;
+    rdfs:label "deep understanding of the science questions that the MESSENGER mission aims to answer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_domain_understanding/ea76330dacedbd2bc8a8> a llmp:DomainUnderstanding ;
+    rdfs:label "familiarity with the various instruments and techniques used in the mission"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_goal/0c7c7ffd6afb8fbb99cf> a llmp:Goal ;
+    rdfs:label "exploring the mysteries of Mercury"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_interest/0c7c7ffd6afb8fbb99cf> a llmp:PreferenceStatement ;
+    rdfs:label "exploring the mysteries of Mercury"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_interest/434d9b6f45b8fb929a82> a llmp:PreferenceStatement ;
+    rdfs:label "history and evolution of the Solar System"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_interest/c76b6be0482cf810b295> a llmp:PreferenceStatement ;
+    rdfs:label "Mercury"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_interest/f3d8dbd7f2f6651a0e77> a llmp:PreferenceStatement ;
+    rdfs:label "study of the Solar System"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_occupation/1d640c3818b3850a5860> a schema:Occupation ;
+    rdfs:label "planetary scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_social_role/1d640c3818b3850a5860> a schema:Role ;
+    rdfs:label "planetary scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_92/has_social_role/ceba8f1d272776d1bb22> a schema:Role ;
+    rdfs:label "scientist"@en .
+

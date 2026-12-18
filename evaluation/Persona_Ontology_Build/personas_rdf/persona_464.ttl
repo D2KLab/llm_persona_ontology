@@ -1,0 +1,56 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_464> a llmp:LLMPersona ;
+    rdfs:label "Pao"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_464.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona,
+        llmpv:naturalPerson ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_464/has_domain_understanding/0604977a568bc224cb13>,
+        <https://w3id.org/llm-persona/instance/persona_464/has_domain_understanding/ab835042def0bfadb247> ;
+    llmp:hasFullName "Pao"@en ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGivenName "Pao"@en ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_464/has_interest/010d15b488fbadabd1ca>,
+        <https://w3id.org/llm-persona/instance/persona_464/has_interest/7317ebf91b83aa3f10d6>,
+        <https://w3id.org/llm-persona/instance/persona_464/has_interest/ab835042def0bfadb247>,
+        <https://w3id.org/llm-persona/instance/persona_464/has_interest/ca68a2d518264c1de72d>,
+        <https://w3id.org/llm-persona/instance/persona_464/has_interest/fd285d41b3094814c368> ;
+    llmp:hasLifeEvent <https://w3id.org/llm-persona/instance/persona_464/has_life_event/c177cd58dbece9829a1f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_464/has_occupation/2d88cba89ab3e3438568>,
+        <https://w3id.org/llm-persona/instance/persona_464/has_occupation/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_464/has_domain_understanding/0604977a568bc224cb13> a llmp:DomainUnderstanding ;
+    rdfs:label "particularly the transatlantic slave trade and its impact on African societies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_464/has_domain_understanding/ab835042def0bfadb247> a llmp:DomainUnderstanding ;
+    rdfs:label "history and culture of Africa"@en .
+
+<https://w3id.org/llm-persona/instance/persona_464/has_interest/010d15b488fbadabd1ca> a llmp:PreferenceStatement ;
+    rdfs:label "history of the slave trade and the lives of individuals involved in it"@en .
+
+<https://w3id.org/llm-persona/instance/persona_464/has_interest/7317ebf91b83aa3f10d6> a llmp:PreferenceStatement ;
+    rdfs:label "impact on African societies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_464/has_interest/ab835042def0bfadb247> a llmp:PreferenceStatement ;
+    rdfs:label "history and culture of Africa"@en .
+
+<https://w3id.org/llm-persona/instance/persona_464/has_interest/ca68a2d518264c1de72d> a llmp:PreferenceStatement ;
+    rdfs:label "life and experiences of Pao"@en .
+
+<https://w3id.org/llm-persona/instance/persona_464/has_interest/fd285d41b3094814c368> a llmp:PreferenceStatement ;
+    rdfs:label "transatlantic slave trade"@en .
+
+<https://w3id.org/llm-persona/instance/persona_464/has_life_event/c177cd58dbece9829a1f> a bio:Event ;
+    rdfs:label "freed from slavery in 1819 in Sierra Leone"@en .
+
+<https://w3id.org/llm-persona/instance/persona_464/has_occupation/2d88cba89ab3e3438568> a schema:Occupation ;
+    rdfs:label "anthropologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_464/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+

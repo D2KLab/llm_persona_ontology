@@ -1,0 +1,55 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_388> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_388.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_388/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_388/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_388/has_domain_understanding/534c00b8e69e5743917d>,
+        <https://w3id.org/llm-persona/instance/persona_388/has_domain_understanding/7169f23f869a0bc31107>,
+        <https://w3id.org/llm-persona/instance/persona_388/has_domain_understanding/9c1783810f6733768967>,
+        <https://w3id.org/llm-persona/instance/persona_388/has_domain_understanding/ae303cd5eb714b877fc5> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_388/has_goal/b4d7be3ca077d49d9cbf>,
+        <https://w3id.org/llm-persona/instance/persona_388/has_goal/d2494e653aaa7040dc33> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_388/has_interest/d2494e653aaa7040dc33> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_388/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_388/has_occupation/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_388/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_388/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_388/has_domain_understanding/534c00b8e69e5743917d> a llmp:DomainUnderstanding ;
+    rdfs:label "photoacoustic cell technology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_388/has_domain_understanding/7169f23f869a0bc31107> a llmp:DomainUnderstanding ;
+    rdfs:label "gas spectroscopy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_388/has_domain_understanding/9c1783810f6733768967> a llmp:DomainUnderstanding ;
+    rdfs:label "photoacoustic cell signal processing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_388/has_domain_understanding/ae303cd5eb714b877fc5> a llmp:DomainUnderstanding ;
+    rdfs:label "signal processing techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_388/has_goal/b4d7be3ca077d49d9cbf> a llmp:Goal ;
+    rdfs:label "developing and applying novel approaches for processing cell output signals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_388/has_goal/d2494e653aaa7040dc33> a llmp:Goal ;
+    rdfs:label "exploring new applications and advancements in photoacoustic cell signal processing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_388/has_interest/d2494e653aaa7040dc33> a llmp:PreferenceStatement ;
+    rdfs:label "exploring new applications and advancements in photoacoustic cell signal processing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_388/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_388/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+

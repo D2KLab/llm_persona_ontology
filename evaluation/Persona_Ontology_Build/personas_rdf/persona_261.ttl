@@ -1,0 +1,46 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_261> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_261.txt> ;
+    llmp:hasAgentType llmpv:audienceSegmentPersona ;
+    llmp:hasEmotionalTone llmpv:enthusiasticTone ;
+    llmp:hasExpectation "explains the basics of CSS transformations"@en,
+        "informative and hands-on guide"@en,
+        "provides examples of how to use them in different contexts"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_261/has_goal/112169ba72ab64ada912> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_261/has_interest/1f53a60d237d5e46baf9> ;
+    llmp:hasLearningBehavior "learn and experiment with CSS transformations"@en ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_261/has_need/8a663ba8ce83617b33f6>,
+        <https://w3id.org/llm-persona/instance/persona_261/has_need/b6c36e9a6a6f1e9d136e> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_261/has_preference/8e0065d6cb5664713c5c>,
+        <https://w3id.org/llm-persona/instance/persona_261/has_preference/aac4a255ea5bfebeaa78> ;
+    llmp:hasPreferredInteractionMode <https://w3id.org/llm-persona/instance/persona_261/has_preferred_interaction_mode/841babb91b4c18598944>,
+        <https://w3id.org/llm-persona/instance/persona_261/has_preferred_interaction_mode/961b302cfdc2ee69a5ff> .
+
+<https://w3id.org/llm-persona/instance/persona_261/has_goal/112169ba72ab64ada912> a llmp:Goal ;
+    rdfs:label "learn more about CSS transformations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_261/has_interest/1f53a60d237d5e46baf9> a llmp:PreferenceStatement ;
+    rdfs:label "CSS transformations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_261/has_need/8a663ba8ce83617b33f6> a llmp:Need ;
+    rdfs:label "informative and hands-on guide"@en .
+
+<https://w3id.org/llm-persona/instance/persona_261/has_need/b6c36e9a6a6f1e9d136e> a llmp:Need ;
+    rdfs:label "guide that explains the basics of CSS transformations and provides examples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_261/has_preference/8e0065d6cb5664713c5c> a llmp:PreferenceStatement ;
+    rdfs:label "not interested in a general introduction to CSS"@en .
+
+<https://w3id.org/llm-persona/instance/persona_261/has_preference/aac4a255ea5bfebeaa78> a llmp:PreferenceStatement ;
+    rdfs:label "not interested in a tutorial on web development"@en .
+
+<https://w3id.org/llm-persona/instance/persona_261/has_preferred_interaction_mode/841babb91b4c18598944> a llmp:PreferenceStatement ;
+    rdfs:label "examples"@en .
+
+<https://w3id.org/llm-persona/instance/persona_261/has_preferred_interaction_mode/961b302cfdc2ee69a5ff> a llmp:PreferenceStatement ;
+    rdfs:label "hands-on"@en .
+

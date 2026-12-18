@@ -1,0 +1,58 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_111> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_111.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_111/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_111/has_domain_understanding/07fee272a8033c88d22c>,
+        <https://w3id.org/llm-persona/instance/persona_111/has_domain_understanding/792b4c67c257be6a5b6b> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_111/has_goal/97e57f4229504207be12>,
+        <https://w3id.org/llm-persona/instance/persona_111/has_goal/eb35d332234e002ab318> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/persona_111/has_home_location/6199e286d8d4a6c82f33> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_111/has_interest/1ee2ce07dfd6dd54feed>,
+        <https://w3id.org/llm-persona/instance/persona_111/has_interest/36c5d5536822a66db82d>,
+        <https://w3id.org/llm-persona/instance/persona_111/has_interest/8b9b140843aec3fba7cd>,
+        <https://w3id.org/llm-persona/instance/persona_111/has_interest/ac06de3714b183555e83> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_111/has_occupation/ceba8f1d272776d1bb22> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_111/has_social_role/ceba8f1d272776d1bb22> ;
+    llmp:mayDo "using mice as a model organism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_domain_understanding/07fee272a8033c88d22c> a llmp:DomainUnderstanding ;
+    rdfs:label "tumour cell growth and metabolism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_domain_understanding/792b4c67c257be6a5b6b> a llmp:DomainUnderstanding ;
+    rdfs:label "effects of sugar administration on cancer growth"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_goal/97e57f4229504207be12> a llmp:Goal ;
+    rdfs:label "particularly in the context of chemotherapy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_goal/eb35d332234e002ab318> a llmp:Goal ;
+    rdfs:label "studying the effects of sugar administration on cancer growth"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_home_location/6199e286d8d4a6c82f33> a schema:Place ;
+    rdfs:label "laboratory setting"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_interest/1ee2ce07dfd6dd54feed> a llmp:PreferenceStatement ;
+    rdfs:label "how different types of sugars"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_interest/36c5d5536822a66db82d> a llmp:PreferenceStatement ;
+    rdfs:label "potential clinical applications of findings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_interest/8b9b140843aec3fba7cd> a llmp:PreferenceStatement ;
+    rdfs:label "affect tumour cell growth and metabolism"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_interest/ac06de3714b183555e83> a llmp:PreferenceStatement ;
+    rdfs:label "such as mannose"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_111/has_social_role/ceba8f1d272776d1bb22> a schema:Role ;
+    rdfs:label "scientist"@en .
+

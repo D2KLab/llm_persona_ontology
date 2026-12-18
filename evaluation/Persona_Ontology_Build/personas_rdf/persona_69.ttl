@@ -1,0 +1,43 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_69> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_69.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_69/has_career_position/a69018afb249de12acaf> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_69/has_domain_understanding/577567bf3cebcfea6042>,
+        <https://w3id.org/llm-persona/instance/persona_69/has_domain_understanding/7861ee892a6e17118e0a> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_69/has_interest/4abe3dc0db3595aae58d>,
+        <https://w3id.org/llm-persona/instance/persona_69/has_interest/7bc3f6dd9a815c61a9b1>,
+        <https://w3id.org/llm-persona/instance/persona_69/has_interest/caaee61a4e4b8beb9a82> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_69/has_occupation/a69018afb249de12acaf> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_69/has_social_role/a69018afb249de12acaf> ;
+    llmp:hasVocabularyRegister llmpv:technicalRegister .
+
+<https://w3id.org/llm-persona/instance/persona_69/has_career_position/a69018afb249de12acaf> a bio:Position ;
+    rdfs:label "soil scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_69/has_domain_understanding/577567bf3cebcfea6042> a llmp:DomainUnderstanding ;
+    rdfs:label "expertise in technical concepts and classification systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_69/has_domain_understanding/7861ee892a6e17118e0a> a llmp:DomainUnderstanding ;
+    rdfs:label "knowledgeable in soil analysis techniques"@en .
+
+<https://w3id.org/llm-persona/instance/persona_69/has_interest/4abe3dc0db3595aae58d> a llmp:PreferenceStatement ;
+    rdfs:label "the development and formation of soil horizons"@en .
+
+<https://w3id.org/llm-persona/instance/persona_69/has_interest/7bc3f6dd9a815c61a9b1> a llmp:PreferenceStatement ;
+    rdfs:label "the classification of soils based on their horizons"@en .
+
+<https://w3id.org/llm-persona/instance/persona_69/has_interest/caaee61a4e4b8beb9a82> a llmp:PreferenceStatement ;
+    rdfs:label "the identification of special features of each horizon"@en .
+
+<https://w3id.org/llm-persona/instance/persona_69/has_occupation/a69018afb249de12acaf> a schema:Occupation ;
+    rdfs:label "soil scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_69/has_social_role/a69018afb249de12acaf> a schema:Role ;
+    rdfs:label "soil scientist"@en .
+

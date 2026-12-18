@@ -1,0 +1,67 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_52> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_52.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_52/has_career_position/3cc301b31114dc4f2c02>,
+        <https://w3id.org/llm-persona/instance/persona_52/has_career_position/b68a649abc78c4f668e7> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_52/has_domain_understanding/3366c1d92f6296b943a1>,
+        <https://w3id.org/llm-persona/instance/persona_52/has_domain_understanding/5a08d4db2ac9c9b04cc8>,
+        <https://w3id.org/llm-persona/instance/persona_52/has_domain_understanding/bae0d1097b70b559a516> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_52/has_goal/011750952ba4d95eb319> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_52/has_interest/15ac1ba81793d4535cc8>,
+        <https://w3id.org/llm-persona/instance/persona_52/has_interest/3f0b9c8eae496151c3fe>,
+        <https://w3id.org/llm-persona/instance/persona_52/has_interest/fb820f9ce611c76faf43> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_52/has_occupation/3cc301b31114dc4f2c02>,
+        <https://w3id.org/llm-persona/instance/persona_52/has_occupation/b68a649abc78c4f668e7> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_52/has_social_role/3cc301b31114dc4f2c02>,
+        <https://w3id.org/llm-persona/instance/persona_52/has_social_role/b68a649abc78c4f668e7> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_52/has_tenor/e93f565ab5e0faa8bd3a> ;
+    llmp:hasToolUseBehavior "heat treatments such as quenching and tempering"@en,
+        "use of high carbon steel"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_career_position/3cc301b31114dc4f2c02> a bio:Position ;
+    rdfs:label "machinist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_career_position/b68a649abc78c4f668e7> a bio:Position ;
+    rdfs:label "toolmaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_domain_understanding/3366c1d92f6296b943a1> a llmp:DomainUnderstanding ;
+    rdfs:label "heat treatments"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_domain_understanding/5a08d4db2ac9c9b04cc8> a llmp:DomainUnderstanding ;
+    rdfs:label "metastable Martensite formation"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_domain_understanding/bae0d1097b70b559a516> a llmp:DomainUnderstanding ;
+    rdfs:label "high carbon steel"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_goal/011750952ba4d95eb319> a llmp:Goal ;
+    rdfs:label "achieve the desired properties of the finished articles"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_interest/15ac1ba81793d4535cc8> a llmp:PreferenceStatement ;
+    rdfs:label "forming and machining processes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_interest/3f0b9c8eae496151c3fe> a llmp:PreferenceStatement ;
+    rdfs:label "machine parts"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_interest/fb820f9ce611c76faf43> a llmp:PreferenceStatement ;
+    rdfs:label "tools"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_occupation/3cc301b31114dc4f2c02> a schema:Occupation ;
+    rdfs:label "machinist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_occupation/b68a649abc78c4f668e7> a schema:Occupation ;
+    rdfs:label "toolmaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_social_role/3cc301b31114dc4f2c02> a schema:Role ;
+    rdfs:label "machinist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_social_role/b68a649abc78c4f668e7> a schema:Role ;
+    rdfs:label "toolmaker"@en .
+
+<https://w3id.org/llm-persona/instance/persona_52/has_tenor/e93f565ab5e0faa8bd3a> a llmp:CommunicativeTenor ;
+    rdfs:label "machinist or toolmaker"@en .
+

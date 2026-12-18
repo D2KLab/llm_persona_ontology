@@ -1,0 +1,74 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_59> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_59.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_59/has_achievement_event/816cc09b3d931cc20e81>,
+        <https://w3id.org/llm-persona/instance/persona_59/has_achievement_event/ee8e3432b6be8238ce4c> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_59/has_career_position/cf8c96c1fca1f3586f24> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_59/has_community/ed5a704ae32e1590664e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_59/has_domain_understanding/6441a8a3d27c3c2c27de>,
+        <https://w3id.org/llm-persona/instance/persona_59/has_domain_understanding/920af1d823e650ae63d2> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_59/has_education_training_event/920af1d823e650ae63d2> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_59/has_goal/0d208716fc8e0d4298f0>,
+        <https://w3id.org/llm-persona/instance/persona_59/has_goal/b7f755d6fa5e57668bfa> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_59/has_interest/3da49f8072ee76e8c3de>,
+        <https://w3id.org/llm-persona/instance/persona_59/has_interest/b86172ac296f9c13467f>,
+        <https://w3id.org/llm-persona/instance/persona_59/has_interest/e83e7fcc0aad0bef0a39> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_59/has_occupation/cf8c96c1fca1f3586f24> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_59/has_preference/87e1c0790fcbe3da488f> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_59/has_social_role/75078da43e4305f338bc> ;
+    llmp:hasSocialStatus "leader in the field of autonomous systems security"@en ;
+    llmp:hasToolUseBehavior "uses low-cost components to create devices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_achievement_event/816cc09b3d931cc20e81> a bio:Event ;
+    rdfs:label "created devices that can create ghostlike objects in the path of autonomous cars"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_achievement_event/ee8e3432b6be8238ce4c> a bio:Event ;
+    rdfs:label "published a paper on his findings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_career_position/cf8c96c1fca1f3586f24> a bio:Position ;
+    rdfs:label "security researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_community/ed5a704ae32e1590664e> a llmp:Community ;
+    rdfs:label "field of autonomous systems security"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_domain_understanding/6441a8a3d27c3c2c27de> a llmp:DomainUnderstanding ;
+    rdfs:label "autonomous systems security"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_domain_understanding/920af1d823e650ae63d2> a llmp:DomainUnderstanding ;
+    rdfs:label "software engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_education_training_event/920af1d823e650ae63d2> a bio:Event ;
+    rdfs:label "software engineering"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_goal/0d208716fc8e0d4298f0> a llmp:Goal ;
+    rdfs:label "find new ways to disable autonomous systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_goal/b7f755d6fa5e57668bfa> a llmp:Goal ;
+    rdfs:label "disable self-driving cars and other autonomous systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_interest/3da49f8072ee76e8c3de> a llmp:PreferenceStatement ;
+    rdfs:label "hacking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_interest/b86172ac296f9c13467f> a llmp:PreferenceStatement ;
+    rdfs:label "development of new devices"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_interest/e83e7fcc0aad0bef0a39> a llmp:PreferenceStatement ;
+    rdfs:label "new ways to disable autonomous systems"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_occupation/cf8c96c1fca1f3586f24> a schema:Occupation ;
+    rdfs:label "security researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_preference/87e1c0790fcbe3da488f> a llmp:PreferenceStatement ;
+    rdfs:label "passion for hacking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_59/has_social_role/75078da43e4305f338bc> a schema:Role ;
+    rdfs:label "leader"@en .
+

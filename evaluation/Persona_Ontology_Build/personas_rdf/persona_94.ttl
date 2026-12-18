@@ -1,0 +1,80 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_94> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_94.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_94/has_career_position/eb936d191c1484f714af> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_94/has_domain_understanding/0a09d381ac332b17f374>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_domain_understanding/e48cde77fe44ea13b5e3>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_domain_understanding/ea8ac50bf984274154ff>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_domain_understanding/efb04709a609076432c1> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_94/has_interest/0a09d381ac332b17f374>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_interest/39c9777b88eefe470d40>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_interest/6d4aab8ae87f8b8a6ef2>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_interest/7cfb00673f26a3d43ccb>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_interest/8cf8a6195b4776c36cf1>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_interest/b3c2005157e44ad059a3>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_interest/db0e34fc596850ecc191>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_interest/e3a5e912cd3dafd0c292>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_interest/e48cde77fe44ea13b5e3>,
+        <https://w3id.org/llm-persona/instance/persona_94/has_interest/ea8ac50bf984274154ff> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_94/has_occupation/eb936d191c1484f714af> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_94/has_social_role/eb936d191c1484f714af> .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_career_position/eb936d191c1484f714af> a bio:Position ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_domain_understanding/0a09d381ac332b17f374> a llmp:DomainUnderstanding ;
+    rdfs:label "ancient Greek culture and literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_domain_understanding/e48cde77fe44ea13b5e3> a llmp:DomainUnderstanding ;
+    rdfs:label "Dionysiac festivals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_domain_understanding/ea8ac50bf984274154ff> a llmp:DomainUnderstanding ;
+    rdfs:label "Greek mythology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_domain_understanding/efb04709a609076432c1> a llmp:DomainUnderstanding ;
+    rdfs:label "Greek comedy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_interest/0a09d381ac332b17f374> a llmp:PreferenceStatement ;
+    rdfs:label "ancient Greek culture and literature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_interest/39c9777b88eefe470d40> a llmp:PreferenceStatement ;
+    rdfs:label "theater"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_interest/6d4aab8ae87f8b8a6ef2> a llmp:PreferenceStatement ;
+    rdfs:label "intersection of comedy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_interest/7cfb00673f26a3d43ccb> a llmp:PreferenceStatement ;
+    rdfs:label "role of the phallic procession in ancient Greek culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_interest/8cf8a6195b4776c36cf1> a llmp:PreferenceStatement ;
+    rdfs:label "origins and evolution of Greek comedy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_interest/b3c2005157e44ad059a3> a llmp:PreferenceStatement ;
+    rdfs:label "and culture in ancient Greece"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_interest/db0e34fc596850ecc191> a llmp:PreferenceStatement ;
+    rdfs:label "impact of these traditions on modern culture"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_interest/e3a5e912cd3dafd0c292> a llmp:PreferenceStatement ;
+    rdfs:label "myth of the birth of Dionysus"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_interest/e48cde77fe44ea13b5e3> a llmp:PreferenceStatement ;
+    rdfs:label "Dionysiac festivals"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_interest/ea8ac50bf984274154ff> a llmp:PreferenceStatement ;
+    rdfs:label "Greek mythology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_occupation/eb936d191c1484f714af> a schema:Occupation ;
+    rdfs:label "historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_94/has_social_role/eb936d191c1484f714af> a schema:Role ;
+    rdfs:label "historian"@en .
+

@@ -1,0 +1,85 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_454> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_454.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_454/has_career_position/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_career_position/ceba8f1d272776d1bb22> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_454/has_domain_understanding/1d70331cec7ab2910c0a>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_domain_understanding/33ee17f71ef471640c11>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_domain_understanding/a0472590e15f96121546>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_domain_understanding/a978b8fcc6c9db068f82> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_454/has_goal/45fd86f36a07d74bcf5e> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_454/has_interest/192c192f9f2600764676>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_interest/1d70331cec7ab2910c0a>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_interest/1d7e83a1d58175b0e6c1>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_interest/33ee17f71ef471640c11>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_interest/670ff550be553c79486a>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_interest/a0472590e15f96121546>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_interest/a978b8fcc6c9db068f82>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_interest/bb89d8d51f22b3558309>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_interest/bfb86dd898568fbcabbf>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_interest/df020543f0e5093e543c> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_454/has_occupation/a5e436fba614b79fa50e>,
+        <https://w3id.org/llm-persona/instance/persona_454/has_occupation/ceba8f1d272776d1bb22> .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_career_position/ceba8f1d272776d1bb22> a bio:Position ;
+    rdfs:label "scientist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_domain_understanding/1d70331cec7ab2910c0a> a llmp:DomainUnderstanding ;
+    rdfs:label "immunology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_domain_understanding/33ee17f71ef471640c11> a llmp:DomainUnderstanding ;
+    rdfs:label "cancer immunology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_domain_understanding/a0472590e15f96121546> a llmp:DomainUnderstanding ;
+    rdfs:label "cancer biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_domain_understanding/a978b8fcc6c9db068f82> a llmp:DomainUnderstanding ;
+    rdfs:label "molecular biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_goal/45fd86f36a07d74bcf5e> a llmp:Goal ;
+    rdfs:label "detection and eradication of cancer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_interest/192c192f9f2600764676> a llmp:PreferenceStatement ;
+    rdfs:label "clinical trials"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_interest/1d70331cec7ab2910c0a> a llmp:PreferenceStatement ;
+    rdfs:label "immunology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_interest/1d7e83a1d58175b0e6c1> a llmp:PreferenceStatement ;
+    rdfs:label "efficacy of immunotherapies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_interest/33ee17f71ef471640c11> a llmp:PreferenceStatement ;
+    rdfs:label "cancer immunology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_interest/670ff550be553c79486a> a llmp:PreferenceStatement ;
+    rdfs:label "identification"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_interest/a0472590e15f96121546> a llmp:PreferenceStatement ;
+    rdfs:label "cancer biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_interest/a978b8fcc6c9db068f82> a llmp:PreferenceStatement ;
+    rdfs:label "molecular biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_interest/bb89d8d51f22b3558309> a llmp:PreferenceStatement ;
+    rdfs:label "immune response to tumor antigens"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_interest/bfb86dd898568fbcabbf> a llmp:PreferenceStatement ;
+    rdfs:label "analysis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_interest/df020543f0e5093e543c> a llmp:PreferenceStatement ;
+    rdfs:label "and potential therapeutic targets of cancer antigens"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_454/has_occupation/ceba8f1d272776d1bb22> a schema:Occupation ;
+    rdfs:label "scientist"@en .
+

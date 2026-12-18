@@ -1,0 +1,66 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_438> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_438.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_438/has_career_position/dc6c03a618f176596874> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/2492990b10d1012b50b6>,
+        <https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/5d5ab99e8c3590373017>,
+        <https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/819535b098e2df6db0e7>,
+        <https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/a7da8950788ac838c23f>,
+        <https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/d145adaa38840f0e9e7a>,
+        <https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/ec5b5f6c088943e6b5d5> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_438/has_goal/40127de014c8cc5e6fe4> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_438/has_interest/a7da8950788ac838c23f>,
+        <https://w3id.org/llm-persona/instance/persona_438/has_interest/e5a381649e8785243c06> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_438/has_occupation/16b9dc47bf3adbe1acda>,
+        <https://w3id.org/llm-persona/instance/persona_438/has_occupation/dc6c03a618f176596874> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_438/has_social_role/dc6c03a618f176596874> ;
+    llmp:mayDo "performing endoscopic procedures if necessary"@en,
+        "prescribing medication"@en,
+        "providing dietary and lifestyle recommendations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_career_position/dc6c03a618f176596874> a bio:Position ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/2492990b10d1012b50b6> a llmp:DomainUnderstanding ;
+    rdfs:label "and treatment of acid reflux disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/5d5ab99e8c3590373017> a llmp:DomainUnderstanding ;
+    rdfs:label "diagnosis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/819535b098e2df6db0e7> a llmp:DomainUnderstanding ;
+    rdfs:label "digestive system"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/a7da8950788ac838c23f> a llmp:DomainUnderstanding ;
+    rdfs:label "gastroenterology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/d145adaa38840f0e9e7a> a llmp:DomainUnderstanding ;
+    rdfs:label "symptoms"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_domain_understanding/ec5b5f6c088943e6b5d5> a llmp:DomainUnderstanding ;
+    rdfs:label "causes and risk factors for acid reflux"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_goal/40127de014c8cc5e6fe4> a llmp:Goal ;
+    rdfs:label "diagnose and manage acid reflux disease effectively"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_interest/a7da8950788ac838c23f> a llmp:PreferenceStatement ;
+    rdfs:label "gastroenterology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_interest/e5a381649e8785243c06> a llmp:PreferenceStatement ;
+    rdfs:label "acid reflux disease"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_occupation/16b9dc47bf3adbe1acda> a schema:Occupation ;
+    rdfs:label "specialist in gastroenterology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_occupation/dc6c03a618f176596874> a schema:Occupation ;
+    rdfs:label "healthcare professional"@en .
+
+<https://w3id.org/llm-persona/instance/persona_438/has_social_role/dc6c03a618f176596874> a schema:Role ;
+    rdfs:label "healthcare professional"@en .
+

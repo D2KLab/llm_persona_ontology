@@ -1,0 +1,71 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_34> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_34.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_34/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_34/has_community/80f2c1a118ea846f090e> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_34/has_domain_understanding/368fe53d1f0690817688>,
+        <https://w3id.org/llm-persona/instance/persona_34/has_domain_understanding/3cf1e28de40b1426a2bb>,
+        <https://w3id.org/llm-persona/instance/persona_34/has_domain_understanding/a00887e77930fe3c92d2> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_34/has_goal/f898d55917de3db659df> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_34/has_interest/17e138df290d7450b9bc>,
+        <https://w3id.org/llm-persona/instance/persona_34/has_interest/27099777d041fff8423b>,
+        <https://w3id.org/llm-persona/instance/persona_34/has_interest/368fe53d1f0690817688>,
+        <https://w3id.org/llm-persona/instance/persona_34/has_interest/8c9770c9d83a39ea3214>,
+        <https://w3id.org/llm-persona/instance/persona_34/has_interest/af805a4faabb3be30ea2> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_34/has_occupation/e0fbe8721c30872852eb> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_34/has_social_role/a5e436fba614b79fa50e> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_34/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasToolUseBehavior "experimental methods"@en,
+        "scientific literature and journals"@en ;
+    llmp:mayDo "the use of experimental methods to study butterfly behavior and reproduction"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_community/80f2c1a118ea846f090e> a llmp:Community ;
+    rdfs:label "field of biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_domain_understanding/368fe53d1f0690817688> a llmp:DomainUnderstanding ;
+    rdfs:label "reproduction"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_domain_understanding/3cf1e28de40b1426a2bb> a llmp:DomainUnderstanding ;
+    rdfs:label "biology (butterfly behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_domain_understanding/a00887e77930fe3c92d2> a llmp:DomainUnderstanding ;
+    rdfs:label "and evolution)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_goal/f898d55917de3db659df> a llmp:Goal ;
+    rdfs:label "understanding the factors that influence butterfly behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_interest/17e138df290d7450b9bc> a llmp:PreferenceStatement ;
+    rdfs:label "butterfly behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_interest/27099777d041fff8423b> a llmp:PreferenceStatement ;
+    rdfs:label "evolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_interest/368fe53d1f0690817688> a llmp:PreferenceStatement ;
+    rdfs:label "reproduction"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_interest/8c9770c9d83a39ea3214> a llmp:PreferenceStatement ;
+    rdfs:label "experimental methods"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_interest/af805a4faabb3be30ea2> a llmp:PreferenceStatement ;
+    rdfs:label "factors that influence butterfly behavior"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_occupation/e0fbe8721c30872852eb> a schema:Occupation ;
+    rdfs:label "researcher in the field of biology"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_social_role/a5e436fba614b79fa50e> a schema:Role ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_34/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

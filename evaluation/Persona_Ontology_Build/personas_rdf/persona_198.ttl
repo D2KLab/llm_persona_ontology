@@ -1,0 +1,52 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_198> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_198.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_198/has_career_position/1fe081d5f6ddd713bf44> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_198/has_domain_understanding/270952d12bab11b23225>,
+        <https://w3id.org/llm-persona/instance/persona_198/has_domain_understanding/6ece4a5a7fc55530907f>,
+        <https://w3id.org/llm-persona/instance/persona_198/has_domain_understanding/b57d61616df18777c26b>,
+        <https://w3id.org/llm-persona/instance/persona_198/has_domain_understanding/f03fddae1155fc316479> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_198/has_goal/0f06afd4a6a0e1e6454b>,
+        <https://w3id.org/llm-persona/instance/persona_198/has_goal/9cf6e699df21f020b67b>,
+        <https://w3id.org/llm-persona/instance/persona_198/has_goal/bed2634284284d523396> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_198/has_interest/270952d12bab11b23225> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_198/has_occupation/1fe081d5f6ddd713bf44> ;
+    llmp:hasToolUseBehavior "use of devices and strategies to train for and maintain metastable states"@en .
+
+<https://w3id.org/llm-persona/instance/persona_198/has_career_position/1fe081d5f6ddd713bf44> a bio:Position ;
+    rdfs:label "expert in human movement and biomechanics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_198/has_domain_understanding/270952d12bab11b23225> a llmp:DomainUnderstanding ;
+    rdfs:label "metastability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_198/has_domain_understanding/6ece4a5a7fc55530907f> a llmp:DomainUnderstanding ;
+    rdfs:label "human movement"@en .
+
+<https://w3id.org/llm-persona/instance/persona_198/has_domain_understanding/b57d61616df18777c26b> a llmp:DomainUnderstanding ;
+    rdfs:label "stability and instability in the human body"@en .
+
+<https://w3id.org/llm-persona/instance/persona_198/has_domain_understanding/f03fddae1155fc316479> a llmp:DomainUnderstanding ;
+    rdfs:label "biomechanics"@en .
+
+<https://w3id.org/llm-persona/instance/persona_198/has_goal/0f06afd4a6a0e1e6454b> a llmp:Goal ;
+    rdfs:label "improve movement performance"@en .
+
+<https://w3id.org/llm-persona/instance/persona_198/has_goal/9cf6e699df21f020b67b> a llmp:Goal ;
+    rdfs:label "prevent injury"@en .
+
+<https://w3id.org/llm-persona/instance/persona_198/has_goal/bed2634284284d523396> a llmp:Goal ;
+    rdfs:label "understanding and applying the concept of metastability to the field"@en .
+
+<https://w3id.org/llm-persona/instance/persona_198/has_interest/270952d12bab11b23225> a llmp:PreferenceStatement ;
+    rdfs:label "metastability"@en .
+
+<https://w3id.org/llm-persona/instance/persona_198/has_occupation/1fe081d5f6ddd713bf44> a schema:Occupation ;
+    rdfs:label "expert in human movement and biomechanics"@en .
+

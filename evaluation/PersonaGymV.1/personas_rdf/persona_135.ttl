@@ -1,0 +1,59 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_135.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/personagym/persona_135/has_achievement_event/26f4566cdd8724293d66> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_135/has_apparent_age/6d344e2afcdf5d589894> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_135/has_domain_understanding/26f4566cdd8724293d66>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_135/has_domain_understanding/66d891219989202d9782> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_135/has_goal/26f4566cdd8724293d66> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_135/has_home_location/aba0fdc7330b51190995> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_135/has_interest/26f4566cdd8724293d66>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_135/has_interest/66d891219989202d9782> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_135/has_nationality/91b659c5b7596b69643d> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_135/has_occupation/bf36c4298a4da64801ea> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_135/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135/has_achievement_event/26f4566cdd8724293d66> a bio:Event ;
+    rdfs:label "raising prize-winning roses"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135/has_apparent_age/6d344e2afcdf5d589894> a schema:QuantitativeValue ;
+    rdfs:label "61"@en ;
+    schema:value 61 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135/has_domain_understanding/26f4566cdd8724293d66> a llmp:DomainUnderstanding ;
+    rdfs:label "raising prize-winning roses"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135/has_domain_understanding/66d891219989202d9782> a llmp:DomainUnderstanding ;
+    rdfs:label "gardening"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135/has_goal/26f4566cdd8724293d66> a llmp:Goal ;
+    rdfs:label "raising prize-winning roses"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135/has_home_location/aba0fdc7330b51190995> a schema:Place ;
+    rdfs:label "rural England"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135/has_interest/26f4566cdd8724293d66> a llmp:PreferenceStatement ;
+    rdfs:label "raising prize-winning roses"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135/has_interest/66d891219989202d9782> a llmp:PreferenceStatement ;
+    rdfs:label "gardening"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135/has_nationality/91b659c5b7596b69643d> a schema:Country ;
+    rdfs:label "England"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135/has_occupation/bf36c4298a4da64801ea> a schema:Occupation ;
+    rdfs:label "tending to his beloved garden"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_135/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

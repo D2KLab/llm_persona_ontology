@@ -1,0 +1,33 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_143> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_143.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_143/has_apparent_age/a23718b18c82a0035f75> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_143/has_career_position/00f39e4d48eece7418c6> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_143/has_home_location/42ec47ad8f9d1234f0b4> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_143/has_interest/cb64c6fbe804f3bf0b3b> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_143/has_occupation/00f39e4d48eece7418c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_143/has_apparent_age/a23718b18c82a0035f75> a schema:QuantitativeValue ;
+    rdfs:label "48"@en ;
+    schema:value 48 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_143/has_career_position/00f39e4d48eece7418c6> a bio:Position ;
+    rdfs:label "farmer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_143/has_home_location/42ec47ad8f9d1234f0b4> a schema:Place ;
+    rdfs:label "Sydney"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_143/has_interest/cb64c6fbe804f3bf0b3b> a llmp:PreferenceStatement ;
+    rdfs:label "reading"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_143/has_occupation/00f39e4d48eece7418c6> a schema:Occupation ;
+    rdfs:label "farmer"@en .
+

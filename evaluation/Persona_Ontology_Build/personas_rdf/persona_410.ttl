@@ -1,0 +1,29 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_410> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_410.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_410/has_career_position/eb527434d32131567017> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_410/has_domain_understanding/318ae8da544a4f89fc2b>,
+        <https://w3id.org/llm-persona/instance/persona_410/has_domain_understanding/48b56e422fe54693f8d1>,
+        <https://w3id.org/llm-persona/instance/persona_410/has_domain_understanding/f6a8148c64c2b06f88dd> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_410/has_occupation/eb527434d32131567017> .
+
+<https://w3id.org/llm-persona/instance/persona_410/has_career_position/eb527434d32131567017> a bio:Position ;
+    rdfs:label "web software developer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_410/has_domain_understanding/318ae8da544a4f89fc2b> a llmp:DomainUnderstanding ;
+    rdfs:label "Simple File Transfer Protocol (SFTP)"@en .
+
+<https://w3id.org/llm-persona/instance/persona_410/has_domain_understanding/48b56e422fe54693f8d1> a llmp:DomainUnderstanding ;
+    rdfs:label "SFTP protocol's command set and its supported data transmission types"@en .
+
+<https://w3id.org/llm-persona/instance/persona_410/has_domain_understanding/f6a8148c64c2b06f88dd> a llmp:DomainUnderstanding ;
+    rdfs:label "implementing SFTP in web applications"@en .
+
+<https://w3id.org/llm-persona/instance/persona_410/has_occupation/eb527434d32131567017> a schema:Occupation ;
+    rdfs:label "web software developer"@en .
+

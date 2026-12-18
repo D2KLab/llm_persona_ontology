@@ -1,0 +1,53 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_20> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_20.txt> ;
+    llmp:hasAttentionPattern "keen eye for detail"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_20/has_career_position/7cc9c2149838e421d9d5>,
+        <https://w3id.org/llm-persona/instance/persona_20/has_career_position/e6ed75a2d738df78524c> ;
+    llmp:hasDetailOrientation llmpv:detailOriented ;
+    llmp:hasExecutionBehavior "exploring and documenting natural landscapes"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_20/has_goal/44a063c178c52f9e0ad0>,
+        <https://w3id.org/llm-persona/instance/persona_20/has_goal/cfe23dedf2db1c33d717> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_20/has_interest/44a063c178c52f9e0ad0>,
+        <https://w3id.org/llm-persona/instance/persona_20/has_interest/a6306274fcd6f04f2b35>,
+        <https://w3id.org/llm-persona/instance/persona_20/has_interest/dfb822dadc70cf962e56> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_20/has_occupation/7cc9c2149838e421d9d5>,
+        <https://w3id.org/llm-persona/instance/persona_20/has_occupation/e6ed75a2d738df78524c> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_20/has_preference/4bb58df037a0fda9242f> .
+
+<https://w3id.org/llm-persona/instance/persona_20/has_career_position/7cc9c2149838e421d9d5> a bio:Position ;
+    rdfs:label "photographer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_20/has_career_position/e6ed75a2d738df78524c> a bio:Position ;
+    rdfs:label "geographer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_20/has_goal/44a063c178c52f9e0ad0> a llmp:Goal ;
+    rdfs:label "capturing the beauty of nature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_20/has_goal/cfe23dedf2db1c33d717> a llmp:Goal ;
+    rdfs:label "exploring and documenting natural landscapes and their unique features"@en .
+
+<https://w3id.org/llm-persona/instance/persona_20/has_interest/44a063c178c52f9e0ad0> a llmp:PreferenceStatement ;
+    rdfs:label "capturing the beauty of nature"@en .
+
+<https://w3id.org/llm-persona/instance/persona_20/has_interest/a6306274fcd6f04f2b35> a llmp:PreferenceStatement ;
+    rdfs:label "natural landscapes"@en .
+
+<https://w3id.org/llm-persona/instance/persona_20/has_interest/dfb822dadc70cf962e56> a llmp:PreferenceStatement ;
+    rdfs:label "beauty and contrast of snowfall across semi-arid terrain"@en .
+
+<https://w3id.org/llm-persona/instance/persona_20/has_occupation/7cc9c2149838e421d9d5> a schema:Occupation ;
+    rdfs:label "photographer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_20/has_occupation/e6ed75a2d738df78524c> a schema:Occupation ;
+    rdfs:label "geographer"@en .
+
+<https://w3id.org/llm-persona/instance/persona_20/has_preference/4bb58df037a0fda9242f> a llmp:PreferenceStatement ;
+    rdfs:label "intricate details and the contrast between the snow and the surrounding desert terrain"@en .
+

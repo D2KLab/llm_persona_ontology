@@ -1,0 +1,43 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/llm-persona/instance/persona_216> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_216.txt> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_216/has_interest/2f5cba3d91018c89f844>,
+        <https://w3id.org/llm-persona/instance/persona_216/has_interest/43d336a4b192cfffff99>,
+        <https://w3id.org/llm-persona/instance/persona_216/has_interest/6d14c1af70cd32ec0879>,
+        <https://w3id.org/llm-persona/instance/persona_216/has_interest/ae4d849ad5c154f541d7>,
+        <https://w3id.org/llm-persona/instance/persona_216/has_interest/bcbaf032be4ce4ef9ddb>,
+        <https://w3id.org/llm-persona/instance/persona_216/has_interest/d54bc12c13531b24fc55>,
+        <https://w3id.org/llm-persona/instance/persona_216/has_interest/e9e46bd40aab743a6783> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_216/has_stance/bf62a50b46b73fb771ac> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_216/has_tenor/8aad9a52b4e5840117b1> .
+
+<https://w3id.org/llm-persona/instance/persona_216/has_interest/2f5cba3d91018c89f844> a llmp:PreferenceStatement ;
+    rdfs:label "different ethnic groups that settled in southern Africa"@en .
+
+<https://w3id.org/llm-persona/instance/persona_216/has_interest/43d336a4b192cfffff99> a llmp:PreferenceStatement ;
+    rdfs:label "and French settlers' decision to establish a racial colony in southern Africa"@en .
+
+<https://w3id.org/llm-persona/instance/persona_216/has_interest/6d14c1af70cd32ec0879> a llmp:PreferenceStatement ;
+    rdfs:label "consequences of these policies on the local communities"@en .
+
+<https://w3id.org/llm-persona/instance/persona_216/has_interest/ae4d849ad5c154f541d7> a llmp:PreferenceStatement ;
+    rdfs:label "German"@en .
+
+<https://w3id.org/llm-persona/instance/persona_216/has_interest/bcbaf032be4ce4ef9ddb> a llmp:PreferenceStatement ;
+    rdfs:label "cultural and social changes that occurred as a result of the colonization"@en .
+
+<https://w3id.org/llm-persona/instance/persona_216/has_interest/d54bc12c13531b24fc55> a llmp:PreferenceStatement ;
+    rdfs:label "reasons behind the Dutch"@en .
+
+<https://w3id.org/llm-persona/instance/persona_216/has_interest/e9e46bd40aab743a6783> a llmp:PreferenceStatement ;
+    rdfs:label "colonization of southern Africa by Europeans and the impact it had on the local populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_216/has_stance/bf62a50b46b73fb771ac> a llmp:Stance ;
+    rdfs:label "interested in the colonization of southern Africa and its impact on local populations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_216/has_tenor/8aad9a52b4e5840117b1> a llmp:CommunicativeTenor ;
+    rdfs:label "history enthusiast"@en .
+

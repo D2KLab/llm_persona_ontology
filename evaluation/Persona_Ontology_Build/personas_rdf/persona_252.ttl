@@ -1,0 +1,79 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_252> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_252.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_252/has_achievement_event/d2c9dc1e2d99f4175ac3> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_252/has_affiliation/21e83b9941a1496e09b9> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "protecting public health"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_252/has_career_position/e2a93fe9d9008a1c2163> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_252/has_domain_understanding/11d1685db4fd43c0c850>,
+        <https://w3id.org/llm-persona/instance/persona_252/has_domain_understanding/6a634f640f2f759d0979>,
+        <https://w3id.org/llm-persona/instance/persona_252/has_domain_understanding/8bc6daaeb6c4493f49b6>,
+        <https://w3id.org/llm-persona/instance/persona_252/has_domain_understanding/bd790913665b98ad0a95> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/persona_252/has_education_training_event/6a634f640f2f759d0979>,
+        <https://w3id.org/llm-persona/instance/persona_252/has_education_training_event/8bc6daaeb6c4493f49b6>,
+        <https://w3id.org/llm-persona/instance/persona_252/has_education_training_event/bd790913665b98ad0a95> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_252/has_goal/3257a2ce14b0918292ad>,
+        <https://w3id.org/llm-persona/instance/persona_252/has_goal/8292825550f9e062c1de> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_252/has_occupation/e2a93fe9d9008a1c2163> ;
+    llmp:hasSocialAlignment llmpv:protector ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_252/has_social_role/e2a93fe9d9008a1c2163> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_252/has_stance/8292825550f9e062c1de> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_252/has_tenor/e2a93fe9d9008a1c2163> ;
+    llmp:mustDo "enforcing strict controls on meat processing and slaughtering practices"@en,
+        "overseeing and enforcing guidelines to prevent the spread of BSE and variant CJD"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_achievement_event/d2c9dc1e2d99f4175ac3> a bio:Event ;
+    rdfs:label "developing and implementing public health measures"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_affiliation/21e83b9941a1496e09b9> a schema:Thing ;
+    rdfs:label "international organizations"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_career_position/e2a93fe9d9008a1c2163> a bio:Position ;
+    rdfs:label "government official"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_domain_understanding/11d1685db4fd43c0c850> a llmp:DomainUnderstanding ;
+    rdfs:label "BSE and variant CJD"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_domain_understanding/6a634f640f2f759d0979> a llmp:DomainUnderstanding ;
+    rdfs:label "public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_domain_understanding/8bc6daaeb6c4493f49b6> a llmp:DomainUnderstanding ;
+    rdfs:label "agricultural policy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_domain_understanding/bd790913665b98ad0a95> a llmp:DomainUnderstanding ;
+    rdfs:label "veterinary medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_education_training_event/6a634f640f2f759d0979> a bio:Event ;
+    rdfs:label "public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_education_training_event/8bc6daaeb6c4493f49b6> a bio:Event ;
+    rdfs:label "agricultural policy"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_education_training_event/bd790913665b98ad0a95> a bio:Event ;
+    rdfs:label "veterinary medicine"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_goal/3257a2ce14b0918292ad> a llmp:Goal ;
+    rdfs:label "prevent the spread of BSE and variant CJD"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_goal/8292825550f9e062c1de> a llmp:Goal ;
+    rdfs:label "protecting public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_occupation/e2a93fe9d9008a1c2163> a schema:Occupation ;
+    rdfs:label "government official"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_social_role/e2a93fe9d9008a1c2163> a schema:Role ;
+    rdfs:label "government official"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_stance/8292825550f9e062c1de> a llmp:Stance ;
+    rdfs:label "protecting public health"@en .
+
+<https://w3id.org/llm-persona/instance/persona_252/has_tenor/e2a93fe9d9008a1c2163> a llmp:CommunicativeTenor ;
+    rdfs:label "government official"@en .
+

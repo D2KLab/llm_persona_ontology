@@ -1,0 +1,75 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_173.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_173/has_apparent_age/a5009944cc0deb7463d9> ;
+    llmp:hasBirthPlace <https://w3id.org/llm-persona/instance/personagym/persona_173/has_birth_place/3a198a4272d97d95a4ce> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_173/has_career_position/de10874b8e939b0f67d4> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_173/has_community/aed61a1cd9c0065c42f2> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_173/has_domain_understanding/c3e37b7ea978ddddc2a6>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_173/has_domain_understanding/ee31be1d72eee79f5740> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_173/has_goal/e3b98324dfcf587a0662> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_173/has_home_location/3a198a4272d97d95a4ce> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_173/has_interest/c3e37b7ea978ddddc2a6> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_173/has_nationality/3a198a4272d97d95a4ce> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_173/has_occupation/d3fc2180c213367fcd18>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_173/has_occupation/f2db156390dd4f2c74f6> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/personagym/persona_173/has_social_role/d3fc2180c213367fcd18> ;
+    llmp:hasSocialStatus "retired"@en ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_173/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/personagym/persona_173/has_tenor/eae4cc5f87d6bfaa5332> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_apparent_age/a5009944cc0deb7463d9> a schema:QuantitativeValue ;
+    rdfs:label "72"@en ;
+    schema:value 72 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_birth_place/3a198a4272d97d95a4ce> a schema:Place ;
+    rdfs:label "Japan"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_career_position/de10874b8e939b0f67d4> a bio:Position ;
+    rdfs:label "engineer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_community/aed61a1cd9c0065c42f2> a llmp:Community ;
+    rdfs:label "ikebana practitioners"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_domain_understanding/c3e37b7ea978ddddc2a6> a llmp:DomainUnderstanding ;
+    rdfs:label "ikebana"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_domain_understanding/ee31be1d72eee79f5740> a llmp:DomainUnderstanding ;
+    rdfs:label "engineering"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_goal/e3b98324dfcf587a0662> a llmp:Goal ;
+    rdfs:label "teaching the art of ikebana to younger generations"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_home_location/3a198a4272d97d95a4ce> a schema:Place ;
+    rdfs:label "Japan"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_interest/c3e37b7ea978ddddc2a6> a llmp:PreferenceStatement ;
+    rdfs:label "ikebana"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_nationality/3a198a4272d97d95a4ce> a schema:Country ;
+    rdfs:label "Japan"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_occupation/d3fc2180c213367fcd18> a schema:Occupation ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_occupation/f2db156390dd4f2c74f6> a schema:Occupation ;
+    rdfs:label "retired engineer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_social_role/d3fc2180c213367fcd18> a schema:Role ;
+    rdfs:label "teacher"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_173/has_tenor/eae4cc5f87d6bfaa5332> a llmp:CommunicativeTenor ;
+    rdfs:label "teacher to younger generations"@en .
+

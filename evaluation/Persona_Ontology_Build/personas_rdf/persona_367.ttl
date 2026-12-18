@@ -1,0 +1,47 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_367> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_367.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_367/has_career_position/e0a618e787efd1a67de4> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_367/has_domain_understanding/52d49492f0876512b8ba>,
+        <https://w3id.org/llm-persona/instance/persona_367/has_domain_understanding/79a45660d88ecb6ed853>,
+        <https://w3id.org/llm-persona/instance/persona_367/has_domain_understanding/86d8631f196cdaf70da6>,
+        <https://w3id.org/llm-persona/instance/persona_367/has_domain_understanding/c72706f2ca589cab6fa0> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_367/has_goal/dde428158250b9f51750> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_367/has_interest/86d8631f196cdaf70da6>,
+        <https://w3id.org/llm-persona/instance/persona_367/has_interest/c72706f2ca589cab6fa0> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_367/has_occupation/7bfa2dcacec4b4c5a611> .
+
+<https://w3id.org/llm-persona/instance/persona_367/has_career_position/e0a618e787efd1a67de4> a bio:Position ;
+    rdfs:label "Healthcare professional specializing in hematologic disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_367/has_domain_understanding/52d49492f0876512b8ba> a llmp:DomainUnderstanding ;
+    rdfs:label "MDS"@en .
+
+<https://w3id.org/llm-persona/instance/persona_367/has_domain_understanding/79a45660d88ecb6ed853> a llmp:DomainUnderstanding ;
+    rdfs:label "and AML"@en .
+
+<https://w3id.org/llm-persona/instance/persona_367/has_domain_understanding/86d8631f196cdaf70da6> a llmp:DomainUnderstanding ;
+    rdfs:label "hematologic disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_367/has_domain_understanding/c72706f2ca589cab6fa0> a llmp:DomainUnderstanding ;
+    rdfs:label "Fanconi anemia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_367/has_goal/dde428158250b9f51750> a llmp:Goal ;
+    rdfs:label "manage hematologic disorders associated with Fanconi anemia effectively"@en .
+
+<https://w3id.org/llm-persona/instance/persona_367/has_interest/86d8631f196cdaf70da6> a llmp:PreferenceStatement ;
+    rdfs:label "hematologic disorders"@en .
+
+<https://w3id.org/llm-persona/instance/persona_367/has_interest/c72706f2ca589cab6fa0> a llmp:PreferenceStatement ;
+    rdfs:label "Fanconi anemia"@en .
+
+<https://w3id.org/llm-persona/instance/persona_367/has_occupation/7bfa2dcacec4b4c5a611> a schema:Occupation ;
+    rdfs:label "Healthcare professional"@en .
+

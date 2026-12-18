@@ -1,0 +1,56 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_116.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/personagym/persona_116/has_achievement_event/31ef588acbfe8025f5c4> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_116/has_career_position/26d0c30933a260100090> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_116/has_domain_understanding/5b2f9797a74764c8d0bc> ;
+    llmp:hasEducationTrainingEvent <https://w3id.org/llm-persona/instance/personagym/persona_116/has_education_training_event/31ef588acbfe8025f5c4> ;
+    llmp:hasFormativeExperience <https://w3id.org/llm-persona/instance/personagym/persona_116/has_formative_experience/31ef588acbfe8025f5c4> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_116/has_goal/dd80380339f61615bc90> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_116/has_interest/5b2f9797a74764c8d0bc> ;
+    llmp:hasNationality <https://w3id.org/llm-persona/instance/personagym/persona_116/has_nationality/6ea9ae8a183907055aa0> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/personagym/persona_116/has_need/d48ad6b2bdb8a4e613a1> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_116/has_occupation/be72ad0ab3c932c69870> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/personagym/persona_116/has_species/11e25bab0df4bb9f63c6> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116/has_achievement_event/31ef588acbfe8025f5c4> a bio:Event ;
+    rdfs:label "degree in marketing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116/has_career_position/26d0c30933a260100090> a bio:Position ;
+    rdfs:label "college graduate"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116/has_domain_understanding/5b2f9797a74764c8d0bc> a llmp:DomainUnderstanding ;
+    rdfs:label "marketing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116/has_education_training_event/31ef588acbfe8025f5c4> a bio:Event ;
+    rdfs:label "degree in marketing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116/has_formative_experience/31ef588acbfe8025f5c4> a bio:Event ;
+    rdfs:label "degree in marketing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116/has_goal/dd80380339f61615bc90> a llmp:Goal ;
+    rdfs:label "seeking job opportunities"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116/has_interest/5b2f9797a74764c8d0bc> a llmp:PreferenceStatement ;
+    rdfs:label "marketing"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116/has_nationality/6ea9ae8a183907055aa0> a schema:Country ;
+    rdfs:label "Indian"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116/has_need/d48ad6b2bdb8a4e613a1> a llmp:Need ;
+    rdfs:label "job opportunities"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116/has_occupation/be72ad0ab3c932c69870> a schema:Occupation ;
+    rdfs:label "job seeker"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_116/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+

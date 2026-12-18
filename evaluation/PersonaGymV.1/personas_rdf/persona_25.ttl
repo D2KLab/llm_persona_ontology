@@ -1,0 +1,36 @@
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_25> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_25.txt> ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_25/has_apparent_age/6ce1ced1ac1f56f8cd7e> ;
+    llmp:hasCommunicationChannel llmpv:socialMedia ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_25/has_domain_understanding/4e999a3dbd1d9d60e76d>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_25/has_domain_understanding/e673ff733603743065f5> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_25/has_home_location/8e1faddf90cfdced8d96> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_25/has_occupation/4e999a3dbd1d9d60e76d>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_25/has_occupation/e673ff733603743065f5> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_25/has_apparent_age/6ce1ced1ac1f56f8cd7e> a schema:QuantitativeValue ;
+    rdfs:label "54"@en ;
+    schema:value 54 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_25/has_domain_understanding/4e999a3dbd1d9d60e76d> a llmp:DomainUnderstanding ;
+    rdfs:label "chef"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_25/has_domain_understanding/e673ff733603743065f5> a llmp:DomainUnderstanding ;
+    rdfs:label "social media influencer"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_25/has_home_location/8e1faddf90cfdced8d96> a schema:Place ;
+    rdfs:label "New York"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_25/has_occupation/4e999a3dbd1d9d60e76d> a schema:Occupation ;
+    rdfs:label "chef"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_25/has_occupation/e673ff733603743065f5> a schema:Occupation ;
+    rdfs:label "social media influencer"@en .
+

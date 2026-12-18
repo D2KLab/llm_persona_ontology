@@ -1,0 +1,87 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_101> a llmp:LLMPersona ;
+    rdfs:label "Kristin Tolle"@en ;
+    prov:wasDerivedFrom <../personas_txt/persona_101.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasBeliefOrAssumption "increasing the participation of women in computing"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_101/has_career_position/e529623a8da42fb2ca6b> ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/persona_101/has_community/11de785a84d009e801f3>,
+        <https://w3id.org/llm-persona/instance/persona_101/has_community/1adaea629a1a5cc7521e>,
+        <https://w3id.org/llm-persona/instance/persona_101/has_community/41cd5650363b21ccabbf> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_101/has_domain_understanding/a9721154d32a913f014d>,
+        <https://w3id.org/llm-persona/instance/persona_101/has_domain_understanding/d681b7b0db497e7bfae6> ;
+    llmp:hasExpectation "young women have the support they need to succeed in their studies and careers in computing"@en ;
+    llmp:hasFamilyName "Tolle"@en ;
+    llmp:hasFullName "Kristin Tolle"@en ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGivenName "Kristin"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_101/has_goal/735e708d386305f5b4c6> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_101/has_interest/1adaea629a1a5cc7521e>,
+        <https://w3id.org/llm-persona/instance/persona_101/has_interest/a9721154d32a913f014d>,
+        <https://w3id.org/llm-persona/instance/persona_101/has_interest/dc6a69f4bd5701c42a65> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_101/has_occupation/92dddd08c875287efaf7>,
+        <https://w3id.org/llm-persona/instance/persona_101/has_occupation/e529623a8da42fb2ca6b> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/persona_101/has_preference/dc6a69f4bd5701c42a65> ;
+    llmp:hasSocialRole <https://w3id.org/llm-persona/instance/persona_101/has_social_role/75078da43e4305f338bc>,
+        <https://w3id.org/llm-persona/instance/persona_101/has_social_role/80db02721748ffa4f19a> ;
+    llmp:hasSocialStatus "leader"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_101/has_stance/92dddd08c875287efaf7> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_101/has_tenor/e529623a8da42fb2ca6b> .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_career_position/e529623a8da42fb2ca6b> a bio:Position ;
+    rdfs:label "technology company leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_community/11de785a84d009e801f3> a llmp:Community ;
+    rdfs:label "women in computing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_community/1adaea629a1a5cc7521e> a llmp:Community ;
+    rdfs:label "computer science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_community/41cd5650363b21ccabbf> a llmp:Community ;
+    rdfs:label "STEM fields"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_domain_understanding/a9721154d32a913f014d> a llmp:DomainUnderstanding ;
+    rdfs:label "gender diversity in STEM fields"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_domain_understanding/d681b7b0db497e7bfae6> a llmp:DomainUnderstanding ;
+    rdfs:label "challenges and barriers faced by women in computer science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_goal/735e708d386305f5b4c6> a llmp:Goal ;
+    rdfs:label "ensure that young women have the support they need to succeed in their studies and careers in computing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_interest/1adaea629a1a5cc7521e> a llmp:PreferenceStatement ;
+    rdfs:label "computer science"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_interest/a9721154d32a913f014d> a llmp:PreferenceStatement ;
+    rdfs:label "gender diversity in STEM fields"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_interest/dc6a69f4bd5701c42a65> a llmp:PreferenceStatement ;
+    rdfs:label "increasing the participation of women in computing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_occupation/92dddd08c875287efaf7> a schema:Occupation ;
+    rdfs:label "advocate for gender diversity in STEM fields"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_occupation/e529623a8da42fb2ca6b> a schema:Occupation ;
+    rdfs:label "technology company leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_preference/dc6a69f4bd5701c42a65> a llmp:PreferenceStatement ;
+    rdfs:label "increasing the participation of women in computing"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_social_role/75078da43e4305f338bc> a schema:Role ;
+    rdfs:label "leader"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_social_role/80db02721748ffa4f19a> a schema:Role ;
+    rdfs:label "advocate"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_stance/92dddd08c875287efaf7> a llmp:Stance ;
+    rdfs:label "advocate for gender diversity in STEM fields"@en .
+
+<https://w3id.org/llm-persona/instance/persona_101/has_tenor/e529623a8da42fb2ca6b> a llmp:CommunicativeTenor ;
+    rdfs:label "technology company leader"@en .
+

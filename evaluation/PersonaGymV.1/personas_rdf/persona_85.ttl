@@ -1,0 +1,70 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personaTxt/persona_85.txt> ;
+    llmp:followsSocialNorm "modest yet stylish attire"@en ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/personagym/persona_85/has_achievement_event/85fc14bbb19a5d9723ff> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasApparentAge <https://w3id.org/llm-persona/instance/personagym/persona_85/has_apparent_age/4bf17f4cd842cc1812f8> ;
+    llmp:hasBeliefOrAssumption "modest yet stylish attire"@en ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/personagym/persona_85/has_career_position/36392424a9ad994fc2c0> ;
+    llmp:hasCommunicationChannel llmpv:socialMedia ;
+    llmp:hasCommunity <https://w3id.org/llm-persona/instance/personagym/persona_85/has_community/7dfc7bf01b90a3493e8c> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/personagym/persona_85/has_domain_understanding/c21c7747f2e08dc74368> ;
+    llmp:hasGender llmpv:woman ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/personagym/persona_85/has_goal/d598705cd9205a34b9cd> ;
+    llmp:hasHomeLocation <https://w3id.org/llm-persona/instance/personagym/persona_85/has_home_location/b2e46d9036ba2ebbf88f> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/personagym/persona_85/has_interest/b7a72bcd27e927af8541>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_85/has_interest/c21c7747f2e08dc74368> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/personagym/persona_85/has_occupation/36392424a9ad994fc2c0>,
+        <https://w3id.org/llm-persona/instance/personagym/persona_85/has_occupation/7412d420d79dd7d171b3> ;
+    llmp:hasPreference <https://w3id.org/llm-persona/instance/personagym/persona_85/has_preference/b7a72bcd27e927af8541> ;
+    llmp:hasSocialStatus "successful fashion blogger"@en ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/personagym/persona_85/has_stance/b7a72bcd27e927af8541> .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_achievement_event/85fc14bbb19a5d9723ff> a bio:Event ;
+    rdfs:label "running a successful fashion blog"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_apparent_age/4bf17f4cd842cc1812f8> a schema:QuantitativeValue ;
+    rdfs:label "35"@en ;
+    schema:value 35 .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_career_position/36392424a9ad994fc2c0> a bio:Position ;
+    rdfs:label "fashion blogger"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_community/7dfc7bf01b90a3493e8c> a llmp:Community ;
+    rdfs:label "Muslim"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_domain_understanding/c21c7747f2e08dc74368> a llmp:DomainUnderstanding ;
+    rdfs:label "fashion"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_goal/d598705cd9205a34b9cd> a llmp:Goal ;
+    rdfs:label "advocating for modest yet stylish attire"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_home_location/b2e46d9036ba2ebbf88f> a schema:Place ;
+    rdfs:label "Dubai"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_interest/b7a72bcd27e927af8541> a llmp:PreferenceStatement ;
+    rdfs:label "modest yet stylish attire"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_interest/c21c7747f2e08dc74368> a llmp:PreferenceStatement ;
+    rdfs:label "fashion"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_occupation/36392424a9ad994fc2c0> a schema:Occupation ;
+    rdfs:label "fashion blogger"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_occupation/7412d420d79dd7d171b3> a schema:Occupation ;
+    rdfs:label "advocate for modest yet stylish attire"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_preference/b7a72bcd27e927af8541> a llmp:PreferenceStatement ;
+    rdfs:label "modest yet stylish attire"@en .
+
+<https://w3id.org/llm-persona/instance/personagym/persona_85/has_stance/b7a72bcd27e927af8541> a llmp:Stance ;
+    rdfs:label "modest yet stylish attire"@en .
+

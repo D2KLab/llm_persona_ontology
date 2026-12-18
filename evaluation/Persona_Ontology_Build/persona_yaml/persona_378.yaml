@@ -1,0 +1,19 @@
+hasAgentType: Natural person
+hasCareerPosition:
+- medical professional
+- researcher
+hasDomainUnderstanding:
+- hypoxia
+- neurology
+- physiology
+hasInterest:
+- causes of hypoxia
+- effects of hypoxia on the brain and the body
+- how hypoxia leads to injuries and complications
+- impact of hypoxia on daily life and overall health
+- physiological and psychological effects of hypoxia
+- prevention and treatment of hypoxia
+hasOccupation:
+- medical professional
+- researcher
+hasSpecies: human

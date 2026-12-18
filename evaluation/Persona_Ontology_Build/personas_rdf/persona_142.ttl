@@ -1,0 +1,91 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/llm-persona/instance/persona_142> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_142.txt> ;
+    llmp:hasAchievementEvent <https://w3id.org/llm-persona/instance/persona_142/has_achievement_event/1ef2fdee944df6582ab4>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_achievement_event/370f13e66618d6cadd2b>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_achievement_event/507a9de5466eeb9f4c68>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_achievement_event/86d9b110935faa086d38> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_142/has_career_position/8302b99c3d61f1a3cf3e>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_career_position/a5e436fba614b79fa50e> ;
+    llmp:hasCommunicationChannel llmpv:document,
+        llmpv:spokenCommunication ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_142/has_domain_understanding/66c7e7a80713cf10706c>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_domain_understanding/7f029477bdc571a527a5>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_domain_understanding/a718bb9e5bad9303f832>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_domain_understanding/afc7f9bdde2fddd96f7a>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_domain_understanding/fd117605dd51597a23dd> ;
+    llmp:hasGender llmpv:man ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_142/has_interest/51790b4496ce70291d08>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_interest/66c7e7a80713cf10706c>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_interest/afc7f9bdde2fddd96f7a>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_interest/f88e1ea30eecb0dcf728> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_142/has_occupation/8302b99c3d61f1a3cf3e>,
+        <https://w3id.org/llm-persona/instance/persona_142/has_occupation/a5e436fba614b79fa50e> ;
+    llmp:hasSpecies <https://w3id.org/llm-persona/instance/persona_142/has_species/11e25bab0df4bb9f63c6> ;
+    llmp:hasStance <https://w3id.org/llm-persona/instance/persona_142/has_stance/9de573dcb29038cf7cf2> .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_achievement_event/1ef2fdee944df6582ab4> a bio:Event ;
+    rdfs:label "presented findings at international meetings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_achievement_event/370f13e66618d6cadd2b> a bio:Event ;
+    rdfs:label "published extensively"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_achievement_event/507a9de5466eeb9f4c68> a bio:Event ;
+    rdfs:label "work on the Orrorin tugenensis fossil"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_achievement_event/86d9b110935faa086d38> a bio:Event ;
+    rdfs:label "discovery of a pattern regarding hominid hand evolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_career_position/8302b99c3d61f1a3cf3e> a bio:Position ;
+    rdfs:label "paleoanthropologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_career_position/a5e436fba614b79fa50e> a bio:Position ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_domain_understanding/66c7e7a80713cf10706c> a llmp:DomainUnderstanding ;
+    rdfs:label "hominid evolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_domain_understanding/7f029477bdc571a527a5> a llmp:DomainUnderstanding ;
+    rdfs:label "toolmaking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_domain_understanding/a718bb9e5bad9303f832> a llmp:DomainUnderstanding ;
+    rdfs:label "Orrorin tugenensis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_domain_understanding/afc7f9bdde2fddd96f7a> a llmp:DomainUnderstanding ;
+    rdfs:label "early hominid species"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_domain_understanding/fd117605dd51597a23dd> a llmp:DomainUnderstanding ;
+    rdfs:label "fine motor skills"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_interest/51790b4496ce70291d08> a llmp:PreferenceStatement ;
+    rdfs:label "fine motor skills for toolmaking"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_interest/66c7e7a80713cf10706c> a llmp:PreferenceStatement ;
+    rdfs:label "hominid evolution"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_interest/afc7f9bdde2fddd96f7a> a llmp:PreferenceStatement ;
+    rdfs:label "early hominid species"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_interest/f88e1ea30eecb0dcf728> a llmp:PreferenceStatement ;
+    rdfs:label "Orrorin tugenensis fossil"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_occupation/8302b99c3d61f1a3cf3e> a schema:Occupation ;
+    rdfs:label "paleoanthropologist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_occupation/a5e436fba614b79fa50e> a schema:Occupation ;
+    rdfs:label "researcher"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_species/11e25bab0df4bb9f63c6> a skos:Concept ;
+    skos:prefLabel "human"@en .
+
+<https://w3id.org/llm-persona/instance/persona_142/has_stance/9de573dcb29038cf7cf2> a llmp:Stance ;
+    rdfs:label "against the idea that hominids first evolved handier hands as they learned to make stone tools"@en .
+

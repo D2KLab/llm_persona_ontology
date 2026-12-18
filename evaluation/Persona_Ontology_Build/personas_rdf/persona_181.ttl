@@ -1,0 +1,46 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_181> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_181.txt> ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_181/has_career_position/a1794108a878a41ed738> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_181/has_domain_understanding/2a0d794614c2e32e6756>,
+        <https://w3id.org/llm-persona/instance/persona_181/has_domain_understanding/9a39a4a40a5dbb2a4eab> ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_181/has_goal/1f99bea77d579156a0dd> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_181/has_interest/1352d12615ac39b29bc3>,
+        <https://w3id.org/llm-persona/instance/persona_181/has_interest/2a0d794614c2e32e6756>,
+        <https://w3id.org/llm-persona/instance/persona_181/has_interest/7bdaf0c86deab7e1532f> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_181/has_occupation/a1794108a878a41ed738> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_181/has_tenor/a1794108a878a41ed738> ;
+    llmp:hasToolUseBehavior "using primary sources"@en .
+
+<https://w3id.org/llm-persona/instance/persona_181/has_career_position/a1794108a878a41ed738> a bio:Position ;
+    rdfs:label "theatre historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_181/has_domain_understanding/2a0d794614c2e32e6756> a llmp:DomainUnderstanding ;
+    rdfs:label "early Kentucky theatre"@en .
+
+<https://w3id.org/llm-persona/instance/persona_181/has_domain_understanding/9a39a4a40a5dbb2a4eab> a llmp:DomainUnderstanding ;
+    rdfs:label "literary and cultural context of the time"@en .
+
+<https://w3id.org/llm-persona/instance/persona_181/has_goal/1f99bea77d579156a0dd> a llmp:Goal ;
+    rdfs:label "gather information for their thesis"@en .
+
+<https://w3id.org/llm-persona/instance/persona_181/has_interest/1352d12615ac39b29bc3> a llmp:PreferenceStatement ;
+    rdfs:label "the impact of the theatre on the cultural and social life of the region"@en .
+
+<https://w3id.org/llm-persona/instance/persona_181/has_interest/2a0d794614c2e32e6756> a llmp:PreferenceStatement ;
+    rdfs:label "early Kentucky theatre"@en .
+
+<https://w3id.org/llm-persona/instance/persona_181/has_interest/7bdaf0c86deab7e1532f> a llmp:PreferenceStatement ;
+    rdfs:label "the role of smaller towns in the development of the theatre"@en .
+
+<https://w3id.org/llm-persona/instance/persona_181/has_occupation/a1794108a878a41ed738> a schema:Occupation ;
+    rdfs:label "theatre historian"@en .
+
+<https://w3id.org/llm-persona/instance/persona_181/has_tenor/a1794108a878a41ed738> a llmp:CommunicativeTenor ;
+    rdfs:label "theatre historian"@en .
+

@@ -1,0 +1,70 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_205> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_205.txt> ;
+    llmp:hasAffiliation <https://w3id.org/llm-persona/instance/persona_205/has_affiliation/ae966358e6199a3316a8> ;
+    llmp:hasAgentType llmpv:organizationRepresentative ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_205/has_career_position/5ae3555c3ad4d7a6780d>,
+        <https://w3id.org/llm-persona/instance/persona_205/has_career_position/9ec240156fd134d02df2> ;
+    llmp:hasExpectation "accurate and sensitive laboratory tests"@en,
+        "service and results that meet the requirements of regulators and clients"@en ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_205/has_goal/09de8f20fe8304947827>,
+        <https://w3id.org/llm-persona/instance/persona_205/has_goal/75459a134a3065b04a81> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_205/has_interest/71f931b20220398c781d>,
+        <https://w3id.org/llm-persona/instance/persona_205/has_interest/8e0d0f42d2f3fb29ff33>,
+        <https://w3id.org/llm-persona/instance/persona_205/has_interest/ec00868fc66ff9168908>,
+        <https://w3id.org/llm-persona/instance/persona_205/has_interest/edf6437c3a819d0ebba2> ;
+    llmp:hasNeed <https://w3id.org/llm-persona/instance/persona_205/has_need/61b300eba47724cd08b9> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_205/has_occupation/5ae3555c3ad4d7a6780d>,
+        <https://w3id.org/llm-persona/instance/persona_205/has_occupation/9ec240156fd134d02df2> ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_205/has_tenor/5ae3555c3ad4d7a6780d>,
+        <https://w3id.org/llm-persona/instance/persona_205/has_tenor/9ec240156fd134d02df2> ;
+    llmp:usesDecisionCriterion llmpv:accuracyCriterion .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_affiliation/ae966358e6199a3316a8> a schema:Thing ;
+    rdfs:label "ALS Environmental"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_career_position/5ae3555c3ad4d7a6780d> a bio:Position ;
+    rdfs:label "regulatory authority"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_career_position/9ec240156fd134d02df2> a bio:Position ;
+    rdfs:label "mining and exploration company"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_goal/09de8f20fe8304947827> a llmp:Goal ;
+    rdfs:label "conducting accurate and sensitive laboratory tests for metals and other contaminants in northern Canada"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_goal/75459a134a3065b04a81> a llmp:Goal ;
+    rdfs:label "providing the service and results that regulators and their clients ask for"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_interest/71f931b20220398c781d> a llmp:PreferenceStatement ;
+    rdfs:label "the cumulative effect of metals over time"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_interest/8e0d0f42d2f3fb29ff33> a llmp:PreferenceStatement ;
+    rdfs:label "pristine waters"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_interest/ec00868fc66ff9168908> a llmp:PreferenceStatement ;
+    rdfs:label "accurate and sensitive laboratory tests for metals and other contaminants in northern Canada"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_interest/edf6437c3a819d0ebba2> a llmp:PreferenceStatement ;
+    rdfs:label "samples from fish biopsies"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_need/61b300eba47724cd08b9> a llmp:Need ;
+    rdfs:label "the ability to provide the service and results that regulators and their clients ask for"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_occupation/5ae3555c3ad4d7a6780d> a schema:Occupation ;
+    rdfs:label "regulatory authority"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_occupation/9ec240156fd134d02df2> a schema:Occupation ;
+    rdfs:label "mining and exploration company"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_tenor/5ae3555c3ad4d7a6780d> a llmp:CommunicativeTenor ;
+    rdfs:label "regulatory authority"@en .
+
+<https://w3id.org/llm-persona/instance/persona_205/has_tenor/9ec240156fd134d02df2> a llmp:CommunicativeTenor ;
+    rdfs:label "mining and exploration company"@en .
+

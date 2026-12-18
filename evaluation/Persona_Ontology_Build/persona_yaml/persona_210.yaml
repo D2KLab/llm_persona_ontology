@@ -1,0 +1,28 @@
+hasAgentType: Audience segment persona
+hasCareerPosition: business owner
+hasDomainUnderstanding:
+- activity-based costing
+- marketing research techniques
+hasGoal:
+- achieve profitability
+- attract more customers
+- understand how to determine the right price for their services
+hasInterest:
+- competitor benefits
+- customer preferences
+- market conditions
+- pricing strategies
+- service differentiation
+hasLearningBehavior: learning about the benefits offered by competitors
+hasNeed: understand how to determine the right price for their services
+hasOccupation: business owner
+hasSocialRole: business owner
+hasTenor: business owner
+hasToolUseBehavior:
+- analyzing competitors' prices and offers
+- calculating costs through activity-based costing
+- conducting market research
+- using targeted pricing strategies
+usesDecisionCriterion:
+- cost
+- user preference

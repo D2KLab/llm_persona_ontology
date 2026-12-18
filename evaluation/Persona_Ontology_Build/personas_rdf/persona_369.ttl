@@ -1,0 +1,61 @@
+@prefix bio: <http://purl.org/vocab/bio/0.1/> .
+@prefix llmp: <https://w3id.org/llm-persona#> .
+@prefix llmpv: <https://w3id.org/llm-persona/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://w3id.org/llm-persona/instance/persona_369> a llmp:LLMPersona ;
+    prov:wasDerivedFrom <../personas_txt/persona_369.txt> ;
+    llmp:hasAgentType llmpv:naturalPerson ;
+    llmp:hasCareerPosition <https://w3id.org/llm-persona/instance/persona_369/has_career_position/f9642d381efca751d178> ;
+    llmp:hasDomainUnderstanding <https://w3id.org/llm-persona/instance/persona_369/has_domain_understanding/5a962100aafd67f160fd>,
+        <https://w3id.org/llm-persona/instance/persona_369/has_domain_understanding/a6b47ce9cb8a92536179> ;
+    llmp:hasEvidenceOrientation llmpv:citationSeekingEvidenceOrientation ;
+    llmp:hasGoal <https://w3id.org/llm-persona/instance/persona_369/has_goal/6f6f4cfce2060a08a5d1>,
+        <https://w3id.org/llm-persona/instance/persona_369/has_goal/728776b1dc55ea671527> ;
+    llmp:hasInterest <https://w3id.org/llm-persona/instance/persona_369/has_interest/098ad6116b0f50d35e0c>,
+        <https://w3id.org/llm-persona/instance/persona_369/has_interest/42fb11648d423e2b4950>,
+        <https://w3id.org/llm-persona/instance/persona_369/has_interest/61b673f244744324aca4>,
+        <https://w3id.org/llm-persona/instance/persona_369/has_interest/ba2198de00a2136f1c6a>,
+        <https://w3id.org/llm-persona/instance/persona_369/has_interest/e047909a6e3edb209130> ;
+    llmp:hasOccupation <https://w3id.org/llm-persona/instance/persona_369/has_occupation/f9642d381efca751d178> ;
+    llmp:hasReasoningMode llmpv:analyticalReasoning ;
+    llmp:hasTenor <https://w3id.org/llm-persona/instance/persona_369/has_tenor/fee272cd42c08e38a08d> .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_career_position/f9642d381efca751d178> a bio:Position ;
+    rdfs:label "Journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_domain_understanding/5a962100aafd67f160fd> a llmp:DomainUnderstanding ;
+    rdfs:label "World Bank's study on health expenditures in Azerbaijan"@en .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_domain_understanding/a6b47ce9cb8a92536179> a llmp:DomainUnderstanding ;
+    rdfs:label "Simon Kuznets' work"@en .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_goal/6f6f4cfce2060a08a5d1> a llmp:Goal ;
+    rdfs:label "finding sources to support findings"@en .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_goal/728776b1dc55ea671527> a llmp:Goal ;
+    rdfs:label "analyzing economic data and social stratification in developing countries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_interest/098ad6116b0f50d35e0c> a llmp:PreferenceStatement ;
+    rdfs:label "analyzing economic data"@en .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_interest/42fb11648d423e2b4950> a llmp:PreferenceStatement ;
+    rdfs:label "social stratification in developing countries"@en .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_interest/61b673f244744324aca4> a llmp:PreferenceStatement ;
+    rdfs:label "distribution of income and wealth in Azerbaijan"@en .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_interest/ba2198de00a2136f1c6a> a llmp:PreferenceStatement ;
+    rdfs:label "dynamics of spending"@en .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_interest/e047909a6e3edb209130> a llmp:PreferenceStatement ;
+    rdfs:label "real level of social stratification"@en .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_occupation/f9642d381efca751d178> a schema:Occupation ;
+    rdfs:label "Journalist"@en .
+
+<https://w3id.org/llm-persona/instance/persona_369/has_tenor/fee272cd42c08e38a08d> a llmp:CommunicativeTenor ;
+    rdfs:label "journalist"@en .
+
