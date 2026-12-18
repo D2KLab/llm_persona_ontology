@@ -17,8 +17,6 @@ LLMP organises persona information around four main pillars:
 
 [📗 READ THE FULL DOCUMENTATION](https://w3id.org/llm-persona/)
 
-[📄 READ THE PAPER @ISWC2026](https://www.eurecom.fr/en/publication/8935) (partially outdated)
-
 ## Model overview
 
 ```text
