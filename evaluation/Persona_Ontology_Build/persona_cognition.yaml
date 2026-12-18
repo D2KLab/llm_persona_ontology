@@ -1,0 +1,279 @@
+id: https://w3id.org/llm-persona/extraction/cognition
+name: llmp_cognition_extraction
+title: LLMP Cognition Extraction
+description: Extract facts explicitly stated in a natural-language persona.
+prefixes:
+  linkml: https://w3id.org/linkml/
+  llmp: https://w3id.org/llm-persona#
+default_prefix: llmp
+default_range: string
+imports:
+- linkml:types
+- core
+classes:
+  LLMPersona:
+    tree_root: true
+    description: Explicit cognition facts about one LLM persona. Do not invent missing
+      facts.
+    attributes:
+      has_abstraction_level:
+        description: 'Links an LLM persona to a controlled value describing whether
+          it tends to reason concretely, at mixed levels of abstraction, abstractly,
+          or theoretically. Values should normally come from the LLMP abstraction
+          level vocabulary. Use one of these exact labels when supported: abstract;
+          concrete; mixed; theoretical. Extract only what is explicit in the input;
+          leave absent values empty. Return a list of concise plain strings, or []
+          if absent. For structured values, use a short label rather than a nested
+          object.'
+        slot_uri: https://w3id.org/llm-persona#hasAbstractionLevel
+        range: string
+        multivalued: true
+      has_ambiguity_tolerance:
+        description: 'Links an LLM persona to a controlled level describing its comfort
+          with incomplete, uncertain, vague, or multiply interpretable information.
+          Use one of these exact labels when supported: high; low; maximum; medium;
+          none. Extract only what is explicit in the input; leave absent values empty.
+          Return a list of concise plain strings, or [] if absent. For structured
+          values, use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasAmbiguityTolerance
+        range: string
+        multivalued: true
+      has_belief_or_assumption:
+        description: Describes something that an LLM persona treats as true, normal,
+          likely, relevant, or important when interpreting information or making judgments.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasBeliefOrAssumption
+        range: string
+        multivalued: true
+      has_cognitive_bias:
+        description: Links an LLM persona to a structured cognitive bias that may
+          influence its interpretation, judgement, reasoning, or decision-making.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasCognitiveBias
+        range: string
+        multivalued: true
+      has_cognitive_bias_type:
+        description: 'Links an LLM persona directly to the type of a cognitive bias
+          associated with it. This relation can be inferred from the structured cognitive
+          bias representation. Use one of these exact labels when supported: anchoring
+          bias; authority bias; availability bias; confirmation bias; overconfidence
+          bias; status quo bias. Extract only what is explicit in the input; leave
+          absent values empty. Return a list of concise plain strings, or [] if absent.
+          For structured values, use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasCognitiveBiasType
+        range: string
+        multivalued: true
+      has_cognitive_disposition_feature:
+        description: Links an LLM persona to a controlled cognitive tendency concerning
+          confidence, flexibility, recurring judgment biases, or cognitive limitations.
+          Extract only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasCognitiveDispositionFeature
+        annotations:
+          prompt.skip: true
+      has_cognitive_feature:
+        description: Links an LLM persona to a non-literal feature describing how
+          it reasons, evaluates information, forms judgments, or exhibits cognitive
+          tendencies. Extract only what is explicit in the input; leave absent values
+          empty.
+        slot_uri: https://w3id.org/llm-persona#hasCognitiveFeature
+        annotations:
+          prompt.skip: true
+      has_cognitive_flexibility:
+        description: 'Links an LLM persona to a controlled value describing how easily
+          it changes perspective, revises interpretations, or updates assumptions
+          in response to new information. Values should normally come from the LLMP
+          cognitive flexibility vocabulary. Use one of these exact labels when supported:
+          adaptive; flexible; moderate; rigid. Extract only what is explicit in the
+          input; leave absent values empty. Return a list of concise plain strings,
+          or [] if absent. For structured values, use a short label rather than a
+          nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasCognitiveFlexibility
+        range: string
+        multivalued: true
+      has_cognitive_limitation:
+        description: Links an LLM persona to a structured description of one of its
+          cognitive limitations. Extract only what is explicit in the input; leave
+          absent values empty. Return a list of concise plain strings, or [] if absent.
+          For structured values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasCognitiveLimitation
+        range: string
+        multivalued: true
+      has_cognitive_literal_feature:
+        description: Links an LLM persona to a literal value describing its reasoning,
+          information processing, mental models, learning style, or other cognitive
+          characteristics. Extract only what is explicit in the input; leave absent
+          values empty.
+        slot_uri: https://w3id.org/llm-persona#hasCognitiveLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_comparison_style:
+        description: Describes how an LLM persona compares alternatives, options,
+          claims, or possible courses of action. Extract only what is explicit in
+          the input; leave absent values empty. Return a list of concise plain strings,
+          or [] if absent. For structured values, use a short label rather than a
+          nested object.
+        slot_uri: https://w3id.org/llm-persona#hasComparisonStyle
+        range: string
+        multivalued: true
+      has_detail_orientation:
+        description: 'Links an LLM persona to a controlled value describing the level
+          and type of detail it tends to focus on when processing information. Use
+          one of these exact labels when supported: balanced; big-picture-oriented;
+          detail-oriented; summary-oriented. Extract only what is explicit in the
+          input; leave absent values empty. Return a list of concise plain strings,
+          or [] if absent. For structured values, use a short label rather than a
+          nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasDetailOrientation
+        range: string
+        multivalued: true
+      has_domain_understanding:
+        description: Links an LLM persona to a structured description of its understanding
+          of a particular domain or topic. Extract only what is explicit in the input;
+          leave absent values empty. Return a list of concise plain strings, or []
+          if absent. For structured values, use a short label rather than a nested
+          object.
+        slot_uri: https://w3id.org/llm-persona#hasDomainUnderstanding
+        range: string
+        multivalued: true
+      has_evidence_orientation:
+        description: 'Links an LLM persona to a controlled value describing the kind
+          and degree of evidence it tends to require when evaluating claims or reaching
+          conclusions. Values should normally come from the LLMP evidence orientation
+          vocabulary. Use one of these exact labels when supported: citation-seeking;
+          data-driven; example-based; expert-driven; low-evidence. Extract only what
+          is explicit in the input; leave absent values empty. Return a list of concise
+          plain strings, or [] if absent. For structured values, use a short label
+          rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasEvidenceOrientation
+        range: string
+        multivalued: true
+      has_expectation:
+        description: Describes what an LLM persona expects from a system, product,
+          person, interaction, process, or situation. Extract only what is explicit
+          in the input; leave absent values empty. Return a list of concise plain
+          strings, or [] if absent. For structured values, use a short label rather
+          than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasExpectation
+        range: string
+        multivalued: true
+      has_information_processing_feature:
+        description: Links an LLM persona to an entity describing how it receives,
+          filters, compares, organises, and manages information. Extract only what
+          is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasInformationProcessingFeature
+        annotations:
+          prompt.skip: true
+      has_information_processing_literal_feature:
+        description: Links an LLM persona to a textual description of how it receives,
+          filters, compares, organises, and manages information. Extract only what
+          is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasInformationProcessingLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_mental_model_feature:
+        description: Links an LLM persona to a structured feature describing how it
+          understands or conceptualises a domain, system, situation, or context. Extract
+          only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasMentalModelFeature
+        annotations:
+          prompt.skip: true
+      has_mental_model_literal_feature:
+        description: Links an LLM persona to a textual feature describing how it understands
+          and interprets a domain, system, product, situation, or social context.
+          Extract only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasMentalModelLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_misconception:
+        description: Describes an incorrect or incomplete belief or assumption held
+          by an LLM persona that may affect its reasoning, expectations, or behaviour.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasMisconception
+        range: string
+        multivalued: true
+      has_reasoning_depth:
+        description: 'Links an LLM persona to a controlled value describing the typical
+          depth or elaboration of its reasoning. Values should normally come from
+          the LLMP reasoning depth vocabulary. Use one of these exact labels when
+          supported: deep; moderate; shallow. Extract only what is explicit in the
+          input; leave absent values empty. Return a list of concise plain strings,
+          or [] if absent. For structured values, use a short label rather than a
+          nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasReasoningDepth
+        range: string
+        multivalued: true
+      has_reasoning_feature:
+        description: Links an LLM persona to a controlled feature describing how it
+          reasons, evaluates claims, uses evidence, and reaches conclusions. Extract
+          only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasReasoningFeature
+        annotations:
+          prompt.skip: true
+      has_reasoning_mode:
+        description: 'Links an LLM persona to its predominant reasoning mode, such
+          as analytical, intuitive, pragmatic, creative, skeptical, rule-based, or
+          experience-based reasoning. Values should normally come from the LLMP reasoning
+          mode vocabulary. Use one of these exact labels when supported: analytical;
+          creative; experience-based; intuitive; pragmatic; rule-based; skeptical.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasReasoningMode
+        range: string
+        multivalued: true
+  CognitiveBias:
+    attributes:
+      label:
+        description: Short phrase identifying this item, stated in the input.
+      has_bias_strength:
+        description: 'Links a cognitive bias to a controlled value describing how
+          strongly the bias tends to influence the persona''s cognition. Use one of
+          these exact labels when supported: high; low; maximum; medium; none. Extract
+          only what is explicit in the input; leave absent values empty.'
+        slot_uri: https://w3id.org/llm-persona#hasBiasStrength
+      has_bias_type:
+        description: 'Links a cognitive bias to a controlled concept identifying the
+          type of bias, such as confirmation bias, anchoring bias, availability bias,
+          or authority bias. Use one of these exact labels when supported: anchoring
+          bias; authority bias; availability bias; confirmation bias; overconfidence
+          bias; status quo bias. Extract only what is explicit in the input; leave
+          absent values empty.'
+        slot_uri: https://w3id.org/llm-persona#hasBiasType
+  CognitiveLimitation:
+    attributes:
+      label:
+        description: Short phrase identifying this item, stated in the input.
+      subject:
+        description: Topic or subject of this item, if explicitly stated.
+      has_limitation_area:
+        description: 'Identifies the broad cognitive capability or area affected by
+          a cognitive limitation. Use one of these exact labels when supported: attention;
+          comprehension; domain expertise; memory; numeracy; technical literacy. Extract
+          only what is explicit in the input; leave absent values empty.'
+        slot_uri: https://w3id.org/llm-persona#hasLimitationArea
+      has_limitation_severity:
+        description: 'Indicates the degree to which a cognitive limitation affects
+          the persona. Use one of these exact labels when supported: high; low; maximum;
+          medium; none. Extract only what is explicit in the input; leave absent values
+          empty.'
+        slot_uri: https://w3id.org/llm-persona#hasLimitationSeverity
+  DomainUnderstanding:
+    attributes:
+      label:
+        description: Short phrase identifying this item, stated in the input.
+      subject:
+        description: Topic or subject of this item, if explicitly stated.
+      has_understanding_level:
+        description: 'Links a domain understanding to a controlled level describing
+          the persona''s degree of understanding of the corresponding subject. Use
+          one of these exact labels when supported: advanced understanding; basic
+          understanding; expert understanding; intermediate understanding; minimal
+          understanding. Extract only what is explicit in the input; leave absent
+          values empty.'
+        slot_uri: https://w3id.org/llm-persona#hasUnderstandingLevel

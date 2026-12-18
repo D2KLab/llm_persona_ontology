@@ -1,0 +1,32 @@
+id: https://w3id.org/llm-persona/extraction/general
+name: llmp_general_extraction
+title: LLMP General Extraction
+description: Extract facts explicitly stated in a natural-language persona.
+prefixes:
+  linkml: https://w3id.org/linkml/
+  llmp: https://w3id.org/llm-persona#
+default_prefix: llmp
+default_range: string
+imports:
+- linkml:types
+- core
+classes:
+  LLMPersona:
+    tree_root: true
+    description: Explicit general facts about one LLM persona. Do not invent missing
+      facts.
+    attributes:
+      has_persona_feature:
+        description: Links an LLM persona to a non-literal feature describing some
+          aspect of the persona. Extract only what is explicit in the input; leave
+          absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasPersonaFeature
+        annotations:
+          prompt.skip: true
+      has_persona_literal_feature:
+        description: Links an LLM persona to a literal value describing some aspect
+          of the persona. Extract only what is explicit in the input; leave absent
+          values empty.
+        slot_uri: https://w3id.org/llm-persona#hasPersonaLiteralFeature
+        annotations:
+          prompt.skip: true

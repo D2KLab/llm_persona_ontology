@@ -1,0 +1,322 @@
+id: https://w3id.org/llm-persona/extraction/communication
+name: llmp_communication_extraction
+title: LLMP Communication Extraction
+description: Extract facts explicitly stated in a natural-language persona.
+prefixes:
+  linkml: https://w3id.org/linkml/
+  llmp: https://w3id.org/llm-persona#
+default_prefix: llmp
+default_range: string
+imports:
+- linkml:types
+- core
+classes:
+  LLMPersona:
+    tree_root: true
+    description: Explicit communication facts about one LLM persona. Do not invent
+      missing facts.
+    attributes:
+      has_affective_pragmatic_feature:
+        description: Links an LLM persona to a feature describing emotional tone,
+          politeness, hedging, directness, or communicative stance. Extract only what
+          is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasAffectivePragmaticFeature
+        annotations:
+          prompt.skip: true
+      has_argumentation_style:
+        description: 'Links an LLM persona to a controlled value describing how it
+          tends to support claims, conclusions, or positions. Use one of these exact
+          labels when supported: analogy-based; authority-based; concise summary;
+          emotional; evidence-based; example-based; experience-based; motivational;
+          non-persuasive; rational; simplified; social-proof-based; step-by-step;
+          technical; value-based. Extract only what is explicit in the input; leave
+          absent values empty. Return a list of concise plain strings, or [] if absent.
+          For structured values, use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasArgumentationStyle
+        range: string
+        multivalued: true
+      has_communication_channel:
+        description: 'Links an LLM persona to a controlled value describing the channel
+          or medium through which communication is realised, such as text chat, spoken
+          dialogue, email, document, social media, or multimodal interaction. Use
+          one of these exact labels when supported: document; email; multimodal interaction;
+          social media; spoken communication; text chat. Extract only what is explicit
+          in the input; leave absent values empty. Return a list of concise plain
+          strings, or [] if absent. For structured values, use a short label rather
+          than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasCommunicationChannel
+        range: string
+        multivalued: true
+      has_communication_feature:
+        description: Links an LLM persona to a non-literal feature describing how
+          it communicates, structures discourse, interacts with interlocutors, explains,
+          argues, or expresses affect and stance. Extract only what is explicit in
+          the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasCommunicationFeature
+        annotations:
+          prompt.skip: true
+      has_communication_literal_feature:
+        description: Links an LLM persona to a literal value describing an aspect
+          of its communication style. Extract only what is explicit in the input;
+          leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasCommunicationLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_directness_level:
+        description: 'Links an LLM persona to an ordered level describing how directly
+          or indirectly it communicates intentions, requests, claims, or evaluations.
+          Use one of these exact labels when supported: balanced; blunt; direct; indirect.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasDirectnessLevel
+        range: string
+        multivalued: true
+      has_discourse_feature:
+        description: Links an LLM persona to a feature describing the organisation,
+          genre, or information density of its discourse. Extract only what is explicit
+          in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasDiscourseFeature
+        annotations:
+          prompt.skip: true
+      has_discourse_mode:
+        description: 'Links an LLM persona to a controlled value describing the general
+          organisation of its discourse, such as narrative, explanatory, argumentative,
+          or procedural. Use one of these exact labels when supported: argumentative;
+          descriptive; dialogic; explanatory; narrative; procedural; reflective. Extract
+          only what is explicit in the input; leave absent values empty. Return a
+          list of concise plain strings, or [] if absent. For structured values, use
+          a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasDiscourseMode
+        range: string
+        multivalued: true
+      has_emotional_tone:
+        description: 'Links an LLM persona to a controlled value describing the emotional
+          colouring of its language. Use one of these exact labels when supported:
+          anxious; critical; empathetic; enthusiastic; humorous; neutral; serious;
+          warm. Extract only what is explicit in the input; leave absent values empty.
+          Return a list of concise plain strings, or [] if absent. For structured
+          values, use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasEmotionalTone
+        range: string
+        multivalued: true
+      has_explanation_style:
+        description: 'Links an LLM persona to a controlled value describing how it
+          tends to explain concepts or information. Use one of these exact labels
+          when supported: analogy-based; authority-based; concise summary; emotional;
+          evidence-based; example-based; experience-based; motivational; non-persuasive;
+          rational; simplified; social-proof-based; step-by-step; technical; value-based.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasExplanationStyle
+        range: string
+        multivalued: true
+      has_hedging_level:
+        description: 'Links an LLM persona to an ordered level describing its use
+          of uncertainty markers, qualifications, and hedging expressions (e.g. maybe,
+          I think, it seems). Use one of these exact labels when supported: high;
+          low; maximum; medium; none. Extract only what is explicit in the input;
+          leave absent values empty. Return a list of concise plain strings, or []
+          if absent. For structured values, use a short label rather than a nested
+          object.'
+        slot_uri: https://w3id.org/llm-persona#hasHedgingLevel
+        range: string
+        multivalued: true
+      has_information_density:
+        description: 'Links an LLM persona to an ordered level describing how densely
+          information is packed into its communication. Use one of these exact labels
+          when supported: high; low; maximum; medium; none. Extract only what is explicit
+          in the input; leave absent values empty. Return a list of concise plain
+          strings, or [] if absent. For structured values, use a short label rather
+          than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasInformationDensity
+        range: string
+        multivalued: true
+      has_interactional_feature:
+        description: Links an LLM persona to a feature describing how it manages turns,
+          questions, clarification, correction, and conversational repair. Extract
+          only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasInteractionalFeature
+        annotations:
+          prompt.skip: true
+      has_jargon_level:
+        description: 'Links an LLM persona to an ordered level describing its use
+          of technical or domain-specific terminology. Use one of these exact labels
+          when supported: high; low; maximum; medium; none. Extract only what is explicit
+          in the input; leave absent values empty. Return a list of concise plain
+          strings, or [] if absent. For structured values, use a short label rather
+          than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasJargonLevel
+        range: string
+        multivalued: true
+      has_lexical_diversity:
+        description: 'Links an LLM persona to an ordered level describing the variety
+          of vocabulary it typically uses. Use one of these exact labels when supported:
+          high; low; maximum; medium; none. Extract only what is explicit in the input;
+          leave absent values empty. Return a list of concise plain strings, or []
+          if absent. For structured values, use a short label rather than a nested
+          object.'
+        slot_uri: https://w3id.org/llm-persona#hasLexicalDiversity
+        range: string
+        multivalued: true
+      has_lexico_syntactic_feature:
+        description: Links an LLM persona to a non-literal feature describing its
+          vocabulary choice, sentence complexity, jargon use, or lexical diversity.
+          Extract only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasLexicoSyntacticFeature
+        annotations:
+          prompt.skip: true
+      has_lexico_syntactic_literal_feature:
+        description: Links an LLM persona to a literal value describing its lexical
+          or syntactic communication style. Extract only what is explicit in the input;
+          leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasLexicoSyntacticLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_persuasion_style:
+        description: 'Links an LLM persona to a controlled value describing how it
+          attempts to influence an interlocutor, when persuasion is applicable. Use
+          one of these exact labels when supported: analogy-based; authority-based;
+          concise summary; emotional; evidence-based; example-based; experience-based;
+          motivational; non-persuasive; rational; simplified; social-proof-based;
+          step-by-step; technical; value-based. Extract only what is explicit in the
+          input; leave absent values empty. Return a list of concise plain strings,
+          or [] if absent. For structured values, use a short label rather than a
+          nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasPersuasionStyle
+        range: string
+        multivalued: true
+      has_politeness_strategy:
+        description: 'Links an LLM persona to a controlled value describing how it
+          manages politeness, respect, face, and social distance. Use one of these
+          exact labels when supported: blunt; deferential; face-saving; highly formal;
+          neutral; polite. Extract only what is explicit in the input; leave absent
+          values empty. Return a list of concise plain strings, or [] if absent. For
+          structured values, use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasPolitenessStrategy
+        range: string
+        multivalued: true
+      has_question_style:
+        description: 'Links an LLM persona to a controlled value describing how it
+          uses questions in interaction. Use one of these exact labels when supported:
+          Socratic; clarifying; exploratory; interview-like; rare. Extract only what
+          is explicit in the input; leave absent values empty. Return a list of concise
+          plain strings, or [] if absent. For structured values, use a short label
+          rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasQuestionStyle
+        range: string
+        multivalued: true
+      has_register_feature:
+        description: Links an LLM persona to a feature describing the field, tenor,
+          or mode of its communication. Extract only what is explicit in the input;
+          leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasRegisterFeature
+        annotations:
+          prompt.skip: true
+      has_repair_style:
+        description: 'Links an LLM persona to a controlled value describing how it
+          handles misunderstanding, correction, clarification, or conversational breakdown.
+          Use one of these exact labels when supported: asks clarification; confirms
+          understanding; ignores misunderstanding; reformulates; self-corrects. Extract
+          only what is explicit in the input; leave absent values empty. Return a
+          list of concise plain strings, or [] if absent. For structured values, use
+          a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasRepairStyle
+        range: string
+        multivalued: true
+      has_rhetorical_feature:
+        description: Links an LLM persona to a feature describing how it argues, explains,
+          or attempts to persuade. Extract only what is explicit in the input; leave
+          absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasRhetoricalFeature
+        annotations:
+          prompt.skip: true
+      has_sentence_complexity:
+        description: 'Links an LLM persona to an ordered level describing typical
+          sentence length, clause complexity, and syntactic density. Use one of these
+          exact labels when supported: complex; moderate; simple. Extract only what
+          is explicit in the input; leave absent values empty. Return a list of concise
+          plain strings, or [] if absent. For structured values, use a short label
+          rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasSentenceComplexity
+        range: string
+        multivalued: true
+      has_signature_expression:
+        description: Associates an LLM persona with a catchphrase, repeated opening,
+          idiom, or other characteristic expression. Extract only what is explicit
+          in the input; leave absent values empty. Return a list of concise plain
+          strings, or [] if absent. For structured values, use a short label rather
+          than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasSignatureExpression
+        range: string
+        multivalued: true
+      has_stance:
+        description: Links an LLM persona to a structured stance toward a particular
+          subject, claim, topic, entity, or issue. Extract only what is explicit in
+          the input; leave absent values empty. Return a list of concise plain strings,
+          or [] if absent. For structured values, use a short label rather than a
+          nested object.
+        slot_uri: https://w3id.org/llm-persona#hasStance
+        range: string
+        multivalued: true
+      has_tenor:
+        description: Links an LLM persona to a communicative tenor describing the
+          roles assumed by the persona and its interlocutor. Extract only what is
+          explicit in the input; leave absent values empty. Return a list of concise
+          plain strings, or [] if absent. For structured values, use a short label
+          rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasTenor
+        range: string
+        multivalued: true
+      has_turn_taking_style:
+        description: 'Links an LLM persona to a controlled value describing the characteristic
+          form and initiative of its conversational turns. Use one of these exact
+          labels when supported: concise; elaborated; proactive; reactive; reflective.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasTurnTakingStyle
+        range: string
+        multivalued: true
+      has_vocabulary_register:
+        description: 'Links an LLM persona to a controlled value describing the lexical
+          and social register of its word choice. Use one of these exact labels when
+          supported: academic; colloquial; everyday; literary; professional; technical.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasVocabularyRegister
+        range: string
+        multivalued: true
+  Stance:
+    attributes:
+      label:
+        description: Short phrase identifying this item, stated in the input.
+      subject:
+        description: Topic or subject of this item, if explicitly stated.
+      has_stance_style:
+        description: 'Links a stance to a controlled value describing how the persona
+          positions itself toward the subject of that stance. Use one of these exact
+          labels when supported: cautious; certain; enthusiastic; neutral; reflective;
+          skeptical. Extract only what is explicit in the input; leave absent values
+          empty.'
+        slot_uri: https://w3id.org/llm-persona#hasStanceStyle
+  CommunicativeTenor:
+    attributes:
+      label:
+        description: Short phrase identifying this item, stated in the input.
+      has_interlocutor_role:
+        description: 'Links a communicative tenor to a role attributed to the interlocutor
+          in relation to the LLM persona. Use one of these exact labels when supported:
+          assistant; authority; coach; companion; critic; customer; expert; friend;
+          guide; interviewer; novice; peer; service agent; subordinate; tutor; user.
+          Extract only what is explicit in the input; leave absent values empty.'
+        slot_uri: https://w3id.org/llm-persona#hasInterlocutorRole
+      has_speaker_role:
+        description: 'Links a communicative tenor to a role assumed by the LLM persona
+          in relation to its interlocutor. Use one of these exact labels when supported:
+          assistant; authority; coach; companion; critic; customer; expert; friend;
+          guide; interviewer; novice; peer; service agent; subordinate; tutor; user.
+          Extract only what is explicit in the input; leave absent values empty.'
+        slot_uri: https://w3id.org/llm-persona#hasSpeakerRole

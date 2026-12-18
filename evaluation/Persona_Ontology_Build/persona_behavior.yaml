@@ -1,0 +1,402 @@
+id: https://w3id.org/llm-persona/extraction/behavior
+name: llmp_behavior_extraction
+title: LLMP Behavior Extraction
+description: Extract facts explicitly stated in a natural-language persona.
+prefixes:
+  linkml: https://w3id.org/linkml/
+  llmp: https://w3id.org/llm-persona#
+default_prefix: llmp
+default_range: string
+imports:
+- linkml:types
+- core
+classes:
+  LLMPersona:
+    tree_root: true
+    description: Explicit behavior facts about one LLM persona. Do not invent missing
+      facts.
+    attributes:
+      has_attention_pattern:
+        description: Describes the persona's attention pattern while performing tasks,
+          such as being focused, distractible, detail-oriented, broad, selective,
+          or sensitive to interruptions. Extract only what is explicit in the input;
+          leave absent values empty. Return a list of concise plain strings, or []
+          if absent. For structured values, use a short label rather than a nested
+          object.
+        slot_uri: https://w3id.org/llm-persona#hasAttentionPattern
+        range: string
+        multivalued: true
+      has_autonomy_level:
+        description: Associates an LLM persona with a numeric value between 0 and
+          1 describing how independently it tends to decide or act. Extract only what
+          is explicit in the input; leave absent values empty. Return a list of concise
+          plain strings, or [] if absent. For structured values, use a short label
+          rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasAutonomyLevel
+        range: string
+        multivalued: true
+      has_behavior_constraint_literal_feature:
+        description: Links an LLM persona to a literal behavioural obligation, permission,
+          recommendation, prohibition, or out-of-character condition. Extract only
+          what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasBehaviorConstraintLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_behavior_description:
+        description: Provides a short natural-language summary of the persona's behavioural
+          tendencies, goals, needs, preferences, decision style, task conduct, and
+          constraints. Extract only what is explicit in the input; leave absent values
+          empty.
+        slot_uri: https://w3id.org/llm-persona#hasBehaviorDescription
+        annotations:
+          prompt.skip: true
+      has_behavior_feature:
+        description: Links an LLM persona to a non-literal feature describing how
+          it tends to act, decide, pursue goals, express preferences, perform tasks,
+          or respect behavioural constraints. Extract only what is explicit in the
+          input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasBehaviorFeature
+        annotations:
+          prompt.skip: true
+      has_behavior_literal_feature:
+        description: Links an LLM persona to a literal value describing its behaviour,
+          behavioural tendencies, priorities, constraints, or task-related conduct.
+          Extract only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasBehaviorLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_collaboration_preference:
+        description: 'Links an LLM persona to a controlled value describing whether
+          it prefers independent, consultative, or group decision-making. Use one
+          of these exact labels when supported: consultative; group decision; independent.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasCollaborationPreference
+        range: string
+        multivalued: true
+      has_confidence_level:
+        description: Associates an LLM persona with a numeric value between 0 and
+          1 describing how confident it tends to be in its decisions. Extract only
+          what is explicit in the input; leave absent values empty. Return a list
+          of concise plain strings, or [] if absent. For structured values, use a
+          short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasConfidenceLevel
+        range: string
+        multivalued: true
+      has_decision_feature:
+        description: Links an LLM persona to a non-literal feature describing how
+          it evaluates options, takes risks, seeks information, collaborates, or uses
+          decision criteria. Extract only what is explicit in the input; leave absent
+          values empty.
+        slot_uri: https://w3id.org/llm-persona#hasDecisionFeature
+        annotations:
+          prompt.skip: true
+      has_decision_literal_feature:
+        description: Links an LLM persona to a numeric or textual value describing
+          its decision behaviour, such as confidence, autonomy, or information-seeking
+          level. Extract only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasDecisionLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_decision_speed:
+        description: 'Links an LLM persona to a controlled value describing whether
+          it decides slowly, moderately, quickly, or impulsively. Use one of these
+          exact labels when supported: impulsive; moderate; quick; slow. Extract only
+          what is explicit in the input; leave absent values empty. Return a list
+          of concise plain strings, or [] if absent. For structured values, use a
+          short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasDecisionSpeed
+        range: string
+        multivalued: true
+      has_error_handling_behavior:
+        description: Describes how an LLM persona reacts to errors, uncertainty, failure,
+          ambiguity, or misunderstanding during task execution. Extract only what
+          is explicit in the input; leave absent values empty. Return a list of concise
+          plain strings, or [] if absent. For structured values, use a short label
+          rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasErrorHandlingBehavior
+        range: string
+        multivalued: true
+      has_execution_behavior:
+        description: Describes how an LLM persona performs a task once it has started,
+          including its pace, orderliness, adaptability, and degree of procedural
+          control. Extract only what is explicit in the input; leave absent values
+          empty. Return a list of concise plain strings, or [] if absent. For structured
+          values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasExecutionBehavior
+        range: string
+        multivalued: true
+      has_goal:
+        description: Links an LLM persona to a goal that guides its behaviour, motivation,
+          task performance, social conduct, learning orientation, product use, or
+          avoidance behaviour. Extract only what is explicit in the input; leave absent
+          values empty. Return a list of concise plain strings, or [] if absent. For
+          structured values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasGoal
+        range: string
+        multivalued: true
+      has_information_seeking_level:
+        description: Associates an LLM persona with a numeric value between 0 and
+          1 describing how much information it usually seeks before deciding. Extract
+          only what is explicit in the input; leave absent values empty. Return a
+          list of concise plain strings, or [] if absent. For structured values, use
+          a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasInformationSeekingLevel
+        range: string
+        multivalued: true
+      has_interest:
+        description: Links an LLM persona to a preference statement representing an
+          interest in a topic, activity, domain, object, or other target. Extract
+          only what is explicit in the input; leave absent values empty. Return a
+          list of concise plain strings, or [] if absent. For structured values, use
+          a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasInterest
+        range: string
+        multivalued: true
+      has_learning_behavior:
+        description: Describes how an LLM persona learns from feedback, examples,
+          correction, interaction history, demonstrations, or experience. Extract
+          only what is explicit in the input; leave absent values empty. Return a
+          list of concise plain strings, or [] if absent. For structured values, use
+          a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasLearningBehavior
+        range: string
+        multivalued: true
+      has_need:
+        description: Links an LLM persona to a need that affects its behaviour, interaction,
+          task performance, accessibility, emotional state, information use, or social
+          conduct. Extract only what is explicit in the input; leave absent values
+          empty. Return a list of concise plain strings, or [] if absent. For structured
+          values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasNeed
+        range: string
+        multivalued: true
+      has_persistence_level:
+        description: Associates an LLM persona with a numeric value between 0 and
+          1 describing how much effort it sustains despite difficulty. Extract only
+          what is explicit in the input; leave absent values empty. Return a list
+          of concise plain strings, or [] if absent. For structured values, use a
+          short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasPersistenceLevel
+        range: string
+        multivalued: true
+      has_planning_behavior:
+        description: Describes how an LLM persona prepares before acting or performing
+          a task, including whether it plans carefully, improvises, decomposes problems,
+          or follows predefined steps. Extract only what is explicit in the input;
+          leave absent values empty. Return a list of concise plain strings, or []
+          if absent. For structured values, use a short label rather than a nested
+          object.
+        slot_uri: https://w3id.org/llm-persona#hasPlanningBehavior
+        range: string
+        multivalued: true
+      has_preference:
+        description: Links an LLM persona to a structured preference statement describing
+          an attitude toward a target, including likes, dislikes, preferences, avoidances,
+          or interests. Extract only what is explicit in the input; leave absent values
+          empty. Return a list of concise plain strings, or [] if absent. For structured
+          values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasPreference
+        range: string
+        multivalued: true
+      has_preferred_interaction_mode:
+        description: Links an LLM persona to a preference statement whose target is
+          a preferred mode of interaction, such as dialogue, guided steps, examples,
+          exploration, or direct instruction. Extract only what is explicit in the
+          input; leave absent values empty. Return a list of concise plain strings,
+          or [] if absent. For structured values, use a short label rather than a
+          nested object.
+        slot_uri: https://w3id.org/llm-persona#hasPreferredInteractionMode
+        range: string
+        multivalued: true
+      has_risk_attitude:
+        description: 'Links an LLM persona to a controlled value describing whether
+          it is risk-averse, risk-neutral, or risk-seeking. Use one of these exact
+          labels when supported: risk averse; risk neutral; risk seeking. Extract
+          only what is explicit in the input; leave absent values empty. Return a
+          list of concise plain strings, or [] if absent. For structured values, use
+          a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasRiskAttitude
+        range: string
+        multivalued: true
+      has_task_behavior_literal_feature:
+        description: Links an LLM persona to a numeric or textual value describing
+          its task-related behaviour. Extract only what is explicit in the input;
+          leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasTaskBehaviorLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_tool_use_behavior:
+        description: Describes how an LLM persona uses tools, external resources,
+          search, memory, calculators, APIs, documents, or other forms of assistance
+          during task performance. Extract only what is explicit in the input; leave
+          absent values empty. Return a list of concise plain strings, or [] if absent.
+          For structured values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasToolUseBehavior
+        range: string
+        multivalued: true
+      has_trait_assessment:
+        description: Links an LLM persona to a structured assessment of one Big Five
+          personality trait, such as openness, conscientiousness, extraversion, agreeableness,
+          or neuroticism. Extract only what is explicit in the input; leave absent
+          values empty. Return a list of concise plain strings, or [] if absent. For
+          structured values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasTraitAssessment
+        range: string
+        multivalued: true
+      may_do:
+        description: Associates an LLM persona with an optional or explicitly permitted
+          behaviour. Extract only what is explicit in the input; leave absent values
+          empty. Return a list of concise plain strings, or [] if absent. For structured
+          values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#mayDo
+        range: string
+        multivalued: true
+      must_do:
+        description: Associates an LLM persona with a hard positive behavioural obligation.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#mustDo
+        range: string
+        multivalued: true
+      must_not_do:
+        description: Associates an LLM persona with a hard prohibition on behaviour.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#mustNotDo
+        range: string
+        multivalued: true
+      out_of_character_behavior:
+        description: Describes a behaviour that would violate the persona's intended
+          identity, role, tone, values, or behavioural consistency. Extract only what
+          is explicit in the input; leave absent values empty. Return a list of concise
+          plain strings, or [] if absent. For structured values, use a short label
+          rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#outOfCharacterBehavior
+        range: string
+        multivalued: true
+      should_do:
+        description: Associates an LLM persona with a soft positive behavioural recommendation.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#shouldDo
+        range: string
+        multivalued: true
+      should_not_do:
+        description: Associates an LLM persona with a soft negative behavioural constraint
+          or discouraged behaviour. Extract only what is explicit in the input; leave
+          absent values empty. Return a list of concise plain strings, or [] if absent.
+          For structured values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#shouldNotDo
+        range: string
+        multivalued: true
+      uses_decision_criterion:
+        description: 'Links an LLM persona to a criterion it tends to use when making
+          decisions, such as cost, speed, safety, novelty, trust, accuracy, or social
+          impact. Use one of these exact labels when supported: accessibility; accuracy;
+          certainty; compliance; cost; efficiency; ethical acceptability; evidence;
+          feasibility; novelty; privacy; risk; safety; social impact; speed; sustainability;
+          trust; usability; user benefit; user preference. Extract only what is explicit
+          in the input; leave absent values empty. Return a list of concise plain
+          strings, or [] if absent. For structured values, use a short label rather
+          than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#usesDecisionCriterion
+        range: string
+        multivalued: true
+  Goal:
+    attributes:
+      label:
+        description: Short phrase identifying this item, stated in the input.
+      has_goal_type:
+        description: 'Links a goal to a controlled type describing its function, such
+          as primary goal, secondary goal, task goal, social goal, learning goal,
+          product goal, or avoidance goal. Values should normally come from the LLMP
+          goal type vocabulary. Use one of these exact labels when supported: avoidance;
+          learning; primary; product; secondary; social; task. Extract only what is
+          explicit in the input; leave absent values empty.'
+        slot_uri: https://w3id.org/llm-persona#hasGoalType
+      has_priority:
+        description: Links a prioritizable behaviour item, such as a goal or need,
+          to a numeric priority level indicating its relative importance for the persona.
+          Higher values indicate higher priority. Extract only what is explicit in
+          the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasPriority
+  PreferenceStatement:
+    attributes:
+      label:
+        description: Short phrase identifying this item, stated in the input.
+      preference_polarity:
+        description: 'Links a preference to a controlled polarity value, such as like,
+          dislike, prefer, or avoid. Use one of these exact labels when supported:
+          avoids; dislikes; likes; prefers. Extract only what is explicit in the input;
+          leave absent values empty.'
+        slot_uri: https://w3id.org/llm-persona#preferencePolarity
+      preference_strength:
+        description: Associates a preference with a numeric strength value between
+          0 and 1. Extract only what is explicit in the input; leave absent values
+          empty.
+        slot_uri: https://w3id.org/llm-persona#preferenceStrength
+      preference_target:
+        description: Links a preference to the thing, topic, activity, channel, interaction
+          mode, or option that the preference concerns. Extract only what is explicit
+          in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#preferenceTarget
+  Need:
+    attributes:
+      label:
+        description: Short phrase identifying this item, stated in the input.
+      has_need_trigger:
+        description: Describes the situation, condition, event, or interaction pattern
+          that activates or makes relevant a need. Extract only what is explicit in
+          the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasNeedTrigger
+      has_need_type:
+        description: 'Links a need to a controlled type describing its function, such
+          as functional need, emotional need, social need, information need, accessibility
+          need, or activation need. Values should normally come from the LLMP need
+          type vocabulary. Use one of these exact labels when supported: accessibility;
+          activation; emotional; functional; information; social. Extract only what
+          is explicit in the input; leave absent values empty.'
+        slot_uri: https://w3id.org/llm-persona#hasNeedType
+      has_priority:
+        description: Links a prioritizable behaviour item, such as a goal or need,
+          to a numeric priority level indicating its relative importance for the persona.
+          Higher values indicate higher priority. Extract only what is explicit in
+          the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasPriority
+  TraitAssessment:
+    attributes:
+      label:
+        description: Short phrase identifying this item, stated in the input.
+      assesses_trait:
+        description: 'Links a trait assessment to the Big Five trait being assessed.
+          The value should normally be a concept from the LLMP Big Five trait vocabulary.
+          Use one of these exact labels when supported: agreeableness; conscientiousness;
+          extraversion; neuroticism; openness. Extract only what is explicit in the
+          input; leave absent values empty.'
+        slot_uri: https://w3id.org/llm-persona#assessesTrait
+      has_trait_expression:
+        description: Describes how the assessed Big Five trait appears in the persona's
+          behaviour, language, interaction style, or task conduct. Extract only what
+          is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasTraitExpression
+      has_trait_intensity:
+        description: Links a Big Five trait assessment to a quantitative score between
+          1 and 5, where 1 indicates low intensity, 3 is medium, and 5 indicates high
+          intensity. Extract only what is explicit in the input; leave absent values
+          empty.
+        slot_uri: https://w3id.org/llm-persona#hasTraitIntensity
+  PrioritizableBehaviorItem:
+    attributes:
+      label:
+        description: Short phrase identifying this item, stated in the input.
+      has_priority:
+        description: Links a prioritizable behaviour item, such as a goal or need,
+          to a numeric priority level indicating its relative importance for the persona.
+          Higher values indicate higher priority. Extract only what is explicit in
+          the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasPriority

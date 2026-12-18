@@ -1,0 +1,415 @@
+id: https://w3id.org/llm-persona/extraction/identity
+name: llmp_identity_extraction
+title: LLMP Identity Extraction
+description: Extract facts explicitly stated in a natural-language persona.
+prefixes:
+  linkml: https://w3id.org/linkml/
+  llmp: https://w3id.org/llm-persona#
+default_prefix: llmp
+default_range: string
+imports:
+- linkml:types
+- core
+classes:
+  LLMPersona:
+    tree_root: true
+    description: Explicit identity facts about one LLM persona. Do not invent missing
+      facts.
+    attributes:
+      follows_social_norm:
+        description: Associates an LLM persona with a textual description of a social
+          norm, etiquette, custom, taboo, convention, or interaction rule that should
+          guide its conduct. Extract only what is explicit in the input; leave absent
+          values empty. Return a list of concise plain strings, or [] if absent. For
+          structured values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#followsSocialNorm
+        range: string
+        multivalued: true
+      has_achievement_event:
+        description: Links an LLM persona to an event in which it attained, completed,
+          received, created, discovered, or otherwise achieved something significant.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasAchievementEvent
+        range: string
+        multivalued: true
+      has_affiliation:
+        description: Links an LLM persona to an organisation, faction, company, school,
+          laboratory, guild, family house, or other bounded collective entity with
+          which it is associated. The nature and strength of the affiliation may be
+          unspecified. Extract only what is explicit in the input; leave absent values
+          empty. Return a list of concise plain strings, or [] if absent. For structured
+          values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasAffiliation
+        range: string
+        multivalued: true
+      has_agent_type:
+        description: 'Links an LLM persona to a controlled category specifying the
+          kind of entity it represents, such as a natural person, fictional person,
+          virtual character, artificial agent, or organisation representative. Use
+          one of these exact labels when supported: Artificial agent; Audience segment
+          persona; Composite persona; Embodied robot; Fictional person; Historical
+          figure; Natural person; Organization representative; Virtual character.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasAgentType
+        range: string
+        multivalued: true
+      has_alias:
+        description: Associates an LLM persona with an alternative name, nickname,
+          codename, stage name, role-play name, or other non-primary identifier. Extract
+          only what is explicit in the input; leave absent values empty. Return a
+          list of concise plain strings, or [] if absent. For structured values, use
+          a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasAlias
+        range: string
+        multivalued: true
+      has_apparent_age:
+        description: Associates an LLM persona with an expressed or perceived age
+          expressed as an exact year (e.g., schema:value 25) or a range of years (e.g.,
+          schema:minValue 20, schema:maxValue 30). Extract only what is explicit in
+          the input; leave absent values empty. Return a list of concise plain strings,
+          or [] if absent. For structured values, use a short label rather than a
+          nested object.
+        slot_uri: https://w3id.org/llm-persona#hasApparentAge
+        range: string
+        multivalued: true
+      has_backstory:
+        description: Associates an LLM persona with a narrative summary of its past,
+          origin, relevant history, and contextual background. Extract only what is
+          explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasBackstory
+        annotations:
+          prompt.skip: true
+      has_biographical_identity_feature:
+        description: Links an LLM persona to a non-literal resource describing its
+          life history, development, career, formative experiences, or narrative trajectory.
+          Extract only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasBiographicalIdentityFeature
+        annotations:
+          prompt.skip: true
+      has_biographical_identity_literal_feature:
+        description: Links an LLM persona to a literal value describing its background,
+          history, origin, or narrative trajectory. Extract only what is explicit
+          in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasBiographicalIdentityLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_birth_date:
+        description: Associates an LLM persona with the date on which the represented
+          entity was born, created, activated, or otherwise originated. Extract only
+          what is explicit in the input; leave absent values empty. Return a list
+          of concise plain strings, or [] if absent. For structured values, use a
+          short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasBirthDate
+        range: string
+        multivalued: true
+      has_birth_event:
+        description: Links an LLM persona to the birth event of the represented person
+          or human-like character. Artificial agents should normally use hasOriginEvent
+          instead. Extract only what is explicit in the input; leave absent values
+          empty. Return a list of concise plain strings, or [] if absent. For structured
+          values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasBirthEvent
+        range: string
+        multivalued: true
+      has_birth_name:
+        description: Associates an LLM persona with the name held at birth, where
+          this differs from the primary or current name. Extract only what is explicit
+          in the input; leave absent values empty. Return a list of concise plain
+          strings, or [] if absent. For structured values, use a short label rather
+          than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasBirthName
+        range: string
+        multivalued: true
+      has_birth_place:
+        description: Links an LLM persona to the place where the represented person,
+          character, or agent was born, created, activated, or originated. Extract
+          only what is explicit in the input; leave absent values empty. Return a
+          list of concise plain strings, or [] if absent. For structured values, use
+          a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasBirthPlace
+        range: string
+        multivalued: true
+      has_career_position:
+        description: Links an LLM persona to a role, appointment, rank, profession,
+          office, or other position held during its career or narrative trajectory.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasCareerPosition
+        range: string
+        multivalued: true
+      has_community:
+        description: Links an LLM persona to a broader social, cultural, professional,
+          or fictional community with which it identifies, participates, or is associated.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasCommunity
+        range: string
+        multivalued: true
+      has_death_date:
+        description: Associates an LLM persona with the date on which the represented
+          entity died, was deactivated, disappeared, retired, or otherwise ceased
+          to exist in its represented form. Extract only what is explicit in the input;
+          leave absent values empty. Return a list of concise plain strings, or []
+          if absent. For structured values, use a short label rather than a nested
+          object.
+        slot_uri: https://w3id.org/llm-persona#hasDeathDate
+        range: string
+        multivalued: true
+      has_education_training_event:
+        description: Links an LLM persona to an event of education, apprenticeship,
+          mentoring, fine-tuning, instruction, practice, or other training that contributed
+          to its knowledge or capabilities. Extract only what is explicit in the input;
+          leave absent values empty. Return a list of concise plain strings, or []
+          if absent. For structured values, use a short label rather than a nested
+          object.
+        slot_uri: https://w3id.org/llm-persona#hasEducationTrainingEvent
+        range: string
+        multivalued: true
+      has_ending_event:
+        description: Links an LLM persona to an event marking its death, disappearance,
+          deactivation, retirement, corruption, transformation, or other ending condition.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasEndingEvent
+        range: string
+        multivalued: true
+      has_family_name:
+        description: Associates an LLM persona with its family name, surname, or inherited
+          name, when applicable. Extract only what is explicit in the input; leave
+          absent values empty. Return a list of concise plain strings, or [] if absent.
+          For structured values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasFamilyName
+        range: string
+        multivalued: true
+      has_formative_experience:
+        description: Links an LLM persona to an event or experience that significantly
+          shaped its values, behaviour, worldview, goals, methods, or identity. Extract
+          only what is explicit in the input; leave absent values empty. Return a
+          list of concise plain strings, or [] if absent. For structured values, use
+          a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasFormativeExperience
+        range: string
+        multivalued: true
+      has_full_name:
+        description: Associates an LLM persona with its complete name, including titles
+          or other name components where relevant. Extract only what is explicit in
+          the input; leave absent values empty. Return a list of concise plain strings,
+          or [] if absent. For structured values, use a short label rather than a
+          nested object.
+        slot_uri: https://w3id.org/llm-persona#hasFullName
+        range: string
+        multivalued: true
+      has_gender:
+        description: 'Links an LLM persona to a gender value represented as a controlled
+          concept or named resource. This property may be used for asserted, presented,
+          fictional, or otherwise persona-relevant gender. Use one of these exact
+          labels when supported: agender; genderfluid; man; non-binary; woman. Extract
+          only what is explicit in the input; leave absent values empty. Return a
+          list of concise plain strings, or [] if absent. For structured values, use
+          a short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasGender
+        range: string
+        multivalued: true
+      has_given_name:
+        description: Associates an LLM persona with its given name or first name,
+          when applicable. Extract only what is explicit in the input; leave absent
+          values empty. Return a list of concise plain strings, or [] if absent. For
+          structured values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasGivenName
+        range: string
+        multivalued: true
+      has_home_location:
+        description: Links an LLM persona to a current or habitual place of residence,
+          operation, or fictional habitat. Extract only what is explicit in the input;
+          leave absent values empty. Return a list of concise plain strings, or []
+          if absent. For structured values, use a short label rather than a nested
+          object.
+        slot_uri: https://w3id.org/llm-persona#hasHomeLocation
+        range: string
+        multivalued: true
+      has_identity_feature:
+        description: Links a persona to a non-literal feature describing its identity.
+          Extract only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasIdentityFeature
+        annotations:
+          prompt.skip: true
+      has_identity_literal_feature:
+        description: Links a persona to a literal value describing its identity. Extract
+          only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasIdentityLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_life_event:
+        description: Links an LLM persona to an event in its life history, origin,
+          development, operational history, or fictional narrative trajectory. Use
+          this property directly when no more specific biographical event property
+          applies. Extract only what is explicit in the input; leave absent values
+          empty. Return a list of concise plain strings, or [] if absent. For structured
+          values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasLifeEvent
+        range: string
+        multivalued: true
+      has_nationality:
+        description: Links an LLM persona to a nationality or citizenship associated
+          with the represented entity. This value may be fictional, historical, current,
+          or intentionally unspecified. Extract only what is explicit in the input;
+          leave absent values empty. Return a list of concise plain strings, or []
+          if absent. For structured values, use a short label rather than a nested
+          object.
+        slot_uri: https://w3id.org/llm-persona#hasNationality
+        range: string
+        multivalued: true
+      has_occupation:
+        description: Links an LLM persona to an occupation, profession, role, or other
+          structured activity associated with its identity. Extract only what is explicit
+          in the input; leave absent values empty. Return a list of concise plain
+          strings, or [] if absent. For structured values, use a short label rather
+          than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasOccupation
+        range: string
+        multivalued: true
+      has_origin_event:
+        description: Links an LLM persona to an event through which the represented
+          entity originated, was created, activated, summoned, awakened, deployed,
+          or otherwise came into existence. Extract only what is explicit in the input;
+          leave absent values empty. Return a list of concise plain strings, or []
+          if absent. For structured values, use a short label rather than a nested
+          object.
+        slot_uri: https://w3id.org/llm-persona#hasOriginEvent
+        range: string
+        multivalued: true
+      has_personal_description:
+        description: Provides a concise textual description of the persona's individual
+          identity, including relevant personal characteristics not captured by more
+          specific properties. Extract only what is explicit in the input; leave absent
+          values empty.
+        slot_uri: https://w3id.org/llm-persona#hasPersonalDescription
+        annotations:
+          prompt.skip: true
+      has_personal_identity_feature:
+        description: Links an LLM persona to a non-literal feature describing its
+          individual identity, such as birthplace, nationality, occupation, species,
+          gender, or agent type. Extract only what is explicit in the input; leave
+          absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasPersonalIdentityFeature
+        annotations:
+          prompt.skip: true
+      has_personal_identity_literal_feature:
+        description: Links an LLM persona to a literal value describing its individual
+          identity, such as a name, date, age, or personal description. Extract only
+          what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasPersonalIdentityLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_relationship:
+        description: Links an LLM persona to another person with whom it has a socially
+          meaningful relationship. Extract only what is explicit in the input; leave
+          absent values empty. Return a list of concise plain strings, or [] if absent.
+          For structured values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasRelationship
+        range: string
+        multivalued: true
+      has_relationship_event:
+        description: Links an LLM persona to an event through which a socially meaningful
+          relationship began, changed, became significant, or ended. Extract only
+          what is explicit in the input; leave absent values empty. Return a list
+          of concise plain strings, or [] if absent. For structured values, use a
+          short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasRelationshipEvent
+        range: string
+        multivalued: true
+      has_residence_description:
+        description: Provides a textual description of the persona's residence, habitat,
+          operating environment, or other location-related identity information. Extract
+          only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasResidenceDescription
+        annotations:
+          prompt.skip: true
+      has_residence_event:
+        description: Links an LLM persona to an event concerning a place where it
+          lived, operated, was stationed, travelled, relocated, or became associated.
+          Extract only what is explicit in the input; leave absent values empty. Return
+          a list of concise plain strings, or [] if absent. For structured values,
+          use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasResidenceEvent
+        range: string
+        multivalued: true
+      has_social_alignment:
+        description: 'Links an LLM persona to a controlled concept describing its
+          social orientation toward other agents or groups, such as ally, rival, enemy,
+          protector, neutral party, or dependent. Use one of these exact labels when
+          supported: ally; dependent; enemy; neutral; protector; rival. Extract only
+          what is explicit in the input; leave absent values empty. Return a list
+          of concise plain strings, or [] if absent. For structured values, use a
+          short label rather than a nested object.'
+        slot_uri: https://w3id.org/llm-persona#hasSocialAlignment
+        range: string
+        multivalued: true
+      has_social_boundary:
+        description: Associates an LLM persona with a textual description of a limit
+          on familiarity, intimacy, authority, hierarchy, disclosure, or acceptable
+          interaction. Extract only what is explicit in the input; leave absent values
+          empty. Return a list of concise plain strings, or [] if absent. For structured
+          values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasSocialBoundary
+        range: string
+        multivalued: true
+      has_social_description:
+        description: Provides a concise textual summary of the persona's social position,
+          affiliations, relations, expected conduct, and relation to its audience.
+          Extract only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasSocialDescription
+        annotations:
+          prompt.skip: true
+      has_social_identity_feature:
+        description: Links an LLM persona to a non-literal feature describing its
+          social positioning, relations, roles, affiliations, norms, or boundaries.
+          Extract only what is explicit in the input; leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasSocialIdentityFeature
+        annotations:
+          prompt.skip: true
+      has_social_identity_literal_feature:
+        description: Links an LLM persona to a literal value describing its social
+          positioning or social identity. Extract only what is explicit in the input;
+          leave absent values empty.
+        slot_uri: https://w3id.org/llm-persona#hasSocialIdentityLiteralFeature
+        annotations:
+          prompt.skip: true
+      has_social_role:
+        description: Links an LLM persona to a role that characterises its social
+          position or function, such as mentor, student, leader, guide, rival, outsider,
+          assistant, or companion. Extract only what is explicit in the input; leave
+          absent values empty. Return a list of concise plain strings, or [] if absent.
+          For structured values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasSocialRole
+        range: string
+        multivalued: true
+      has_social_status:
+        description: Associates an LLM persona with a textual description of its recognised
+          social standing, rank, class, authority, prestige, reputation, or position
+          within a group or setting. Extract only what is explicit in the input; leave
+          absent values empty. Return a list of concise plain strings, or [] if absent.
+          For structured values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasSocialStatus
+        range: string
+        multivalued: true
+      has_species:
+        description: Links an LLM persona to the species or ontological kind of the
+          represented entity, such as human, android, elf, animal, alien, or artificial
+          intelligence. Extract only what is explicit in the input; leave absent values
+          empty. Return a list of concise plain strings, or [] if absent. For structured
+          values, use a short label rather than a nested object.
+        slot_uri: https://w3id.org/llm-persona#hasSpecies
+        range: string
+        multivalued: true
+  Community:
+    attributes:
+      label:
+        description: Short phrase identifying this item, stated in the input.
