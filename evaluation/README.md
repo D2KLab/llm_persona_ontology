@@ -1,6 +1,4 @@
-# LLMp Persona Ontology Benchmark
-
-LLMp compares how language models use the same persona when given a natural-language description (TXT) or an ontology-derived YAML profile.
+# LLMp Persona Ontology Evaluation
 
 ## Experiments
 

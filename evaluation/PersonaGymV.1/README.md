@@ -26,7 +26,7 @@ After completing both full conditions, run `.venv/bin/python code/calculate_scor
 
 ## Rebuild ontology personas
 
-The experiment uses the bundled YAML by default. To rebuild a PersonaGym profile, use the shared ontology pipeline from the parent `LLMp` directory. Install its environment and configure `ONTO_*` in the root `.env` using the [LLMp setup guide](../README.md#rebuild-personas).
+To rebuild a PersonaGym profile, use the shared ontology pipeline from the parent `LLMp` directory. Install its environment and configure `ONTO_*` in the root `.env` using the [LLMp setup guide](../README.md#rebuild-personas).
 
 ```bash
 Persona_Ontology_Build/.venv/bin/python Persona_Ontology_Build/pipeline.py \

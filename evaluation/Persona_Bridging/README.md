@@ -2,11 +2,11 @@
 
 This experiment adapts the Persona-Discovering Agent (PD-Agent) method. It interviews a persona-conditioned model and uses implicit relationships between concepts in the dialogue to infer the persona's attributes. [Original paper](https://doi.org/10.1007/978-3-032-31438-3_6) · [Upstream implementation](https://github.com/JiSoo-Yang/Persona_Bridging)
 
-## What we changed
+## Changes
 
 - **Persona inputs.** We compare the same 500 ElitePersonas in two conditions. The answer model gets either the original TXT description or concise YAML generated through the ontology build pipeline. [Bundled inputs](../Persona_Ontology_Build/)
 - **Interview setup.** We use separate answer and evaluator models. The standard runs use seven adaptive questions per interview and mask literal persona values in answers. The YAML runs omit `hasAgentType` from the prompt and scoring reference.
-- **Scoring and analysis.** The evaluator extracts reference fields from the source text for TXT. YAML uses the bundled ontology fields. We report the paired YAML minus TXT similarity score for each persona and examine how the difference varies with input length and YAML complexity. Each condition's overall score averages its own reference fields.
+- **Scoring and analysis.** The evaluator extracts reference fields from the source text for TXT. YAML uses the ontology fields.
 
 ## Citation
 
