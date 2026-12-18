@@ -6,6 +6,11 @@ The **LLM Persona Ontology (LLMP)** provides a structured model for representing
   <img src="res/img/llmp_logo.png" alt="LLM Persona Ontology logo" width="300">
 </p>
 
+<p align="center">
+  <a href="https://w3id.org/llm-persona/"><img src="https://img.shields.io/badge/%F0%9F%93%96%20Documentation-2E7D32?style=for-the-badge" alt="Read the documentation"></a>
+  <a href="https://llmp.tools.eurecom.fr"><img src="https://img.shields.io/badge/%F0%9F%A7%AA%20LLM%20Persona%20Playground-6F42C1?style=for-the-badge" alt="Open the LLM Persona Playground"></a>
+</p>
+
 Rather than representing a persona as an opaque natural-language prompt, LLMP models persona characteristics as structured RDF knowledge. This makes personas easier to query, compare, validate, reuse, edit, and potentially translate into prompts or other agent configurations.
 
 LLMP organises persona information around four main pillars:
@@ -14,8 +19,6 @@ LLMP organises persona information around four main pillars:
 - **Behaviour** — personality, goals, needs, preferences, decision-making, and behavioural tendencies
 - **Cognition** — reasoning, information processing, mental models, cognitive dispositions, biases, and limitations
 - **Communication** — register, discourse, interactional behaviour, rhetorical style, language use, affect, and stance
-
-[📗 READ THE FULL DOCUMENTATION](https://w3id.org/llm-persona/)
 
 ## Model overview
 
