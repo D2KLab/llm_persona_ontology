@@ -39,3 +39,17 @@
     &:hover
     &:focus
       background-color darken(#fff, 4)
+
+.cover-actions
+    display inline-grid
+    grid-template-columns repeat(2, 1fr)
+    gap 12px
+    margin 30px 0
+    max-width 100%
+    .btn
+        display grid
+        place-items center
+        margin 0
+        text-align center
+    @media (max-width: 480px)
+        grid-template-columns 1fr
